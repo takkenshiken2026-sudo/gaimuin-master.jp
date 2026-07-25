@@ -2461,6 +2461,19 @@ a.q-hub-tab-label:hover {
   min-width: 0;
   border-bottom: none;
 }
+/* 分野ハブ：用語名の下に短い定義を添えて一覧の情報量を上げる */
+.terms-idx-list--defined li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line, #e6e6ea);
+}
+.terms-idx-hub-def {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted, #56606a);
+  font-size: 0.9em;
+  font-weight: 400;
+  line-height: 1.6;
+}
 .terms-idx-list a,
 .terms-idx-plain {
   display: flex;
