@@ -35,6 +35,7 @@ from tools.q_content_quality import (  # noqa: E402
     is_demo_practice_question_row,
     set_ichimon_primary_ids,
 )
+from tools.seo_utils import NOINDEX_ROBOTS_META  # noqa: E402
 from tools.q_similar_questions import build_similar_questions_html, load_question_catalog  # noqa: E402
 from tools.build_past_question_pages import (  # noqa: E402
     HEAD_FONTS,
@@ -534,7 +535,7 @@ def build_practice_question_html(
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-{ROBOTS_INDEX_FOLLOW}
+{NOINDEX_ROBOTS_META}
 <link rel="canonical" href="{html.escape(canonical)}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{html.escape(title)}">

@@ -39,6 +39,7 @@ from tools.html_footer import (
 from tools.guide_index_picks_ui import build_guide_index_picks_html
 from tools.knowledge_hub_tabs import knowledge_hub_tab_hrefs, knowledge_hub_tabs_html
 from tools.seo_utils import (
+    NOINDEX_ROBOTS_META,
     content_date_from_row,
     json_ld_date_modified,
     latest_content_date,
@@ -66,6 +67,16 @@ from tools.seo_editorial_chrome import (  # noqa: E402
     seo_editorial_head_fonts,
     seo_editorial_stylesheet_links,
 )
+from tools.brand_assets import ADSENSE_HEAD  # noqa: E402
+
+
+def brand_asset_tags_for(rel_path: Path, *, ads: bool = True) -> str:
+    """head 用ブランドタグ。ads=False で AdSense 読み込みを外す
+    （準備中・中身のないページに広告を出さないための制御）。"""
+    tags = seo_brand_asset_tags(rel_path)
+    if not ads and tags:
+        tags = tags.replace("\n" + ADSENSE_HEAD, "").replace(ADSENSE_HEAD, "")
+    return tags
 from tools.editorial_quality import is_glossary_expert_pass  # noqa: E402
 
 GLOSSARY_PREPARING_LABEL = "準備中"
@@ -1100,7 +1111,7 @@ def build_term_html(
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-{seo_brand_asset_tags(rel_path)}
+{brand_asset_tags_for(rel_path, ads=is_glossary_expert_pass(entry))}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
@@ -1164,11 +1175,22 @@ def build_field_hub_html(
     desc = meta_description(
         f"{exam_name()}の{category}分野に関する用語を一覧し、各用語の解説記事へリンクします。"
     )
-    lis = []
-    for e in sorted(cat_entries, key=lambda x: x["term"]):
-        badge = "" if is_glossary_expert_pass(e) else f" {glossary_preparing_badge_html()}"
-        lis.append(f"    <li>{field_hub_term_name_html(e)}{badge}</li>")
-    list_html = "\n".join(lis)
+    # cat_entries は公開（専門家監修済み）用語のみ。0 件の分野は準備中扱いとし、
+    # noindex にして sitemap（noindex 連動で自動除外）からも外す。
+    hub_is_empty = not cat_entries
+    hub_robots = NOINDEX_ROBOTS_META if hub_is_empty else ROBOTS_INDEX_FOLLOW
+    if hub_is_empty:
+        list_html = (
+            '    <li class="terms-idx-term-pending">'
+            f"この分野（{html.escape(category)}）の用語解説は現在準備中です。"
+            "公開済みの用語は<a href=\"../index.html\">用語解説一覧</a>からご覧いただけます。"
+            "</li>"
+        )
+    else:
+        lis = []
+        for e in sorted(cat_entries, key=lambda x: x["term"]):
+            lis.append(f"    <li>{field_hub_term_name_html(e)}</li>")
+        list_html = "\n".join(lis)
     crumb_items = [
         ("トップ", "index.html"),
         ("用語解説一覧", "terms/index.html"),
@@ -1207,11 +1229,11 @@ def build_field_hub_html(
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-{seo_brand_asset_tags(rel_path)}
+{brand_asset_tags_for(rel_path, ads=not hub_is_empty)}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-{ROBOTS_INDEX_FOLLOW}
+{hub_robots}
 <link rel="canonical" href="{html.escape(canonical)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{html.escape(title)}">
@@ -1528,7 +1550,11 @@ def main() -> int:
     base = args.base_url.rstrip("/")
 
     entries = load_glossary_entries()
-    term_lookup = make_term_lookup(entries)
+    # 準備中（専門家監修未完了）の用語は「非公開」扱い：一覧・スラッグマップ・
+    # クロスリンク・sitemap から外す。ページ自体は 404 回避のため生成するが、
+    # noindex かつ広告なしのオーファンページになる（build_term_html 側で制御）。
+    public_entries = [e for e in entries if is_glossary_expert_pass(e)]
+    term_lookup = make_term_lookup(public_entries)
     entries_by_term = {e["term"]: e for e in entries}
     guides = load_guide_slugs()
 
@@ -1559,20 +1585,25 @@ def main() -> int:
         hub = field_hub_slug(cat)
         hub_dir = TERMS_DIR / hub
         hub_dir.mkdir(parents=True, exist_ok=True)
+        # ハブは全カテゴリ分を生成（実践演習からのリンク切れ回避）するが、
+        # 一覧に載せるのは完成用語のみ。完成用語が 0 のハブは noindex になる。
+        public_cat = [e for e in by_cat[cat] if is_glossary_expert_pass(e)]
         (hub_dir / "index.html").write_text(
-            build_field_hub_html(cat, hub, by_cat[cat], base),
+            build_field_hub_html(cat, hub, public_cat, base),
             encoding="utf-8",
         )
         hub_count += 1
 
-    (TERMS_DIR / "index.html").write_text(build_terms_index(entries, base), encoding="utf-8")
+    (TERMS_DIR / "index.html").write_text(
+        build_terms_index(public_entries, base), encoding="utf-8"
+    )
 
     from tools.build_term_diagram_sample_pages import build_all as build_term_diagram_samples
 
     build_term_diagram_samples(base_url=base)
 
-    write_glossary_article_slug_map(entries)
-    sync_index_glossary_slug_map(entries)
+    write_glossary_article_slug_map(public_entries)
+    sync_index_glossary_slug_map(public_entries)
 
     print(f"Wrote {len(entries)} term pages under {TERMS_DIR}")
     print(f"Wrote {GLOSSARY_SLUG_MAP_JSON}")

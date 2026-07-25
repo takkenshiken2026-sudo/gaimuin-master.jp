@@ -783,6 +783,8 @@ def build_index_html(spec: HubSpec, entries: list[dict], base_url: str) -> str:
 
 
 def glossary_term_lookup() -> dict[str, str]:
+    from tools.editorial_quality import is_glossary_expert_pass
+
     if not GLOSSARY_CSV.is_file():
         return {}
     rows = load_glossary_rows()
@@ -792,7 +794,10 @@ def glossary_term_lookup() -> dict[str, str]:
         term = norm(row.get("term"))
         if not term:
             continue
+        # slug 採番は全行で回し、リンク対象は完成用語のみに絞る（準備中を非公開化）。
         slug_file = slug_file_for_glossary_row(row, used_slugs)
+        if not is_glossary_expert_pass(row):
+            continue
         entries.append({"term": term, "slug_file": slug_file})
     return make_term_lookup(entries)
 
