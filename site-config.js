@@ -3,7 +3,7 @@ window.SITE_CONFIG = {
   "brandMark": "証外",
   "examName": "証券外務員（一種・二種）",
   "siteOrigin": "https://gaimuin-master.jp",
-  "contactUrl": "https://gaimuin-master.jp/contact",
+  "contactUrl": "https://forms.gle/XazAUQxqgngAdnwb7",
   "ga4MeasurementId": "G-D4NX9VHDNT",
   "theme": {
     "accent": "#1a3d7c",
@@ -84,7 +84,7 @@ window.SITE_CONFIG = {
       },
       {
         "label": "お問い合わせ",
-        "href": "https://gaimuin-master.jp/contact",
+        "href": "https://forms.gle/XazAUQxqgngAdnwb7",
         "key": "contact"
       }
     ]
