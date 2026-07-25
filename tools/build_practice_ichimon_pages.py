@@ -797,6 +797,32 @@ def build_group_blocks(
     return "".join(blocks), "".join(jump_links), len(groups)
 
 
+def practice_hub_usage_html(rel_path: Path) -> str:
+    """実践演習ハブの「使い方・出題範囲」セクション（一覧ページの情報量を上げる）。
+    合格点・問題数など変動値は含めず、使い方と学習導線のみを述べる。"""
+    terms_href = rel_href(rel_path, "terms/index.html")
+    guide_href = rel_href(rel_path, "articles/index.html")
+    steps = [
+        "まず試験種別（二種・一種）を選び、分野別の一覧から解く問題を選びます。",
+        "各問題ページで正答と解説を読み、なぜ他の選択肢が誤りかまで確認します。",
+        f"間違えた論点は<a href=\"{html.escape(terms_href)}\">用語解説</a>で定義・根拠を確認します。",
+        "数日おきに解き直し、選択肢の言い換えや数値の入れ替えに惑わされないか点検します。",
+    ]
+    steps_html = "".join(f"<li>{s}</li>" for s in steps)
+    return (
+        '<section class="site-page-section" aria-labelledby="practice-usage-title">'
+        '<h2 id="practice-usage-title">実践演習の使い方</h2>'
+        f"<p>{html.escape(exam_name())}の本番形式で問題を解き、解説で正誤の根拠まで確認できる演習です。"
+        "○×方式と五肢選択を、試験種別・分野別に用意しています。次の手順で進めると、"
+        "知識の確認から弱点の補強までを一度に進められます。</p>"
+        f"<ol class=\"site-page-steps\">{steps_html}</ol>"
+        "<p>出題は金融商品・サービス、勧誘・販売規則、金融商品取引法などの分野にわたります。"
+        f"分野ごとの傾向は<a href=\"{html.escape(guide_href)}\">試験ガイド</a>、"
+        f"用語の意味は<a href=\"{html.escape(terms_href)}\">用語解説</a>で補えます。</p>"
+        "</section>"
+    )
+
+
 def build_practice_hub_index(
     *,
     tiers: list[dict],
@@ -883,6 +909,7 @@ def build_practice_hub_index(
     {"".join(cards)}
   </div>
   <p class="q-practice-hub-total">全{total_count}問（試験種別ごとに分野別一覧から探せます）</p>
+  {practice_hub_usage_html(rel_path)}
 </main>
 {footer}
 {site_page_wrap_close()}

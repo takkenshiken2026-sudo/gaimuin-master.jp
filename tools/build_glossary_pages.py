@@ -266,7 +266,7 @@ def split_semicolon(s: str) -> list[str]:
     return [x.strip() for x in re.split(r"[;；]", s or "") if x.strip()]
 
 
-TERMS_INDEX_CSS_VER = "20260616-term-pending-no-link"
+TERMS_INDEX_CSS_VER = "20260725-field-hub-defs"
 
 
 def glossary_preparing_badge_html() -> str:
@@ -295,6 +295,66 @@ def terms_index_term_name_html(entry: dict) -> str:
         href = html.escape(terms_index_href(entry["slug_file"]))
         return f'<a href="{href}">{term}</a>'
     return f'<span class="terms-idx-term-pending">{term}</span>'
+
+
+# 分野ハブの概要（一般的・安全な学習観点の記述。合格点や問題数など変動する
+# 数値・具体条文番号は含めず、分野の性質と学習の要点のみを述べる）。
+FIELD_HUB_OVERVIEW: dict[str, list[str]] = {
+    "金融商品・サービス": [
+        "株式・債券・投資信託をはじめとする金融商品の仕組みと特徴を扱う分野です。"
+        "各商品の発行体、キャッシュフロー（利子・配当・償還）、主なリスクを区別できるかが問われます。",
+        "「元本保証の有無」「利回りと価格の関係」「税制の扱い」など、"
+        "商品ごとの性質を取り違えさせる選択肢が定番です。"
+        "まず商品の定義を押さえ、似た商品との違いを表で整理すると得点しやすくなります。",
+    ],
+    "勧誘・販売規則": [
+        "顧客への勧誘・販売にあたって外務員が守るべきルールを扱う分野です。"
+        "適合性の原則、契約締結前後の書面交付、広告や断定的判断の提供の禁止など、"
+        "「誰が・いつ・何を」行うかが論点になります。",
+        "義務の主体や手続の時点を入れ替えた選択肢が誤答として出やすいため、"
+        "対象・時点・主体をセットで確認してください。",
+    ],
+    "金融商品取引法": [
+        "金融商品取引の公正を確保するための制度の枠組みを扱う分野です。"
+        "業に対する規制、投資家保護のための開示、不公正取引の禁止といったテーマが中心になります。",
+        "細かな数字よりも、その規制が「何を守るためのものか」という趣旨と、"
+        "適用される場面を理解しておくと、選択肢の正誤を判断しやすくなります。",
+    ],
+    "その他法令・業務": [
+        "外務員の業務に関わる各種法令やルールを横断的に扱う分野です。"
+        "制度の目的と、どの場面で適用されるのかを結び付けて整理しておくと理解しやすくなります。",
+    ],
+}
+
+
+def field_hub_overview_html(category: str) -> str:
+    paras = FIELD_HUB_OVERVIEW.get(category)
+    if not paras:
+        paras = [
+            f"{exam_name()}の{category}分野で押さえたい用語をまとめています。"
+            "各用語の定義と、似た用語との違いをセットで確認すると理解が深まります。"
+        ]
+    body = "".join(f"<p>{html.escape(p)}</p>" for p in paras)
+    return (
+        '<section class="seo-key-points-box" aria-labelledby="field-hub-overview-title">'
+        f'<h2 id="field-hub-overview-title">{html.escape(category)}分野の学習ポイント</h2>'
+        f"{body}</section>"
+    )
+
+
+def field_hub_short_def(entry: dict) -> str:
+    """ハブ一覧に添える短い定義。short_def を1文に整えて返す。"""
+    text = str(entry.get("short_def") or entry.get("definition") or "").strip()
+    text = re.sub(r"\s+", " ", text)
+    if not text:
+        return ""
+    # 最初の1文に絞る
+    m = re.match(r"(.+?[。．])", text)
+    if m:
+        text = m.group(1)
+    if len(text) > 90:
+        text = text[:89].rstrip() + "…"
+    return text
 
 
 def field_hub_term_name_html(entry: dict) -> str:
@@ -1189,8 +1249,25 @@ def build_field_hub_html(
     else:
         lis = []
         for e in sorted(cat_entries, key=lambda x: x["term"]):
-            lis.append(f"    <li>{field_hub_term_name_html(e)}</li>")
+            sd = field_hub_short_def(e)
+            def_html = (
+                f'<span class="terms-idx-hub-def">{html.escape(sd)}</span>' if sd else ""
+            )
+            lis.append(
+                f"    <li>{field_hub_term_name_html(e)}{def_html}</li>"
+            )
         list_html = "\n".join(lis)
+    overview_html = "" if hub_is_empty else field_hub_overview_html(category)
+    if hub_is_empty:
+        study_note_html = ""
+    else:
+        study_note_html = (
+            '<aside class="glossary-preparing-notice" role="note"><p>'
+            f"{html.escape(category)}分野の用語を一通り確認したら、"
+            '<a href="../../index.html#past">過去問・実践演習</a>で'
+            "選択肢の正誤を判断できるか試すと定着しやすくなります。"
+            "</p></aside>"
+        )
     crumb_items = [
         ("トップ", "index.html"),
         ("用語解説一覧", "terms/index.html"),
@@ -1254,13 +1331,15 @@ def build_field_hub_html(
   {page_breadcrumb}
   {hub_tabs}
   <h1 class="terms-idx-page-title">{html.escape(category)}の用語一覧</h1>
-  <p class="terms-idx-lead">{html.escape(exam_name())}の{html.escape(category)}分野で押さえたい用語をまとめています。各リンクから用語の意味・試験ポイント・関連用語を確認できます。</p>
+  <p class="terms-idx-lead">{html.escape(exam_name())}の{html.escape(category)}分野で押さえたい用語{("（全" + str(len(cat_entries)) + "語）") if not hub_is_empty else ""}を、短い定義つきでまとめています。各リンクから用語の意味・試験ポイント・関連用語を確認できます。</p>
+  {overview_html}
   <p class="terms-idx-lead"><a href="../index.html">用語解説一覧（全分野）</a>へ戻る</p>
   <section class="terms-idx-panel" aria-label="{html.escape(category)}の用語一覧">
-    <ul class="terms-idx-list">
+    <ul class="terms-idx-list terms-idx-list--defined">
 {list_html}
     </ul>
   </section>
+  {study_note_html}
 </main>
 {page_footer}
 {site_page_wrap_close()}
