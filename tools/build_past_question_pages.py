@@ -236,6 +236,7 @@ def parse_tags(raw: str) -> list[str]:
 
 def load_glossary_lookup() -> dict[str, str]:
     from tools.build_glossary_pages import lookup_key, make_term_lookup, term_slug
+    from tools.editorial_quality import is_glossary_expert_pass
 
     if not GLOSSARY_CSV.is_file():
         return {}
@@ -255,6 +256,10 @@ def load_glossary_lookup() -> dict[str, str]:
             used[slug_file] = term
         else:
             slug_file = f"{term_slug(term, reading, used)}.html"
+        # 準備中（専門家監修未完了）の用語はクロスリンク対象から除外する。
+        # slug 採番は全行で回して公開用語の slug を build_glossary_pages と一致させる。
+        if not is_glossary_expert_pass(row):
+            continue
         entries.append({"term": term, "slug_file": slug_file})
     lookup = make_term_lookup(entries)
     return {k: f"../terms/{v}" for k, v in lookup.items()}

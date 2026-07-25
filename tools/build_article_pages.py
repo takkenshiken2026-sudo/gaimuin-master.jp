@@ -1225,13 +1225,16 @@ def main() -> int:
     glossary_categories: list[str] = []
     try:
         from tools.build_glossary_pages import load_glossary_entries, make_term_lookup  # noqa: E402
+        from tools.editorial_quality import is_glossary_expert_pass  # noqa: E402
         from tools.internal_links import term_hrefs_for_auto_link  # noqa: E402
 
         glossary_entries = load_glossary_entries()
-        if glossary_entries:
-            term_hrefs = term_hrefs_for_auto_link(make_term_lookup(glossary_entries))
+        # 準備中（専門家監修未完了）の用語は自動リンク対象から除外する。
+        public_glossary = [e for e in glossary_entries if is_glossary_expert_pass(e)]
+        if public_glossary:
+            term_hrefs = term_hrefs_for_auto_link(make_term_lookup(public_glossary))
             glossary_categories = sorted(
-                {norm(e.get("category")) for e in glossary_entries if norm(e.get("category"))}
+                {norm(e.get("category")) for e in public_glossary if norm(e.get("category"))}
             )
     except Exception as exc:
         print(f"Warning: glossary auto-link disabled: {exc}", file=sys.stderr)
