@@ -13240,8 +13240,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "劣後社債＝後順位。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>劣後社債は弁済順位が後ろの社債です。普通社債・転換社債（第1075・1055問）とリスク・順位が異なります。第1075問・第1108問と合わせ、普通社債／劣後社債／転換社債を弁済順位・転換権の2軸で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "劣後社債＝弁済の順位が後回し。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>劣後社債＝弁済の順位が後回し。</strong><br>劣後社債は、発行会社が破綻した場合などに、普通社債などのほかの債務より後に弁済される社債です。その分リスクが高く、利回りは高めに設定されるのが一般的です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社が清算するとき、財産はまず一般の債権者への弁済にあてられ、劣後社債の保有者はその後に弁済を受けます。株主よりは先に弁済されますが、普通社債の保有者より後回しになるため、元本を回収できない可能性が高くなります。劣後社債は、銀行などの金融機関が自己資本を充実させる目的で発行することが多く、利払いの停止や元本の削減などの条件が付いたものもあります。顧客に勧める際は、高い利回りの理由となるリスクを十分に説明する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>清算時の弁済の順番「一般の債権者（普通社債など）→劣後債権者（劣後社債）→優先株主→普通株主」を図で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;劣後社債;社債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1101/index.html"
@@ -13251,14 +13251,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1102,
       "field": "products",
-      "text": "有価証券の募集とは、発行会社等が有価証券の引き受けを行う者を募ることである。",
+      "text": "有価証券の募集とは、新たに発行される有価証券の取得の申込みを、原則として50名以上の者に勧誘することをいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "募集＝引受人募集。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>募集は「引受人を募る」行為、売出しは「売り渡す」行為です。第1103問と対になる発行市場の基本語です。第1103問・第1110問と合わせ、募集／売出し／引受の関係図を白紙から書いてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "募集＝新しく発行する証券の取得勧誘。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>募集＝新しく発行する証券の取得勧誘。</strong><br>有価証券の募集とは、新たに発行される有価証券の取得の申込みを、原則として50名以上の者に勧誘することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、新たに発行される有価証券の取得の申込みの勧誘を「取得勧誘」と呼び、そのうち50名以上の者を相手方とするものなど、一定の要件にあたるものを「募集」としています。適格機関投資家だけや49名以下を相手方とするものなどは「私募」になります。募集を行う場合は、発行価額の総額が1億円以上であれば、原則として有価証券届出書を提出し、目論見書を交付しなければなりません。会社が新株を発行して資金を調達する公募増資や、IPOでの新株の発行が典型例です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「募集＝新規発行の証券の取得勧誘（50名以上）」「売出し＝既発行の証券の売付け勧誘」「私募＝募集にあたらない取得勧誘」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;募集;株式業務;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1102/index.html"
@@ -13268,14 +13268,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1103,
       "field": "products",
-      "text": "有価証券の売出しとは、発行会社等が有価証券を売り渡すことである。",
+      "text": "有価証券の売出しとは、すでに発行された有価証券の売付けの申込み等を、多数の者に勧誘することをいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "売出し＝売渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>売出しは発行者が有価証券を売り渡す行為です。募集（引受人募集）とは目的が異なります。第1012問（IPO）・第1102問と合わせ、IPOにおける募集・売出し・引受の流れを矢印4段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "売出し＝既に発行された証券の売付け勧誘。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>売出し＝既に発行された証券の売付け勧誘。</strong><br>有価証券の売出しとは、すでに発行された有価証券の売付けの申込みや買付けの申込みの勧誘を、一定の要件のもとで多数の者に行うことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。売出しは、大株主などが保有している株式などを、広く投資家に売るための勧誘です。新たに発行される有価証券を対象とする募集とは、対象の有価証券と、お金が誰に入るか（発行者か、売り手の株主か）が異なります。売出しも、売出価額の総額が1億円以上であれば、原則として有価証券届出書の提出と目論見書の交付が必要です。IPOでは、新株の募集と、既存の株主による株式の売出しが同時に行われることが多くあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「募集＝新規発行の証券（資金は発行者へ）」「売出し＝既発行の証券（資金は売り手へ）」と、お金の行き先で区別すると覚えやすくなります。</p></section>\n    </div>",
       "tags": "一種;〇×;売出し;株式業務;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1103/index.html"
@@ -13291,8 +13291,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "媒介≠自己取引。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>媒介は相手方との契約を仲介、自己取引は自己の計算での売買です。第1008問・第1105問と区別します。第1105問・第1106問・第1109問と合わせ、自己／媒介／代理の3類型表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "媒介は自己の計算での売買ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>媒介は自己の計算での売買ではない。</strong><br>媒介は、他人どうしの売買契約が成立するよう間に立って尽力することです。自己の計算で行う売買は自己売買（ディーリング）です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。媒介では、業者は売り手と買い手を引き合わせたり条件を調整したりするだけで、自ら契約の当事者にはなりません。損益も業者には帰属しません。業者が自分の資金で自ら売買の当事者となり、損益が業者に帰属するのは自己売買です。このほか、本人の名で契約を結ぶ代理、自己の名で他人の計算において売買する取次があります。名義と損益の帰属の組合せで区別することが大切です。証券会社の委託売買は、多くの場合この取次にあたります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「媒介＝契約の成立に尽力」「代理＝本人の名・本人の計算」「取次＝自己の名・他人の計算」「自己売買＝自己の名・自己の計算」を比較表で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;媒介取引;売買;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1104/index.html"
@@ -13308,8 +13308,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "自己取引＝自己計算。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己取引は証券会社が自己の計算で売買する取引です。第1008問の一種業務論点と接続します。第1008問・第1104問と合わせ、「誰の計算か」軸で自己／媒介／代理を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "自己取引＝自己の計算で行う売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己取引＝自己の計算で行う売買。</strong><br>自己取引（自己売買・ディーリング）は、金融商品取引業者が自己の計算で、つまり自社の資金とリスクで行う売買です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。自己取引では、売買による利益も損失も業者自身に帰属します。証券会社が債券の店頭取引で顧客の相手方となって売買することや、自社で保有する有価証券を売買することなどが自己取引にあたります。顧客の注文を受けて取引所に取り次ぐ委託売買（ブローカー業務）とは、誰の計算で行うかが異なります。同じ会社が両方を行うため、顧客の注文情報を利用して自社が先回りして売買するフロントランニングなどは禁止されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>自己取引と委託売買の違いは「誰の計算か（損益が誰に帰属するか）」です。フロントランニングの禁止もセットで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;自己取引;売買;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1105/index.html"
@@ -13325,8 +13325,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "代理＝本人代わり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>代理取引は顧客の代理人として意思表示する取引です。媒介（契約仲介）とは法的地位が異なります。第1104問・第1109問と合わせ、媒介（仲介）と代理（代行）の違いを1例ずつ想像してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "代理＝顧客の名で意思表示をする。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>代理＝顧客の名で意思表示をする。</strong><br>代理取引は、金融商品取引業者が顧客の代理人として、顧客の名で売買の意思表示を行う取引で、契約の効果は顧客に直接帰属します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。代理では、業者は「顧客の代理人として」契約を結び、契約の当事者は顧客自身になります。損益も顧客に帰属するため、「本人の名で本人の計算において」行う取引と整理できます。媒介では業者は契約の成立に尽力するだけで意思表示を行わず、取次では業者が自己の名で売買の当事者になります。代理は「業者が顧客の名で意思表示をする」点で、これらと区別されます。外務員はこの違いを理解したうえで、顧客に取引の仕組みを説明する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>取引の4類型を「誰の名で（名義）」「誰の計算で（損益）」の2つの軸で整理し、代理は「顧客の名・顧客の計算」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;代理取引;売買;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1106/index.html"
@@ -13342,8 +13342,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "金融先物≠配当権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融先物は将来の金融指標等を原資産とするデリバ取引です。株式の配当権や先物（第1004問）と混同しないこと。第1004問（先物）・第1056問（スワップ）と合わせ、商品先物／金融先物／オプションの原資産一覧表を作ってください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融先物＝金融指標を原資産とする先物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融先物＝金融指標を原資産とする先物。</strong><br>金融先物取引は、株価指数・金利・通貨（為替）などの金融指標を原資産とする先物取引です。配当を受け取る権利を表す有価証券の売買ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金融先物取引には、日経225先物などの株価指数先物、長期国債先物などの金利（債券）先物、通貨先物などがあります。いずれも将来の決められた期日に、あらかじめ決めた価格で売買することを約束する取引で、証拠金を差し入れ、毎日値洗いが行われます。配当を受け取る権利を表す有価証券（株券など）の売買は現物取引です。デリバティブ取引である先物取引は、原資産そのものではなく、その価格の変動にもとづいて損益が生じる取引です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>先物の分類「金融先物（株価指数・金利・通貨）」と「商品先物（金・原油・農産物など）」を、原資産の種類で区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;金融先物取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1107/index.html"
@@ -13362,8 +13362,8 @@ const PRACTICE_QUESTIONS = {
         "社債の一類型として整理される。"
       ],
       "ans": 2,
-      "exp": "劣後≠普通社債。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>劣後社債は弁済順位が後ろの社債です。普通社債と同一商品ではありません。第1101問・第1075問と合わせ、社債3類型（普通・劣後・転換）表を白紙から書けるか確認してください。（3）「劣後社債と普通社債は、常に完全に同一の商品である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「破綻時等に他の債権より後に弁済される場合がある」について、破綻時等に他の債権より後に弁済される場合がある点は、劣後社債の定義そのものです。第1101問と整合する正しい理解であり、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「普通社債と比べ、リスク・利回りのイメージが異なる場合がある」について、普通社債と比べリスク・利回りのイメージが異なる場合がある点も、劣後社債の位置づけとして正しい記述です。高リスク・高利回りのイメージで整理し、正しい理解として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「金融商品取引法上の有価証券に該当する」について、劣後社債も金融商品取引法上の有価証券に該当する点は、社債類型の基本として正しい理解です。第1075問と同様、有価証券として整理し、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「社債の一類型として整理される」について、社債の一類型として整理される点も、商品分類として正しい記述です。普通社債・転換社債と並ぶ類型として、一種試験でも正答肢として出題される正しい理解です。</p></li></ul></section>\n    </div>",
+      "exp": "劣後社債と普通社債は弁済順位が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>劣後社債と普通社債は弁済順位が違う。</strong><br>劣後社債は、破綻時などに普通社債などのほかの債務より後に弁済される社債で、弁済の順位とリスクの大きさが普通社債と異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。劣後社債は、清算時に一般の債権者より後に弁済されるため、普通社債より元本を回収できないリスクが高くなります。その分、利回りは普通社債より高めに設定されるのが一般的です。銀行などの金融機関が自己資本を充実させるために発行することが多く、利払いの停止や元本の削減などの特別な条件が付いたものもあります。普通社債と常に同一の商品とする点が誤っています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">破綻時等に他の債権より後に弁済される場合がある。</span></p><p class=\"q-exp-choice-note\">劣後社債は、発行会社が破綻した場合などに、普通社債などのほかの債務より後に弁済される社債です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">普通社債と比べ、リスク・利回りのイメージが異なる場合がある。</span></p><p class=\"q-exp-choice-note\">劣後社債は弁済の順位が低い分、普通社債と比べてリスクが高く、利回りも高めに設定される傾向があります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">金融商品取引法上の有価証券に該当する。</span></p><p class=\"q-exp-choice-note\">劣後社債も社債の一種であり、社債券は株券などとともに金商法第2条で有価証券として定められています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">社債の一類型として整理される。</span></p><p class=\"q-exp-choice-note\">劣後社債は、弁済の順位について特別な定めがある社債で、社債の一類型として整理されます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>劣後社債の特徴「弁済順位が後回し」「利回りが高め」「金融機関の自己資本の充実のために発行されることが多い」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;劣後社債;社債;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1108/index.html"
@@ -13382,8 +13382,8 @@ const PRACTICE_QUESTIONS = {
         "自己取引・媒介・代理は、すべて常に完全に同一である。"
       ],
       "ans": 1,
-      "exp": "代理＝代行。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>代理は本人に代わる意思表示、媒介は契約仲介、自己は自己計算です。いずれも別類型です。第1104問〜第1106問と合わせ、自己／媒介／代理を具体取引例1つずつ付けて説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「媒介取引と代理取引は、常に完全に同一の取引である」について、媒介取引は契約の仲介、代理取引は本人に代わる意思表示であり、法的地位が異なります。「完全同一」とする記述は誤りです。第1104問・第1106問と区別します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「自己取引は、顧客の委託に基づく媒介取引である」について、自己取引は自己の計算による売買であり、顧客委託の媒介取引とは別類型です。「自己取引＝媒介」とする記述は、第1105問の論点と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「媒介取引は、自己の計算による売買取引である」について、自己の計算による売買は自己取引であり、媒介取引の定義ではありません。「媒介＝自己計算」とする記述は誤りです。第1104問・第1105問と接続して整理します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「自己取引・媒介・代理は、すべて常に完全に同一である」について、自己取引・媒介・代理は、それぞれ「誰の計算か」「当事者か代理人か」が異なります。「すべて同一」とする記述は、売買類型の基本対比を無視した誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "代理＝顧客の代理人として意思表示。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>代理＝顧客の代理人として意思表示。</strong><br>代理取引は、業者が顧客の代理人として売買の意思表示を行う取引です。媒介・代理・自己取引は、名義と損益の帰属の点でそれぞれ異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。代理では、業者が顧客の名で意思表示を行い、契約の効果と損益は顧客に帰属します。媒介は他人どうしの契約の成立に尽力するだけで、業者は意思表示を行いません。自己取引は、業者が自己の名・自己の計算で行う売買です。証券会社の委託売買は、多くの場合、自己の名で顧客の計算において行う取次にあたります。4つの類型を区別しておくことが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">媒介取引と代理取引は、常に完全に同一の取引である。</span></p><p class=\"q-exp-choice-note\">媒介は契約の成立に尽力するだけで意思表示を行わず、代理は顧客の名で意思表示を行う点で異なります。同一の取引ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">自己取引は、顧客の委託に基づく媒介取引である。</span></p><p class=\"q-exp-choice-note\">自己取引は業者が自己の計算で行う売買で、顧客の委託にもとづいて契約の成立に尽力する媒介とは、損益の帰属がまったく異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">媒介取引は、自己の計算による売買取引である。</span></p><p class=\"q-exp-choice-note\">自己の計算による売買は自己取引です。媒介は他人どうしの契約の成立に尽力する行為で、業者の計算で行うものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">自己取引・媒介・代理は、すべて常に完全に同一である。</span></p><p class=\"q-exp-choice-note\">自己取引・媒介・代理は、名義と損益の帰属の点でそれぞれ異なる取引の類型で、すべて同一とする点は誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「媒介（尽力のみ）」「代理（顧客の名）」「取次（自己の名・顧客の計算）」「自己取引（自己の名・自己の計算）」を表で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;媒介取引;代理取引;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1109/index.html"
@@ -13395,15 +13395,15 @@ const PRACTICE_QUESTIONS = {
       "field": "products",
       "text": "有価証券の募集・売出しに関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "募集は、引き受けを行う者を募る行為である。",
-        "売出しは、有価証券を売り渡す行為である。",
+        "募集は、新たに発行される有価証券の取得の申込みを、原則として50名以上の者に勧誘することである。",
+        "売出しは、すでに発行された有価証券の売付けの申込み等を、多数の者に勧誘することである。",
         "新規公開（IPO）では、募集・売出しの両方が関与する場合がある。",
         "募集と売出しは、常に完全に同一の行為である。",
-        "私募においても、募集・売出しの概念が関与する場合がある。"
+        "私募は、取得勧誘のうち募集に該当しないものである。"
       ],
       "ans": 3,
-      "exp": "募集≠売出し。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>募集は引受人募集、売出しは売渡です。同一行為ではなく、IPO等で両方が関与します。Phase2開始：第1102問・第1103問・第1012問と合わせ、募集→引受→売出し→投資家の流れを矢印5段で書いてみましょう。（4）「募集と売出しは、常に完全に同一の行為である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「募集は、引き受けを行う者を募る行為である」について、引き受けを行う者を募る行為である点は、募集の定義そのものです。第1102問と整合する正しい理解であり、発行市場の基本用語として試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「売出しは、有価証券を売り渡す行為である」について、有価証券を売り渡す行為である点も、売出しの定義どおりの正しい記述です。第1103問と接続する正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「新規公開（IPO）では、募集・売出しの両方が関与する場合がある」について、新規公開（IPO）では募集・売出しの両方が関与する場合がある点も、第1012問と整合する正しい理解です。新株発行と既存株売出しの区別として正しく整理します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「私募においても、募集・売出しの概念が関与する場合がある」について、私募においても募集・売出しの概念が関与する場合がある点も、第1031問の私募論点と接続する正しい記述です。公募・私募を問わず発行の基本語として正しい理解です。</p></li></ul></section>\n    </div>",
+      "exp": "募集と売出しは対象が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>募集と売出しは対象が違う。</strong><br>募集は新たに発行される有価証券の取得勧誘、売出しはすでに発行された有価証券の売付け勧誘で、対象となる有価証券が異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。募集では、発行者が新たに有価証券を発行し、その代金は発行者に入ります。売出しでは、大株主などがすでに持っている有価証券を売り、その代金は売り手に入ります。IPOでは、新株の募集と既存株の売出しが同時に行われることが多くあります。どちらも、総額が1億円以上であれば原則として有価証券届出書の提出と目論見書の交付が必要です。勧誘の相手方が限られ募集にあたらないものは私募と呼ばれます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">募集は、新たに発行される有価証券の取得の申込みを、原則として50名以上の者に勧誘することである。</span></p><p class=\"q-exp-choice-note\">募集は、新たに発行される有価証券の取得の申込みを、原則として50名以上の者に勧誘することです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">売出しは、すでに発行された有価証券の売付けの申込み等を、多数の者に勧誘することである。</span></p><p class=\"q-exp-choice-note\">売出しは、すでに発行された有価証券の売付けの申込みなどを、多数の者に勧誘することです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">新規公開（IPO）では、募集・売出しの両方が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">IPOでは、会社が新株を発行する募集と、既存の株主が持株を売る売出しが、あわせて行われることがあります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">私募は、取得勧誘のうち募集に該当しないものである。</span></p><p class=\"q-exp-choice-note\">私募は、取得勧誘のうち、勧誘の相手方が限られているために募集に該当しないものをいいます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「募集（新規発行・資金は発行者へ）」「売出し（既発行・資金は売り手へ）」「私募（募集にあたらない取得勧誘）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;募集;売出し;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1110/index.html"
@@ -13419,8 +13419,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "基準価額＝1口価格。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>基準価額は投信の1口価格です。一般投信の申込・解約、ETFのNAV理解の起点になります。第1061問・第1118問と合わせ、基準価額→申込・解約→分配金の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "基準価額＝時価で評価した1口の価額。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>基準価額＝時価で評価した1口の価額。</strong><br>投資信託の基準価額は、信託財産に組み入れた資産を時価で評価した純資産総額を、受益権の総口数で割って求めた1口あたり（通常は1万口あたり）の価額です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。基準価額は原則として毎営業日算出され、一般の投資信託の購入や換金（解約）は基準価額をもとに行われます。国内株式に投資するファンドの多くは、注文した日の基準価額で約定するブラインド方式をとっています。分配金を支払うと純資産が減って基準価額は下がり、組入資産の値動きによっても基準価額は上下します。ETFの場合は、基準価額（NAV）とは別に取引所での市場価格があり、両者は一致しないこともあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「基準価額＝純資産総額÷総口数」「毎営業日算出」「ブラインド方式」「分配すると下がる」の4点を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;基準価額;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1111/index.html"
@@ -13436,8 +13436,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分配金＝投信分配。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>分配金は投信の利益分配です。株式の配当（第1050問付近）とは別制度として整理します。第1061問・第1111問と合わせ、株式配当／投信分配金を2行表で区別してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "分配金＝信託財産から受益者に支払う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>分配金＝信託財産から受益者に支払う。</strong><br>投資信託の分配金は、決算時に、運用で得た収益などを原資として、信託財産から受益者に支払われる金銭です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。分配金の額は、委託会社が分配方針にもとづいて決め、運用状況によっては支払われないこともあります。決算の頻度はファンドによって異なり、毎月決算型や年1回決算型などがあります。分配金を支払うと、その分だけ基準価額は下がります。また、分配金には、運用益から支払われる普通分配金（課税）と、元本の払戻しにあたる元本払戻金（特別分配金・非課税）があり、株式の配当とは仕組みが異なります。分配金の受取方法には、受け取るほかに再投資する方法もあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分配金の2種類「普通分配金（個別元本を上回る部分・課税）」「元本払戻金（特別分配金・個別元本を下回る部分・非課税）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;分配金;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1112/index.html"
@@ -13453,8 +13453,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "商品先物≠金融指標。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>商品先物は金・原油等が原資産、金融先物は株価指数・金利等です。第1107問と対比します。第1004問・第1107問と合わせ、商品先物／金融先物／オプションの原資産3列表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "商品先物＝金・原油などが原資産。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>商品先物＝金・原油などが原資産。</strong><br>商品先物取引は、金・原油・農産物などの商品（コモディティ）を原資産とする先物取引です。金利や通貨などの金融指標を原資産とするのは金融先物取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。先物取引は、原資産の種類によって、株価指数・金利・通貨などを対象とする金融先物取引と、金・白金・原油・とうもろこしなどの商品を対象とする商品先物取引に分けられます。日本では、大阪取引所で金や白金などの商品先物も取引されています。どちらの先物取引も、将来の決められた期日に、あらかじめ決めた価格で売買することを約束する取引で、証拠金の差入れや値洗いの仕組みは共通しています。違いは原資産が何かという点です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>先物の分類は「原資産」で判断します。「金融先物＝株価指数・金利・通貨」「商品先物＝金・原油・農産物」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;商品先物取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1113/index.html"
@@ -13470,8 +13470,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "NISA＝非課税枠。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>NISAは非課税枠制度です。つみたて投資枠・成長投資枠（第1115・1116問）とセットで整理します。第1115問・第1116問・第1120問と合わせ、新NISAの2枠（120万＋120万）を白紙に書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "NISA＝枠の範囲内で配当・譲渡益が非課税。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>NISA＝枠の範囲内で配当・譲渡益が非課税。</strong><br>NISA（少額投資非課税制度）は、NISA口座で決められた投資枠の範囲内で購入した上場株式や投資信託などの配当金・分配金や譲渡益が非課税になる制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。2024年からのNISAでは、年間の投資枠がつみたて投資枠120万円と成長投資枠240万円の合計360万円、生涯の非課税保有限度額が1,800万円（うち成長投資枠は1,200万円）で、非課税で保有できる期間は無期限です。NISA口座は18歳以上の居住者などが1人1口座開設できます。NISA口座で生じた損失は、他の口座の利益と損益通算できず、繰越控除もできません。顧客には、非課税のメリットとあわせて、こうした制約や元本割れのリスクも説明することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>NISAの数字「年360万円（つみたて120万円・成長240万円）」「生涯1,800万円（成長は1,200万円まで）」「期間は無期限」「18歳以上・1人1口座」をまとめて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;NISA;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1114/index.html"
@@ -13481,15 +13481,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1115,
       "field": "products",
-      "text": "つみたてNISAは、毎月一定額を定額で積み立てるNISA口座の枠の一つである。",
+      "text": "NISAのつみたて投資枠では、一定の投資信託などを定期的かつ継続的な方法で購入する。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "つみたて＝定額積立。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>つみたてNISAは定額積立枠です。対象投信が限定される点も試験で問われます。第1114問・第1116問と合わせ、つみたて枠／成長枠の上限・対象商品の違いを2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;つみたてNISA;税制;standard",
+      "exp": "つみたて投資枠＝定期的・継続的に購入。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>つみたて投資枠＝定期的・継続的に購入。</strong><br>NISAのつみたて投資枠では、長期の積立・分散投資に適した一定の投資信託などを、定期的かつ継続的な方法で購入します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。つみたて投資枠の対象は、販売手数料がかからない、信託報酬が一定の水準以下、毎月分配型でないなどの基準を満たし、金融庁に届け出られた公募株式投資信託やETFに限られます。購入方法は、積立契約にもとづく定期的・継続的な買付けに限られ、毎月だけでなく、毎日・毎週や、ボーナス月の増額などの設定もできます。年間の投資枠は120万円で、2023年までの「つみたてNISA」の考え方を引き継いでいます。成長投資枠と異なり、個別の上場株式を購入することはできません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>つみたて投資枠のポイント「年120万円」「対象は基準を満たす投資信託など」「積立契約による定期的・継続的な購入」「個別株は不可」を押さえましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;つみたて投資枠;NISA;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1115/index.html"
     },
@@ -13504,8 +13504,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "成長枠＝120万。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>成長投資枠は120万円上限、つみたて枠より対象が広いイメージです。第1114問・第1115問と合わせ、新NISA＝つみたて120万＋成長120万を声に出して復習してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "成長投資枠は年240万円。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>成長投資枠は年240万円。</strong><br>成長投資枠は、2024年からのNISAで設けられた投資枠で、年間240万円まで、上場株式や一定の投資信託など、つみたて投資枠より幅広い商品に投資できます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。成長投資枠では、上場株式、ETF、REIT、一定の投資信託などを、積立だけでなく一括でも購入できます。ただし、整理銘柄・監理銘柄、信託期間が20年未満の投資信託、毎月分配型の投資信託、高いレバレッジをかけた投資信託などは対象外です。成長投資枠の年間投資枠は240万円で、つみたて投資枠（120万円）とあわせて年間360万円まで投資できます。生涯の非課税保有限度額1,800万円のうち、成長投資枠で使えるのは1,200万円までです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>成長投資枠の数字「年240万円」「生涯1,200万円まで」と、対象外の商品（整理・監理銘柄、毎月分配型など）をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;成長投資枠;NISA;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1116/index.html"
@@ -13521,8 +13521,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "先物＝売買義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先物は義務、オプションは権利です。第1005問・第1119問と対になる基本対比です。先物＝売買義務。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "先物＝将来売買する義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先物＝将来売買する義務。</strong><br>先物取引は、将来の決められた期日に、あらかじめ決めた価格で原資産を売買することを約束するデリバティブ取引で、買い手も売り手も売買の義務を負います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。先物取引は取引所で行われ、取引単位や限月などの条件が標準化されています。取引参加者は証拠金を差し入れ、建玉は毎日の清算価格で値洗いされます。期日までに反対売買で差金決済するか、期日に最終清算数値（SQ）で決済します。先物取引は、保有資産の値下がりに備えるヘッジ、相場の値動きで利益を狙うスペキュレーション、現物との価格差を利用する裁定取引などに使われます。少ない証拠金で大きな取引ができる分、損失も大きくなりやすい点に注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>先物取引の特徴「双方に義務」「取引所・標準化」「証拠金・値洗い」「差金決済・SQ」「ヘッジ・投機・裁定」をセットで整理しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;先物取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1117/index.html"
@@ -13541,8 +13541,8 @@ const PRACTICE_QUESTIONS = {
         "基準価額は投信の価格指標として整理される。"
       ],
       "ans": 2,
-      "exp": "基準価額≠原価のみ。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>基準価額は時価評価に基づき算定されます。取得原価のみで算定する、という理解は基準価額の定義と一致しません。第1111問・第1062問と合わせ、公正価値→時価評価→基準価額の流れを1行で書いてください。（3）「基準価額は、常に取得原価のみを用いて算定され、時価評価は一切行われない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「信託財産を時価評価等に基づき1口あたりに換算した価額である」について、信託財産を時価評価等に基づき1口あたりに換算した価額である点は、基準価額の定義そのものです。第1111問と整合する正しい理解であり、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「一般投信では、基準価額をもとに申込・解約が行われる場合がある」について、一般投信では基準価額をもとに申込・解約が行われる場合がある点も、投信の取引実務として正しい記述です。基準価額の実務的意義として正しい理解として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「ETFにも基準価額（NAV）の概念が関与する場合がある」について、ETFにも基準価額（NAV）の概念が関与する場合がある点も、第1062問と整合する正しい理解です。上場投信でもNAVと市場価格の関係が論点となり、正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「基準価額は投信の価格指標として整理される」について、基準価額は投信の価格指標として整理される点も、商品理解の基本として正しい記述です。分配金・純資産総額と接続する正しい理解として、試験でも正答肢として出題されます。</p></li></ul></section>\n    </div>",
+      "exp": "基準価額は時価評価で算出。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>基準価額は時価評価で算出。</strong><br>投資信託の基準価額は、信託財産に組み入れた資産を時価で評価して算出します。取得原価だけを使い、時価評価をしないとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。基準価額は、株式や債券などの組入資産を毎営業日の時価で評価し、未収の配当・利息などを加え、信託報酬などの未払費用を差し引いた純資産総額を、総口数で割って求めます。時価で評価するからこそ、基準価額は組入資産の値動きを反映して日々変動します。取得原価で評価すると、ファンドの現在の価値がわからず、購入や換金を公正な価格で行えなくなります。時価評価は、投資家どうしの公平を保つためにも重要な仕組みです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">信託財産を時価評価等に基づき1口あたりに換算した価額である。</span></p><p class=\"q-exp-choice-note\">基準価額は、信託財産を時価で評価した純資産総額を受益権の総口数で割り、1口あたりに換算した価額です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">一般投信では、基準価額をもとに申込・解約が行われる場合がある。</span></p><p class=\"q-exp-choice-note\">一般の非上場の投資信託では、基準価額をもとにして購入（申込み）や換金（解約）が行われます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">ETFにも基準価額（NAV）の概念が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">ETFにも、組入資産から計算される基準価額（NAV）があり、取引所での市場価格とあわせて示されます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">基準価額は投信の価格指標として整理される。</span></p><p class=\"q-exp-choice-note\">基準価額は、投資信託の1口あたりの値段を示す、最も基本的な価格の指標として用いられます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>基準価額は「時価評価」「純資産総額÷総口数」「毎営業日算出」の3点で覚え、取得原価（簿価）との違いを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;基準価額;投資信託;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1118/index.html"
@@ -13561,8 +13561,8 @@ const PRACTICE_QUESTIONS = {
         "オプション取引は、先物取引と常に完全に同一である。"
       ],
       "ans": 1,
-      "exp": "先物＝義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先物は義務、オプションは権利です。三者同一・義務のみ等はいずれも誤りです。第1117問・第1005問・第1027問と合わせ、先物／オプション／スワップを1行ずつ声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「先物取引とオプション取引は、常に完全に同一の取引である」について、先物は売買義務、オプションは権利行使の選択権であり、取引構造が異なります。「完全同一」とする記述は誤りです。第1004問・第1005問と区別します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「オプション取引は、常に売買の義務のみを生じ、権利は生じない」について、オプション取引は権利を買う取引であり、義務のみを生じるわけではありません。「義務のみ」とする記述は、第1005問・第1027問の論点と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「先物取引は、権利のみを表示する有価証券の売買である」について、先物取引はデリバティブ取引であり、権利のみを表示する有価証券の売買ではありません。「先物＝権利証券」とする記述は、第1107問の金融先物論点とも矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「オプション取引は、先物取引と常に完全に同一である」について、先物とオプションは原資産・満期・証拠金等に共通点はあっても、義務か権利かが本質的に異なります。「常に同一」とする記述は誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "先物は義務、オプションは権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先物は義務、オプションは権利。</strong><br>先物取引は、買い手も売り手も将来の売買の義務を負う取引です。オプション取引は、買い手が売買の権利を持ち、売り手が義務を負う取引で、両者は異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。先物取引では、相場がどちらに動いても建玉は必ず決済され、損益が確定します。オプション取引の買い手は、プレミアムを支払って権利を得ており、不利なときは権利を放棄して損失をプレミアムに限定できます。オプションの売り手は、プレミアムを受け取る代わりに、買い手が権利を行使したときに応じる義務を負います。「先物＝双方に義務」「オプション＝買い手に権利・売り手に義務」と整理しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">先物取引とオプション取引は、常に完全に同一の取引である。</span></p><p class=\"q-exp-choice-note\">先物取引は双方が売買の義務を負う取引、オプション取引は買い手が権利を持つ取引で、仕組みが異なります。同一の取引ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">オプション取引は、常に売買の義務のみを生じ、権利は生じない。</span></p><p class=\"q-exp-choice-note\">オプション取引では、買い手は売買の権利を持ち、売り手は買い手が権利を行使したときに応じる義務を負います。権利が生じないとする点が誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">先物取引は、権利のみを表示する有価証券の売買である。</span></p><p class=\"q-exp-choice-note\">先物取引は将来の売買を約束する取引で、双方が義務を負います。権利だけを表す有価証券の売買ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">オプション取引は、先物取引と常に完全に同一である。</span></p><p class=\"q-exp-choice-note\">オプション取引は権利の売買、先物取引は将来の売買の約束で、損益の形も異なる別の取引です。同一ではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>損益の形の違い「先物＝利益も損失も大きくなり得る（対称）」「オプションの買い手＝損失はプレミアムまで（非対称）」を図で確認しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;先物取引;オプション取引;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1119/index.html"
@@ -13576,13 +13576,13 @@ const PRACTICE_QUESTIONS = {
       "opts": [
         "一定の非課税枠の範囲内で、配当・譲渡益等が非課税となる制度である。",
         "新NISAでは、つみたて投資枠と成長投資枠が設けられている。",
-        "つみたてNISAは、毎月定額で積み立てる枠の一つとして整理される。",
+        "つみたて投資枠は、一定の投資信託などを定期的・継続的な方法で購入する枠である。",
         "NISA口座において、すべての金融商品が無条件で非課税となる。",
         "成長投資枠は、一定の上限内で投資できる枠である。"
       ],
       "ans": 3,
-      "exp": "NISA≠全商品無条件。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>NISAは非課税枠に上限があり、対象商品も限定されます。すべて無条件非課税、は誤りです。第1114問〜第1116問と合わせ、NISAの枠・上限・対象商品を3行表に完成させてください。（4）「NISA口座において、すべての金融商品が無条件で非課税となる」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「一定の非課税枠の範囲内で、配当・譲渡益等が非課税となる制度である」について、一定の非課税枠の範囲内で配当・譲渡益等が非課税となる点は、NISAの制度趣旨そのものです。第1114問と整合する正しい理解であり、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「新NISAでは、つみたて投資枠と成長投資枠が設けられている」について、新NISAではつみたて投資枠と成長投資枠が設けられている点も、第1115問・第1116問と整合する正しい記述です。2枠構造として正しい理解として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「つみたてNISAは、毎月定額で積み立てる枠の一つとして整理される」について、つみたてNISAは毎月定額で積み立てる枠の一つとして整理される点も、第1115問と整合する正しい理解です。定額積立のイメージとして試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「成長投資枠は、一定の上限内で投資できる枠である」について、成長投資枠は一定の上限内で投資できる枠である点も、第1116問と整合する正しい記述です。年間120万円上限の枠として正しい理解として整理します。</p></li></ul></section>\n    </div>",
+      "exp": "NISAには枠と対象商品の制限がある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>NISAには枠と対象商品の制限がある。</strong><br>NISAは、決められた投資枠の範囲内で、対象となる商品に投資した場合に限って非課税になる制度です。すべての金融商品が無条件で非課税になるわけではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。NISAには、年間360万円（つみたて投資枠120万円・成長投資枠240万円）、生涯1,800万円という上限があり、対象商品も、上場株式や一定の基準を満たす投資信託などに限られます。預金や債券、一部の投資信託などは対象外です。また、NISA口座の損失は損益通算や繰越控除ができません。非課税のメリットと制約の両方を理解したうえで利用することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">一定の非課税枠の範囲内で、配当・譲渡益等が非課税となる制度である。</span></p><p class=\"q-exp-choice-note\">NISAは、決められた投資枠の範囲内で購入した商品の配当金・分配金や譲渡益が非課税になる制度です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">新NISAでは、つみたて投資枠と成長投資枠が設けられている。</span></p><p class=\"q-exp-choice-note\">2024年からのNISAでは、つみたて投資枠と成長投資枠の2つの投資枠が設けられ、併用することができます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">つみたて投資枠は、一定の投資信託などを定期的・継続的な方法で購入する枠である。</span></p><p class=\"q-exp-choice-note\">つみたて投資枠は、一定の投資信託などを積立契約にもとづいて定期的・継続的に購入するための枠です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">成長投資枠は、一定の上限内で投資できる枠である。</span></p><p class=\"q-exp-choice-note\">成長投資枠は、年間240万円、生涯1,200万円という上限の範囲内で、上場株式などに投資できる枠です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>NISAの制約「投資枠の上限」「対象商品の制限」「損益通算・繰越控除ができない」の3点を説明できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;NISA;税制;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1120/index.html"
