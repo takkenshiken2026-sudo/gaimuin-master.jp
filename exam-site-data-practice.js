@@ -17536,8 +17536,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "自己取引＝自己計算。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己取引は自己計算の売買です。媒介取引（第1336問）・代理取引（第1337問）と接続します。第1008問・第1338問・第1105問と合わせ、自己／媒介／代理を「誰の計算か」軸で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "自己取引＝自分の計算で売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己取引＝自分の計算で売買。</strong><br>自己取引（自己売買・ディーリング）とは、証券会社が自らの資金を使い、自らの判断と計算で行う売買です。利益も損失も証券会社自身に帰属します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社は、顧客の注文を受けて売買する委託売買（ブローカレッジ）のほか、自社の資金で株式や債券を売買するディーリング業務を行っています。債券の店頭取引のように、証券会社が顧客の売買の相手方となる取引も自己取引にあたります。自己取引は顧客との利益が相反するおそれがあるため、顧客の注文を知ったうえでその注文より先に自己の売買を行うこと（フロントランニング）などが禁止されています。売買を委託された場合と自己取引で行う場合のどちらなのかを、顧客に明らかにしなければなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>証券会社の業務「ディーリング（自己売買）」「ブローカレッジ（委託売買）」と、自己取引にともなう禁止行為（フロントランニングなど）を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;自己取引;売買;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1341/index.html"
@@ -17553,8 +17553,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "金融先物＝金融指標原資産。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融先物は金融指標が原資産です。商品先物（第1343問）・先物取引（第1004問）と接続します。金融先物＝金融指標原資産。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融先物＝金融指標を原資産とする先物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融先物＝金融指標を原資産とする先物。</strong><br>金融先物取引とは、株価指数・金利（債券）・通貨などの金融商品や金融指標を原資産として、将来の決められた日にあらかじめ決めた価格で売買することを約束する先物取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。代表例は、日経225先物取引やTOPIX先物取引などの株価指数先物取引、長期国債先物取引などの債券先物取引、通貨の先物取引です。日本では、株価指数先物や国債先物は大阪取引所に上場しています。先物取引は、少ない証拠金で大きな金額の取引ができる（レバレッジ）ため、利益も損失も大きくなりやすい取引です。株価指数先物などの有価証券関連デリバティブ取引は、一種外務員でなければ扱うことができません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金融先物の代表例「株価指数先物（日経225・TOPIX）」「国債先物」「通貨先物」と、上場先「大阪取引所」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;金融先物取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1342/index.html"
@@ -17570,8 +17570,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "商品先物＝商品原資産。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>商品先物は商品が原資産です。金融先物（第1342問）・商品先物取引（第1113問）と接続します。第1113問・第1342問・第1348問と合わせ、商品先物／金融先物を原資産列で対比してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "商品先物＝金・原油などが原資産。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>商品先物＝金・原油などが原資産。</strong><br>商品先物取引とは、金・白金などの貴金属、原油などのエネルギー、とうもろこしなどの農産物といった「商品（コモディティ）」を原資産とする先物取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本では、金や白金などの商品先物は大阪取引所で、原油などのエネルギーは東京商品取引所で取引されています。商品の価格変動に備えるヘッジや、価格の上昇・下落を予想した投資に利用されます。商品先物取引は、主に商品先物取引法で規制されており、金融商品取引法で規制される金融先物取引とは、根拠となる法律が異なります。どちらも証拠金を差し入れて行うレバレッジの効いた取引で、損失が証拠金を超えることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「金融先物＝金商法（株価指数・国債・通貨）」「商品先物＝商品先物取引法（金・原油・農産物）」と、原資産と法律で区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;商品先物取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1343/index.html"
@@ -17587,8 +17587,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "基準価額＝1口価格。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>基準価額は投信の1口価格です。分配金（第1307問）・受益証券（第1349問）と接続します。第1111問・第1118問・第1349問と合わせ、基準価額／分配金の違いを1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "基準価額＝投資信託の1口あたりの値段。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>基準価額＝投資信託の1口あたりの値段。</strong><br>投資信託の基準価額とは、信託財産に組み入れている株式や債券などを時価で評価し、そこから費用などを差し引いた純資産総額を、受益権の総口数で割って求める1口（または1万口）あたりの価額です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。基準価額は、組み入れた資産の値動きに応じて毎営業日計算され、運用会社や新聞、インターネットなどで公表されます。多くの投資信託は1万口あたりの価額で表示されます。投資信託の購入や解約は、原則としてこの基準価額をもとに行われます。注文を出した時点ではその日の基準価額はまだわからず、取引終了後に計算された価額で約定する「ブラインド方式」がとられています。分配金を支払うと、その分だけ基準価額は下がります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>基準価額＝純資産総額÷総口数。「毎営業日計算」「ブラインド方式」「分配金を出すと下がる」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;基準価額;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1344/index.html"
@@ -17598,14 +17598,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1345,
       "field": "products",
-      "text": "ブックビルディングは、需要調査等に基づき発行価格・割当数量等を決定する引受方式である。",
+      "text": "ブックビルディング方式は、投資家の需要を調査し、その結果に基づいて発行価格等を決定する方式である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "BB＝需要調査で価格決定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>BBは需要調査型の引受方式です。ベストエフォート（第1346問）・コンペティティブ（第1347問）と接続します。第1011問・第1346問・第1350問と合わせ、BB／BE／コンペティティブを3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ブックビルディング＝需要を調べて価格決定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ブックビルディング＝需要を調べて価格決定。</strong><br>ブックビルディング方式（需要積み上げ方式）とは、引受証券会社が投資家の需要を調べ、その結果をもとに株式などの発行価格や売出価格を決める方式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。新規上場（IPO）の場合、まず主幹事証券会社が企業の価値や市場の状況をもとに仮条件（価格の範囲）を決めます。投資家はその範囲内で、いくらで何株買いたいかを申告し、その需要の状況を見て最終的な公開価格が決まります。現在、日本のIPOのほとんどはブックビルディング方式で行われています。価格の決め方には、ほかに入札によって価格を決める競争入札方式もあります。決まった価格で購入を申し込んだ投資家の中から、抽選などで株式が配分されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>IPOの流れ「仮条件の決定→需要の申告（ブックビルディング）→公開価格の決定→購入の申込み→配分（抽選など）」を順に覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ブックビルディング;IPO;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1345/index.html"
@@ -17620,9 +17620,9 @@ const PRACTICE_QUESTIONS = {
         "正しい",
         "誤っている"
       ],
-      "ans": 0,
-      "exp": "BE＝売れ残りリスク負担。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>BEは売れ残りリスク負担型です。ブックビルディング（第1345問）・コンペティティブ（第1347問）と区別します。第1035問・第1345問・第1350問と合わせ、BEのリスク分担を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "ans": 1,
+      "exp": "ベストエフォート＝売れ残りリスクを負わない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ベストエフォート＝売れ残りリスクを負わない。</strong><br>ベストエフォート方式とは、証券会社が有価証券をできるだけ多く販売するよう努力するものの、売れ残りを引き取る義務を負わない方式です。売れ残りのリスクを負うのは、買取引受や残額引受の場合です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。ベストエフォート方式は、金商法上は「募集・売出しの取扱い」にあたり、証券会社は発行会社のために販売を代行するだけで、売れ残った有価証券を買い取る義務はありません。売れ残りのリスクは発行会社が負います。これに対し、引受には、発行される有価証券の全部を証券会社が買い取る「買取引受」と、売れ残りが出た場合にその残りを証券会社が引き取る「残額引受」があり、どちらも証券会社が売れ残りのリスクを負います。引受を行うには第一種金融商品取引業の登録が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>売れ残りリスクを「負う＝引受（買取引受・残額引受）」「負わない＝募集・売出しの取扱い（ベストエフォート）」と区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ベストエフォート;引受;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1346/index.html"
@@ -17638,8 +17638,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "コンペ＝入札決定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>コンペティティブは入札決定型です。ブックビルディング（第1345問）・ベストエフォート（第1346問）と区別します。第1046問・第1345問・第1350問と合わせ、BB／BE／コンペティティブの価格決定方法を1行ずつ対比してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "入札方式は需要調査とは別。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>入札方式は需要調査とは別。</strong><br>コンペティティブ方式（競争入札方式）は、複数の候補者や投資家の入札によって価格や数量を決める方式です。投資家の需要を調べて発行価格を決めるのは、ブックビルディング方式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。入札方式では、参加者が希望する価格と数量を提示し、価格の高い順などで落札者と価格が決まります。国債の発行では、財務省が入札を行い、金融機関などが価格や利回りを提示して落札する方式が中心です。一方、ブックビルディング方式は、仮条件を示して投資家の需要を積み上げ、その状況を見て価格を決める方式で、株式のIPOなどで使われています。どちらも価格を決める方法ですが、仕組みが異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>価格の決め方「入札方式（入札で決める・国債など）」と「ブックビルディング方式（需要を積み上げて決める・IPOなど）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;コンペティティブ方式;引受;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1347/index.html"
@@ -17655,11 +17655,11 @@ const PRACTICE_QUESTIONS = {
         "商品先物取引は、金・石油等の商品を原資産とする先物取引である。",
         "金融先物取引と商品先物取引は、常に完全に同一の取引である。",
         "いずれもデリバティブ取引の類型である。",
-        "先物取引（第1004問）と関連する。"
+        "先物取引は、将来の一定の期日に、あらかじめ定めた価格で売買することを約束する取引である。"
       ],
       "ans": 2,
-      "exp": "金融先物≠商品先物。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融先物は金融指標、商品先物は商品が原資産です。「常に完全同一」とは言えません。第1342問・第1343問・第1004問と合わせ、金融先物／商品先物の原資産一覧表を作ってください。（3）「金融先物取引と商品先物取引は、常に完全に同一の取引である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「金融先物取引は、株価指数・金利等を原資産とする先物取引である」について、株価指数・金利等を原資産とする先物取引である点は、第1342問の定義そのものです。金融先物の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「商品先物取引は、金・石油等の商品を原資産とする先物取引である」について、金・石油等の商品を原資産とする先物取引である点も、第1343問と整合する正しい記述です。商品先物の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれもデリバティブ取引の類型である」について、いずれもデリバティブ取引の類型である点も、商品分類として正しい記述です。金融先物・商品先物はいずれも先物取引の一分類として位置づけられ、デリバ分類として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「先物取引（第1004問）と関連する」について、先物取引（第1004問）と関連する点も、学習の接続として正しい記述です。先物取引の下位分類として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "金融先物と商品先物は原資産が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融先物と商品先物は原資産が違う。</strong><br>金融先物取引は株価指数・金利・通貨などの金融指標を、商品先物取引は金・原油・農産物などの商品を原資産とする先物取引で、原資産も根拠となる法律も異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。金融先物取引は主に金融商品取引法で、商品先物取引は主に商品先物取引法で規制されています。たとえば日経225先物は金融先物、金先物は商品先物にあたります。どちらも、将来の決められた日にあらかじめ決めた価格で売買することを約束する先物取引で、少ない証拠金で大きな取引ができる点は共通しています。ただし、同一の取引ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">金融先物取引は、株価指数・金利等を原資産とする先物取引である。</span></p><p class=\"q-exp-choice-note\">金融先物取引は、株価指数・金利（債券）・通貨などの金融指標を原資産とする先物取引です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">商品先物取引は、金・石油等の商品を原資産とする先物取引である。</span></p><p class=\"q-exp-choice-note\">商品先物取引は、金・原油・農産物などの商品（コモディティ）を原資産とする先物取引です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれもデリバティブ取引の類型である。</span></p><p class=\"q-exp-choice-note\">金融先物取引も商品先物取引も、原資産の価格から派生して損益が決まるデリバティブ取引の一つの類型です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">先物取引は、将来の一定の期日に、あらかじめ定めた価格で売買することを約束する取引である。</span></p><p class=\"q-exp-choice-note\">先物取引は、将来の決められた期日に、あらかじめ決めた価格で売買することを約束する取引です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「日経225先物・国債先物＝金融先物」「金先物・原油先物＝商品先物」と、具体例で区別できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;金融先物取引;商品先物取引;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1348/index.html"
@@ -17675,11 +17675,11 @@ const PRACTICE_QUESTIONS = {
         "受益証券は、投資信託の受益権を表示する有価証券である。",
         "基準価額と受益証券は、常に完全に同一の概念である。",
         "いずれも投資信託に関わる用語である。",
-        "第1061問の投資信託と関連する。"
+        "基準価額は、信託財産の純資産総額を受益権の総口数で除して求める。"
       ],
       "ans": 2,
-      "exp": "基準価額≠受益証券。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>基準価額は価格指標、受益証券は権利表示証券です。「常に完全同一」とは言えません。第1344問・第1226問・第1254問と合わせ、基準価額／受益証券／信託財産の関係を1行ずつ説明してください。（3）「基準価額と受益証券は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「基準価額は、信託財産を1口あたりに換算した価額である」について、信託財産を1口あたりに換算した価額である点は、第1344問の定義そのものです。基準価額の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「受益証券は、投資信託の受益権を表示する有価証券である」について、投資信託の受益権を表示する有価証券である点も、第1226問と整合する正しい記述です。受益証券の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも投資信託に関わる用語である」について、いずれも投資信託に関わる用語である点も、投信制度として正しい記述です。基準価額・受益証券はいずれも投信の理解に必要な用語として正しい理解として、試験でも正答肢として出題されます。正しい対策であり、本問が求める「誤っているもの」には該当しない。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「第1061問の投資信託と関連する」について、第1061問の投資信託と関連する点も、学習の接続として正しい記述です。投信の基本構造として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "基準価額と受益証券は別の概念。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>基準価額と受益証券は別の概念。</strong><br>基準価額は投資信託の1口（または1万口）あたりの価額、受益証券は投資信託の受益権を表示する有価証券で、まったく別の概念です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。基準価額は「投資信託の値段」を表す数字で、純資産総額を総口数で割って毎営業日計算されます。受益証券は「投資信託の権利そのもの」を表す有価証券で、投資家はこれを保有することで分配金や償還金を受け取る権利を持ちます。受益証券を購入したり解約したりするときの価格の基準となるのが基準価額、という関係にあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">基準価額は、信託財産を1口あたりに換算した価額である。</span></p><p class=\"q-exp-choice-note\">基準価額は、信託財産の純資産総額を受益権の総口数で割って求める、投資信託の1口あたりの価額です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">受益証券は、投資信託の受益権を表示する有価証券である。</span></p><p class=\"q-exp-choice-note\">受益証券は、契約型の投資信託の受益権を表示する有価証券で、金融商品取引法上の有価証券にあたります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも投資信託に関わる用語である。</span></p><p class=\"q-exp-choice-note\">基準価額も受益証券も、投資信託の仕組みを理解するうえで欠かせない投資信託に関する用語です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">基準価額は、信託財産の純資産総額を受益権の総口数で除して求める。</span></p><p class=\"q-exp-choice-note\">基準価額は、信託財産の純資産総額を受益権の総口数で割って、毎営業日計算され公表されています。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「基準価額＝投資信託の値段（数字）」「受益証券＝投資信託の権利（有価証券）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;基準価額;受益証券;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1349/index.html"
@@ -17698,8 +17698,8 @@ const PRACTICE_QUESTIONS = {
         "損益通算は、信用取引の保証金維持率を示す指標である。"
       ],
       "ans": 0,
-      "exp": "源泉徴収＝天引き納税。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>源泉徴収は天引き納税制度です。損益通算自由・同一制度・基準価額指標・維持率指標、は誤りです。第1266問・第1265問・第1315問と合わせ、源泉徴収／損益通算／特定口座の関係を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「損益通算とは、異なる種類の所得を常に自由に通算できる制度である」について、『損益通算とは、異なる種類の所得を常に自由に通算できる制度である』という記述は誤りです。損益通算には所得の種類・通算の可否等の制限があり、第1265問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「源泉徴収と損益通算は、常に完全に同一の制度である」について、『源泉徴収と損益通算は、常に完全に同一の制度である』という記述は誤りです。源泉徴収は納税の徴収方法、損益通算は所得計算の方法であり、別の税制概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「源泉徴収は、投資信託の基準価額を算定する指標である」について、『源泉徴収は、投資信託の基準価額を算定する指標である』という記述は誤りです。基準価額は第1344問の投信制度であり、源泉徴収とは無関係です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「損益通算は、信用取引の保証金維持率を示す指標である」について、『損益通算は、信用取引の保証金維持率を示す指標である』という記述は誤りです。保証金維持率は第1231問の信用取引指標であり、損益通算とは別です。</p></li></ul></section>\n    </div>",
+      "exp": "源泉徴収＝支払う側が天引きして納付。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>源泉徴収＝支払う側が天引きして納付。</strong><br>源泉徴収とは、給与や配当などを支払う者が、支払いの際に税金を差し引き、受け取る人に代わって国などに納める仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（1）です。上場株式の配当や、特定口座（源泉徴収あり）での株式の譲渡益には、20.315％の税金が源泉徴収されます。源泉徴収で納税が終わる場合は、確定申告が不要になります。損益通算は、利益と損失を差し引きして課税所得を計算する仕組みですが、どんな所得どうしでも自由に通算できるわけではありません。上場株式等の譲渡損失は、上場株式等の配当（申告分離課税を選んだもの）や特定公社債の利子などとだけ通算できます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">損益通算とは、異なる種類の所得を常に自由に通算できる制度である。</span></p><p class=\"q-exp-choice-note\">損益通算できる所得の範囲は決められており、上場株式等の譲渡損失を給与所得などと通算することはできません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">源泉徴収と損益通算は、常に完全に同一の制度である。</span></p><p class=\"q-exp-choice-note\">源泉徴収は税金を納める方法、損益通算は課税の対象となる所得を計算するためのルールで、まったく別の制度です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">源泉徴収は、投資信託の基準価額を算定する指標である。</span></p><p class=\"q-exp-choice-note\">源泉徴収は税金を天引きして納める仕組みであり、投資信託の基準価額を計算するための指標ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">損益通算は、信用取引の保証金維持率を示す指標である。</span></p><p class=\"q-exp-choice-note\">損益通算は利益と損失を差し引きする税金の計算ルールで、信用取引の保証金維持率を示す指標ではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場株式等の譲渡損失の通算相手は「上場株式等の配当（申告分離課税）」「特定公社債の利子など」に限られ、給与所得とは通算できません。</p></section>\n    </div>",
       "tags": "一種;五肢;源泉徴収;損益通算;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1350/index.html"
@@ -17709,14 +17709,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1351,
       "field": "products",
-      "text": "値洗いは、先物・オプション等のデリバティブ取引において、相場変動に応じて日々損益を精算する仕組みである。",
+      "text": "値洗いとは、先物取引の建玉を毎日の清算値段で評価し直し、損益を計算する仕組みである。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "値洗い＝日次精算。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>値洗いはデリバの日次精算です。証拠金（第1007問）・先物取引（第1004問）と接続します。第1026問・第1127問・第1360問と合わせ、値洗い／証拠金／預託金を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "値洗い＝先物の建玉を毎日評価し直す。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>値洗い＝先物の建玉を毎日評価し直す。</strong><br>値洗いとは、先物取引の建玉について、毎日の取引終了後に清算値段で評価し直し、前日からの損益を計算して証拠金に反映させる仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。先物取引では、建玉を決済するまで損益が確定しないわけではなく、値洗いによって毎日の値動きに応じた損益（値洗い損益）が計算されます。損失が出れば、その分だけ差し入れている証拠金が実質的に減ります。値洗いの結果、証拠金が必要な額を下回ると、追加の証拠金（追証）を差し入れる必要があります。期限までに差し入れなければ、建玉が処分されることもあります。毎日損益を反映することで、損失が大きく膨らんでから支払えなくなる事態を防ぎ、取引の安全を確保しています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>値洗いは「毎日清算値段で評価し直す」→「損失が出て証拠金が不足すれば追証」という流れで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;値洗い;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1351/index.html"
@@ -17726,15 +17726,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1352,
       "field": "products",
-      "text": "有価証券派生商品とは、有価証券の価格等を原資産とするデリバティブ商品である。",
+      "text": "有価証券関連デリバティブ取引とは、有価証券の価格や有価証券指数などを原資産とするデリバティブ取引である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "派生＝原資産が有価証券。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有価証券派生商品は原資産が有価証券のデリバです。金融先物（第1342問）・オプション（第1005問）と接続します。第1203問・第1342問・第1210問と合わせ、有価証券派生商品の例を2つ挙げてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;有価証券派生商品;デリバ;standard",
+      "exp": "有価証券関連デリバティブ＝有価証券などが原資産。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有価証券関連デリバティブ＝有価証券などが原資産。</strong><br>有価証券関連デリバティブ取引とは、株式や国債などの有価証券、株価指数などの有価証券指数を原資産（対象）として行う先物・オプションなどの取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日経225先物取引やTOPIX先物取引、日経225オプション取引、長期国債先物取引、個別株オプション取引などがこれにあたります。通貨や金利（国債以外）を原資産とするものは、有価証券関連デリバティブ取引には含まれません。有価証券関連デリバティブ取引は、少ない証拠金で大きな取引ができる一方、損失が証拠金を超えることもあるリスクの高い取引です。そのため、二種外務員は扱うことができず、一種外務員の資格が必要とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>有価証券関連デリバティブの例「日経225先物・オプション」「国債先物」「個別株オプション」と、扱えるのは一種外務員だけであることを覚えましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;有価証券関連デリバティブ;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1352/index.html"
     },
@@ -17749,8 +17749,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "約定＝取引成立。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立の段階です。受渡（第1354問）・成行注文（第1325問）と接続します。第1211問・第1354問・第1358問と合わせ、委託→約定→受渡を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定＝売りと買いが合致し条件が決まる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定＝売りと買いが合致し条件が決まる。</strong><br>約定とは、売り注文と買い注文が合致して売買が成立し、その取引の銘柄・数量・価格などが確定することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所では、価格優先・時間優先の原則にもとづいて売りと買いの注文が突き合わされ、条件が合ったところで約定します。約定した時点で売買契約が成立するため、顧客は原則としてその取引を取り消すことができません。約定が成立すると、証券会社は顧客に契約締結時交付書面（取引報告書）を交付し、取引の内容を知らせます。その後、普通取引であれば約定日から起算して3営業日目に、代金と株式の受渡が行われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>約定は「売買契約の成立」。成立後は原則として取り消せず、取引報告書の交付→受渡へと進みます。</p></section>\n    </div>",
       "tags": "一種;〇×;約定;取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1353/index.html"
@@ -17766,8 +17766,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受渡＝代金・証券の引渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡は決済の実行です。約定（第1353問）・受渡日（第1355問）と接続します。第1206問・第1355問・第1358問と合わせ、約定と受渡の違いを1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡＝代金と証券を交換して決済。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡＝代金と証券を交換して決済。</strong><br>受渡とは、約定した取引にもとづき、買い手は代金を支払い、売り手は有価証券を引き渡して、取引を決済することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場株式の場合、受渡は証券保管振替機構（ほふり）の振替制度により、口座の記録を書き換える方法で行われ、券面のやりとりはありません。代金も証券会社の口座を通じて決済されます。取引所の売買では、日本証券クリアリング機構（JSCC）が売り手と買い手の間に入って決済を引き受ける清算機関の役割を果たしており、相手方が支払えなくなるリスクを抑えています。受渡が終わって、はじめて取引が完了します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡を支える機関「ほふり（株式の振替）」「日本証券クリアリング機構（清算機関）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;受渡;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1354/index.html"
@@ -17783,8 +17783,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受渡日＝決済日。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡日は決済実行日です。約定（第1353問）・受渡（第1354問）と区別します。第1221問・第1229問・第1358問と合わせ、約定日／受渡日の違いを1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡日＝決済を行う日。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡日＝決済を行う日。</strong><br>受渡日とは、約定した取引について、代金と有価証券の受渡（決済）を行う日のことで、上場株式の普通取引では約定日から起算して3営業日目です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。受渡日は、株主としての権利を得る日を考えるうえで重要です。配当や株主優待を受けるには、権利確定日に株主名簿に記載されている必要があるため、受渡にかかる日数を逆算して、権利確定日の2営業日前（権利付き最終日）までに買い付ける必要があります。権利付き最終日の翌営業日は権利落ち日と呼ばれ、この日以降に買っても、その回の配当などの権利は得られません。権利落ち日には、権利の分だけ株価が下がりやすくなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「受渡日＝約定日から起算して3営業日目」「権利付き最終日＝権利確定日の2営業日前」「その翌営業日＝権利落ち日」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;受渡日;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1355/index.html"
@@ -17800,8 +17800,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "適合性＝勧誘前判断。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適合性は勧誘前の顧客適合判断です。重要事項説明（第1037問）・元本欠損リスク（第1359問）と接続します。第1036問・第1138問・第1359問と合わせ、適合性／重要事項説明の違いを1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "適合性の原則＝顧客に合わない勧誘をしない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>適合性の原則＝顧客に合わない勧誘をしない。</strong><br>適合性の原則とは、金融商品取引業者が、顧客の知識・経験、財産の状況、金融商品取引契約を締結する目的に照らして不適当な勧誘を行い、投資者の保護に欠けることのないように業務を行わなければならないという原則です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、投資の経験がなく、生活資金しか持たない高齢の顧客に、値動きの大きいデリバティブ商品を勧めることは、適合性の原則に反するおそれがあります。勧誘の前に、顧客カードなどで顧客の情報を把握しておくことが前提になります。日本証券業協会の規則では、高齢の顧客への勧誘について社内規則を定めることや、新たな商品を販売する前にその特性やリスクを把握すること（合理的根拠適合性）も求められています。適合性の原則に反する勧誘は、行政処分の対象となることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適合性の原則で確認する4つの要素「知識」「経験」「財産の状況」「契約を締結する目的」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;適合性の原則;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1356/index.html"
@@ -17817,8 +17817,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "最良執行＝有利執行。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>最良執行は顧客注文の執行原則です。媒介取引（第1336問）・成行注文（第1325問）と接続します。第1167問・第1325問・第1336問と合わせ、最良執行の観点（価格・速度等）を2例挙げてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "最良執行＝最も有利な条件で注文を執行。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>最良執行＝最も有利な条件で注文を執行。</strong><br>最良執行義務とは、証券会社が顧客の注文について、最良の取引の条件で執行するための方針（最良執行方針）を定めて公表し、その方針に従って注文を執行しなければならないというルールです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。最良の条件は価格だけでなく、手数料などのコスト、執行の速さ、約定の可能性などを総合的に考えて判断されます。上場株式の場合、多くの証券会社は、取引所に注文をつなぐことを原則とする方針を定めています。証券会社は、注文を受ける前に最良執行方針を記載した書面を顧客に交付し、顧客から求められれば、その注文が方針に従って執行されたことを説明しなければなりません。顧客が執行の方法を指定した場合は、その指示に従って執行します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>最良執行は「方針を定めて公表」「価格・コスト・速さ・約定の可能性を総合判断」「顧客の指示があればそれに従う」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;最良執行;取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1357/index.html"
@@ -17837,8 +17837,8 @@ const PRACTICE_QUESTIONS = {
         "いずれも取引の流れに関わる用語である。"
       ],
       "ans": 2,
-      "exp": "約定≠受渡≠受渡日。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は成立、受渡は決済、受渡日は決済日です。「常に完全同一」とは言えません。第1353問・第1354問・第1355問と合わせ、約定／受渡／受渡日を時系列で並べてください。（3）「約定・受渡・受渡日は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「約定とは、売買等の申込みが成立し、売買代金・数量等が確定することである」について、売買等の申込みが成立し売買代金・数量等が確定する点は、第1353問の定義そのものです。約定の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「受渡とは、代金と有価証券等を引き渡すことである」について、代金と有価証券等を引き渡す点も、第1354問と整合する正しい記述です。受渡は約定後に売主から買主へ証券を、買主から売主へ代金を引き渡す決済段階であり、受渡の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「受渡日は、代金と有価証券等の受渡を行う日である」について、代金と有価証券等の受渡を行う日である点も、第1355問の定義そのものです。受渡日の本質として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「いずれも取引の流れに関わる用語である」について、いずれも取引の流れに関わる用語である点も、委託→約定→受渡の流れとして正しい記述です。取引フローとして正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "約定・受渡・受渡日は別の概念。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定・受渡・受渡日は別の概念。</strong><br>約定は売買が成立して条件が確定すること、受渡は代金と有価証券をやりとりして決済すること、受渡日はその受渡を行う日のことで、取引の流れの中でそれぞれ別の概念です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。株式の売買は「注文→約定→受渡」の順に進みます。約定は取引の条件が決まる時点、受渡は取引が完了する時点で、その間には普通取引であれば2営業日の差があります。受渡日は約定日から起算して3営業日目で、受渡という行為が行われる日を表します。このように、3つの用語は役割が異なり、常に完全に同一の概念ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">約定とは、売買等の申込みが成立し、売買代金・数量等が確定することである。</span></p><p class=\"q-exp-choice-note\">約定は、売り注文と買い注文が合致して売買が成立し、銘柄・数量・価格などが確定することです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">受渡とは、代金と有価証券等を引き渡すことである。</span></p><p class=\"q-exp-choice-note\">受渡は、約定した取引にもとづいて、買い手が代金を、売り手が有価証券を引き渡して決済することです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">受渡日は、代金と有価証券等の受渡を行う日である。</span></p><p class=\"q-exp-choice-note\">受渡日は代金と有価証券の受渡を行う日で、普通取引では約定日から起算して3営業日目です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">いずれも取引の流れに関わる用語である。</span></p><p class=\"q-exp-choice-note\">約定・受渡・受渡日は、いずれも注文から決済までの株式の売買の流れを表すための用語です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>取引の流れ「注文→約定（条件確定）→受渡日に受渡（決済）」を図にして覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;約定;受渡;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1358/index.html"
@@ -17857,8 +17857,8 @@ const PRACTICE_QUESTIONS = {
         "適合性の原則は、投資信託の基準価額を算定する指標である。"
       ],
       "ans": 1,
-      "exp": "元本欠損＝元本割れリスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>元本欠損リスクは元本非保証の具体化です。不適当勧誘可・同一概念・元本常時保証・基準価額指標、は誤りです。第1356問・第1162問・第1042問と合わせ、適合性／元本欠損／自己責任の関係を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「適合性の原則は、顧客に不適当な商品を勧誘してよい原則である」について、『適合性の原則は、顧客に不適当な商品を勧誘してよい原則である』という記述は誤りです。適合性は不適当な勧誘を行わない原則であり、第1356問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「適合性の原則と元本欠損リスクは、常に完全に同一の概念である」について、『適合性の原則と元本欠損リスクは、常に完全に同一の概念である』という記述は誤りです。適合性は勧誘規則、元本欠損リスクは商品リスクの説明論点であり、別の概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「元本欠損リスクがあっても、すべての金融商品の元本は常に保証される」について、『元本欠損リスクがあっても、すべての金融商品の元本は常に保証される』という記述は誤りです。元本欠損リスクは元本非保証を前提とするリスク説明であり、矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「適合性の原則は、投資信託の基準価額を算定する指標である」について、『適合性の原則は、投資信託の基準価額を算定する指標である』という記述は誤りです。基準価額は第1344問の投信制度であり、適合性とは無関係です。</p></li></ul></section>\n    </div>",
+      "exp": "元本欠損リスク＝元本を下回るおそれ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>元本欠損リスク＝元本を下回るおそれ。</strong><br>元本欠損リスクとは、投資した商品の価格の下落などによって、受け取る金額が当初投資した元本を下回るおそれがあることをいいます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。株式や投資信託、債券などは、価格の変動や発行体の信用力の低下などによって元本を割り込むことがあります。証券会社は、契約締結前交付書面などで、元本欠損が生じるおそれがあることとその理由を、顧客に説明しなければなりません。適合性の原則は、顧客の知識・経験・財産の状況・投資の目的に合わない勧誘をしてはならないという原則で、元本欠損リスクの大きな商品ほど、顧客に合っているかを慎重に確認する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">適合性の原則は、顧客に不適当な商品を勧誘してよい原則である。</span></p><p class=\"q-exp-choice-note\">適合性の原則は、顧客に合わない不適当な勧誘をしてはならないという原則で、不適当な勧誘を認めるものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">適合性の原則と元本欠損リスクは、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">適合性の原則は勧誘のときに守るべきルール、元本欠損リスクは商品が持つリスクの一つで、まったく別の概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">元本欠損リスクがあっても、すべての金融商品の元本は常に保証される。</span></p><p class=\"q-exp-choice-note\">元本欠損リスクがある商品は、元本が保証されません。業者が元本を保証することも法令で禁止されています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">適合性の原則は、投資信託の基準価額を算定する指標である。</span></p><p class=\"q-exp-choice-note\">適合性の原則は勧誘のときに守るべきルールであり、投資信託の基準価額を計算するための指標ではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>元本欠損のおそれは「契約締結前交付書面に記載し説明する事項」。業者による元本保証は禁止されていることも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;適合性の原則;元本欠損リスク;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1359/index.html"
@@ -17868,18 +17868,18 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1360,
       "field": "products",
-      "text": "値洗い・預託金・証拠金に関する次の記述のうち、誤っているものはどれか。",
+      "text": "値洗い・証拠金に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "値洗いは、デリバティブ取引において日々損益を精算する仕組みである。",
-        "預託金は、外国証券等の売買等において差し入れる担保金銭等である。",
-        "値洗い・預託金・証拠金は、常に完全に同一の概念である。",
+        "値洗いは、先物取引の建玉を毎日の清算値段で評価し直す仕組みである。",
+        "値洗いの結果、証拠金が不足すると、追加の証拠金の差入れが必要となる。",
+        "値洗いと証拠金は、常に完全に同一の概念である。",
         "証拠金は、先物・オプション取引等で差し入れる担保である。",
-        "第1007問の証拠金と関連する。"
+        "証拠金は、一定の有価証券で代用できる場合がある。"
       ],
       "ans": 2,
-      "exp": "値洗い≠預託金≠証拠金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>値洗いは精算仕組み、預託金・証拠金は担保制度です。「常に完全同一」とは言えません。第1351問・第1096問・第1007問と合わせ、値洗い／預託金／証拠金を目的・対象で3行表にしてください。（3）「値洗い・預託金・証拠金は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「値洗いは、デリバティブ取引において日々損益を精算する仕組みである」について、デリバティブ取引において日々損益を精算する仕組みである点は、第1351問の定義そのものです。値洗いの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「預託金は、外国証券等の売買等において差し入れる担保金銭等である」について、外国証券等の売買等において差し入れる担保金銭等である点も、第1096問と整合する正しい記述です。預託金の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「証拠金は、先物・オプション取引等で差し入れる担保である」について、先物・オプション取引等で差し入れる担保である点も、第1007問と整合する正しい記述です。証拠金の位置づけとして正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「第1007問の証拠金と関連する」について、第1007問の証拠金と関連する点も、学習の接続として正しい記述です。デリバ担保制度の復習として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
-      "tags": "一種;五肢;値洗い;預託金;standard",
+      "exp": "値洗いと証拠金は別の概念。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>値洗いと証拠金は別の概念。</strong><br>値洗いは先物取引の建玉を毎日評価し直して損益を計算する仕組み、証拠金は先物・オプション取引などを行うために差し入れる担保で、別の概念です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。値洗いによって損失が計算されると、その分だけ差し入れている証拠金が実質的に減ります。証拠金が必要な額を下回れば、追加の証拠金を差し入れる必要があります。このように、値洗いと証拠金は密接に関係していますが、値洗いは「損益を計算する仕組み」、証拠金は「差し入れる担保」であり、同じものではありません。証拠金は、現金のほか一定の有価証券で代用できる場合があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">値洗いは、先物取引の建玉を毎日の清算値段で評価し直す仕組みである。</span></p><p class=\"q-exp-choice-note\">値洗いは、先物取引の建玉を毎日の清算値段で評価し直し、前日からの損益を計算する仕組みです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">値洗いの結果、証拠金が不足すると、追加の証拠金の差入れが必要となる。</span></p><p class=\"q-exp-choice-note\">値洗いの結果、損失が出て証拠金が必要な額を下回ると、追加の証拠金を差し入れる必要があります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">証拠金は、先物・オプション取引等で差し入れる担保である。</span></p><p class=\"q-exp-choice-note\">証拠金は、先物・オプション取引などを行う際に、将来の損失に備えて証券会社に差し入れる担保です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">証拠金は、一定の有価証券で代用できる場合がある。</span></p><p class=\"q-exp-choice-note\">証拠金は、現金のほか、国債や上場株式などの一定の有価証券で代用できる場合があります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「値洗い＝毎日損益を計算」→「証拠金が減る」→「不足すれば追加の差入れ」という流れで、2つの関係を理解しましょう。</p></section>\n    </div>",
+      "tags": "一種;五肢;値洗い;証拠金;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1360/index.html"
     },
