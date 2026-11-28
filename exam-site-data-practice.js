@@ -15740,14 +15740,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1241,
       "field": "fil",
-      "text": "投資一任契約において、最終的な売買判断は運用者（委託者）が行う。",
+      "text": "投資一任契約において、最終的な売買判断は、顧客から一任を受けた業者（投資運用業者）が行う。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一任＝判断は運用者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約は判断を運用者に一任します。投資助言業（第1236問）・投資運用業（第1242問）と区別します。第1236問・第1238問・第1248問と合わせ、助言業／一任契約／運用業の判断帰属を1列で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資一任＝判断は業者が行う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資一任＝判断は業者が行う。</strong><br>投資一任契約では、顧客が投資の判断と売買に必要な権限を業者（投資運用業者）に任せるため、最終的な売買の判断は業者が行います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資一任契約では、顧客はあらかじめ運用の方針や資産の配分などを業者と取り決め、その範囲で、どの銘柄をいつどれだけ売買するかを業者が判断します。証券会社のラップ口座（ファンドラップなど）は、投資一任契約を利用した代表的なサービスです。投資一任契約にもとづいて運用を行うことは投資運用業にあたり、業者は顧客のために忠実に、かつ善良な管理者の注意をもって運用する義務（忠実義務・善管注意義務）を負います。助言だけを行い、判断は顧客に任せる投資助言業務とは、最終判断をする人が異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>最終判断は「投資一任＝業者（投資運用業）」「投資助言＝顧客（投資助言・代理業）」。ラップ口座は投資一任の代表例です。</p></section>\n    </div>",
       "tags": "一種;〇×;投資一任契約;業態;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1241/index.html"
@@ -15763,8 +15763,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "運用業＝投信運用。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資運用業は投信運用の業態です。投資一任契約（第1241問）・投資助言業（第1236問）と区別します。第1061問・第1241問・第1248問と合わせ、投信運用／一任契約／助言業を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資信託の運用は投資運用業。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資信託の運用は投資運用業。</strong><br>投資運用業は、投資信託の財産の運用、投資一任契約にもとづく運用、投資法人の資産の運用などを業として行う金融商品取引業で、投資信託の運用はその代表例です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資信託の運用を行う投資信託委託会社（いわゆる運用会社）は、投資運用業の登録を受け、信託財産の運用の指図を行います。投資運用業には、このほか、投資一任契約による顧客の資産の運用、J-REITなど投資法人の資産の運用、ファンドの出資金を自ら運用する場合などが含まれます。投資運用業者は、顧客や受益者のために忠実に運用する忠実義務と、善良な管理者の注意をもって運用する善管注意義務を負い、自己の利益を図る取引や、顧客どうしの間で利益を移すような取引は禁止されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資運用業の4つの場面「投資信託の運用」「投資一任契約による運用」「投資法人の資産の運用」「ファンドの自己運用」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資運用業;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1242/index.html"
@@ -15780,8 +15780,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "逆指値＝トリガー後発動。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆指値は2段構造の注文です。成行（第1240問）・指値（第1240問）と接続して整理します。第1240問・第1211問と合わせ、指値・成行・逆指値を「いつ・どの価格で発注されるか」の3段フローにしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "逆指値＝条件に達したら発注。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆指値＝条件に達したら発注。</strong><br>逆指値注文とは、あらかじめ決めた価格（トリガー価格）に株価が達したときに、成行注文や指値注文が発注される条件付きの注文です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。通常の指値注文は「この価格以下で買う」「この価格以上で売る」という注文ですが、逆指値注文はその逆で、「この価格以上になったら買う」「この価格以下になったら売る」という注文になります。たとえば、1,000円で買った株について「900円以下になったら成行で売る」と逆指値注文を出しておけば、損失の拡大を自動的に抑えること（損切り）ができます。ただし、相場が急に動くと、トリガー価格より不利な価格で約定することもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「指値＝安く買う・高く売る」「逆指値＝高くなったら買う・安くなったら売る（損切り・上昇への追随）」と、向きの違いで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;逆指値注文;注文;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1243/index.html"
@@ -15797,8 +15797,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "貸株＝証券の貸出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>貸株は信用売りの前提です。空売り（第1057問）・信用取引（第1132問）・建玉（第1234問）と接続します。第1057問・第1132問・第1249問と合わせ、貸株→空売り→建玉→買戻しの流れを矢印4段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用売りでは株を借りて売る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用売りでは株を借りて売る。</strong><br>貸株とは、信用取引で売建て（空売り）をする顧客のために、証券会社などが株式を貸し出すことです。顧客は借りた株式を市場で売り、後で買い戻して返します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。制度信用取引では、証券会社は売建てに必要な株式を、自社で用意するほか、証券金融会社から借りて調達します（貸借取引）。顧客は株式を借りている間、貸株料を支払います。売建ての建玉は、後で同じ銘柄を買い戻して株式を返す（反対売買）か、手持ちの株式を渡す（現渡し）ことで決済します。株価が売った時より下がれば利益、上がれば損失となり、株価の上昇には上限がないため、損失が大きく膨らむおそれがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>売建ての流れ「株を借りる（貸株料を払う）→売る→買い戻して返す（または現渡し）」と、損失に上限がないリスクを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;貸株;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1244/index.html"
@@ -15808,14 +15808,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1245,
       "field": "products",
-      "text": "逆日歩とは、信用売り等において、貸株料がマイナスとなり、売り建て者が貸株者に支払う料率である。",
+      "text": "逆日歩（品貸料）とは、制度信用取引で貸し出す株式が不足した場合に発生し、売り方が支払う費用である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "逆日歩＝貸株料マイナス。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆日歩は株不足時の信用売りコストです。貸株（第1244問）・空売り（第1057問）と接続します。第1244問・第1057問・第1249問と合わせ、日歩／逆日歩を「誰が誰に支払うか」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "逆日歩＝株不足のとき売り方が払う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆日歩＝株不足のとき売り方が払う。</strong><br>逆日歩（品貸料）とは、制度信用取引で売建てが増えて貸し出す株式が不足したときに発生する費用で、売り方が支払い、買い方が受け取ります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券金融会社は、貸し出す株式が足りなくなると、機関投資家などから株式を借りて調達します。そのときにかかる費用が逆日歩で、売建てをしている顧客が負担し、買建てをしている顧客に支払われます。逆日歩は株不足の状況によって日々変わり、需給が大きく偏った銘柄では高額になることがあります。売建ての顧客にとっては、貸株料に加えて予想外の負担になるため、信用取引のリスクとして説明しておく必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>逆日歩は「株不足で発生」「売り方が払い、買い方が受け取る」「制度信用取引で発生」の3点を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;逆日歩;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1245/index.html"
@@ -15831,8 +15831,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "保護基金＝破綻時補償。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資者保護基金は顧客資産の補償制度です。分別管理（第1032問）・信託保全（第1156問）と接続します。第1032問・第1156問・第1214問と合わせ、分別管理→信託保全→保護基金の3層を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資者保護基金＝1人1,000万円まで補償。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資者保護基金＝1人1,000万円まで補償。</strong><br>投資者保護基金は、証券会社が破綻し、分別管理の不備などで顧客の預かり資産を返還できない場合に、顧客1人あたり1,000万円を上限に補償する制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社は、顧客から預かった有価証券や金銭を自社の財産と分けて管理する分別管理を義務づけられており、破綻しても顧客の資産は原則として返還されます。投資者保護基金は、それでも返還できない場合の備えです。国内で証券業務を行う証券会社は、日本投資者保護基金への加入が義務づけられています。補償の対象は預かり資産の返還であり、株価の値下がりなど投資による損失は補償されません。また、適格機関投資家などのプロの投資家は補償の対象外です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資者保護基金「1人1,000万円まで」「返還できない預かり資産が対象」「値下がりの損失は対象外」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資者保護基金;顧客保護;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1246/index.html"
@@ -15848,8 +15848,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "一任≠助言（判断帰属）。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約は判断を運用者に一任します。最終判断が顧客にあるのは投資助言業（第1236問）です。第1241問・第1236問・第1238問と合わせ、助言業と一任契約の判断帰属を声に出して比較してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資一任の判断は顧客ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資一任の判断は顧客ではない。</strong><br>投資一任契約では、顧客が投資の判断を業者に任せるため、最終的な売買の判断は業者が行います。顧客が判断するのは投資助言の場合です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。投資一任契約では、顧客は運用の方針などを業者と取り決めたうえで、個々の銘柄や売買のタイミングの判断を業者に任せます。顧客が一つひとつの売買を判断する必要はありません。これに対し、投資助言の契約（投資顧問契約）では、業者は助言をするだけで、実際に売買するかどうかは顧客が判断します。「一任＝任せる」「助言＝アドバイスだけ」と、言葉の意味から考えると区別しやすくなります。どちらの契約も書面で交わします。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>言葉の意味で区別「一任＝判断を任せる（業者が判断）」「助言＝アドバイスだけ（顧客が判断）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資一任契約;投資助言業;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1247/index.html"
@@ -15868,8 +15868,8 @@ const PRACTICE_QUESTIONS = {
         "投資助言業において、最終的な売買判断は顧客が行う。"
       ],
       "ans": 2,
-      "exp": "一任≠助言（判断帰属）。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約は運用者に一任、助言業は顧客が判断します。「最終判断の帰属が同一」とは言えません。第1241問・第1242問・第1236問と合わせ、助言業／一任契約／運用業の判断帰属表を白紙から完成させてください。（3）「投資一任契約と投資助言業は、最終判断の帰属が同一である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「投資一任契約では、投資判断を運用者に一任する」について、投資一任契約では投資判断を運用者に一任する点は、第1241問の定義そのものです。一任契約の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「投資運用業は、投資信託の運用を業として行う」について、投資運用業は投資信託の運用を業として行う点も、第1242問と整合する正しい記述です。投信運用の業態として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも金融商品取引業に関連する」について、いずれも金融商品取引業に関連する点も、第1204問と接続する正しい記述です。投資一任契約・投資運用業・投資助言業はいずれも登録を要する金融商品取引業の類型に関わる制度であり、業態体系として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資助言業において、最終的な売買判断は顧客が行う」について、投資助言業において最終的な売買判断は顧客が行う点も、第1236問の定義そのものです。助言業の判断帰属として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "一任と助言で最終判断する人は違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一任と助言で最終判断する人は違う。</strong><br>投資一任契約では業者が、投資助言では顧客が最終的な売買の判断を行います。最終判断をする人が同一だとする記述は誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。投資一任契約は、顧客が投資判断と売買の権限を業者に任せる契約で、これにもとづく運用は投資運用業にあたります。投資助言は、業者が助言だけを行い判断は顧客が行うもので、投資助言・代理業にあたります。どちらも金融商品取引業として登録が必要ですが、業者が負う責任の範囲が違います。投資一任では業者自身が運用の結果に関わる判断をするため、忠実義務や善管注意義務がより重要になります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">投資一任契約では、投資判断を運用者に一任する。</span></p><p class=\"q-exp-choice-note\">投資一任契約では、顧客が投資判断と売買に必要な権限を業者に任せ、業者が顧客に代わって運用します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">投資運用業は、投資信託の運用を業として行う。</span></p><p class=\"q-exp-choice-note\">投資運用業には、投資信託の財産について運用の指図を業として行うことが含まれ、運用会社がこれを担います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも金融商品取引業に関連する。</span></p><p class=\"q-exp-choice-note\">投資一任契約による運用は投資運用業、投資助言は投資助言・代理業で、いずれも金融商品取引業です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資助言業において、最終的な売買判断は顧客が行う。</span></p><p class=\"q-exp-choice-note\">投資助言では、業者は助言を行うだけで、実際に売買するかどうかの最終的な判断は顧客が行います。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「投資一任（業者が判断）＝投資運用業」「投資助言（顧客が判断）＝投資助言・代理業」の対応を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;投資一任契約;投資運用業;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1248/index.html"
@@ -15882,14 +15882,14 @@ const PRACTICE_QUESTIONS = {
       "text": "貸株・逆日歩に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "貸株は、現物取引の株主にのみ行われる手続である。",
-        "逆日歩は、信用売り等で貸株料がマイナスとなり、売り建て者が支払う料率である。",
+        "逆日歩は、制度信用取引で貸し出す株式が不足した場合に発生し、売り方が支払う費用である。",
         "貸株と空売りは、常に完全に同一の概念である。",
-        "逆日歩は、買い建て者が常に受け取る料率である。",
+        "逆日歩は、売り建て者が受け取る料率である。",
         "貸株があれば、信用取引の建玉は常に不要である。"
       ],
       "ans": 1,
-      "exp": "逆日歩＝売り建て者支払い。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆日歩は貸株料マイナス時の売り建て者支払いです。現物のみ・貸株＝空売り・買い建て受取・建玉不要、は誤りです。第1244問・第1245問・第1057問と合わせ、貸株→空売り→逆日歩の関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「貸株は、現物取引の株主にのみ行われる手続である」について、『貸株は、現物取引の株主にのみ行われる手続である』という記述は誤りです。貸株は信用取引等における証券の貸出であり、第1244問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「貸株と空売りは、常に完全に同一の概念である」について、『貸株と空売りは、常に完全に同一の概念である』という記述は誤りです。貸株は証券の貸出、空売りは売却取引であり、関連はあっても同一概念ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「逆日歩は、買い建て者が常に受け取る料率である」について、『逆日歩は、買い建て者が常に受け取る料率である』という記述は誤りです。逆日歩は売り建て者が支払う料率であり、第1245問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「貸株があれば、信用取引の建玉は常に不要である」について、『貸株があれば、信用取引の建玉は常に不要である』という記述は誤りです。貸株は建玉形成の前提であり、建玉を代替するものではありません。</p></li></ul></section>\n    </div>",
+      "exp": "逆日歩は売り方が支払う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆日歩は売り方が支払う。</strong><br>逆日歩（品貸料）は、制度信用取引で貸し出す株式が不足したときに発生する費用で、売り方が支払い、買い方が受け取ります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。売建てが増えて証券金融会社の株式が足りなくなると、機関投資家などから株式を借りて調達する必要があり、その費用が逆日歩として売り方に請求されます。貸株は売建てのために株式を借りること、空売りは借りた株式を売ることで、両者は関係しますが同じ意味ではありません。逆日歩は株不足の程度によって日々変わり、高額になることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">貸株は、現物取引の株主にのみ行われる手続である。</span></p><p class=\"q-exp-choice-note\">貸株は、信用取引で売建てをする顧客のために株式を貸すもので、現物取引の株主だけに行われる手続きではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">貸株と空売りは、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">貸株は売建てのために株式を借りる（貸す）こと、空売りは借りた株式を市場で売ることで、同じ意味ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">逆日歩は、売り建て者が受け取る料率である。</span></p><p class=\"q-exp-choice-note\">逆日歩は売り方が支払う費用で、買い方はそれを受け取る側です。売り建て者が受け取るとする点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">貸株があれば、信用取引の建玉は常に不要である。</span></p><p class=\"q-exp-choice-note\">貸株を受けて株式を売ることで売建玉が生まれます。貸株があるから建玉が不要になるという関係にはありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>逆日歩は「株不足のときに発生」「売り方が払う・買い方が受け取る」。貸株と空売りの違いも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;貸株;逆日歩;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1249/index.html"
@@ -15908,8 +15908,8 @@ const PRACTICE_QUESTIONS = {
         "指値注文は、価格を指定せず最良気配で約定する。"
       ],
       "ans": 1,
-      "exp": "成行＝最良気配。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>成行は価格不指定・最良気配です。逆指値即時指値・指値成行同一・逆指値事前成行・指値最良気配、は誤りです。第1243問・第1240問と合わせ、指値・成行・逆指値の3類型比較表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「逆指値注文は、最初から指値価格で即時約定する注文である」について、『逆指値注文は、最初から指値価格で即時約定する注文である』という記述は誤りです。逆指値はトリガー到達後に成行・指値へ切り替わる2段構造であり、第1243問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「指値注文と成行注文は、常に完全に同一の注文である」について、『指値注文と成行注文は、常に完全に同一の注文である』という記述は誤りです。指値は指定価格条件付き、成行は最良気配であり、第1240問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「逆指値注文は、トリガー価格に達する前から成行注文と同一である」について、『逆指値注文は、トリガー価格に達する前から成行注文と同一である』という記述は誤りです。トリガー到達前は発動しておらず、成行注文と同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「指値注文は、価格を指定せず最良気配で約定する」について、『指値注文は、価格を指定せず最良気配で約定する』という記述は誤りです。価格を指定せず最良気配で約定するのは成行注文であり、指値注文の定義と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "成行注文は価格を指定しない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>成行注文は価格を指定しない。</strong><br>成行注文は、価格を指定せずに出す注文で、そのときに最も有利な価格で出ている相手の注文（最良気配）と約定します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。成行の買い注文は、そのとき出ている最も安い売り注文と、成行の売り注文は、最も高い買い注文と約定します。価格を指定しないぶん、約定しやすいのが特徴です。ただし、注文が少ない銘柄や相場が急に動いているときには、思っていたより不利な価格で約定することがあります。指値注文は価格を指定する注文、逆指値注文は株価が一定の価格に達したときに発注される注文で、それぞれ性質が異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">逆指値注文は、最初から指値価格で即時約定する注文である。</span></p><p class=\"q-exp-choice-note\">逆指値注文は、株価がトリガー価格に達したときに初めて発注される条件付きの注文で、すぐに約定する注文ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">指値注文と成行注文は、常に完全に同一の注文である。</span></p><p class=\"q-exp-choice-note\">指値注文は価格を指定する注文、成行注文は価格を指定しない注文で、注文の出し方も約定のしかたも異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">逆指値注文は、トリガー価格に達する前から成行注文と同一である。</span></p><p class=\"q-exp-choice-note\">逆指値注文は、トリガー価格に達するまでは発注されない注文です。達する前から成行注文と同じとする点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">指値注文は、価格を指定せず最良気配で約定する。</span></p><p class=\"q-exp-choice-note\">指値注文は価格を指定する注文です。価格を指定せず最良気配で約定するのは成行注文で、説明が入れ替わっています。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>3つの注文「成行（価格指定なし）」「指値（価格を指定）」「逆指値（条件に達したら発注）」を一言で説明できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;逆指値注文;成行注文;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1250/index.html"
@@ -15919,14 +15919,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1251,
       "field": "fil",
-      "text": "金融商品仲介業は、売買の当事者とならず、売買の相手方の仲介を業として行う金融商品取引業である。",
+      "text": "金融商品仲介業者は、所属する金融商品取引業者等の委託を受けて、有価証券の売買の媒介などを行う者である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "仲介業＝当事者にならない媒介。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>仲介業は三者間の媒介です。第一種業（第1002問）・第二種業（第1074問）と区別します。第1002問・第1074問・第1258問と合わせ、第一種／第二種／仲介業を「誰が当事者か」で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融商品仲介業者＝証券会社の委託で媒介。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融商品仲介業者＝証券会社の委託で媒介。</strong><br>金融商品仲介業者は、所属する証券会社など（所属金融商品取引業者等）の委託を受けて、その証券会社などのために、有価証券の売買の媒介などを行う者です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金融商品仲介業者は自ら売買の当事者にはならず、顧客と所属の証券会社との間の取引を取り次ぐ（媒介する）役割を担います。独立系の資産運用アドバイザー（IFA）や、銀行などが金融商品仲介業を行う例があります。金融商品仲介業を行うには、金融商品取引業とは別に、内閣総理大臣の登録を受ける必要があります。金融商品仲介業者は、顧客から金銭や有価証券を預かることが禁止されており、顧客の資産は所属の証券会社が管理します。仲介業者が顧客に与えた損害については、所属の証券会社も原則として賠償責任を負います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金融商品仲介業者の特徴「所属の証券会社の委託で媒介」「独自の登録が必要」「顧客の金銭・有価証券は預かれない」「所属業者も賠償責任」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;金融商品仲介業;業態;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1251/index.html"
@@ -15936,15 +15936,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1252,
       "field": "products",
-      "text": "投信委託者とは、投資信託の信託契約を設定し、運用を投信運用会社に委託する者である。",
+      "text": "委託者指図型投資信託において、委託者である投資信託委託会社は、信託財産の運用の指図を行う。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "委託者＝信託設定者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投信委託者は投信の設計者です。投信受託者（第1253問）・投資運用業（第1242問）と三役で整理します。第1253問・第1242問・第1259問と合わせ、委託者→受託者→運用会社の役割を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;投信委託者;投資信託;standard",
+      "exp": "委託者（運用会社）が運用を指図。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>委託者（運用会社）が運用を指図。</strong><br>委託者指図型投資信託では、委託者である投資信託委託会社（運用会社）が、信託財産の運用について受託者に指図を行います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本の投資信託の多くは委託者指図型で、委託者（運用会社）が受託者（信託銀行など）と信託契約を結んで投資信託を設定し、どの有価証券を売買するかを決めて受託者に指図します。運用会社は投資運用業の登録を受けています。委託者は、運用の指図のほか、目論見書や運用報告書の作成、基準価額の計算なども行います。受託者は指図に従って売買を行い、信託財産を自らの財産と分けて保管・管理し、受益者（投資家）は運用の成果を受け取ります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>委託者指図型投資信託の関係者「委託者＝運用会社（運用の指図）」「受託者＝信託銀行（保管・管理）」「受益者＝投資家」を覚えましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;投資信託委託会社;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1252/index.html"
     },
@@ -15953,15 +15953,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1253,
       "field": "products",
-      "text": "投信受託者とは、信託財産を保管・管理し、運用会社の運用を監督する者である。",
+      "text": "投資信託の受託者は、信託財産を保管・管理し、委託者の指図に従って有価証券の売買などを行う。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受託者＝保管・監督。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投信受託者は信託財産の保管・監督です。投信委託者（第1252問）・信託財産（第1254問）と接続します。第1252問・第1254問・第1156問と合わせ、委託者／受託者／運用会社の役割分担表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;投信受託者;投資信託;standard",
+      "exp": "受託者（信託銀行）が財産を保管・管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受託者（信託銀行）が財産を保管・管理。</strong><br>投資信託の受託者である信託銀行などは、信託財産を保管・管理し、委託者（運用会社）の指図に従って有価証券の売買などを行います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。受託者は、信託財産を自らの固有の財産や他の信託財産と分けて管理する分別管理の義務を負います。そのため、運用会社や販売会社、さらに受託者自身が破綻しても、信託財産は守られ、投資家の資産は保護されます。受託者は、委託者の指図にもとづいて売買の執行や資金の受払いを行うほか、信託財産の計算を行い、委託者が計算した基準価額との照合なども行います。運用の判断そのものは委託者が行う点を区別しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受託者の役割「信託財産の保管・管理（分別管理）」「委託者の指図に従った売買の執行」と、運用の判断は委託者であることを押さえましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;受託会社;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1253/index.html"
     },
@@ -15976,8 +15976,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信託財産＝受益者のための財産。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信託財産は受益者のための独立財産です。受益証券（第1226問）・分別管理（第1032問）と接続します。第1226問・第1032問・第1253問と合わせ、信託財産→受益権→分別管理の関係を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信託財産は受益者のために管理される。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信託財産は受益者のために管理される。</strong><br>信託財産とは、信託の仕組みで受託者に移され、受託者が受益者（投資信託では投資家）のために管理・運用する財産です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信託財産は、名義上は受託者のものになりますが、受託者の固有の財産とは分けて管理されます。このため、受託者が破綻しても、受託者の債権者が信託財産を差し押さえることはできず、信託財産は受益者のために守られます。投資信託では、投資家から集めた資金が信託財産となり、委託者（運用会社）の指図にもとづいて株式や債券などで運用されます。運用会社や販売会社の財産とも切り離されているため、これらの会社が破綻しても信託財産には影響しません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信託財産の最大の特徴は「倒産隔離」。受託者・委託者・販売会社が破綻しても、信託財産は受益者のために守られます。</p></section>\n    </div>",
       "tags": "一種;〇×;信託財産;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1254/index.html"
@@ -15993,8 +15993,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "株主総会＝最高意思決定機関。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株主総会は株主の意思決定の場です。議決権（第1256問）・配当（第1077問）と接続します。第1256問・第1077問・第1260問と合わせ、株主総会で決議される事項を3例挙げてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株主総会＝会社の基本事項を決める機関。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株主総会＝会社の基本事項を決める機関。</strong><br>株主総会とは、株主が集まって議決権を行使し、会社の基本的な事項を決める株式会社の最高の意思決定機関です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株主総会には、毎事業年度の終了後一定の時期に開かれる定時株主総会と、必要に応じて開かれる臨時株主総会があります。取締役や監査役の選任・解任、剰余金の配当、定款の変更、合併などの重要な事項を決議します。決議には、議決権の過半数で決める普通決議と、議決権の3分の2以上の賛成が必要な特別決議などがあります。定款の変更や合併などの会社の根本にかかわる事項は特別決議が必要です。議決権の行使は書面や電子投票でも行えます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主総会の決議「普通決議（過半数）＝取締役の選任など」「特別決議（3分の2以上）＝定款変更・合併など」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;株主総会;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1255/index.html"
@@ -16010,8 +16010,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "議決権＝株主総会の投票権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>議決権は株主総会での投票権です。優先株式（第1076問）・株主総会（第1255問）と接続します。第1255問・第1076問と合わせ、普通株／優先株の議決権の違いを2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "議決権＝株主総会で投票する権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>議決権＝株主総会で投票する権利。</strong><br>議決権とは、株主が株主総会に参加し、決議の対象となる事項について賛成・反対の投票をする権利です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。議決権は、会社の経営に参加する権利（共益権）の代表例で、原則として1株（単元株制度を採用している会社では1単元）につき1個の議決権があります。株主総会に出席できない場合も、書面や電子投票、代理人によって議決権を行使できます。会社は定款で、議決権を行使できる事項を制限した株式（議決権制限株式）を発行することもでき、優先株式にこうした制限が付けられることがあります。剰余金の配当を受ける権利などの自益権と区別して覚えましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主の権利「共益権（議決権など経営に参加する権利）」「自益権（配当・残余財産の分配など利益を受ける権利）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;議決権;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1256/index.html"
@@ -16027,8 +16027,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "指値＝条件付き約定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>指値は価格条件付き注文です。成行注文（第1240問）・約定（第1211問）と接続します。第1240問・第1250問と合わせ、成行・指値を「価格指定／約定の確実性」の2列比較表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "指値注文は約定しないこともある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>指値注文は約定しないこともある。</strong><br>指値注文とは、買いなら上限、売りなら下限となる価格を指定して出す注文で、その条件に合う相手の注文がなければ約定しません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば「500円で買う」という指値注文は、500円以下の売り注文が出てこなければ約定しません。その日のうちに約定しなければ、注文の有効期限（当日限りなど）が過ぎて失効することもあります。指値注文は、希望しない価格で約定することを防げるのが利点ですが、約定するかどうかは確実ではありません。成行注文は価格を指定しないため約定しやすく、取引所の売買では成行注文が指値注文に優先して約定します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>注文の優先順位「成行注文優先」「価格優先（買いは高い方・売りは安い方）」「時間優先（同じ価格なら先の注文）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;指値注文;注文;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1257/index.html"
@@ -16040,15 +16040,15 @@ const PRACTICE_QUESTIONS = {
       "field": "fil",
       "text": "金融商品仲介業に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "売買の当事者とならず、相手方の仲介を業として行う。",
+        "売買の当事者とならず、売買の媒介などを行う。",
         "第一種金融商品取引業と、常に完全に同一の業態である。",
-        "金融商品取引業の一類型である。",
-        "三者間の取引媒介に関わる業態である。",
-        "登録を要する金融商品取引業に含まれる。"
+        "所属する金融商品取引業者等の委託を受けて業務を行う。",
+        "顧客から金銭や有価証券の預託を受けることは禁止されている。",
+        "業務を行うには、内閣総理大臣の登録を受ける必要がある。"
       ],
       "ans": 1,
-      "exp": "仲介≠第一種業。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>仲介業は当事者にならない媒介、第一種業は顧客委託を受けて取引します。「常に完全同一」とは言えません。第1251問・第1002問・第1074問と合わせ、第一種／第二種／仲介業の比較表を白紙から完成させてください。（2）「第一種金融商品取引業と、常に完全に同一の業態である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「売買の当事者とならず、相手方の仲介を業として行う」について、売買の当事者とならず相手方の仲介を業として行う点は、第1251問の定義そのものです。仲介業の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「金融商品取引業の一類型である」について、金融商品取引業の一類型である点も、第1204問と接続する正しい記述です。第一種・第二種・仲介業はいずれも登録を要する金融商品取引業の類型に含まれ、業態分類として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「三者間の取引媒介に関わる業態である」について、三者間の取引媒介に関わる業態である点も、仲介業の位置づけとして正しい記述です。第一種・第二種との区別として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「登録を要する金融商品取引業に含まれる」について、登録を要する金融商品取引業に含まれる点も、法令上の位置づけとして正しい記述です。業者登録の対象として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "金融商品仲介業と第一種業は別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融商品仲介業と第一種業は別物。</strong><br>金融商品仲介業は、所属する証券会社などの委託を受けて売買の媒介などを行う業務で、自ら顧客の注文を受けて売買を執行し顧客の資産を預かる第一種金融商品取引業とは、同一の業態ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。第一種金融商品取引業者（証券会社）は、顧客の注文を受けて売買を執行し、顧客の資産を預かって管理します。金融商品仲介業者は、顧客と証券会社の間をつなぐだけで、自ら売買の当事者となったり、顧客の金銭や有価証券を預かったりすることはできません。金融商品仲介業を行うには、金融商品取引業の登録とは別に、金融商品仲介業の登録を受ける必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">売買の当事者とならず、売買の媒介などを行う。</span></p><p class=\"q-exp-choice-note\">金融商品仲介業者は自ら売買の当事者にはならず、顧客と所属の証券会社との間の取引の媒介などを行います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">所属する金融商品取引業者等の委託を受けて業務を行う。</span></p><p class=\"q-exp-choice-note\">金融商品仲介業者は、所属する金融商品取引業者等の委託を受け、その業者のために業務を行います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">顧客から金銭や有価証券の預託を受けることは禁止されている。</span></p><p class=\"q-exp-choice-note\">金融商品仲介業者は、顧客から金銭や有価証券を預かることが禁止されており、資産は所属の証券会社が管理します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">業務を行うには、内閣総理大臣の登録を受ける必要がある。</span></p><p class=\"q-exp-choice-note\">金融商品仲介業を行うには、内閣総理大臣の登録を受ける必要があります。無登録で行うことはできません。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「証券会社（第一種業）＝売買の執行・資産の預かり」「金融商品仲介業者＝媒介だけ・資産は預かれない」と、役割の違いで区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;金融商品仲介業;業態;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1258/index.html"
@@ -16058,18 +16058,18 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1259,
       "field": "products",
-      "text": "投信委託者・投信受託者・投信運用会社に関する次の記述のうち、誤っているものはどれか。",
+      "text": "委託者指図型投資信託の関係者に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "投信委託者は、信託契約を設定し運用を委託する。",
-        "投信受託者は、信託財産を保管・管理し運用を監督する。",
-        "投信運用会社は、信託財産の運用を行う。",
-        "投信委託者と投信受託者は、常に完全に同一の役割である。",
-        "三者は投資信託の三役として位置づけられる。"
+        "委託者（投資信託委託会社）は、信託財産の運用の指図を行う。",
+        "受託者（信託銀行など）は、信託財産を保管・管理する。",
+        "販売会社は、受益証券の募集の取扱いや分配金・償還金の支払いの取扱いを行う。",
+        "委託者と受託者は、常に完全に同一の役割である。",
+        "受益者は、投資信託に投資した投資家である。"
       ],
       "ans": 3,
-      "exp": "委託者≠受託者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>委託者は信託設定・運用委託、受託者は保管・監督です。「常に完全同一の役割」とは言えません。第1252問・第1253問・第1242問と合わせ、投信三役の役割分担図を白紙から書いてください。（4）「投信委託者と投信受託者は、常に完全に同一の役割である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「投信委託者は、信託契約を設定し運用を委託する」について、投信委託者は信託契約を設定し運用を委託する点は、第1252問の定義そのものです。委託者の役割として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「投信受託者は、信託財産を保管・管理し運用を監督する」について、投信受託者は信託財産を保管・管理し運用を監督する点も、第1253問と整合する正しい記述です。受託者の役割として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「投信運用会社は、信託財産の運用を行う」について、投信運用会社は信託財産の運用を行う点も、第1242問と接続する正しい記述です。運用会社の役割として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「三者は投資信託の三役として位置づけられる」について、三者は投資信託の三役として位置づけられる点も、投信制度の基本構造として正しい記述です。三役の全体像として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
-      "tags": "一種;五肢;投信委託者;投信受託者;standard",
+      "exp": "委託者と受託者は役割が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>委託者と受託者は役割が違う。</strong><br>委託者指図型投資信託では、委託者（運用会社）が運用の指図を行い、受託者（信託銀行など）が信託財産の保管・管理を行います。両者の役割は同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。委託者は、どの有価証券をいつ売買するかを判断して受託者に指図し、目論見書や運用報告書の作成、基準価額の計算も行います。受託者は、その指図に従って売買を執行し、信託財産を自らの財産と分けて保管・管理します。このほか、証券会社や銀行などの販売会社が、受益証券の募集の取扱いや、分配金・償還金の支払いの取扱いを行い、投資家は受益者として運用の成果を受け取ります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">委託者（投資信託委託会社）は、信託財産の運用の指図を行う。</span></p><p class=\"q-exp-choice-note\">委託者指図型投資信託の委託者（投資信託委託会社）は、信託財産の運用について受託者に指図を行います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">受託者（信託銀行など）は、信託財産を保管・管理する。</span></p><p class=\"q-exp-choice-note\">受託者（信託銀行など）は、信託財産を自らの財産と分けて保管・管理し、指図に従って売買を行います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">販売会社は、受益証券の募集の取扱いや分配金・償還金の支払いの取扱いを行う。</span></p><p class=\"q-exp-choice-note\">販売会社（証券会社や銀行など）は、受益証券の募集の取扱いや、分配金・償還金の支払いの取扱いを行います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">受益者は、投資信託に投資した投資家である。</span></p><p class=\"q-exp-choice-note\">受益者は投資信託に投資した投資家で、分配金や償還金などの運用の成果を受け取る立場にあります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資信託の関係者「委託者＝運用会社（指図）」「受託者＝信託銀行（保管・管理）」「販売会社（募集・支払いの取扱い）」「受益者＝投資家」を整理しましょう。</p></section>\n    </div>",
+      "tags": "一種;五肢;投資信託委託会社;受託会社;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1259/index.html"
     },
@@ -16087,8 +16087,8 @@ const PRACTICE_QUESTIONS = {
         "株主総会での決議事項に、剰余金の配当は含まれない。"
       ],
       "ans": 1,
-      "exp": "議決権＝株主総会の投票権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>議決権は株主総会での投票権です。取締役のみ・総会＝議決権・優先株一律禁止・配当なし、はいずれも誤りです。第1255問・第1256問・第1077問と合わせ、株主総会の決議事項チェックリストを3項目書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「株主総会は、取締役のみが出席できる場である」について、『株主総会は、取締役のみが出席できる場である』という記述は誤りです。株主総会は株主が議決権等を行使する場であり、第1255問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「株主総会と議決権は、常に完全に同一の概念である」について、『株主総会と議決権は、常に完全に同一の概念である』という記述は誤りです。株主総会は意思決定の場、議決権はその場で行使する権利であり、関連はあっても同一概念ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「優先株式は、原則として議決権を一切行使できないと法律で一律に禁止されている」について、『優先株式は、原則として議決権を一切行使できないと法律で一律に禁止されている』という記述は誤りです。優先株式は定款により議決権が制限され得ますが、一律禁止ではありません。第1076問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「株主総会での決議事項に、剰余金の配当は含まれない」について、『株主総会での決議事項に、剰余金の配当は含まれない』という記述は誤りです。剰余金の配当は株主総会の重要決議事項であり、第1077問と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "議決権＝株主総会で投票する権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>議決権＝株主総会で投票する権利。</strong><br>議決権とは、株主が株主総会で、決議の対象となる事項について賛成・反対の投票をする権利です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。議決権は、原則として1株（単元株制度を採用している会社では1単元）につき1個あり、株主総会に出席して、または書面や電子投票、代理人によって行使できます。株主総会は株主が議決権を行使する場であり、取締役の選任、剰余金の配当、定款の変更などを決議します。議決権はその場で行使する株主の権利で、株主総会という機関とは別の概念です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">株主総会は、取締役のみが出席できる場である。</span></p><p class=\"q-exp-choice-note\">株主総会は株主が議決権を行使する場で、株主が出席できます。取締役のみが出席できる場ではありません。誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">株主総会と議決権は、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">株主総会は会社の意思決定機関、議決権は株主がその総会で投票する権利であり、同じ概念ではありません。誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">優先株式は、原則として議決権を一切行使できないと法律で一律に禁止されている。</span></p><p class=\"q-exp-choice-note\">議決権を制限するかどうかは定款で定めることができ、優先株式が一律に議決権を行使できないわけではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">株主総会での決議事項に、剰余金の配当は含まれない。</span></p><p class=\"q-exp-choice-note\">剰余金の配当は、原則として株主総会の決議によって決める事項であり、決議事項に含まれます。含まれないとする点が誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主総会の主な決議事項「取締役・監査役の選任」「剰余金の配当」「定款の変更」「合併」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;株主総会;議決権;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1260/index.html"
