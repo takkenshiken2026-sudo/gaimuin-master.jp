@@ -14308,14 +14308,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1161,
       "field": "compliance",
-      "text": "顧客本位の業務運営は、日本証券業協会が求める業務運営の基本方針の一つである。",
+      "text": "「顧客本位の業務運営に関する原則」は、金融庁が策定し、金融事業者に採択を求めているプリンシプルベースの原則である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "顧客本位＝日証協方針。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客本位は日証協の基本方針です。顧客利益保護（第1065問）・適合性（第1133問）と接続します。第1065問・第1151問・第1170問と合わせ、顧客本位→顧客利益保護→適合性の3語関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客本位の原則は金融庁が策定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客本位の原則は金融庁が策定。</strong><br>「顧客本位の業務運営に関する原則」は、金融庁が2017年に公表した原則で、金融事業者が採択して取組方針を公表するプリンシプルベースの考え方です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。この原則は、顧客の最善の利益の追求、利益相反の適切な管理、手数料などの明確化、重要な情報のわかりやすい提供、顧客にふさわしいサービスの提供、従業員に対する適切な動機づけの枠組みなどを内容としています。採択した事業者は、取組方針と、その成果を測る指標を公表します。細かいルールを一律に課すのではなく、事業者が原則を踏まえて自ら工夫するプリンシプルベースで運用される点が特徴です。2024年には、金融サービス提供法の改正で、顧客の最善の利益を勘案した誠実公正義務が法律上の義務としても定められました。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「顧客本位の原則＝金融庁・プリンシプルベース・採択は任意・取組方針と成果指標の公表」と、「最善利益義務＝法律上の義務（2024年改正）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;顧客本位の業務運営;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1161/index.html"
@@ -14331,8 +14331,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "元本欠損＝元本割れリスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>元本欠損リスクは元本非保証の具体化です。自己責任原則（第1042問）・信託保全（第1156問）と区別します。第1042問・第1156問・第1169問と合わせ、元本欠損／信託保全／運用損を3行表に区別してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "元本欠損＝投資額を下回るおそれ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>元本欠損＝投資額を下回るおそれ。</strong><br>元本欠損リスクとは、価格の変動などによって、投資した金額（元本）を下回る損失が生じるおそれのことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式、債券、投資信託など、預金以外の多くの金融商品は元本が保証されておらず、市場の価格や金利、為替、発行者の信用状況などの変動によって元本割れが生じることがあります。信用取引やデリバティブ取引では、当初の投資額を上回る損失が出ることもあります。金融サービス提供法は、販売業者等に、元本欠損や当初元本を上回る損失が生じるおそれと、その原因となる要因を説明する義務を課しています。金商法の契約締結前交付書面にも、元本欠損のおそれとその理由の記載が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>元本欠損の原因となる主なリスク「価格変動・金利変動・為替変動・信用リスク」を説明できるようにし、信用取引・デリバティブは元本超過損の可能性があることも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;元本欠損リスク;投資判断;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1162/index.html"
@@ -14348,8 +14348,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "許容度＝許容リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>リスク許容度は適合性判断の要素です。知識・経験・財産状況（第1133問）と併せて整理します。第1133問・第1138問・第1162問と合わせ、適合性判断の3要素（知識・経験・許容度）を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "リスク許容度＝受け入れられる損失の程度。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>リスク許容度＝受け入れられる損失の程度。</strong><br>リスク許容度とは、顧客がどの程度までの損失や価格の変動を受け入れられるかという程度のことで、適合性の判断で重要な観点になります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。リスク許容度は、顧客の財産の状況（余裕資金の多さ、収入の安定性など）、投資の目的（老後資金の安定運用か、積極的な値上がり益か）、投資の経験や年齢などから判断されます。同じ金額の資産を持つ顧客でも、資金の使い道によってリスク許容度は大きく異なります。業者は、適合性の原則にもとづき、顧客のリスク許容度を超えるような商品を勧めないよう注意する必要があります。ただし、リスク許容度が高い顧客であっても、重要事項の説明を省くことはできません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>リスク許容度は「財産の状況・投資目的・経験」などから判断する、と覚え、「リスク許容度が高ければ説明不要」は誤りと判断しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;リスク許容度;適合性;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1163/index.html"
@@ -14365,8 +14365,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分散＝リスク低減。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>分散投資はリスク低減の考え方です。元本欠損リスク（第1162問）をゼロにするものではありません。第1061問・第1162問・第1114問と合わせ、分散投資→投信→NISAの接点を1行ずつ書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "分散投資でリスクを抑える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>分散投資でリスクを抑える。</strong><br>分散投資は、値動きの異なる複数の資産や銘柄に資金を分けることで、特定の資産の値動きによる影響を和らげ、全体のリスクを抑えようとする考え方です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。分散の方法には、株式・債券・不動産などの資産の分散、国内・海外などの地域の分散、業種の分散、購入時期を分ける時間の分散（積立投資など）があります。投資信託は、少額でも多くの銘柄に分散できる代表的な商品です。ただし、分散によって減らせるのは個別の銘柄に特有のリスクであり、景気後退などで市場全体が下がるリスクはなくなりません。分散投資をしても元本は保証されない点を、顧客に正しく伝えることが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分散の4つの方法「資産・地域・業種・時間」と、「個別リスクは減らせるが市場全体のリスクは残る」という限界を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;分散投資;投資判断;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1164/index.html"
@@ -14382,8 +14382,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "内部牽制＝予防チェック。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部牽制は日常の予防チェックです。内部監査（第1081問）・内部統制（第1152問）と区別します。第1081問・第1152問・第1168問と合わせ、内部牽制／内部監査／内部統制を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部牽制＝担当を分けて相互チェック。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部牽制＝担当を分けて相互チェック。</strong><br>内部牽制とは、ひとつの業務を一人で完結させず、複数の担当者や部門で分担して互いに確認し合うことで、事務の誤りや不正を未然に防ぐ社内の仕組みのことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、注文を受ける担当者と記録・決済を行う担当者を分ける（職務分掌）、一定の金額を超える取引には上司の承認を必要とする（権限管理）、といった方法で内部牽制が働くようにします。一人がすべてを処理できると、誤りに気づきにくく不正も隠しやすくなるからです。内部牽制は日々の業務の中で働くチェックの仕組みで、独立した部門が後から検証する内部監査とは役割が異なります。どちらも内部統制システムを構成する重要な要素です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>内部牽制を実現する方法「職務分掌（担当を分ける）」「権限管理（承認の範囲を決める）」と、内部監査（独立した検証）との違いを覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;内部牽制;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1165/index.html"
@@ -14399,8 +14399,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "グロース≠プライム。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>グロースとプライムは東証の別市場区分です。上場基準・対象企業が異なります。第1083問・第1090問と合わせ、プライム／スタンダード／グロースを上場基準の観点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "グロースとプライムは別の市場区分。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>グロースとプライムは別の市場区分。</strong><br>グロース市場は高い成長可能性を持つ企業向け、プライム市場は最も上場基準が厳しい市場で、東京証券取引所の別々の市場区分です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。2022年4月の市場再編により、東証の市場はプライム・スタンダード・グロースの3つに区分されました。プライム市場は、多くの機関投資家の投資対象になり得る規模と流動性、高い水準のガバナンスを備えた企業向けで、上場維持の基準として流通株式時価総額100億円以上などが求められます。グロース市場は、高い成長可能性を実現するための事業計画と、その進捗の適時・適切な開示が重視される市場で、流通株式時価総額の基準は5億円以上と低く設定されています。求められる基準も対象となる企業も異なる別の市場区分です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>流通株式時価総額の基準「プライム100億円以上・スタンダード10億円以上・グロース5億円以上」を目安に、3市場の違いを整理しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;グロース市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1166/index.html"
@@ -14416,8 +14416,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "最良執行＝有利執行。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>最良執行は顧客注文の執行原則です。媒介・代理取引（第1104問）と接続します。第1104問・第1106問・第1083問と合わせ、媒介→最良執行→取引所／店頭の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "最良執行＝最良の条件で注文を執行。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>最良執行＝最良の条件で注文を執行。</strong><br>最良執行義務は、証券会社などが、顧客の注文を最良の取引の条件で執行するための方針を定めて公表し、その方針に従って執行する義務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第40条の2は、最良執行方針等を定め、公表し、それに従って注文を執行するよう求めています。最良の条件とは、価格だけでなく、手数料などのコスト、執行の速さ、執行の確実性などを総合的に考慮したものです。取引所とPTSなど複数の市場がある場合、証券会社は最良執行方針にもとづいて執行する市場を選びます。注文の執行後、顧客から求められれば、方針に従って執行したことを書面などで説明しなければなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>最良執行の3つのポイント「方針を定めて公表」「価格・コスト・速さ・確実性を総合判断」「顧客の求めに応じて方針に従ったことを説明」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;最良執行;取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1167/index.html"
@@ -14436,8 +14436,8 @@ const PRACTICE_QUESTIONS = {
         "職務分掌は、内部牽制を実現する手段の一つである。"
       ],
       "ans": 2,
-      "exp": "牽制≠監査。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部牽制は予防、内部監査は点検・評価です。「常に完全同一」とは言えません。第1165問・第1081問・第1152問と合わせ、内部牽制／内部監査／内部統制の関係図を書いてください。（3）「内部牽制と内部監査は、常に完全に同一の仕組みである」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「内部牽制は、業務の誤り・不正を防ぐための社内チェックの仕組みである」について、業務の誤り・不正を防ぐための社内チェックの仕組みである点は、内部牽制の定義そのものです。第1165問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「内部監査は、内部管理の運用状況等を点検・評価する機能である」について、内部管理の運用状況等を点検・評価する機能である点も、第1081問と接続する正しい記述です。内部監査の位置づけとして正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「内部統制システムの構成要素に、内部牽制が関与する場合がある」について、内部統制システムの構成要素に内部牽制が関与する場合がある点も、第1152問と整合する正しい記述です。内統→牽制の関係として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「職務分掌は、内部牽制を実現する手段の一つである」について、職務分掌は内部牽制を実現する手段の一つである点も、内部管理の基本として正しい記述です。役割分担による牽制として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "内部牽制と内部監査は別の仕組み。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部牽制と内部監査は別の仕組み。</strong><br>内部牽制は日々の業務の中で互いにチェックする仕組み、内部監査は独立した部門が内部管理の運用状況を点検・評価する機能で、同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。内部牽制は、職務分掌や権限管理によって、業務の中に自然にチェックが働くようにする予防的な仕組みです。内部監査は、業務の執行部門から独立した内部監査部門が、一定の期間ごとに内部管理が有効に機能しているかを検証し、改善を提言します。両者は役割が異なりますが、どちらも内部統制システムを構成し、互いに補い合って誤りや不正を防ぎます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">内部牽制は、業務の誤り・不正を防ぐための社内チェックの仕組みである。</span></p><p class=\"q-exp-choice-note\">内部牽制は、業務を複数の人や部門で分担して互いに確認し合うことで、誤りや不正を防ぐ社内のチェックの仕組みです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">内部監査は、内部管理の運用状況等を点検・評価する機能である。</span></p><p class=\"q-exp-choice-note\">内部監査は、独立した立場から、内部管理の仕組みが有効に運用されているかを点検し、評価する機能です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">内部統制システムの構成要素に、内部牽制が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">内部牽制は、職務分掌や承認手続などを通じて、内部統制システムの重要な構成要素として位置づけられます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">職務分掌は、内部牽制を実現する手段の一つである。</span></p><p class=\"q-exp-choice-note\">職務分掌は、担当する仕事を分けて互いにチェックが働くようにする、内部牽制を実現するための代表的な手段です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「内部牽制＝日常の予防的なチェック」「内部監査＝独立した部門による事後の検証」と、役割の違いで区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;内部牽制;内部監査;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1168/index.html"
@@ -14456,8 +14456,8 @@ const PRACTICE_QUESTIONS = {
         "元本欠損リスクは、分別管理により常に完全に排除される。"
       ],
       "ans": 0,
-      "exp": "元本欠損＝運用リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>元本欠損は運用リスクです。信託保全・分別管理・NISA非課税は元本欠損を排除しません。第1162問・第1042問・第1156問と合わせ、元本欠損／信託保全／分別管理を目的別に3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「信託保全により、元本欠損リスクは常に完全に排除される」について、信託保全は顧客預かり金銭の保護制度であり、ファンドの値動きによる運用損失を補填するものではありません。「常に完全排除」とする記述は、第1156問と混同する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「元本欠損リスクと自己責任原則は、常に完全に同一の概念である」について、自己責任原則は投資判断の帰属を示す理念、元本欠損リスクは商品リスクの具体化であり、同一概念ではありません。第1042問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「NISAの非課税により、元本欠損リスクは発生しない」について、NISAは税制上の非課税措置であり、値動きリスクそのものを消す制度ではありません。第1114問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「元本欠損リスクは、分別管理により常に完全に排除される」について、分別管理は顧客資産の混同防止の制度であり、運用結果による元本欠損を排除するものではありません。第1032問と区別する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "元本欠損は保全や非課税では防げない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>元本欠損は保全や非課税では防げない。</strong><br>元本欠損リスクは、投資の結果、元本を下回るおそれのことで、信託保全や分別管理、NISAの非課税によってなくなるものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（1）です。信託保全や分別管理は、業者が破綻したときに顧客の資産を返還できるようにする制度で、値下がりによる損失を防ぐものではありません。NISAは配当や譲渡益を非課税にする税制上の制度で、商品の値下がりを防ぐものでもありません。元本欠損のリスクを理解したうえで投資し、その結果を自ら負うのが自己責任原則ですが、両者は別の概念です。元本欠損リスクは、顧客に必ず説明すべき重要事項の一つです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">信託保全により、元本欠損リスクは常に完全に排除される。</span></p><p class=\"q-exp-choice-note\">信託保全は業者が破綻した場合に預けた金銭を返還するための制度で、投資の値下がりによる元本欠損のリスクを排除するものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">元本欠損リスクと自己責任原則は、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">元本欠損リスクは損失が生じるおそれのこと、自己責任原則は投資の結果を投資家が負うという考え方で、別の概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">NISAの非課税により、元本欠損リスクは発生しない。</span></p><p class=\"q-exp-choice-note\">NISAは配当や譲渡益が非課税になる税制上の制度で、NISA口座の商品でも値下がりすれば元本欠損が生じます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">元本欠損リスクは、分別管理により常に完全に排除される。</span></p><p class=\"q-exp-choice-note\">分別管理は業者の破綻に備えて顧客資産を区分する制度で、投資の値下がりによる元本欠損のリスクを排除するものではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「破綻への備え（分別管理・信託保全・投資者保護基金）」と「値下がりのリスク（元本欠損）」は別物、と区別して覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;元本欠損リスク;投資判断;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1169/index.html"
@@ -14470,14 +14470,14 @@ const PRACTICE_QUESTIONS = {
       "text": "顧客本位の業務運営に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
         "顧客の最善の利益を最優先に考えて業務を行う考え方である。",
-        "日本証券業協会が求める業務運営の基本方針の一つである。",
+        "金融庁が「顧客本位の業務運営に関する原則」として公表している。",
         "投資結果について業者が元本を保証することを意味する。",
         "顧客の利益保護の理念と関連する。",
         "適合性の原則等と併存する考え方である。"
       ],
       "ans": 2,
-      "exp": "顧客本位≠元本保証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客本位は業務方針です。元本保証を意味するものではありません。第1161問・第1065問・第1133問と合わせ、顧客本位→顧客利益保護→適合性の流れを矢印3段で書いてください。（3）「投資結果について業者が元本を保証することを意味する」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「顧客の最善の利益を最優先に考えて業務を行う考え方である」について、顧客の最善の利益を最優先に考えて業務を行う考え方である点は、顧客本位の定義そのものです。第1161問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「日本証券業協会が求める業務運営の基本方針の一つである」について、日本証券業協会が求める業務運営の基本方針の一つである点も、第1054問と接続する正しい記述です。日証協の位置づけとして正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「顧客の利益保護の理念と関連する」について、顧客の利益保護の理念と関連する点も、第1065問と整合する正しい記述です。基本理念としての関係を正しく理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「適合性の原則等と併存する考え方である」について、適合性の原則等と併存する考え方である点も、第1133問と接続する正しい記述です。勧誘・販売規則の柱として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "顧客本位は元本保証ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客本位は元本保証ではない。</strong><br>顧客本位の業務運営は、顧客の最善の利益を考えて業務を行うという考え方であり、業者が投資結果や元本を保証することを意味するものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。金融庁の「顧客本位の業務運営に関する原則」は、顧客にふさわしい商品の提案、手数料などのわかりやすい説明、利益相反の適切な管理など、業者の業務の進め方を問うものです。投資の損益は顧客自身が負うという自己責任原則は変わらず、業者が元本を保証すれば、金商法の損失補てん等の禁止に触れます。顧客本位とは、顧客が正しく判断できる環境を整えることだと理解しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">顧客の最善の利益を最優先に考えて業務を行う考え方である。</span></p><p class=\"q-exp-choice-note\">顧客の最善の利益を考えて業務を行うことは、顧客本位の業務運営に関する原則の中心となる考え方です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">金融庁が「顧客本位の業務運営に関する原則」として公表している。</span></p><p class=\"q-exp-choice-note\">「顧客本位の業務運営に関する原則」は、金融庁が2017年に公表し、金融事業者に採択を促している原則です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">顧客の利益保護の理念と関連する。</span></p><p class=\"q-exp-choice-note\">顧客本位の業務運営は、顧客の利益が不当に害されないようにするという顧客の利益保護の理念とつながっています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">適合性の原則等と併存する考え方である。</span></p><p class=\"q-exp-choice-note\">顧客本位の業務運営は、適合性の原則や説明義務などの法令上のルールと並んで、業者に求められる考え方です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客本位の原則のキーワード「金融庁」「プリンシプルベース」「取組方針と成果指標の公表」と、「元本保証ではない」をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;顧客本位の業務運営;コンプラ;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1170/index.html"
@@ -14493,8 +14493,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "未公開重要＝未公表。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>未公開重要事実はインサイダー規制の核心です。適時開示（第1016問）公表後は該当しません。第1015問・第1016問・第1180問と合わせ、未公開重要事実→適時開示→インサイダーの因果図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "未公表の重要事実がインサイダー規制の対象。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>未公表の重要事実がインサイダー規制の対象。</strong><br>インサイダー取引規制で問題になるのは、投資判断に著しい影響を及ぼす重要事実のうち、まだ公表されていないものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社関係者や情報受領者が、公表前の重要事実を知って、その会社の株式などを売買すると、インサイダー取引として刑事罰や課徴金の対象になります。重要事実には、決定事実・発生事実・決算情報・バスケット条項があります。公表とは、TDnetでの開示、2つ以上の報道機関に公開してから12時間の経過、法定開示書類の公衆縦覧などをいいます。公表されれば誰でも情報を得られるため、その後の売買は規制の対象外です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「未公表の重要事実」の2つの要素「重要事実であること」「まだ公表されていないこと」と、公表の3つの方法を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;未公開重要事実;インサイダー;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1171/index.html"
@@ -14510,8 +14510,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "有報＝事業年度ごと。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有報は継続開示の定期報告書です。届出書（第1135問）・四半期報告（第1044問）と区別します。第1034問・第1050問・第1179問と合わせ、届出書／有報／四半期報告の提出頻度表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "有報は事業年度ごとの継続開示。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有報は事業年度ごとの継続開示。</strong><br>有価証券報告書は、上場会社などが事業年度ごとに、事業年度経過後3か月以内に提出する継続開示の中心となる書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。有価証券報告書には、企業の概況、事業の状況、設備の状況、提出会社の状況、経理の状況（監査を受けた財務諸表）などが記載され、EDINETで公衆縦覧されます。上場会社は、内部統制報告書と確認書もあわせて提出します。継続開示の書類には、このほか事業年度の前半6か月についての半期報告書と、重要な事象が起きたときの臨時報告書があります。上場会社の四半期報告書は2024年4月に廃止されました。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>有価証券報告書は「事業年度ごと」「経過後3か月以内」「監査済み財務諸表」「内部統制報告書・確認書を併せて提出」の4点で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;有価証券報告書;継続開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1172/index.html"
@@ -14527,8 +14527,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "委託＝売買委託。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>委託契約は媒介・代理取引の前提です。最良執行（第1167問）・分別管理（第1032問）と接続します。第1104問・第1167問・第1032問と合わせ、委託→最良執行→分別管理の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "委託契約＝売買の注文を業者に任せる契約。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>委託契約＝売買の注文を業者に任せる契約。</strong><br>委託契約とは、顧客が金融商品取引業者に、有価証券の売買などを行うよう委託する契約です。証券会社は、委託を受けて顧客の注文を取引所に取り次ぎます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。顧客が証券会社に株式の売買の注文を出すと、証券会社は顧客の委託を受けて、自己の名で顧客の計算において取引所に注文を出します（取次）。こうした委託売買（ブローカー業務）の基礎となるのが委託契約です。委託契約の条件は、証券総合取引約款や信用取引口座設定約諾書などで定められ、顧客はこれに同意して取引を始めます。証券会社は、委託を受けた注文を最良執行方針に従って執行しなければなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>委託売買の流れ「顧客と委託契約→注文の受託→取次ぎ（自己の名・顧客の計算）→最良執行→取引報告書」を順番に覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;委託契約;取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1173/index.html"
@@ -14544,8 +14544,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "フロント＝営業。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>フロントは営業部門です。バックオフィス（第1175問）・ミドルオフィスと役割分担します。第1175問・第1178問と合わせ、フロント／ミドル／バックの3行表を白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "フロント＝顧客と接する営業部門。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>フロント＝顧客と接する営業部門。</strong><br>フロント（フロントオフィス）は、証券会社で顧客への勧誘や注文の受付など、顧客と直接やり取りする営業部門です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。外務員の多くはフロントで、顧客に商品を提案し、注文を受け付け、相談に応じています。顧客の利益に直接関わる部門なので、適合性の原則、説明義務、虚偽告知・断定的判断の提供の禁止などのルールを守ることが特に重要です。注文が約定した後の決済や記帳はバックオフィスが、リスク管理や法令遵守の管理はミドルオフィスが担います。部門を分けることで、営業担当者による誤りや不正を別の立場からチェックできるようになっています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「フロント（営業）・ミドル（リスク管理・コンプライアンス）・バック（決済・事務）」の役割分担を、外務員の仕事と結びつけて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;フロント;業務体制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1174/index.html"
@@ -14561,8 +14561,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "バック＝事務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>バックオフィスは事務部門です。フロント（第1174問）・ミドルオフィスと区別します。第1174問・第1178問と合わせ、外務員の業務がフロントに位置づく理由を30秒で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "バックオフィス＝決済・記帳の事務部門。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>バックオフィス＝決済・記帳の事務部門。</strong><br>バックオフィスは、証券会社で、約定した取引の決済、記帳、顧客資産の管理、取引報告書の作成などの事務を担う部門です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。バックオフィスは、顧客の資産を正確に管理し、取引を確実に決済するための重要な役割を担っています。受渡日（約定日から起算して3営業日目）までに代金と株式の受渡しが確実に行われるよう処理し、顧客への取引報告書や取引残高報告書も作成します。フロント（営業）とバックオフィス（事務）を分けることで、営業担当者が一人で取引から決済まで処理することによる誤りや不正を防ぐ効果があります。事務を自動化するSTPの推進も、バックオフィスの重要な課題です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>バックオフィスの主な仕事「決済・受渡し」「記帳」「顧客資産の管理」「取引報告書・取引残高報告書の作成」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;バックオフィス;業務体制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1175/index.html"
@@ -14572,14 +14572,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1176,
       "field": "products",
-      "text": "プライム市場は、東証の大型・成熟企業向けの市場区分である。",
+      "text": "プライム市場は、東京証券取引所の3つの市場区分のうち、最も上場基準が厳しい市場区分である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "プライム＝大型株向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>プライムは東証の上位列です。グロース（第1166問）・スタンダードと区別します。第1166問・第1083問と合わせ、プライム／スタンダード／グロースを上場基準の観点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "プライム市場は最も基準が厳しい。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>プライム市場は最も基準が厳しい。</strong><br>プライム市場は、東京証券取引所の3つの市場区分のうち、最も上場基準が厳しい市場で、多くの機関投資家の投資対象になり得る企業向けの市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。プライム市場は、多くの機関投資家の投資対象になり得る規模と流動性を持ち、より高いガバナンス水準を備え、投資家との建設的な対話を中心に据えて持続的な成長と企業価値の向上に取り組む企業向けの市場とされています。上場維持の基準として、流通株式時価総額100億円以上や流通株式比率35％以上などが求められます。コーポレートガバナンス・コードについても、独立社外取締役を取締役会の3分の1以上選任するなど、より高い水準の対応が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>プライム市場の基準の目安「流通株式時価総額100億円以上」「流通株式比率35％以上」「独立社外取締役3分の1以上」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;プライム市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1176/index.html"
@@ -14595,8 +14595,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "市場リスク＝価格変動。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>市場リスクは価格変動リスクです。元本欠損（第1162問）・信用リスクとは別類型です。第1162問・第1164問と合わせ、市場リスク／元本欠損／分散投資の関係を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "市場リスク＝市場の価格変動による損失。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>市場リスク＝市場の価格変動による損失。</strong><br>市場リスクとは、金利・株価・為替などの市場の価格が変動することによって、保有する資産の価値が下がり、損失を被るリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。市場リスクには、株価の下落による株価変動リスク、金利の上昇による債券価格の下落などの金利変動リスク、円高による外貨建て資産の目減りなどの為替変動リスクが含まれます。金融機関は、市場リスクをVaR（バリュー・アット・リスク）などで測定し、取引の限度額を設けるなどして管理しています。第一種金融商品取引業者の自己資本規制比率の計算でも、市場リスク相当額が、取引先リスク相当額・基礎的リスク相当額とともに考慮されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>リスク管理の4分類「市場・信用・流動性・オペレーショナル」と、自己資本規制比率のリスク相当額「市場リスク・取引先リスク・基礎的リスク」を結びつけて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;市場リスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1177/index.html"
@@ -14615,8 +14615,8 @@ const PRACTICE_QUESTIONS = {
         "外務員の日常業務は、フロントに位置づけられる場合がある。"
       ],
       "ans": 2,
-      "exp": "フロント≠バック。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>フロントは営業、バックは事務です。「常に完全同一」とは言えません。第1174問・第1175問と合わせ、フロント／ミドル／バックの関係図を書いてください。（3）「フロントとバックオフィスは、常に完全に同一の部門である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「フロントは、顧客への勧誘・受注等を担う」について、顧客への勧誘・受注等を担う点は、フロントの定義そのものです。第1174問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「バックオフィスは、決済・記帳等の事務部門である」について、決済・記帳等の事務部門である点も、第1175問と接続する正しい記述です。バックオフィスの位置づけとして正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「ミドルオフィスは、リスク管理等の中間的業務を担う場合がある」について、リスク管理等の中間的業務を担う場合がある点も、ミドルオフィスの典型像として正しい記述です。フロント・バックの中間として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「外務員の日常業務は、フロントに位置づけられる場合がある」について、外務員の日常業務はフロントに位置づけられる場合がある点も、業務体制の基本として正しい記述です。窓口・営業業務との接点として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "フロントとバックは別の部門。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>フロントとバックは別の部門。</strong><br>フロントは顧客への勧誘や注文の受付を担う営業部門、バックオフィスは決済や記帳を担う事務部門で、役割の異なる別の部門です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。フロントは顧客と直接やり取りして取引を生み出す部門、バックオフィスはその取引を正確に決済・記録する部門です。両者の間に位置するミドルオフィスは、リスク管理や法令遵守の管理などを担います。役割を分けることで、一人の担当者が取引から決済まですべてを処理することを防ぎ、誤りや不正を別の立場からチェックできるようになります。これは内部牽制の考え方にもとづく組織の設計です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">フロントは、顧客への勧誘・受注等を担う。</span></p><p class=\"q-exp-choice-note\">フロントは、顧客に商品を提案し、注文を受け付けるなど、顧客と直接やり取りする営業部門です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">バックオフィスは、決済・記帳等の事務部門である。</span></p><p class=\"q-exp-choice-note\">バックオフィスは、約定した取引の決済や記帳、取引報告書の作成などの事務を担う部門です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">ミドルオフィスは、リスク管理等の中間的業務を担う場合がある。</span></p><p class=\"q-exp-choice-note\">ミドルオフィスは、フロントとバックオフィスの間で、リスク管理や法令遵守の管理などの業務を担う部門です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">外務員の日常業務は、フロントに位置づけられる場合がある。</span></p><p class=\"q-exp-choice-note\">外務員が顧客に勧誘したり注文を受け付けたりする日常の業務は、フロントの業務に位置づけられます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>組織の3つの部門「フロント・ミドル・バック」の役割を一言ずつ説明でき、分ける理由（内部牽制）も言えるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;フロント;バックオフィス;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1178/index.html"
@@ -14630,13 +14630,13 @@ const PRACTICE_QUESTIONS = {
       "opts": [
         "発行時の届出書類であり、上場後は提出不要である。",
         "上場会社等が事業年度ごとに提出する継続開示書類である。",
-        "四半期報告書と常に完全に同一の書類である。",
+        "半期報告書と常に完全に同一の書類である。",
         "有価証券届出書と常に完全に同一の書類である。",
         "投資結果について業者が元本を保証する根拠となる書類である。"
       ],
       "ans": 1,
-      "exp": "有報＝継続開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有報は事業年度ごとの継続開示です。届出書同一・四半期同一・元本保証、はいずれも誤りです。第1172問・第1050問・第1135問と合わせ、開示書類4種（届出書／有報／四半期／適時）を白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「発行時の届出書類であり、上場後は提出不要である」について、有価証券報告書は継続開示の定期報告書であり、発行時のみ提出すれば足りるわけではありません。第1034問の誤り肢と同趣旨の誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「四半期報告書と常に完全に同一の書類である」について、四半期報告書は四半期ごと、有価証券報告書は事業年度ごとの提出であり、別書類です。第1050問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「有価証券届出書と常に完全に同一の書類である」について、有価証券届出書は発行時の開示書類、有価証券報告書は継続開示書類であり、目的・時期が異なります。第1135問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資結果について業者が元本を保証する根拠となる書類である」について、有価証券報告書は情報開示の書類であり、投資結果の元本保証を定めるものではありません。開示制度と混同する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "有報は継続開示の年次報告書。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有報は継続開示の年次報告書。</strong><br>有価証券報告書は、上場会社などが事業年度ごとに提出する継続開示の書類で、発行時の有価証券届出書や、中間期の半期報告書とは別の書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。有価証券報告書は、上場している間は毎年、事業年度経過後3か月以内に提出し、EDINETで公衆縦覧されます。監査を受けた財務諸表を含み、投資家が会社の状況を継続的に確認するための中心的な情報源です。発行開示の有価証券届出書、事業年度の前半6か月分の半期報告書、重要な事象が起きたときの臨時報告書とは、提出の時期と目的が異なります。開示書類は発行者の情報を伝えるもので、業者の元本保証の根拠になるものではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">発行時の届出書類であり、上場後は提出不要である。</span></p><p class=\"q-exp-choice-note\">発行時に提出するのは有価証券届出書です。有価証券報告書は、上場している間、事業年度ごとに提出し続ける書類です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">半期報告書と常に完全に同一の書類である。</span></p><p class=\"q-exp-choice-note\">半期報告書は事業年度の前半6か月分、有価証券報告書は事業年度全体の報告書で、対象期間も記載内容も異なる別の書類です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">有価証券届出書と常に完全に同一の書類である。</span></p><p class=\"q-exp-choice-note\">有価証券届出書は募集・売出しの際の発行開示、有価証券報告書は事業年度ごとの継続開示の書類で、同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資結果について業者が元本を保証する根拠となる書類である。</span></p><p class=\"q-exp-choice-note\">有価証券報告書は発行者が会社の情報を開示する書類で、業者が投資結果や元本を保証する根拠となるものではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>開示書類の整理「発行開示＝有価証券届出書」「継続開示＝有価証券報告書（年次）・半期報告書（中間）・臨時報告書（随時）」を表にしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;有価証券報告書;継続開示;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1179/index.html"
@@ -14655,8 +14655,8 @@ const PRACTICE_QUESTIONS = {
         "インサイダー取引は、金商法上の不公正取引の一類型である。"
       ],
       "ans": 2,
-      "exp": "未公開≠適時開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>未公開重要事実は状態、適時開示は公表制度です。「常に完全同一」とは言えません。第1171問・第1015問・第1016問と合わせ、未公開重要事実→適時開示→インサイダーの流れを矢印3段で書いてください。（3）「未公開重要事実と適時開示は、常に完全に同一の制度である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「未公開重要事実は、まだ公表されていない重要事実である」について、まだ公表されていない重要事実である点は、未公開重要事実の定義そのものです。第1171問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「インサイダー取引は、未公開重要事実を知りながら行う取引である」について、未公開重要事実を知りながら行う取引である点も、第1015問と接続する正しい記述です。インサイダー取引の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「適時開示により公表された事実は、原則未公開重要事実には該当しない」について、適時開示により公表された事実は原則未公開重要事実に該当しない点も、第1016問と整合する正しい記述です。公表前後の区別として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「インサイダー取引は、金商法上の不公正取引の一類型である」について、金商法上の不公正取引の一類型である点も、第1023問・第1030問と接続する正しい記述です。不公正取引類型として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "未公表の重要事実と適時開示は別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>未公表の重要事実と適時開示は別物。</strong><br>未公表の重要事実はまだ公表されていない重要な情報という概念、適時開示はそうした情報を公表するための制度で、同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。上場会社が適時開示によって重要事実を公表すると、その事実は未公表の重要事実ではなくなり、インサイダー取引規制の対象から外れます。つまり適時開示は、未公表の状態を終わらせる手段であり、両者は異なるものです。インサイダー取引は、金商法第166条・第167条で禁止される不公正取引の一類型で、会社関係者などが公表前に重要事実を利用して売買することを禁じています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">未公開重要事実は、まだ公表されていない重要事実である。</span></p><p class=\"q-exp-choice-note\">未公表の重要事実とは、投資判断に著しい影響を及ぼす重要事実のうち、まだ公表されていないものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">インサイダー取引は、未公開重要事実を知りながら行う取引である。</span></p><p class=\"q-exp-choice-note\">インサイダー取引は、会社関係者などが未公表の重要事実を知って、公表前にその会社の株式などを売買することです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">適時開示により公表された事実は、原則未公開重要事実には該当しない。</span></p><p class=\"q-exp-choice-note\">適時開示によってTDnetで公表された事実は、原則として未公表の重要事実にあたらず、規制の対象外になります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">インサイダー取引は、金商法上の不公正取引の一類型である。</span></p><p class=\"q-exp-choice-note\">インサイダー取引は、相場操縦や風説の流布と並ぶ、金商法上の不公正取引の代表的な類型の一つです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「適時開示＝公表の手段」「公表されれば未公表の重要事実ではなくなる」という関係を、インサイダー規制とつなげて理解しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;未公開重要事実;インサイダー;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1180/index.html"
