@@ -3503,8 +3503,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "TOB＝公開買付け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>TOB（Take Over Bid）は公開買付けの略称で、既発行株の買集め手続です。TOB・IPO・有価証券の引受けを「いつ・何を買うか」の3行表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "TOB＝Take Over Bid＝公開買付け。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>TOB＝Take Over Bid＝公開買付け。</strong><br>TOBはTake Over Bidの略で、日本語では公開買付けといいます。買付けの条件を公告して、多数の株主から株式などを買い集める手続です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。公開買付けでは、買い手（公開買付者）が、買付けの価格・予定数・期間などを新聞やインターネットで公告し、株主からの応募を受け付けます。株主は、条件を見て応募するかどうかを自由に決められ、期間中は応募を撤回することもできます。TOBは、会社の経営権を取得するM&amp;Aのほか、親会社が子会社を完全子会社にする場合や、会社が自社の株式を買い付ける場合（自己株式の公開買付け）などにも利用されます。買付価格は市場価格に上乗せ（プレミアム）して設定されることが多く、その分、対象会社の株価が上がることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>略語の対応「TOB＝公開買付け」「IPO＝新規公開」「CB＝転換社債」「PTS＝私設取引システム」「ETF＝上場投資信託」をまとめて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;TOB;公開買付け;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p201/index.html"
@@ -3520,8 +3520,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受益権＝投信の持分。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受益権は投信の持分に相当し、基準価額で価値が表示されます。受益権・受益証券・基準価額を「何を表すか」の1列で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受益権＝信託財産から利益を受ける権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受益権＝信託財産から利益を受ける権利。</strong><br>受益権は、投資信託の受益者が信託財産から生じる利益を受け取ったり、解約によって換金したりする権利です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資信託（委託者指図型）では、投資家から集めた資金が信託財産として信託銀行などに預けられ、委託会社の指図で運用されます。受益者は、その信託財産について、保有する口数に応じて分配金を受け取る権利（収益分配請求権）や、解約して換金を求める権利（一部解約請求権）、償還金を受け取る権利（償還金請求権）を持ちます。受益権の価値は、1口あたり（通常は1万口あたりで表示）の基準価額で表されます。受益権は金商法上の有価証券で、現在は振替制度のもとで電子的に管理されています。株式の株主と違い、受益者には会社の経営に参加する議決権はありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受益者の3つの権利「収益分配請求権」「一部解約請求権」「償還金請求権」を覚えましょう。投資信託の登場人物（委託会社・受託会社・販売会社・受益者）の役割とセットで整理すると理解が深まります。</p></section>\n    </div>",
       "tags": "二種;〇×;受益権;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p202/index.html"
@@ -3537,8 +3537,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "先渡＝店頭・非標準。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先渡取引は店頭（OTC）の非標準化取引で、先物取引（取引所標準化）とは別です。先渡取引・先物取引・スワップ取引を「取引の場／標準化」の2列で比較してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "先渡は相対、先物は取引所。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先渡は相対、先物は取引所。</strong><br>先渡取引（フォワード）は、当事者どうしが条件を自由に決めて相対で行う取引です。取引所で条件が標準化されて取引されるのは先物取引（フューチャーズ）です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。先物取引と先渡取引は、どちらも将来の決められた日に、あらかじめ決めた価格で売買することを約束する取引です。違いは取引の場所と条件の決め方にあります。先物取引は取引所で行われ、取引単位や限月などの条件が標準化されています。先渡取引は取引所を通さない店頭（相対）取引で、数量や期日などを当事者どうしで自由に決められます。その分、取引相手が約束を守らないおそれ（カウンターパーティ・リスク）があり、途中で反対売買して手じまうことも容易ではありません。先物取引は取引所の清算機関が決済を保証するため、こうしたリスクが小さくなっています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「先物＝取引所・標準化・清算機関あり・反対売買しやすい」「先渡＝店頭・条件は自由・相手方リスクあり」と比較表で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;先渡取引;先物取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p203/index.html"
@@ -3548,14 +3548,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 204,
       "field": "solicitation",
-      "text": "ストップ高は、値幅制限の上限価格で買い注文のみが残る状態である。",
+      "text": "ストップ高とは、株価が値幅制限の上限まで上昇することをいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ストップ高＝上限・買いのみ。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ストップ高は値幅上限到達で売り手が見つからず買い注文のみ残る状態です。ストップ高・ストップ安を「上限／下限」「買いのみ／売りのみ」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ストップ高＝制限値幅の上限まで上昇。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストップ高＝制限値幅の上限まで上昇。</strong><br>ストップ高とは、株価が1日の値動きの上限（制限値幅の上限）まで上昇することです。それ以上の価格では、その日は売買できません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所は株価の極端な変動を防ぐため、前日の終値などをもとに1日の値動きの範囲（制限値幅）を定めています。買い注文が殺到して株価が上限まで上がると「ストップ高」となり、その日はそれより高い価格で売買することはできません。ストップ高の価格で買い注文が売り注文を大きく上回ったまま取引が終わりそうなときは、大引けで「比例配分」という方法によって、証券会社ごとに売り注文が配分されることがあります。また、ストップ高やストップ安が一定期間続いた銘柄は、制限値幅が拡大されることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「ストップ高＝上限」「ストップ安＝下限」と、大引けの「比例配分」をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ストップ高;値幅制限;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p204/index.html"
@@ -3571,8 +3571,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "成行≠指値。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>成行は価格不指定・最良気配、指値は指定価格条件付きで別類型です。第195問と合わせ、成行・指値を2列比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "成行は価格を指定しない注文。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>成行は価格を指定しない注文。</strong><br>成行注文は価格を指定しない注文で、指値注文は価格を指定する注文です。両者は同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。成行注文は「いくらでもよいから買いたい（売りたい）」という注文で、そのときに出ている最も有利な反対側の注文と約定します。すぐに約定しやすい反面、相場が急に動いているときなどは、予想外の価格で約定することがあります。指値注文は、買いなら上限、売りなら下限の価格を指定する注文で、指定した価格よりも不利な価格では約定しません。取引所の売買では、成行注文が指値注文に優先し（価格優先の原則）、同じ条件の注文の間では先に出されたものが優先されます（時間優先の原則）。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「成行＝約定を優先」「指値＝価格を優先」と目的で区別し、取引所での売買の原則「価格優先・時間優先」とあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;成行注文;指値注文;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p205/index.html"
@@ -3588,8 +3588,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受渡＝DVP決済。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡は約定後のDVP（代金引渡）決済で、代金と有価証券を同時交換します。約定・受渡・受渡日を「いつ何が起きるか」の3行フローにしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡＝代金と証券を交換する決済。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡＝代金と証券を交換する決済。</strong><br>受渡とは、売買が成立した後に、代金と有価証券を受け渡して決済することです。上場株式の受渡日は、約定日から起算して3営業日目（T+2）です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所で株式の売買が成立（約定）すると、決められた日に、買い手は代金を支払い、売り手は株式を引き渡します。日本では、代金の支払いと証券の引渡しを同時に行う「DVP決済」の仕組みが整備されており、一方だけが先に支払って相手が渡さない、というリスクを防いでいます。上場株式の普通取引の受渡日は、2019年7月から、約定日から起算して3営業日目（約定日の2営業日後、T+2）になりました。以前は4営業日目（T+3）でした。証券会社は、顧客に受渡日までに代金や株式を用意してもらうよう案内します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場株式の受渡しは「約定日から起算して3営業日目（T+2）」です。2019年に短縮された点は、古い知識（4営業日目）との入れ替えで出題されやすい論点です。</p></section>\n    </div>",
       "tags": "二種;〇×;受渡;受渡日;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p206/index.html"
@@ -3605,8 +3605,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "運用業＝投信運用。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資運用業は投信委託者から運用を委託される投信運用の業態です。助言業・一任業・運用業を「契約／判断帰属」の3列で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資信託の運用は投資運用業。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資信託の運用は投資運用業。</strong><br>投資信託の財産を運用する業務（投資信託委託業務）は、金商法上の投資運用業にあたります。投資一任契約にもとづく運用も投資運用業です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、他人のために金銭などを運用する業務を投資運用業としています。主なものは、投資信託の委託会社が信託財産の運用を指図する業務、投資法人の資産を運用する業務、投資一任契約にもとづいて顧客の資産を運用する業務、ファンドの財産を自ら運用する業務などです。投資運用業を行うには、株式会社であること、最低資本金5,000万円、取締役会と監査役などを置くことなどの要件を満たして登録を受ける必要があります。運用業者には、顧客のために忠実に業務を行う忠実義務と、善良な管理者の注意をもって業務を行う善管注意義務が課されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資運用業の代表「投資信託の運用」「投資一任契約」「投資法人（REIT）の資産運用」を覚え、運用業者の「忠実義務・善管注意義務」をセットで押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投資運用業;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p207/index.html"
@@ -3616,14 +3616,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 208,
       "field": "fil",
-      "text": "日本証券取引所は、日本証券業協会と同一の機関である。",
+      "text": "日本取引所グループ（JPX）は、日本証券業協会と同一の機関である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 1,
-      "exp": "日証取≠日証協。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>日証取は取引所運営法人、日証協は自主規制機関で役割が異なります。日証取・日証協・金融庁を「取引所／自主規制／行政」の1行ずつ整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "取引所グループと証券業協会は別機関。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引所グループと証券業協会は別機関。</strong><br>日本取引所グループ（JPX）は、東京証券取引所や大阪取引所などを傘下に持つ持株会社です。証券会社などで構成される自主規制機関の日本証券業協会とは別の機関です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。日本取引所グループは、株式などの現物を扱う東京証券取引所、デリバティブを扱う大阪取引所、自主規制業務を担う日本取引所自主規制法人、清算業務を担う日本証券クリアリング機構などを傘下に持つ持株会社です。取引所の市場を開設し、上場審査や売買審査などを行います。日本証券業協会は、証券会社や登録金融機関などで構成される認可金融商品取引業協会です。協会員の勧誘や業務に関する自主規制規則を定め、外務員の資格試験と登録事務などを行います。取引所が「市場」に関する自主規制を、証券業協会が「業者の業務」に関する自主規制を担う、という役割分担があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>自主規制機関の役割分担「取引所（JPX）＝市場の運営・上場や売買の審査」「日本証券業協会＝業者の勧誘・外務員の資格と登録」を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;日本証券取引所;日本証券業協会;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p208/index.html"
@@ -3639,8 +3639,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "場外＝市場外。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>場外取引は市場外取引の総称で、店頭売買等が典型例です。取引所・PTS・店頭売買を「売買の場」として3行で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "場外取引＝取引所の市場以外での取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>場外取引＝取引所の市場以外での取引。</strong><br>場外取引とは、取引所金融商品市場の外で行われる取引のことで、証券会社と顧客の間の店頭取引や、PTSでの取引などがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所の市場では、多数の注文を集めて価格優先・時間優先の原則で売買が成立します。これに対して場外取引（取引所外取引）では、証券会社が自ら顧客の取引相手となったり、私設取引システム（PTS）で注文を付け合わせたりして売買が成立します。債券は、銘柄の数が多く条件もさまざまなため、取引の大部分が店頭で行われています。上場株式でも、大口の取引やPTSでの取引など、場外で行われるものがあります。場外取引でも、証券会社は最良執行方針などのルールに従って顧客の注文を処理しなければなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「取引所取引（市場内）」と「場外取引（店頭・PTSなど）」の区別と、債券は店頭取引が中心であることを押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;場外取引;店頭売買;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p209/index.html"
@@ -3656,8 +3656,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "許容度高≠説明不要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>許容度は適合性判断の要素であり、37条の説明義務を免除しません。適合性（40条）・重要事項説明（37条）・リスク許容度を「判断／義務」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "リスク許容度が高くても説明は必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>リスク許容度が高くても説明は必要。</strong><br>リスク許容度が高い顧客であっても、商品のリスクや手数料などの重要事項を説明する義務は免除されません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。リスク許容度とは、顧客がどの程度の損失なら受け入れられるかということで、顧客の財産の状況や投資目的、投資経験などから判断されます。リスク許容度は、適合性の原則にもとづいて、どのような商品を勧めてよいかを判断する材料になります。しかし、リスクを受け入れられる顧客であっても、その商品にどのようなリスクがあり、どのくらいの手数料がかかるかを知らなければ、正しく判断することはできません。契約締結前交付書面の交付や重要事項の説明は、顧客のリスク許容度に関係なく必要です。説明が不要になるのは、特定投資家への書面交付など法律で定められた例外の場合に限られます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適合性の原則（勧めてよいか）と説明義務（何を伝えるか）は別のルールです。顧客の属性を理由に説明を省けるとする選択肢は、原則として誤りと判断しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;リスク許容度;適合性の原則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p210/index.html"
@@ -3673,8 +3673,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "委託者＝設定・方針。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投信委託者は信託契約を設定し運用方針の枠組みを定める投信の三役の一つです。投信委託者・投信受託者・運用会社を「三役」の1列ずつ書き分けてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "委託会社＝ファンドを設定し運用を指図。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>委託会社＝ファンドを設定し運用を指図。</strong><br>投資信託の委託者（委託会社）は、投資信託を設定し、信託約款で運用方針などを定め、信託財産の運用を受託者に指図する運用会社です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。委託者指図型投資信託では、委託会社（投資信託委託会社）が、どのような方針で何に投資するかを定めた信託約款を作成し、受託会社（信託銀行など）と信託契約を結んでファンドを設定します。その後、委託会社は運用の指図を行い、受託会社がその指図に従って売買や保管を行います。委託会社は、投資信託の目論見書や運用報告書の作成、基準価額の計算なども担います。委託会社は投資運用業の登録を受けた金融商品取引業者で、受益者のために忠実に、善良な管理者の注意をもって運用する義務を負います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>委託会社の主な仕事「ファンドの設定（信託約款）」「運用の指図」「目論見書・運用報告書の作成」「基準価額の計算」を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投信委託者;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p211/index.html"
@@ -3690,8 +3690,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "受託者≠委託者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受託者は信託財産の保管・管理、委託者は設定・方針決定で役割が異なります。委託者・受託者・受益者を投信の三役表にまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受託会社＝信託財産の保管・管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受託会社＝信託財産の保管・管理。</strong><br>投資信託の受託者（受託会社）は、信託銀行などで、信託財産を自らの財産と分けて保管・管理し、委託会社の指図に従って売買などを行います。委託会社とは別の会社です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。委託者指図型投資信託の仕組みでは、委託会社（運用会社）が運用の指図をし、受託会社（信託銀行など）が信託財産を保管・管理します。受託会社は、信託財産を自社の財産と分別して管理しているため、委託会社や受託会社が破綻しても、信託財産は守られます。このように「運用の指図をする会社」と「財産を預かる会社」を分けることで、運用会社が財産を勝手に使うことを防ぎ、受益者を保護しています。投資家への販売や分配金の支払いの取扱いは、証券会社や銀行などの販売会社が行います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資信託の三者「委託会社（運用の指図）・受託会社（保管・管理）・販売会社（販売・分配金などの支払い）」の役割を、図にして覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投信受託者;投信委託者;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p212/index.html"
@@ -3707,8 +3707,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "スワップ＝CF交換。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スワップは金利・通貨等のキャッシュフロー交換契約で、店頭取引が中心です。先渡・先物・スワップ・オプションを「本質」の1行ずつ比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "スワップ＝キャッシュフローの交換。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スワップ＝キャッシュフローの交換。</strong><br>スワップ取引は、当事者どうしが、将来の一定期間にわたって、条件の異なるキャッシュフロー（金利や通貨など）を交換する取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。代表的なものが金利スワップで、たとえば一方が固定金利、もう一方が変動金利を支払い合う契約です。元本そのものは交換せず、元本をもとに計算した金利だけを交換するのが一般的です。変動金利で借入れをしている企業が、金利上昇のリスクを抑えるために利用するといった使い方があります。通貨スワップでは、異なる通貨の元本と金利を交換します。スワップ取引は主に金融機関と企業などの間で店頭（相対）で行われるため、取引相手が支払えなくなるリスク（カウンターパーティ・リスク）に注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>デリバティブの基本3類型「先物・先渡（将来の売買の約束）」「オプション（売買の権利）」「スワップ（キャッシュフローの交換）」を整理しましょう。金利スワップは元本を交換しない点がポイントです。</p></section>\n    </div>",
       "tags": "二種;〇×;スワップ取引;デリバティブ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p213/index.html"
@@ -3718,14 +3718,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 214,
       "field": "solicitation",
-      "text": "ストップ安は、値幅制限の下限価格で売り注文のみが残る状態である。",
+      "text": "ストップ安とは、株価が値幅制限の下限まで下落することをいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ストップ安＝下限・売りのみ。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ストップ安は値幅下限到達で買い手が見つからず売り注文のみ残る状態です。第204問と合わせ、ストップ高・ストップ安の対句表を完成させてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ストップ安＝制限値幅の下限まで下落。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストップ安＝制限値幅の下限まで下落。</strong><br>ストップ安とは、株価が1日の値動きの下限（制限値幅の下限）まで下落することです。それより低い価格では、その日は売買できません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。悪いニュースなどで売り注文が殺到し、株価が制限値幅の下限まで下がると「ストップ安」になります。その日はそれ以上安い価格で売買することはできず、売り注文が買い注文を大きく上回っていると、売りたくても売れない状態が続くことがあります。大引けでもストップ安の価格で売り注文が残っている場合には、買い注文に対して売り注文を証券会社ごとに割り当てる「比例配分」が行われることがあります。値幅制限は投資家に冷静な判断を促すための仕組みですが、売りたいときに売れないという流動性のリスクにもつながります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ストップ高・ストップ安と比例配分の仕組みを理解し、「値幅制限があるとその日のうちに売れないことがある」というリスクも押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ストップ安;値幅制限;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p214/index.html"
@@ -3741,8 +3741,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "約定≠受渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は売買成立の確定、受渡はその後の代金・有価証券の決済です。注文・約定・受渡を時系列の3行フローにしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定（成立）と受渡（決済）は別の段階。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定（成立）と受渡（決済）は別の段階。</strong><br>約定は売買が成立すること、受渡は約定した取引について代金と有価証券を受け渡して決済することで、それぞれ別の段階です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。株式の取引は、顧客が注文を出し、それが市場で成立する「約定」、そして約定にもとづいて代金と株式をやり取りする「受渡」という順番で進みます。上場株式の場合、約定した日から起算して3営業日目（T+2）が受渡日です。約定した時点で売買の価格と数量は確定し、損益もその時点の価格で決まりますが、実際に株主としての権利が移るのは受渡が完了したときです。配当などを受け取るための権利付最終日も、受渡日から逆算して決まります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>取引の流れ「注文→約定（売買成立）→受渡（決済）」と、受渡日が約定日から起算して3営業日目であることを押さえましょう。権利付最終日の考え方にもつながります。</p></section>\n    </div>",
       "tags": "二種;〇×;約定;受渡;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p215/index.html"
@@ -3758,8 +3758,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "寄付＝始値形成。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>寄付は市場開始時に注文を集合して価格（始値）を決める手続です。寄付・ザラバ方式・板寄せ方式を「いつ／どう約定するか」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "寄付＝その日の最初の売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>寄付＝その日の最初の売買。</strong><br>寄付（よりつき）とは、取引所の立会いで最初に成立する売買のことで、その価格を始値といいます。寄付は板寄せ方式で決められます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所では、立会いの開始前に受け付けた注文を集めて、売り注文と買い注文の数量が釣り合う価格を一つ決め、その価格で一斉に売買を成立させます。これを板寄せ方式といい、こうして決まった最初の価格が始値（寄付値）です。寄付の後は、新たに出された注文と、すでに出ている注文を次々に付け合わせて売買を成立させるザラバ方式で取引が行われます。立会いの最後（大引け）や、売買が一時停止された後の再開時なども板寄せ方式が使われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「板寄せ方式＝寄付・大引けなど（注文を集めて一つの価格を決める）」「ザラバ方式＝取引時間中（次々に付け合わせる）」を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;寄付;ザラバ方式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p216/index.html"
@@ -3775,8 +3775,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "先物規制＝金商法デリバ規制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先物取引の規制はデリバ取引の登録・勧誘・適合性等を定める金商法上の規制群です。金商法の業規制・取引所の証拠金規制を「規制主体」の2層で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "先物取引も金商法の規制対象。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先物取引も金商法の規制対象。</strong><br>株価指数先物などのデリバティブ取引は、金商法で「市場デリバティブ取引」などとして規制されており、業者の登録や行為規制が適用されます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、有価証券だけでなく、先物取引、オプション取引、スワップ取引などのデリバティブ取引も規制の対象としています。取引所で行われるものを市場デリバティブ取引、取引所外で行われるものを店頭デリバティブ取引といいます。デリバティブ取引は、少ない証拠金で大きな取引ができるため損失が大きくなるおそれがあり、顧客保護のためのルールが設けられています。たとえば、店頭デリバティブ取引などについて、顧客から要請がないのに訪問や電話で勧誘する「不招請勧誘」が禁止されているのはその一例です。なお、二種外務員はデリバティブ取引に係る外務行為を行うことができません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>デリバティブの区分「市場デリバティブ（取引所）」「店頭デリバティブ（取引所外）」と、二種外務員はデリバティブの外務行為ができないことを押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;先物取引の規制;デリバティブ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p217/index.html"
@@ -3792,8 +3792,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "取引所市場＝上場売買場。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>取引所金融商品市場は上場有価証券等の売買が行われる取引所の市場です。取引所金融商品市場・場外取引・PTSを3市場表にまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "取引所金融商品市場＝取引所が開設する市場。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引所金融商品市場＝取引所が開設する市場。</strong><br>取引所金融商品市場とは、内閣総理大臣の免許を受けた金融商品取引所が開設する有価証券やデリバティブの売買の市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金融商品取引所を開設するには、内閣総理大臣の免許が必要です。現在、東京証券取引所、大阪取引所、名古屋証券取引所、福岡証券取引所、札幌証券取引所などがあり、上場された株式や債券、ETF、REIT、先物・オプションなどが売買されています。取引所の市場では、取引参加者（証券会社など）を通じて多くの注文が集まり、公正な価格が形成されます。取引所は上場審査、売買審査、上場会社の情報開示の管理などの自主規制業務も担い、市場の公正さと信頼を支えています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金融商品取引所は「免許制」、金融商品取引業者は「登録制」、という違いを覚えましょう。PTSは「認可」で運営されます。</p></section>\n    </div>",
       "tags": "二種;〇×;取引所金融商品市場;上場株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p218/index.html"
@@ -3803,14 +3803,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 219,
       "field": "fil",
-      "text": "信託業務は、信託財産の管理・運用等を行う信託法上の業務である。",
+      "text": "信託銀行などが行う信託業務は、委託者から預かった財産を受託者として受益者のために管理・運用する業務である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信託業務＝信託財産管理。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信託業務は受託者が信託財産を管理・運用する業務で、投信受託者も担います。信託業務・投信受託者・信託保全を「目的／担い手」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信託業務＝受託者として財産を管理・運用。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信託業務＝受託者として財産を管理・運用。</strong><br>信託銀行などが行う信託業務とは、委託者から信託された財産（信託財産）を、受託者として受益者のために管理・運用する業務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信託とは、財産を持つ人（委託者）が、信頼できる人（受託者）に財産を移し、決められた目的に従って、利益を受ける人（受益者）のために管理・運用してもらう仕組みです。信託の基本的なルールは信託法に、信託を業として行う会社の規制は信託業法や兼営法に定められています。投資信託では、信託銀行などが受託者として信託財産を保管・管理します。受託者は、信託財産を自分の財産と分けて管理する分別管理義務や、受益者のために忠実に職務を行う忠実義務を負います。顧客分別金信託も、この信託の仕組みを利用して顧客の金銭を守る制度です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信託の三者「委託者（財産を預ける）」「受託者（管理・運用する）」「受益者（利益を受ける）」の関係を、投資信託や顧客分別金信託の例に当てはめて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;信託業務;投信受託者;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p219/index.html"
@@ -3826,8 +3826,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "非課税≠元本保証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>NISAの非課税は税金の話であり、価格変動による元本欠損リスクは残ります。非課税≠元本保証。正答は「誤っている」です。元本欠損リスクは、投資商品の価格変動等により元本が減少し得るリスクです。NISA口座内であっても非課税は税金の話であり、値動きによる元本欠損リスクは残ります。第200問の分散投資・第210問のリスク許容度と接続します。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "NISAでも値下がりの損失はある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>NISAでも値下がりの損失はある。</strong><br>NISAは税金がかからない制度であって、商品の値下がりを防ぐ制度ではありません。NISA口座で保有する商品にも元本割れのリスクがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。NISA口座では、上場株式や投資信託の配当金・分配金や譲渡益が非課税になります。しかし、口座の中で保有している商品そのものは、課税口座で買ったものと同じように価格が変動します。株価や基準価額が購入時より下がれば、元本割れの損失が生じます。さらにNISA口座では、損失が出ても他の口座の利益と損益通算できず、翌年以降に繰り越すこともできません。顧客にNISAを勧める際は、非課税のメリットだけでなく、元本割れのリスクや損失の扱いについても説明することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>NISAは「税制の優遇」であって「元本保証」ではありません。損益通算・繰越控除ができないというデメリットもあわせて説明できるようにしておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;元本欠損リスク;NISA;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p220/index.html"
