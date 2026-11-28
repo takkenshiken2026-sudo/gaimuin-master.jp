@@ -1803,8 +1803,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "中間配当≠株総のみ。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>中間配当は定款の定めと取締役会決議等が必要で、株主総会のみでは足りません。期末配当と中間配当を、決議機関・タイミングの2列で比較表にしてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "中間配当は取締役会決議で行う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>中間配当は取締役会決議で行う。</strong><br>中間配当は、定款に定めがある取締役会設置会社が、事業年度の途中に1回、取締役会の決議によって行う配当です。株主総会の決議で行うものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。会社法第454条第5項は、取締役会設置会社は、1事業年度の途中に1回に限り、取締役会の決議によって剰余金の配当（金銭に限る）をすることができる旨を定款で定めることができるとしています。これが一般に中間配当と呼ばれるものです。期末の配当が原則として株主総会の決議で行われるのに対し、中間配当は機動的に行えるよう取締役会の決議で行える仕組みになっています。どちらの配当も、分配可能額の範囲内でしか行えない点は共通です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>配当の決議機関は「期末配当＝株主総会（原則）」「中間配当＝取締役会（定款の定めが必要・年1回）」と対比して覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;中間配当;配当;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p101/index.html"
@@ -1820,8 +1820,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "併合＝株数減。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式併合は複数株を1株にまとめ株数を減らす手続で、株式分割とは逆方向です。2株→1株の併合例で、持株数と1株価格がどう変わるか数字で計算してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "併合は株数が減り、分割は増える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>併合は株数が減り、分割は増える。</strong><br>株式併合は、複数の株式を合わせて少ない数の株式にする手続で、発行済株式数は減ります。発行済株式数が増えるのは株式分割です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。株式併合では、たとえば10株を1株にまとめると、発行済株式数は10分の1になり、理論上の株価は10倍になります。株価が低すぎる場合に投資単位を適正な水準に引き上げる目的などで行われます。株式併合は、株主が持つ株式の数が減り、場合によっては単元未満株や端数が生じて株主の権利に影響が出るため、株主総会の特別決議が必要です。これに対し、株式分割は株数が増えるだけで株主に不利益が生じにくいため、取締役会設置会社では取締役会の決議で行えます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「分割＝株数増・株価下がる・取締役会決議」「併合＝株数減・株価上がる・株主総会の特別決議」の対比表で覚えましょう。理論上、どちらも株主の持分の価値は変わりません。</p></section>\n    </div>",
       "tags": "二種;〇×;株式併合;株式分割;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p102/index.html"
@@ -1837,8 +1837,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "譲渡制限＝承認必要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>譲渡制限株式は定款で譲渡に会社承認が必要な株式で、非上場株でよく見られます。上場株式と譲渡制限株式を、譲渡の自由度で対比メモにまとめてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "譲渡制限株式＝譲渡に会社の承認が必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>譲渡制限株式＝譲渡に会社の承認が必要。</strong><br>譲渡制限株式とは、定款の定めにより、株式を譲渡するときに会社の承認が必要とされている株式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法は、株式は原則として自由に譲渡できるとしつつ、定款で定めれば、譲渡による取得について会社の承認を必要とすることができるとしています。好ましくない人が株主になることを防ぎ、経営の安定を図るためで、中小企業や同族会社に多く見られます。譲渡制限株式は自由に売買できないため、取引所に上場することはできません。上場するには、譲渡制限を外して、誰でも自由に株式を売買できる状態にする必要があります。承認の機関は、取締役会設置会社では原則として取締役会です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「株式譲渡自由の原則」と「定款による譲渡制限（例外）」をセットで覚えます。上場株式には譲渡制限がない、という点も問われます。</p></section>\n    </div>",
       "tags": "二種;〇×;譲渡制限株式;上場株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p103/index.html"
@@ -1854,8 +1854,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "投資経験＝40条の要素。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資経験は第40条の適合性判断で、商品理解度を見る要素の一つです。信用取引未経験の顧客に信用売りを勧める場面が、なぜ慎重判断になるか一言で説明してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "経験は適合性の判断要素。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>経験は適合性の判断要素。</strong><br>顧客の投資経験は、知識・財産の状況・投資目的と並ぶ、適合性の原則の判断要素の一つです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第40条第1号は、顧客の知識、経験、財産の状況及び契約を締結する目的に照らして不適当な勧誘を禁止しています。経験とは、顧客がこれまでにどのような商品を、どのくらいの期間・頻度で取引してきたかということです。たとえば、預金しか利用したことのない顧客と、長年株式の売買を続けてきた顧客とでは、同じ商品でも理解の度合いやリスクへの備えが違います。業者は顧客カードに投資経験を記録し、勧誘する商品が顧客の経験に見合っているかを判断します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適合性の4要素「知識・経験・財産の状況・投資目的」のどれか一つを抜いた選択肢や、関係のない要素を混ぜた選択肢に注意しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投資経験;適合性の原則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p104/index.html"
@@ -1871,8 +1871,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "資産状況＝40条の要素。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>資産状況は第40条の「財産の状況」に相当し、過剰投資の防止に用いられます。40条の4要素（知識・経験・財産・目的）を、勧誘前ヒアリングの質問例と対応づけてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "財産の状況も適合性の判断要素。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>財産の状況も適合性の判断要素。</strong><br>顧客の資産状況（財産の状況）は、適合性の原則の判断要素の一つです。適合性の原則と無関係とする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。適合性の原則（金商法第40条第1号）の判断要素は、顧客の知識、経験、財産の状況、投資目的の4つです。財産の状況には、金融資産の額、年収、借入の有無、資金の性格（余裕資金か生活資金か）などが含まれます。たとえば、老後の生活資金しか持たない顧客に、大きな損失が出るおそれのある商品を多額に勧めることは、財産の状況に照らして不適当な勧誘になり得ます。顧客の資産状況を把握しないまま勧誘することは、適合性の原則に反するおそれがあるのです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「財産の状況」は資産の多さだけでなく、資金の性格（余裕資金かどうか）も含むと理解しておきましょう。顧客カードの記載事項としても問われます。</p></section>\n    </div>",
       "tags": "二種;〇×;資産状況;適合性の原則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p105/index.html"
@@ -1888,8 +1888,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "募集売出し＝引受の核心。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>募集又は売出しは有価証券の取得勧誘であり、引受業務の核心概念です。IPOの流れを「引受→募集又は売出し→目論見書交付」の3語で並べてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "引受けは募集・売出しとセット。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>引受けは募集・売出しとセット。</strong><br>引受けは、発行者が有価証券の募集や売出しを行う際に、証券会社がその有価証券を取得したり、売れ残りを引き取る約束をしたりする業務で、募集・売出しと密接に関係します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。募集とは、新たに発行される有価証券の取得を多数の投資家に勧誘すること、売出しとは、すでに発行された有価証券の売付けを多数の投資家に勧誘することです。企業が株式や社債で資金を調達する際、証券会社はこれらの有価証券を引き受けて投資家に販売します。引受けには、発行される有価証券の全部または一部を証券会社が取得する「買取引受け」と、売れ残りが出た場合にその分を取得する「残額引受け」があります。いずれも募集・売出しを成功させるための業務であり、無関係ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「募集＝新しく発行される証券」「売出し＝すでに発行された証券」と区別し、引受けの2種類（買取引受け・残額引受け）を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;募集又は売出し;引受;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p106/index.html"
@@ -1905,8 +1905,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "私募＝特定者への勧誘。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>私募は特定の投資家へのみ取得勧誘を行う方法で、公募とは手続が異なります。知人5名への新株割当が私募か公募か、判断の軸を3つ書き出してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "私募＝限られた相手への取得勧誘。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>私募＝限られた相手への取得勧誘。</strong><br>私募は、適格機関投資家や少数の投資家など、限られた相手に対して有価証券の取得を勧誘する方法です。公募にあたらないため、原則として有価証券届出書の提出は不要です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。有価証券の取得勧誘のうち、「募集（公募）」にあたらないものが私募です。金商法上の主な私募には、適格機関投資家だけを相手方とする「適格機関投資家私募（プロ私募）」、特定投資家だけを相手方とする「特定投資家私募」、49名以下の少数の投資家を相手方とする「少人数私募」があります。私募の相手方は、知識や経験が豊富であったり、人数が限られていたりするため、広く一般に勧誘する公募に比べて開示の必要性が低いと考えられています。そのため、原則として有価証券届出書の提出は求められませんが、転売の制限などの要件を満たす必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「公募＝50名以上への勧誘（届出が必要）」「少人数私募＝49名以下」という人数の基準を覚えましょう。私募の要件を満たさないと公募として扱われます。</p></section>\n    </div>",
       "tags": "二種;〇×;私募;公募;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p107/index.html"
@@ -1922,8 +1922,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "大量保有報告書＝保有者提出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>大量保有報告書の提出義務者は株式の保有者であり、対象上場会社ではありません。5％ルール関連の3書類（大量保有報告書・公開買付届出書・有価証券届出書）の提出者を一覧にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "大量保有報告書は保有者が提出。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>大量保有報告書は保有者が提出。</strong><br>大量保有報告書を提出するのは、上場会社の株券等を5％を超えて保有することになった保有者です。対象となる上場会社が提出するものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。大量保有報告制度は、株式の大量の買い集めに関する情報を市場に開示させるための制度です。保有割合が5％を超えた投資家やファンドなどが、その日から5営業日以内に、保有割合や保有目的、取得資金の内訳などを記載した大量保有報告書を内閣総理大臣（財務局）に提出します。提出された報告書はEDINETで公開され、対象会社や他の投資家も見ることができます。対象会社の側から見れば、誰が自社の株式を買い集めているかを知る手がかりになる書類であり、自ら提出するものではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「大量保有報告書＝保有者が提出」「有価証券報告書＝発行会社が提出」と、似た名前の書類を提出者で区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;大量保有報告書;5％ルール;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p108/index.html"
@@ -1939,8 +1939,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "TOB届出＝買付者提出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公開買付届出書は公開買付者がTOB開始前に当局へ提出する核心書類です。TOBニュースを見たら、届出書・目論見書・買付期間の3点をチェックする習慣をつけてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "TOBを始める日に公開買付届出書。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>TOBを始める日に公開買付届出書。</strong><br>公開買付届出書は、公開買付け（TOB）を行う者が、公開買付開始公告を行った日に内閣総理大臣（財務局）に提出する書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。公開買付けを行う者（公開買付者）は、まず買付けの目的・価格・数量・期間などを公告し（公開買付開始公告）、その日のうちに、同じ内容を詳しく記載した公開買付届出書を提出しなければなりません。届出書の写しは対象会社や取引所にも送付されます。公開買付けの期間は、原則として20営業日以上60営業日以内で定めます。対象会社は、TOBに対する賛否などの意見を記載した意見表明報告書を提出します。こうした開示によって、株主はTOBに応じるかどうかを十分な情報にもとづいて判断できます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>TOBの書類の流れ「公開買付開始公告→公開買付届出書（公開買付者）→意見表明報告書（対象会社）→公開買付報告書（終了後）」を順番に覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;公開買付届出書;TOB;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p109/index.html"
@@ -1950,15 +1950,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 110,
       "field": "compliance",
-      "text": "顧客の金銭の合算禁止は、複数顧客の預かり金銭を混同して管理してはならない原則である。",
+      "text": "金融商品取引業者は、顧客から預かった金銭について、顧客分別金として信託銀行等に信託しなければならない。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "合算禁止＝顧客間混同NG。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>合算禁止は顧客間の金銭混同を防ぐ原則で、信託保全とあわせて金銭保護の柱です。金銭の合算禁止・信託保全・有価証券の分別管理を、対象資産別に3行で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;顧客の金銭の合算禁止;信託保全;standard",
+      "exp": "預かり金は顧客分別金として信託。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>預かり金は顧客分別金として信託。</strong><br>証券会社などは、顧客から預かった金銭を「顧客分別金」として計算し、信託銀行などに信託しなければなりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第43条の2第2項は、有価証券関連業を行う金融商品取引業者に、顧客から預かった金銭などについて、顧客に返還すべき額に相当する金銭（顧客分別金）を、信託会社や信託銀行に信託することを義務づけています。これを顧客分別金信託といいます。顧客分別金の額は定期的に計算し直され、不足があれば追加で信託します。信託された財産は業者の財産から独立しているため、業者が破綻しても、業者の債権者への支払いにはあてられず、顧客への返還にあてられます。預かった有価証券は保管場所を区分するなどの方法で、金銭とは別に分別管理されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分別管理の方法は「有価証券＝区分して保管」「金銭＝顧客分別金信託」です。分別管理は破綻時に返還するための制度であり、元本保証ではない点も必ず押さえましょう。</p></section>\n    </div>",
+      "tags": "二種;〇×;顧客分別金信託;信託保全;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p110/index.html"
     },
@@ -1973,8 +1973,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "記名式＝指名式譲渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>記名式有価証券は指名式で譲渡され、占有移転で譲渡するのは無記名式の典型です。記名式と無記名式を、譲渡方法（指名式／占有移転）の1列で比較表にしてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "引渡しで譲渡するのは無記名式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>引渡しで譲渡するのは無記名式。</strong><br>券面の引渡し（占有の移転）だけで譲渡できるのは無記名式の有価証券です。記名式の有価証券は、権利者の氏名が記載されているため、引渡しだけでは譲渡できません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。無記名式の有価証券は、券面に権利者の名前が書かれておらず、券面を持っている人が権利者として扱われます。そのため、券面を相手に引き渡すだけで権利を移すことができます。記名式の有価証券は、券面に権利者の氏名が記載されているため、譲渡するには裏書や、債権を譲渡する手続、発行者の名簿の書換えなどが必要になります。なお現在、上場株式や多くの債券は券面が発行されず、振替制度により、証券会社などの口座の記録を書き換えることで譲渡されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「無記名式＝引渡しで譲渡」「記名式＝裏書や名義の書換えが必要」と区別しましょう。上場株式は株券電子化（2009年）で振替制度に移行している点も現在の知識として押さえておきます。</p></section>\n    </div>",
       "tags": "二種;〇×;記名式有価証券;無記名式有価証券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p111/index.html"
@@ -1990,8 +1990,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "社債＝議決権なし。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>議決権は株式の権利であり、社債は金銭債権で株主総会の議決権はありません。株主総会に出席できるのは誰か、株式保有者と社債保有者で答えを分けてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "社債権者に議決権はない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>社債権者に議決権はない。</strong><br>株主総会で議決権を行使できるのは株主です。社債の保有者（社債権者）は会社の債権者であり、株主総会での議決権はありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。株主総会は、会社の所有者である株主が集まって会社の重要事項を決める機関で、議決権は株主にだけ認められています。社債権者は、会社にお金を貸して利息と償還金を受け取る立場にあり、会社の経営に参加する権利は持ちません。ただし、社債権者には「社債権者集会」という独自の仕組みがあり、社債の条件変更など社債権者全体の利害に関わる事項を決議することができます。株主総会とは別の機関である点に注意しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「株主＝株主総会で議決権」「社債権者＝社債権者集会」と、それぞれの意思決定の場を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;議決権;社債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p112/index.html"
@@ -2007,8 +2007,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "株総＝株主の意思決定の場。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株主総会は株式会社の最高意思決定機関で、株主が議決権等を行使する場です。株主総会と取締役会の決議事項を、それぞれ3例ずつ書き分けてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株主総会＝株主が議決権を使う場。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株主総会＝株主が議決権を使う場。</strong><br>株主総会は、株主が議決権を行使して、会社の重要事項を決める株式会社の最高意思決定機関です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株主総会では、取締役や監査役の選任・解任、定款の変更、合併などの組織再編、剰余金の配当などが決議されます。毎事業年度の終了後に一定の時期に開く定時株主総会と、必要に応じて開く臨時株主総会があります。決議の方法には、議決権の過半数で決める普通決議と、議決権の3分の2以上の賛成が必要な特別決議などがあります。株主は、1単元につき1個の議決権を持ち、総会に出席しなくても書面や電子的な方法で議決権を行使することができます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>決議の種類と例「普通決議（取締役の選任・配当など）」「特別決議（定款変更・合併・株式併合など）」を押さえましょう。取締役会（業務執行の意思決定）との役割の違いも問われます。</p></section>\n    </div>",
       "tags": "二種;〇×;株主総会;議決権;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p113/index.html"
@@ -2024,8 +2024,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "知識及び経験＝40条要素。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>知識及び経験は第40条の適合性判断で、商品理解度を見る要素の一つです。40条の4要素を声に出して並べ、知識及び経験が担う役割を一言で付けてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "知識も適合性の判断要素。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>知識も適合性の判断要素。</strong><br>顧客の金融商品に関する知識と投資経験は、財産の状況・投資目的と並ぶ、適合性の原則の判断要素です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。適合性の原則（金商法第40条第1号）は、顧客の知識、経験、財産の状況、投資目的に照らして不適当な勧誘を禁止しています。知識とは、商品の仕組みやリスクをどの程度理解できるかということです。複雑な仕組みの商品やリスクの高い商品ほど、顧客に求められる知識の水準は高くなります。資産が多い顧客であっても、商品を理解できるだけの知識や経験がなければ、勧誘は不適当になり得ます。4つの要素は一つだけで判断するのではなく、総合して判断することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「資産が多ければ知識の確認は不要」というように、一つの要素で他の要素を省くひっかけに注意しましょう。4要素は総合判断です。</p></section>\n    </div>",
       "tags": "二種;〇×;知識及び経験;適合性の原則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p114/index.html"
@@ -2041,8 +2041,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "追証≠委託保証金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>追証は建玉維持中の追加保証金要求であり、新規時の委託保証金とは別手続です。信用取引の流れで「委託保証金→建玉→追証→強制決済」の順を確認してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "追証は維持率割れで追加する保証金。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>追証は維持率割れで追加する保証金。</strong><br>追証（追加保証金）は、建玉の評価損などで委託保証金の維持率が下がったときに追加で差し入れる保証金で、新規建て時に差し入れる委託保証金とは別のものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。信用取引を始めるとき（新規建て）には、約定価額の30％以上かつ30万円以上の委託保証金を差し入れます。その後、株価が不利な方向に動いて評価損が膨らみ、委託保証金の維持率が20％を下回ると、20％の水準まで回復させるための追加の保証金を差し入れる必要があります。これが追証です。追証を期限までに差し入れないと、証券会社は顧客の建玉を強制的に決済（反対売買）することができます。新規建て時の委託保証金は「取引を始めるための担保」、追証は「担保が不足したときの補充」であり、差し入れる時期も目的も異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用取引の保証金の流れ「新規建て時に30％以上・30万円以上→維持率20％割れで追証→差し入れなければ強制決済」を順番に覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;追証;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p115/index.html"
@@ -2058,8 +2058,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "販売等の勧誘＝勧誘の総称。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>販売等の勧誘は購入・売却等を勧める行為全般で、私的勧誘・公開勧誘の上位概念です。（外務員必携·要項で根拠条文を確認してください。販売等の勧誘→私的勧誘→37条・40条の3層を図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "勧誘＝取引を勧める行為全般。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>勧誘＝取引を勧める行為全般。</strong><br>金融商品の販売などの勧誘とは、顧客に対して金融商品の購入や売却などの取引を行うよう勧める行為全般のことで、適合性の原則や説明義務などの対象になります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。勧誘には、店頭での商品の紹介、訪問や電話での提案、特定の銘柄の売買を勧めることなど、顧客に取引をするよう働きかける行為が広く含まれます。勧誘を行う際には、適合性の原則、重要事項の説明、断定的判断の提供の禁止などのルールが適用されます。また、顧客から依頼されていないのに訪問や電話で勧誘する「不招請勧誘」は、店頭デリバティブ取引など一部の取引で原則として禁止されています。勧誘を受けた顧客が契約しない意思を示したのに勧誘を続ける「再勧誘」も、一定の取引で禁止されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>勧誘に関する禁止行為「断定的判断の提供」「虚偽の告知」「不招請勧誘（一部の取引）」「再勧誘（一部の取引）」を区別して覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;販売等の勧誘;私的勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p116/index.html"
@@ -2075,8 +2075,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "要件NG→みなし公募。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>みなし公募は私募要件不備時に公募扱いとなり、有価証券届出書等の提出が必要になり得ます。私募50人未満と51人以上で、届出要否がどう変わるか分岐図にしてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "私募の要件を外れると公募扱い。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>私募の要件を外れると公募扱い。</strong><br>私募として行うつもりでも、相手方の人数や転売制限などの要件を満たさなければ公募（募集）として扱われ、有価証券届出書の提出が必要になることがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。有価証券の取得勧誘は、「募集」の要件にあたれば公募、あたらなければ私募として扱われます。たとえば少人数私募は、取得勧誘の相手方が49名以下であることや、取得者が多数の者に転売するおそれが少ないことなどが要件です。勧誘の相手方が50名以上になったり、必要な転売制限を付けなかったりすると、私募の要件を満たさず募集にあたることになります。その場合、発行価額の総額が1億円以上であれば、原則として有価証券届出書の提出が必要です。届出をしないまま募集を行うことは金商法違反になります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>私募の3類型「適格機関投資家私募」「特定投資家私募」「少人数私募（49名以下）」と、要件を外れると募集扱いになることをセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;みなし公募;私募;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p117/index.html"
@@ -2092,8 +2092,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "継続開示＝上場後も継続。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>継続開示は上場後も継続する義務で、有報・四半期報告・適時開示等が含まれます。届出書（新規）・有報（年次）・適時開示（臨時）を時系列で並べてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "継続開示は発行後も毎年続く。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>継続開示は発行後も毎年続く。</strong><br>継続開示は、有価証券を発行した後も、投資家が判断するための情報を継続して開示する義務です。新規公募の届出時だけの義務ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。新規公募のときに提出する有価証券届出書は「発行開示」の書類です。発行後も、上場会社などの発行者は、事業年度ごとの有価証券報告書、事業年度の前半についての半期報告書、重要な事実が発生したときの臨時報告書などを提出し、情報を継続的に開示しなければなりません。これが継続開示です。株式は発行後も市場で売買され続けるため、投資家は最新の情報にもとづいて判断する必要があります。なお、上場会社に義務づけられていた四半期報告書は2024年4月から廃止され、半期報告書に一本化されました（四半期の情報は取引所の決算短信で開示）。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「発行開示（届出書・目論見書）」と「継続開示（有価証券報告書・半期報告書・臨時報告書）」を区別しましょう。四半期報告書の廃止（2024年）は最近の改正として要注意です。</p></section>\n    </div>",
       "tags": "二種;〇×;継続開示;有価証券報告書;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p118/index.html"
@@ -2109,8 +2109,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "不公正取引＝市場公正を害する行為。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>不公正取引は相場操縦・インサイダー・風説流布・虚偽記載等の総称です。不公正取引4類型を、キーワード1つずつ（未公開・虚偽注文・噂・虚偽記載）で対比してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "不公正取引の代表＝インサイダーと相場操縦。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>不公正取引の代表＝インサイダーと相場操縦。</strong><br>金商法が禁止する不公正取引には、インサイダー取引、相場操縦、風説の流布・偽計などがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、市場の公正さと投資家の信頼を守るため、さまざまな不公正取引を禁止しています。代表的なものは、未公表の重要事実を利用するインサイダー取引（第166条・第167条）、人為的に相場を動かす相場操縦（第159条）、うわさや策略で相場を動かす風説の流布・偽計（第158条）です。また、第157条は、有価証券の取引について不正の手段や計画などを用いることを包括的に禁止しています。これらに違反すると、刑事罰のほか課徴金の対象にもなり、証券会社にはこうした取引を見逃さないための売買審査の体制が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>不公正取引の条文番号「157条（包括規定）・158条（風説の流布・偽計）・159条（相場操縦）・166条（会社関係者のインサイダー）・167条（公開買付者等関係者）」を並べて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;不公正取引;インサイダー取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p119/index.html"
@@ -2126,8 +2126,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分別管理＝有価証券の混同禁止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客資産の分別管理は有価証券等を自己財産と混同しない義務で、第43条が根拠です。第110問の合算禁止と並べ、金銭と有価証券で保護ルールがどう違うか整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客資産と自社財産を分けて管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客資産と自社財産を分けて管理。</strong><br>顧客資産の分別管理とは、金融商品取引業者が、顧客から預かった有価証券や金銭を自社の財産と区分して管理する義務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第43条の2は、有価証券関連業を行う金融商品取引業者に、顧客から預かった有価証券を自己の有価証券と区分して管理すること、預かった金銭を顧客分別金として信託することを義務づけています。この仕組みにより、業者が経営破綻しても、顧客の資産は業者の財産とは別に扱われ、顧客に返還されます。業者は分別管理が適切に行われているかについて、定期的に公認会計士や監査法人の監査を受けなければなりません。万一返還できない場合には、日本投資者保護基金が一人あたり1,000万円まで補償します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分別管理の目的は「業者破綻時の顧客資産の返還」です。分別管理の監査（公認会計士等）と、投資者保護基金（1,000万円まで）の補償もセットで押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;顧客資産の分別管理;分別管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p120/index.html"
@@ -2143,8 +2143,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "無記名＝占有移転。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>無記名式は券面の占有移転で譲渡され、記名式の指名式譲渡とは方法が異なります。第111問の記名式と並べ、譲渡方法の1列比較表を白紙から書いてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "無記名式は引渡しで譲渡できる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>無記名式は引渡しで譲渡できる。</strong><br>無記名式の有価証券は、券面に権利者の名前が記載されていないため、券面を相手に引き渡す（占有を移転する）だけで譲渡できます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。無記名式の有価証券では、券面を持っている人が権利者として扱われます。そのため、権利を譲りたいときは券面を相手に渡すだけでよく、名義の書換えなどの手続は不要です。持参人払式とも呼ばれます。これに対し、記名式の有価証券は券面に権利者の氏名が記載されているため、譲渡するには裏書や、発行者への通知・名簿の書換えなどの手続が必要です。なお、現在の上場株式や多くの国債・社債は、券面が発行されない振替制度のもとで、口座の記録の書換えによって譲渡されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「無記名式＝引渡しだけ」「記名式＝裏書・名義書換えが必要」とペアで覚えましょう。両者を入れ替えた選択肢は頻出のひっかけです。</p></section>\n    </div>",
       "tags": "二種;〇×;無記名式有価証券;記名式有価証券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p121/index.html"
@@ -2160,8 +2160,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "派生≠現物。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>派生商品は原資産の価格変動等から損益が決まる別カテゴリで、現物株・債と同一ではありません。有価証券の分類図に「現物（株・債・受益権）／派生（先物・OP）」の2枝を追加してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "派生商品は現物とは別の取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>派生商品は現物とは別の取引。</strong><br>有価証券関連のデリバティブ（派生商品）は、株式や株価指数などの価格をもとに損益が決まる先物・オプションなどの取引で、株式や社債などの現物の有価証券とは別のものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。デリバティブ（派生商品）とは、株式、債券、金利、通貨、株価指数などの原資産から「派生」した取引のことで、先物取引、オプション取引、スワップ取引などがあります。たとえば日経225先物は、日経平均株価という指数を原資産とするデリバティブです。現物の有価証券は、株式であれば株主の権利、社債であれば債権そのものを表します。デリバティブは原資産そのものではなく、原資産の価格変動にもとづいて損益が生じる契約です。少ない証拠金で大きな取引ができる（レバレッジ）ため、現物取引より損益の振れ幅が大きくなる点も特徴です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>デリバティブの3種類「先物（売買の義務）」「オプション（売買の権利）」「スワップ（キャッシュフローの交換）」を押さえましょう。二種外務員はデリバティブの外務行為はできませんが、基本的な仕組みは試験範囲です。</p></section>\n    </div>",
       "tags": "二種;〇×;有価証券派生商品;先物取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p122/index.html"
@@ -2177,8 +2177,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "先物＝義務の売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先物は約定価格での将来売買義務を負う取引で、オプションの権利取引とは性質が異なります。先物とオプションを「義務か権利か」の1行で対比し、声に出してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "先物＝将来売買する「義務」。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先物＝将来売買する「義務」。</strong><br>先物取引は、将来の決められた期日に、あらかじめ決めた価格で原資産を売買することを約束する取引で、買い手も売り手も売買の義務を負います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。先物取引では、取引の時点で価格と数量を決めておき、将来の期日（限月）に売買を行います。実際には、期日までに反対売買を行って差額だけを清算する（差金決済）ことが多く、期日まで持ち続けた場合は最終清算数値（SQ）で決済されます。先物取引は取引所で行われ、取引参加者は証拠金を差し入れます。毎日の値動きに応じて損益を計算し直す「値洗い」が行われ、損失が膨らんで証拠金が不足すると追加の証拠金が必要になります。「権利」を売買するオプション取引と違い、先物は買い手・売り手の双方が「義務」を負う点が特徴です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「先物＝双方に義務」「オプション＝買い手は権利、売り手は義務」と区別しましょう。値洗い・証拠金・差金決済も先物のキーワードです。</p></section>\n    </div>",
       "tags": "二種;〇×;先物取引;オプション取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p123/index.html"
@@ -2194,8 +2194,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信用＝保証金必須。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用取引では委託保証金等の保証金差入れが前提で、先物の証拠金とは別制度です。第115問の追証と合わせ、「委託保証金→建玉→追証→強制決済」の流れを図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用取引には委託保証金が必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用取引には委託保証金が必要。</strong><br>信用取引では、顧客は証券会社に委託保証金を差し入れなければなりません。現金のほか、株式などの有価証券で代用することもできます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信用取引は、証券会社から資金を借りて株式を買ったり（信用買い）、株式を借りて売ったり（信用売り）する取引です。証券会社が貸した資金や株式の担保として、顧客は約定価額の30％以上、かつ最低30万円の委託保証金を差し入れる必要があります。委託保証金は、現金だけでなく、株式や債券などの有価証券（代用有価証券）で差し入れることもできます。その場合、時価に一定の掛目をかけた額が保証金として計算されます。株価が不利に動いて維持率が20％を下回ると、追加の保証金（追証）が必要になります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用取引の「委託保証金」と、先物・オプションの「証拠金」は呼び方が違います。数字（30％・30万円・維持率20％）とあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;保証金;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p124/index.html"
@@ -2205,14 +2205,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 125,
       "field": "solicitation",
-      "text": "委託証拠金は、追証（追加保証金）と同一の手続である。",
+      "text": "先物・オプション取引の委託証拠金は、信用取引の追証（追加保証金）と同一のものである。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 1,
-      "exp": "委託証拠金≠追証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>委託証拠金は新規建玉時の最低保証金、追証は保有中の追加差入れで段階が異なります。信用取引の3段階（委託証拠金・追証・強制決済）を時系列で並べてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "証拠金と追証は別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証拠金と追証は別物。</strong><br>委託証拠金は、先物・オプション取引で差し入れる担保です。信用取引で維持率が下がったときに差し入れる追証（追加保証金）とは、取引の種類も目的も異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。先物取引やオプション取引を行う顧客は、取引の担保として委託証拠金を差し入れます。証拠金の必要額は、取引の危険度にもとづいて計算されます（現在はVaR方式などが使われています）。一方、追証（追加保証金）は信用取引の用語で、建玉の評価損などにより委託保証金の維持率が20％を下回ったときに、不足分を追加で差し入れるものです。デリバティブ取引でも証拠金が不足すれば追加の差入れが必要になりますが、信用取引の追証と同じ手続ではありません。用語の対応を「信用取引＝保証金」「デリバティブ＝証拠金」と整理しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「保証金（信用取引）」と「証拠金（先物・オプション）」は、試験で入れ替えられやすい用語です。どの取引の言葉かを意識して読みましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;委託証拠金;追証;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p125/index.html"
@@ -2228,8 +2228,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "維持率低下→強制決済。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>追証に応じない等の場合、証券会社は建玉を強制的に決済（ロスカット）し得ます。勧誘時に説明すべき信用取引リスクとして、強制決済の可能性を一言で言えるか確認してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "追証を入れなければ強制決済。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>追証を入れなければ強制決済。</strong><br>信用取引で委託保証金の維持率が一定の水準を下回り、追証を期限までに差し入れなかった場合などには、建玉が強制的に決済されることがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信用取引では、建玉の評価損が増えると委託保証金の維持率が下がります。維持率が20％を下回った場合、顧客は所定の期限までに追証を差し入れて維持率を回復させなければなりません。追証を期限までに差し入れなかった場合、証券会社は顧客の計算で建玉を反対売買し、強制的に決済することができます。強制決済によって確定した損失は顧客の負担となり、保証金で足りない分は顧客が支払わなければなりません。信用取引は預けたお金以上の損失が出る可能性がある取引である、という点を理解しておくことが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「維持率20％割れ→追証→期限までに入れない→強制決済」の流れを覚えましょう。信用取引の損失は委託保証金の額を超えることがある点も重要です。</p></section>\n    </div>",
       "tags": "二種;〇×;強制決済;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p126/index.html"
@@ -2239,15 +2239,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 127,
       "field": "fil",
-      "text": "上場有価証券の発行者は、四半期報告書を内閣総理大臣に提出しなければならない。",
+      "text": "上場会社等は、事業年度の前半6か月について、半期報告書を内閣総理大臣に提出しなければならない。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "四半期報告書＝継続開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>四半期報告書は継続開示の一環で、有価証券報告書とあわせて定期的に提出されます。第118問の継続開示と合わせ、有報・四半期報告・適時開示を時系列で整理してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;四半期報告書;継続開示;standard",
+      "exp": "四半期報告書は廃止、半期報告書へ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>四半期報告書は廃止、半期報告書へ。</strong><br>上場会社などは、事業年度の前半6か月について半期報告書を提出しなければなりません。かつての四半期報告書は2024年4月から廃止されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法の継続開示では、事業年度ごとの有価証券報告書に加え、事業年度の開始から6か月間の状況について半期報告書を提出します。2023年の金商法改正により、上場会社に義務づけられていた四半期報告書は2024年4月1日から廃止され、上場会社も半期報告書を提出する形に一本化されました。ただし、四半期ごとの情報開示がなくなったわけではなく、第1・第3四半期の業績は、取引所の規則にもとづく四半期決算短信で開示されます。法律にもとづく開示（法定開示）と、取引所の規則にもとづく開示（適時開示）の違いを意識しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>継続開示書類は「有価証券報告書（年1回）」「半期報告書（年1回・前半6か月分）」「臨時報告書（随時）」です。四半期報告書の廃止は最新の改正として出題されやすい論点です。</p></section>\n    </div>",
+      "tags": "二種;〇×;半期報告書;継続開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p127/index.html"
     },
@@ -2262,8 +2262,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "私募＝人数制限あり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>少人数私募には50人未満等の人数要件があり、超過するとみなし公募となり得ます。私募50人未満と51人以上で、届出義務がどう変わるか分岐図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "少人数私募には人数の上限がある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>少人数私募には人数の上限がある。</strong><br>少人数私募は、取得勧誘の相手方が49名以下の場合に認められる私募です。人数の上限がないとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。少人数私募は、取得勧誘の相手方が多数でない（50名未満、つまり49名以下）ことを要件とする私募の類型です。あわせて、取得者がさらに多数の者へ転売しないよう、譲渡を一括して行う場合以外は制限するなどの転売制限が付けられます。人数の上限を超えて勧誘すれば、私募の要件を満たさず「募集（公募）」として扱われ、発行総額が1億円以上であれば原則として有価証券届出書の提出が必要になります。なお、人数を数える期間は、過去6か月以内に同じ種類の有価証券を発行した分を通算するなど、分割して上限を逃れることも防がれています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「公募＝50名以上への勧誘」「少人数私募＝49名以下」という境目の数字は確実に覚えましょう。「上限なし」「50名以上でも可」はひっかけです。</p></section>\n    </div>",
       "tags": "二種;〇×;少人数私募;みなし公募;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p128/index.html"
@@ -2279,8 +2279,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "自己株買付＝上限あり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己株の取得には会社法・金商法上の上限や手続の制限があり、無制限にはできません。自己株式・自己株券買付・庫藏株式の関係を3語で説明できるか確認してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "自己株式の取得には手続と財源規制。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己株式の取得には手続と財源規制。</strong><br>会社が自己株式を取得するには、株主総会の決議などで取得する株式数の上限などを定める必要があり、分配可能額の範囲内でしか取得できません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法第156条は、株式会社が株主との合意によって自己株式を取得する場合、あらかじめ株主総会の決議によって、取得する株式の数の上限、取得価額の総額、取得できる期間（1年以内）を定めなければならないとしています。定款に定めがあれば、市場取引などによる取得を取締役会の決議で行うこともできます。また、自己株式の取得は株主に会社の財産を払い戻すことと同じ効果があるため、配当と同様に分配可能額の範囲内でしか行えません（財源規制）。上場会社が自己株式を取得した場合には、金商法にもとづいて自己株券買付状況報告書を提出します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>自己株式の取得は「株主総会決議（株数の上限・総額・期間）」と「財源規制（分配可能額の範囲内）」の2つの枠で制限される、と覚えましょう。取得した自己株式には議決権も配当もありません。</p></section>\n    </div>",
       "tags": "二種;〇×;自己株券買付;自己株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p129/index.html"
@@ -2296,8 +2296,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "マネロン＝犯罪収益の隠蔽。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>マネロン対策は犯収法・取引時確認等と連動し、金融機関の重要コンプラ課題です。犯収法・取引時確認・疑わしい取引届出を1枚のコンプラ地図にまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "マネロン＝犯罪収益の出所を隠すこと。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>マネロン＝犯罪収益の出所を隠すこと。</strong><br>マネー・ローンダリング（資金洗浄）とは、犯罪で得た資金の出所を隠し、正当な取引で得た資金であるかのように見せかける行為です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。マネー・ローンダリングは、たとえば詐欺や薬物取引で得た資金を、他人名義の口座を転々とさせたり、株式や不動産などに替えたりして、出所をわからなくする行為です。資金の流れが追えなくなると、犯罪の摘発や被害の回復が難しくなり、さらなる犯罪の資金にも使われてしまいます。証券口座はまとまった資金を動かせるため、マネー・ローンダリングに利用されるおそれがあります。そのため犯罪収益移転防止法は、証券会社などに対し、取引時確認、記録の作成・保存、疑わしい取引の届出を義務づけ、不正な資金の流入を入口で防ぐ仕組みを設けています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>マネロン対策の3本柱「取引時確認」「記録の作成・保存（7年）」「疑わしい取引の届出」を、犯収法の義務として整理しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;マネーロンダリング;犯罪収益移転防止法;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p130/index.html"
@@ -2313,8 +2313,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "特定口座＝源泉ありで申告不要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定口座は課税口座ですが源泉徴収ありなら原則確定申告不要、NISAの非課税とは別制度です。NISA（非課税）・特定口座（課税・申告簡便）・一般口座（課税・申告必要）を3行で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "源泉徴収ありの特定口座は申告不要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>源泉徴収ありの特定口座は申告不要。</strong><br>特定口座で「源泉徴収あり」を選ぶと、証券会社が譲渡益にかかる税金を差し引いて納めてくれるため、原則として確定申告をしなくても済みます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。特定口座は、証券会社が顧客に代わって、上場株式などの1年間の売買損益を計算してくれる口座です。「源泉徴収あり」を選ぶと、譲渡益が出るたびに20.315％（所得税15％・復興特別所得税0.315％・住民税5％）の税金が差し引かれ、証券会社が納付します。この場合、原則として確定申告は不要です。「源泉徴収なし（簡易申告口座）」を選んだ場合は、証券会社が作成する年間取引報告書を使って、自分で確定申告を行います。なお、源泉徴収ありの口座でも、ほかの口座の損失と損益通算したい場合や、損失を翌年以降に繰り越したい場合（繰越控除）には、確定申告をする必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場株式等の譲渡益の税率20.315％の内訳（所得税15％・復興特別所得税0.315％・住民税5％）と、源泉徴収あり／なしの違いを表にしておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;特定口座;NISA;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p131/index.html"
@@ -2330,8 +2330,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "NISA＝枠・対象に制限。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>NISAは対象商品・枠・上限が法令で定められ、すべての商品が非課税になるわけではありません。新NISAのつみたて枠・成長枠・年間120万円上限を声に出して確認してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "NISAには投資枠と対象商品の制限がある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>NISAには投資枠と対象商品の制限がある。</strong><br>NISAは、一定の投資枠の範囲内で購入した上場株式や投資信託などの配当や譲渡益が非課税になる制度です。すべての商品を無制限に非課税で保有できるわけではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。2024年から始まった現在のNISAでは、年間の投資枠が「つみたて投資枠」120万円と「成長投資枠」240万円の合計360万円、生涯の非課税保有限度額が1,800万円（うち成長投資枠は1,200万円まで）と決められています。非課税で保有できる期間は無期限です。対象商品にも制限があり、つみたて投資枠は長期の積立・分散投資に適した一定の投資信託に限られ、成長投資枠も上場株式や投資信託が中心で、整理銘柄や一部の投資信託などは対象外です。また、NISA口座で生じた損失は、他の口座の利益と損益通算することができません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>NISAの数字「年間360万円（つみたて120万円＋成長240万円）」「生涯1,800万円（成長は1,200万円まで）」「期間は無期限」をまとめて覚えましょう。損益通算ができない点もよく問われます。</p></section>\n    </div>",
       "tags": "二種;〇×;NISA;特定口座;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p132/index.html"
@@ -2347,8 +2347,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "証拠金≠保証金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>証拠金はデリバ取引の担保、保証金は信用取引の担保で、商品が異なる別制度です。「デリバ＝証拠金」「信用＝保証金」の2列ラベルを付け直してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "証拠金（デリバ）と保証金（信用）は別。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証拠金（デリバ）と保証金（信用）は別。</strong><br>証拠金は先物・オプション取引で差し入れる担保、委託保証金は信用取引で差し入れる担保です。同一のものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。信用取引の委託保証金は、証券会社から借りた資金や株式の担保で、約定価額の30％以上かつ30万円以上が必要とされます。維持率が20％を下回ると追証が必要になります。先物・オプション取引の証拠金は、取引の履行を確保するための担保で、取引全体のリスクにもとづいて必要額が計算されます。日々の値洗いで損失が出て証拠金が不足すれば、追加の差入れが必要です。どちらも「担保」ですが、対象となる取引、必要額の決め方、管理の仕組みが異なる別の制度です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「信用取引＝委託保証金・追証」「先物・オプション＝証拠金・値洗い」と、取引ごとの用語をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;証拠金;保証金;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p133/index.html"
@@ -2364,8 +2364,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "代用証券＝掛目付き算入。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>代用証券は現金の代わりに株式等を掛目付きで保証金に算入する制度です。時価100万円×掛目80％＝80万円算入、の計算例を1回やってみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "代用有価証券は時価×掛目で評価。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>代用有価証券は時価×掛目で評価。</strong><br>信用取引の委託保証金は、現金の代わりに株式や債券などの有価証券（代用有価証券）で差し入れることができ、その評価額は時価に一定の掛目をかけて計算されます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。代用有価証券として差し入れた株式などは、価格が変動するため、時価そのままではなく、時価に掛目（代用掛目）をかけた額が保証金として評価されます。たとえば上場株式の掛目は時価の80％以内、国債は95％以内などとされています。代用有価証券の価格が下がると、保証金の評価額も下がります。保有している建玉の評価損と代用有価証券の値下がりが同時に起きると、維持率が急に下がって追証が必要になることがあります。代用有価証券は現金と同じ価値として扱われるわけではない点に注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>代用掛目の目安「上場株式80％・国債95％」を押さえ、代用有価証券の値下がりでも追証が発生し得ることを理解しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;代用証券;保証金;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p134/index.html"
@@ -2381,8 +2381,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "制度信用＝取引所制度。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>制度信用は取引所の標準化された貸株制度に基づく信用取引で、一般信用と対比されます。制度信用と一般信用を、貸株の調達方法の1列で比較表にしてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "制度信用＝取引所の規則で条件が決まる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>制度信用＝取引所の規則で条件が決まる。</strong><br>制度信用取引は、取引所の規則によって、対象銘柄、弁済期限（6か月）、品貸料などが決められている信用取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。制度信用取引では、取引所が選定した制度信用銘柄が対象となり、弁済期限は最長6か月と決められています。証券会社は、資金や株券が不足したときに証券金融会社から借りる「貸借取引」を利用できるため、信用売りもしやすい仕組みです。一般信用取引は、顧客と証券会社が弁済期限や金利などの条件を自由に決めて行う信用取引で、制度信用銘柄以外の銘柄も対象にできます。ただし、貸借取引は利用できないため、信用売りができる銘柄は証券会社が株を調達できるものに限られます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「制度信用＝取引所が条件を決める・弁済期限6か月・貸借取引が使える」「一般信用＝顧客と証券会社が条件を決める」と対比で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;制度信用取引;一般信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p135/index.html"
@@ -2398,8 +2398,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "空売り＝未保有の売付け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>空売りは信用売り等で未保有の証券を売り、後で買い戻す取引で、現物売却とは異なります。現物売却・信用買い・信用売り（空売り）を3行で書き分けられるか確認してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "空売り＝持っていない株を売ること。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>空売り＝持っていない株を売ること。</strong><br>空売りとは、自分が保有していない有価証券を、借りるなどして売り付ける取引です。株価が下がったときに買い戻して利益を得ることを狙います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信用取引の信用売り（売建て）は空売りの代表例で、証券会社から株式を借りて売り、後で買い戻して返済します。売った価格より安く買い戻せればその差額が利益になり、高く買い戻すことになれば損失になります。空売りは株価の下落を加速させるおそれがあるため、規制が設けられています。たとえば、空売りであることを明示して注文すること、株を借りる手当てをしないまま売る「裸の空売り」の禁止、一定の価格以下での空売りの制限（価格規制）などです。理論上、株価の上昇には上限がないため、空売りの損失も上限がない点に注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>空売り規制のキーワード「空売りの明示」「裸の空売りの禁止」「価格規制」を押さえましょう。信用売りは株を借りて売る取引だ、と仕組みで理解すると覚えやすくなります。</p></section>\n    </div>",
       "tags": "二種;〇×;空売り;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p136/index.html"
@@ -2415,8 +2415,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "臨報＝重要事実の都度開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>臨時報告書は都度開示の手段で、四半期報告書等の定期開示と役割が異なります。第127問の四半期報告書と合わせ、定期開示と臨時開示の違いを整理してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "臨時報告書＝重要な事象が起きたら随時。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>臨時報告書＝重要な事象が起きたら随時。</strong><br>臨時報告書は、上場会社などに合併や代表取締役の異動などの重要な事象が起きたときに、遅滞なく提出する継続開示書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第24条の5第4項により、有価証券報告書を提出する会社は、内閣府令で定める一定の事象が生じたときに、遅滞なく臨時報告書を内閣総理大臣（財務局）に提出しなければなりません。主な事象には、主要株主や代表取締役の異動、合併や会社分割などの組織再編、重要な災害の発生、多額の損失の発生などがあります。有価証券報告書や半期報告書は決まった時期にしか提出されないため、その間に起きた重要な変化を投資家に知らせるのが臨時報告書の役割です。取引所の規則にもとづく適時開示とあわせて、投資家に情報が迅速に届くよう工夫されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>継続開示書類を「定期（有価証券報告書・半期報告書）」と「随時（臨時報告書）」に分けて整理しましょう。臨時報告書の提出は「遅滞なく」です。</p></section>\n    </div>",
       "tags": "二種;〇×;臨時報告書;継続開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p137/index.html"
@@ -2432,8 +2432,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "偽計＝詐術で相場変動。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>偽計行為は不公正取引の一類型で、説の流布・相場操縦等と手段で区別します。不公正取引4類型を「手段のキーワード1つ」ずつ付けて対比してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "偽計＝人をだます策略で相場を動かす。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>偽計＝人をだます策略で相場を動かす。</strong><br>偽計とは、人をだましたり誤解させたりする策略のことで、有価証券の売買のためや相場を変動させる目的で偽計を用いることは、金商法第158条で禁止されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第158条は、有価証券の募集・売買などのため、または相場を変動させる目的で、風説を流布すること、偽計を用いること、暴行・脅迫をすることを禁止しています。偽計の例としては、架空の取引や実態のない業務提携を発表して株価をつり上げるようなことが挙げられます。偽計は、うその情報を広める風説の流布と似ていますが、より広く、他人を欺くための計略全般を指します。どちらも投資家の判断をゆがめ、市場の公正さを損なう不公正取引であり、刑事罰と課徴金の対象になります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>第158条の禁止行為は「風説の流布」「偽計」「暴行・脅迫」の3つです。目的要件（売買のため・相場を変動させる目的）とあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;偽計行為;不公正取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p138/index.html"
@@ -2449,8 +2449,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "内管責＝社内管理の中核。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内管責はコンプライアンス・利益相反管理等の社内管理体制の中核を担う役員等です。外務員・コンプライアンス・内部管理責任者の役割を3行で書き分けてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部管理責任者は営業の適正を管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部管理責任者は営業の適正を管理。</strong><br>内部管理責任者は、日本証券業協会の規則にもとづき、営業単位ごとに置かれ、法令や規則が守られているかを管理する責任者です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の規則は、協会員に対し、内部管理の責任者を置くことを求めています。会社全体の内部管理を統括する役員として「内部管理統括責任者」を置き、支店などの営業単位ごとに「内部管理責任者」を置いて、営業活動が法令や規則に沿って行われているかを管理させます。内部管理責任者は、外務員の勧誘や取引の状況をチェックし、問題があれば是正を求める役割を担います。また、営業単位ごとに「営業責任者」も置かれ、営業の推進と内部管理の両面から業務の適正が図られます。内部管理責任者になるには、協会の資格試験に合格する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>協会規則の責任者「内部管理統括責任者（会社全体・役員）」「内部管理責任者（営業単位ごと）」「営業責任者（営業単位ごと）」の3つを区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;内部管理責任者;コンプライアンス;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p139/index.html"
@@ -2466,8 +2466,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "テロ資金≠マネロン。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>テロ資金供与とマネロンは別概念ですが、犯収法で併せて対策対象とされています。第130問のマネロンと並べ、定義の違いと共通の対策法令を1枚にまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "テロ資金供与とマネロンは別の概念。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>テロ資金供与とマネロンは別の概念。</strong><br>テロ資金供与はテロ行為のために資金を提供すること、マネー・ローンダリングは犯罪で得た資金の出所を隠すことで、別の概念です。どちらも犯罪収益移転防止法などで対策の対象になっています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。マネー・ローンダリングは、すでに犯罪で得た「汚れた資金」を、正当な資金に見せかける行為です。これに対してテロ資金供与は、テロ行為を行うために資金を提供する行為で、資金そのものは合法的に得たお金であることもあります。資金の流れの向きが逆である点が大きな違いです。両者は性質が異なるものの、資金の流れを追跡し、不正な取引を入口で防ぐという対策の方法は共通しています。そのため、犯罪収益移転防止法の取引時確認や疑わしい取引の届出は、どちらへの対策にもなります。国際的にもFATF（金融活動作業部会）が、両方をあわせた対策の基準を定めています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「マネロン＝犯罪収益を洗う（出所を隠す）」「テロ資金供与＝テロのために資金を送る（使い道が問題）」と、資金の向きで区別しましょう。国際基準を定める機関としてFATFの名前も覚えておきます。</p></section>\n    </div>",
       "tags": "二種;〇×;テロ資金供与;マネーロンダリング;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p140/index.html"
@@ -2483,8 +2483,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "上場株＝公開市場で売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>上場株式は取引所の公開市場で売買され、継続開示等の論点が試験に出ます。上場株式と非上場株を、売買の場・開示義務の2列で比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "上場株式＝取引所で売買される株式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>上場株式＝取引所で売買される株式。</strong><br>上場株式は、金融商品取引所の審査を経て上場し、取引所の市場で誰でも売買できるようになった株式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式を上場するには、会社が取引所の定める上場審査基準（株主数、流通株式の比率、時価総額、利益の額、事業の継続性など）を満たし、審査を通過する必要があります。上場すると、取引所の市場で不特定多数の投資家が株式を売買できるようになり、株式の流動性が大きく高まります。その代わりに上場会社は、金商法にもとづく有価証券報告書などの継続開示や、取引所の規則にもとづく適時開示の義務を負います。また、上場後も上場維持基準を満たせなくなると、上場廃止になることがあります。上場廃止が決まった銘柄は、一定期間「整理銘柄」に指定されたうえで売買されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場の流れ「上場審査→上場（開示義務の開始）→上場維持基準→（満たさなければ）監理銘柄・整理銘柄→上場廃止」を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;上場株式;新規公開;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p141/index.html"
@@ -2500,8 +2500,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "株主名簿≠受益人名簿。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株主名簿は株式会社の株主管理帳簿で、投信の受益人名簿とは別物です。第112問の議決権・第113問の株主総会と合わせ、株主名簿の役割を1行で説明してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株主名簿は株式会社が備える名簿。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株主名簿は株式会社が備える名簿。</strong><br>株主名簿は、株式会社が株主の氏名・住所・保有株式数などを記録して備え置く名簿で、投資信託の受益者の管理とは別のものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。株主名簿は会社法にもとづいて株式会社が作成するもので、会社は株主名簿に記載された株主に対して、株主総会の招集通知を送ったり配当を支払ったりします。株式を譲り受けた人は、株主名簿の名義書換えを受けることで、会社に対して株主であることを主張できるようになります。上場株式の場合は振替制度のもとで、証券保管振替機構（ほふり）から会社への通知（総株主通知）にもとづいて株主名簿が書き換えられます。投資信託の受益者の管理は、委託会社や販売会社の帳簿・振替口座簿で行われ、株主名簿とは根拠となる法律も目的も異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場株式の株主の確定は「振替口座簿→ほふりの総株主通知→株主名簿の書換え」という流れです。権利確定日（基準日）に株主名簿に載っている株主が配当などを受けられます。</p></section>\n    </div>",
       "tags": "二種;〇×;株主名簿;議決権;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p142/index.html"
@@ -2517,8 +2517,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "OP＝権利の売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>オプションは権利の売買で、先物の義務取引とは性質が異なります。第123問の先物と並べ、「義務か権利か」を声に出して対比してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "オプション＝売買する「権利」。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>オプション＝売買する「権利」。</strong><br>オプション取引は、将来の一定の期日などに、決められた価格で原資産を買う権利（コール）や売る権利（プット）を売買する取引です。買い手は義務ではなく権利を持ちます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。オプションの買い手は、売り手にプレミアム（オプション料）を支払う代わりに、権利を行使するか放棄するかを自由に選べます。有利なときだけ権利を行使し、不利なときは放棄すればよいので、買い手の損失は支払ったプレミアムに限られます。一方、オプションの売り手は、プレミアムを受け取る代わりに、買い手が権利を行使したら応じる義務を負います。そのため売り手の利益はプレミアムに限られる一方、損失は大きくなる可能性があります。売買の義務を双方が負う先物取引とは、この点が根本的に異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>オプションの損益の形「買い手＝損失はプレミアムまで・利益は大きくなり得る」「売り手＝利益はプレミアムまで・損失は大きくなり得る」を図で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;オプション取引;先物取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p143/index.html"
@@ -2534,8 +2534,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一般信用＝個別貸株調達。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一般信用は個別貸株調達、制度信用は取引所制度に基づく標準型です。制度信用と一般信用を、貸株の調達方法の1列で比較表にしてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "一般信用＝条件を当事者で決める。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一般信用＝条件を当事者で決める。</strong><br>一般信用取引は、顧客と証券会社が弁済期限や金利などの条件を自由に決めて行う信用取引で、信用売りに使う株式は証券会社が自ら調達します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。一般信用取引は、取引所が条件を定める制度信用取引と異なり、顧客と証券会社の間で弁済期限、金利、貸株料などを決めて行います。対象銘柄も制度信用銘柄に限られず、証券会社が選んだ銘柄で取引でき、弁済期限を無期限とすることも可能です。ただし、制度信用取引のように証券金融会社からの貸借取引を利用できないため、信用売りをするための株式は、証券会社が自社の在庫や他の顧客・機関投資家などから個別に調達します。そのため、一般信用取引で信用売りできる銘柄や株数は限られることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「制度信用＝取引所が条件を決める・弁済期限6か月・貸借取引あり」「一般信用＝当事者が条件を決める・期限は自由・貸借取引なし」を表にしましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;一般信用取引;制度信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p144/index.html"
@@ -2551,8 +2551,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "助言業＝判断は顧客。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>助言業は助言のみで、一任業のように判断を委任するものではありません。助言業・一任業・仲介業を「誰が最終判断するか」の1列で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資助言は最終判断が顧客。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資助言は最終判断が顧客。</strong><br>投資助言・代理業のうち投資助言は、有価証券の価値や投資判断について助言する業務で、助言を受けて実際に売買するかどうかは顧客自身が判断します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資助言は、顧客と投資顧問契約を結び、株式などの価値や投資判断について助言を行う業務です。助言業者は「この銘柄を買うのがよい」といった助言はできますが、顧客の資金を預かって運用したり、顧客に代わって売買の判断を下したりすることはできません。これに対し、投資一任契約では、顧客が投資判断の全部または一部を業者に任せ、業者が顧客に代わって判断し運用します。こちらは投資運用業の登録が必要です。最終的な判断を誰が行うかが、投資助言と投資一任の大きな違いです。投資顧問契約にはクーリング・オフが適用される点も押さえておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「投資助言（判断は顧客）＝投資助言・代理業」「投資一任（判断は業者）＝投資運用業」と、判断する人と登録の種類をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投資助言業;投資一任契約;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p145/index.html"
@@ -2568,8 +2568,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "店頭＝取引所以外。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>店頭売買は取引所以外（OTC）での売買で、上場市場取引とは別です。上場市場・店頭売買・PTSを、売買の場の3行で書き分けてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "店頭売買＝取引所の外での売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>店頭売買＝取引所の外での売買。</strong><br>店頭売買（店頭取引）とは、金融商品取引所の市場を通さずに、証券会社と顧客などの間で直接行う売買のことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。取引所の市場では、多数の売り注文と買い注文を集めて、価格優先・時間優先の原則などにより売買を成立させます（取引所取引）。これに対し店頭取引は、証券会社が顧客の相手方となって、両者の合意した価格で売買する（相対取引）のが典型です。債券の多くは、取引所ではなく店頭で売買されています。また、証券会社が運営する私設取引システム（PTS）での取引も、取引所の市場以外で行われる取引です。取引の場所によって、価格の決まり方や手数料の仕組みが異なることを理解しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「取引所取引＝多数の注文を集めて成立（オークション）」「店頭取引＝相対で価格を決める」と区別しましょう。債券の取引は店頭取引が中心、という点も頻出です。</p></section>\n    </div>",
       "tags": "二種;〇×;店頭売買;店頭有価証券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p146/index.html"
@@ -2585,8 +2585,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "少額公募≠私募。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>少額公募は小口向け公募で簡易届出、私募は不特定多数への勧誘制限がある別制度です。公募・私募・少額公募・みなし公募を発行形態の分岐図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "少額公募は公募の一種、私募とは別。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>少額公募は公募の一種、私募とは別。</strong><br>少額公募は、発行総額が1億円未満の公募（募集・売出し）のことで、有価証券届出書の提出が免除される場合があります。勧誘の相手を限る私募とは別の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。有価証券の募集・売出しを行う際は原則として有価証券届出書の提出が必要ですが、発行価額または売出価額の総額が1億円未満の場合は、届出書の提出が不要とされています（少額募集等）。ただし、1,000万円を超える場合は、有価証券通知書の提出が必要です。少額公募は、多数の投資家に勧誘するという意味では公募であり、金額が小さいために手続が軽くされているものです。一方、私募は、適格機関投資家だけや49名以下など、勧誘する相手を限ることで募集にあたらないとされるものです。届出が不要になる理由がまったく異なるので、同じ制度ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>届出が不要になる2つのルート「金額が小さい（1億円未満の少額募集）」と「相手が限られる（私募）」を区別しましょう。1,000万円超で有価証券通知書が必要という数字も押さえます。</p></section>\n    </div>",
       "tags": "二種;〇×;少額公募;私募;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p147/index.html"
@@ -2602,8 +2602,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "登録金機≠第一種業者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>登録金機は銀行等の登録で業務範囲に制限があり、証券会社の第一種業とは異なります。証券会社・登録金機・第二種業者を、登録種別と業務範囲の2列で比較してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "登録金融機関は証券会社と別の業態。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>登録金融機関は証券会社と別の業態。</strong><br>登録金融機関は、銀行や保険会社などが金商法の登録を受けて、投資信託の販売など一定の証券業務を行うものです。証券会社（第一種金融商品取引業者）とは行える業務が異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。銀行などの金融機関は、銀証分離の考え方から、原則として有価証券関連業を行うことができません（金商法第33条）。ただし例外として、国債などの公共債の売買、投資信託の販売、金融商品仲介業務など、法律で認められた業務については、内閣総理大臣の登録を受けて行うことができます。この登録を受けた金融機関が登録金融機関です。第一種金融商品取引業者（証券会社）は、株式の売買の取次ぎや引受けなど幅広い業務を行えますが、登録金融機関が株式の売買を取り次ぐことは原則としてできません。登録金融機関で外務行為を行う人も、外務員登録が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「銀行は原則として証券業務ができない（第33条）」「例外として公共債・投資信託の販売などは登録で可能（登録金融機関）」と、原則と例外で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;登録金融機関;第一種金融商品取引業;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p148/index.html"
@@ -2618,9 +2618,9 @@ const PRACTICE_QUESTIONS = {
         "正しい",
         "誤っている"
       ],
-      "ans": 0,
-      "exp": "半期報告書＝旧制度・廃止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>半期報告書は旧制度の6か月ごとの定期開示で、現行は四半期報告書が中心です。第127問の四半期報告書と合わせ、半期（旧）・四半期（現行）・有報（年次）を整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "ans": 1,
+      "exp": "廃止されたのは四半期報告書。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>廃止されたのは四半期報告書。</strong><br>2023年の金商法改正で、廃止されたのは四半期報告書のほうです。2024年4月から、上場会社も半期報告書を提出する形に一本化されました。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。かつては、上場会社は3か月ごとの四半期報告書を、それ以外の継続開示会社は半期報告書を提出していました。開示の負担を見直す2023年の金商法改正により、四半期報告書は2024年4月1日以降に始まる四半期から廃止され、上場会社も事業年度の前半6か月について半期報告書を提出することになりました。したがって現在の制度では、半期報告書は廃止されたどころか、上場会社を含む継続開示会社が提出する重要な定期開示書類です。四半期ごとの業績は、取引所の規則にもとづく四半期決算短信で引き続き開示されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>現行の定期開示は「有価証券報告書（年次）」と「半期報告書（中間期）」の2本立てです。古い知識のまま「四半期報告書」を前提にした選択肢には注意しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;半期報告書;継続開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p149/index.html"
@@ -2636,8 +2636,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分別金信託＝受益者は顧客。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客金銭を信託して保全する方式で、受益者は顧客です。合算禁止・顧客分別金信託・有価証券の分別管理を、対象資産別に3行で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客分別金信託の受益者は顧客。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客分別金信託の受益者は顧客。</strong><br>顧客分別金信託は、証券会社が顧客から預かった金銭を信託銀行などに信託するもので、信託の利益を受ける受益者は顧客です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。顧客分別金信託では、証券会社が委託者として、顧客に返還すべき金銭（顧客分別金）を信託銀行などに信託し、顧客を元本の受益者とします。こうすることで、信託された財産は法律上、証券会社の財産から切り離され、証券会社が破綻しても顧客のために使われます。実際には、顧客一人ひとりが手続をする必要がないよう、弁護士などが「受益者代理人」となり、証券会社が破綻した場合には顧客に代わって権利を行使して、信託財産を顧客に返還する仕組みになっています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客分別金信託の登場人物「委託者＝証券会社」「受託者＝信託銀行など」「受益者＝顧客」「受益者代理人＝弁護士など」を整理しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;顧客分別金信託;信託保全;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p150/index.html"
@@ -2653,8 +2653,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "IPO≠TOB。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>新規公開（IPO）は初上場の売出し、TOBは既上場株の買付けで別イベントです。第98問の公開買付け制度と並べ、IPOとTOBを「いつ・誰が・何をするか」で比較してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "IPOとTOBは別の制度。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>IPOとTOBは別の制度。</strong><br>新規公開（IPO）は、未上場の会社が株式を取引所に上場し、広く投資家に株式を売り出すことです。上場株式などを市場外で買い集める公開買付け（TOB）とは別の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。新規公開では、上場審査を通過した会社が、上場に合わせて新株を発行したり（公募）、既存の株主が株式を売り出したり（売出し）して、株式を広く投資家に分配します。公募価格は、主幹事証券会社が投資家の需要を調べるブックビルディング方式などで決めるのが一般的です。公開買付けは、すでに株式を持っている株主から、買付けの条件を公告して株式を買い集める手続です。新規公開は「株式を投資家に広く配る」場面、公開買付けは「株式を集める」場面であり、資金と株式の流れが逆向きです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>IPOの公募価格の決め方「ブックビルディング方式（需要積上げ方式）」と「入札方式」を押さえましょう。IPO＝分配、TOB＝買集め、と方向で区別すると混同しません。</p></section>\n    </div>",
       "tags": "二種;〇×;新規公開;公開買付け;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p151/index.html"
@@ -2669,9 +2669,9 @@ const PRACTICE_QUESTIONS = {
         "正しい",
         "誤っている"
       ],
-      "ans": 0,
-      "exp": "総合口座＝新NISAの器。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>証券総合口座はつみたて・成長枠を合算し年間120万円まで非課税保有できる新NISAの器です。（外務員必携·要項で根拠条文を確認してください。証券総合口座・NISA・特定口座の階層図を白紙から書いてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "ans": 1,
+      "exp": "証券総合口座はNISA口座ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証券総合口座はNISA口座ではない。</strong><br>証券総合口座は、株式や投資信託などの取引と資金の管理をまとめて行う一般的な証券口座です。NISAの非課税枠を統合した口座ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。証券総合口座は、株式・債券・投資信託などの取引をひとつの口座で行えるようにしたもので、口座に入っているお金は、MRF（マネー・リザーブ・ファンド）などで自動的に運用され、商品を買うときの代金に充てられる仕組みが一般的です。NISAは、証券会社などで別に開設する「非課税口座」で取引した場合にだけ配当や譲渡益が非課税になる制度で、現在のNISAの年間投資枠はつみたて投資枠120万円と成長投資枠240万円の合計360万円です。証券総合口座そのものは課税の口座であり、NISAとは制度も非課税枠の考え方もまったく異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>口座の種類を「証券総合口座（取引と資金管理の口座）」「特定口座・一般口座（課税の計算方法の違い）」「NISA口座（非課税口座）」に分けて整理しましょう。NISAの年間投資枠は360万円です。</p></section>\n    </div>",
       "tags": "二種;〇×;証券総合口座;NISA;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p152/index.html"
@@ -2687,8 +2687,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "配当＝限度額内。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>剰余金の配当は会社法上の限度内で株主総会等の決議により行われます。第101問の中間配当と合わせ、配当の決議機関と限度額を整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "配当は分配可能額の範囲内で。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>配当は分配可能額の範囲内で。</strong><br>剰余金の配当は、会社法で定められた分配可能額の範囲内でしか行うことができません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法第461条は、剰余金の配当などによって株主に交付する金銭などの帳簿価額の総額が、分配可能額を超えてはならないと定めています。会社の財産を株主に払い出しすぎると、会社にお金を貸している債権者が返済を受けられなくなるおそれがあるためです（財源規制）。分配可能額は、剰余金の額から自己株式の帳簿価額などを差し引いて計算します。また、純資産額が300万円を下回る場合には配当をすることができません。分配可能額を超えて配当した場合、受け取った株主や配当に関わった取締役などは、会社に対して返還などの責任を負います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>配当の財源規制は「分配可能額の範囲内」「純資産300万円未満なら配当不可」の2点です。自己株式の取得にも同じ財源規制がかかる点もセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;剰余金の配当;配当;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p153/index.html"
@@ -2698,14 +2698,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 154,
       "field": "solicitation",
-      "text": "金融商品仲介業は、銀行等が証券会社を媒介して金融商品を販売する業態である。",
+      "text": "金融商品仲介業は、証券会社等から委託を受けて、有価証券の売買の媒介などを行う業務である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "仲介業＝三者構造。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>仲介業は銀行・顧客・証券会社の三者構造で、登録金機とは役割が異なります。登録金機・金融商品仲介業・第一種業者を三者／二者で比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融商品仲介業＝証券会社の委託で媒介。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融商品仲介業＝証券会社の委託で媒介。</strong><br>金融商品仲介業は、証券会社などから委託を受けて、顧客と証券会社の間で有価証券の売買の媒介などを行う業務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第66条により、金融商品仲介業を行うには内閣総理大臣の登録が必要です。金融商品仲介業者は、委託元の証券会社（所属金融商品取引業者等）のために、有価証券の売買の媒介や募集・売出しの取扱いなどを行います。税理士事務所やFP事務所、地域の事業会社などが登録して、顧客を証券会社に取り次ぐ例が多く見られます。金融商品仲介業者は媒介を行うだけで、顧客から金銭や有価証券を預かることは禁止されています。契約は顧客と証券会社の間で成立し、口座も証券会社に開設されます。仲介業者が顧客に損害を与えた場合には、原則として委託元の証券会社が賠償責任を負います。なお、銀行などが同様の業務を行う場合は、登録金融機関の業務（金融商品仲介業務）として行います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金融商品仲介業者の3つのポイント「証券会社の委託を受けて媒介する」「顧客の金銭・有価証券を預かれない」「損害は原則として委託元が賠償する」を覚えましょう。外務員登録も必要です。</p></section>\n    </div>",
       "tags": "二種;〇×;金融商品仲介業;登録金融機関;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p154/index.html"
@@ -2721,8 +2721,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "一任＝判断は運用者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約では運用判断を委託者に一任し、助言業とは判断の帰属が異なります。第145問の助言業と並べ、「最終判断は誰か」の1列比較を声に出してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資一任は業者が判断する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資一任は業者が判断する。</strong><br>投資一任契約では、顧客が投資判断の全部または一部を業者に任せ、業者が顧客に代わって売買の判断を行います。最終的な売買判断を顧客が行うのは投資助言です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。投資一任契約は、顧客が業者に投資判断を一任し、業者がその判断にもとづいて顧客のために投資を行うことを内容とする契約です。業者は顧客の資産を運用するため、金商法上の投資運用業の登録が必要です。証券会社などが提供するラップ口座（ファンドラップなど）が代表例です。投資一任契約の業者には、顧客のために忠実に業務を行う義務（忠実義務）や、善良な管理者の注意をもって業務を行う義務（善管注意義務）が課されます。また、運用で損失が出ても業者が補てんすることはできません。判断を任せたからといって、損失まで業者が負うわけではない点に注意しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「投資一任＝業者が判断（投資運用業）」「投資助言＝顧客が判断（投資助言・代理業）」の区別と、ラップ口座が投資一任契約の例であることをセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投資一任契約;投資助言業;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p155/index.html"
@@ -2738,8 +2738,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "店頭有価証券＝OTC商品。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>店頭有価証券は取引所以外で売買され、PTSでも取引可能です。上場株式・店頭有価証券・店頭売買を商品と場の2軸で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "店頭有価証券＝上場していない株式など。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>店頭有価証券＝上場していない株式など。</strong><br>店頭有価証券とは、取引所に上場されていない株券などのことで、日本証券業協会の規則により、証券会社が投資勧誘を行うことは原則として禁止されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の規則でいう店頭有価証券は、国内の会社が発行した株券などのうち、取引所に上場されていないものを指します。非上場の株式は、上場株式に比べて開示される情報が少なく、売りたいときに買い手が見つからない流動性のリスクも大きいため、投資家が判断しにくい商品です。そのため協会規則は、店頭有価証券の投資勧誘を原則として禁止しています。ただし、株主コミュニティ制度を利用する場合、株式投資型クラウドファンディング、特定投資家への勧誘など、一定の例外が認められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>店頭有価証券は「原則として勧誘禁止」で、「株主コミュニティ」「株式投資型クラウドファンディング」などの例外がある、と覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;店頭有価証券;店頭売買;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p156/index.html"
@@ -2755,8 +2755,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "親子関係＝連結・開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>親会社が子会社を支配する関係は連結対象の範囲や開示内容に影響します。親会社・子会社・連結子会社を1枚のグループ図にしてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "親子会社関係は連結決算に影響。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>親子会社関係は連結決算に影響。</strong><br>親会社が子会社を支配する関係にある場合、親会社はグループ全体の財務状況を示す連結財務諸表を作成し、有価証券報告書などで開示します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。親会社と子会社は法律上は別の会社ですが、実質的には一体となって事業を行っていることが多いため、親会社の単体の決算だけでは企業グループ全体の状況がわかりません。そこで、親会社は子会社を含めたグループ全体の連結財務諸表を作成します。子会社にあたるかどうかは、議決権の過半数を持っているかだけでなく、取締役会の構成を実質的に支配しているかなど、実質的な支配関係（支配力基準）で判断されます。有価証券報告書では連結財務諸表が中心に開示され、投資家はこれによって企業グループの業績や財務の状況を判断します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>連結の範囲は「持株比率だけでなく実質的な支配で判断する（支配力基準）」と覚えましょう。重要な影響を与える関連会社には持分法が適用される点もあわせて押さえます。</p></section>\n    </div>",
       "tags": "二種;〇×;親子会社関係;連結決算;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p157/index.html"
@@ -2772,8 +2772,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "内統報告書＝財務報告の内統評価。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部統制報告書はJ-SOX関連の開示で、有価証券報告書と連動します。有価証券報告書・内部統制報告書・四半期報告書を定期開示の年表に並べてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部統制報告書は有報と併せて提出。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部統制報告書は有報と併せて提出。</strong><br>内部統制報告書は、財務報告に関する内部統制が有効に機能しているかについての経営者の評価を記載した書類で、上場会社は有価証券報告書と併せて提出します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第24条の4の4は、上場会社などに対し、事業年度ごとに、財務計算に関する書類などの適正性を確保するための体制（財務報告に係る内部統制）について評価した内部統制報告書を、有価証券報告書と併せて提出するよう求めています。内部統制報告書は、原則として公認会計士または監査法人の監査（内部統制監査）を受けなければなりません。また、有価証券報告書の記載内容が金商法令にもとづいて適正であることを経営者が確認した「確認書」の提出も求められています。これらは粉飾決算などを防ぎ、開示情報の信頼性を高めるための仕組みです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>有価証券報告書と併せて提出する書類「内部統制報告書（監査が必要）」「確認書」をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;内部統制報告書;有価証券報告書;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p158/index.html"
@@ -2789,8 +2789,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "訂正届出＝届出書の訂正。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>訂正届出書は有価証券届出書等の訂正用で、有報の継続開示とは別類です。届出書（新規公募）と有報（継続開示）の書類一覧を分けて整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "訂正届出書は「届出書」を直す書類。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>訂正届出書は「届出書」を直す書類。</strong><br>訂正届出書は、有価証券届出書の記載内容に変更や誤りがあった場合に提出する書類です。有価証券報告書を訂正するのは訂正報告書です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。有価証券届出書を提出した後、効力が発生する前に、記載すべき重要な事項に変更があった場合などには、発行者は訂正届出書を提出しなければなりません。行政から訂正を命じられて提出することもあります。訂正届出書を提出すると、届出の効力の発生日がずれることがあります。一方、すでに提出した有価証券報告書の記載に訂正すべき事項がある場合には「訂正報告書」を提出します。名前が似ているので、元の書類が「届出書（発行開示）」か「報告書（継続開示）」かで区別しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「有価証券届出書→訂正届出書」「有価証券報告書→訂正報告書」と、元の書類と訂正書類の名前を対応させて覚えましょう。届出の効力は原則として受理から15日を経過した日に発生します。</p></section>\n    </div>",
       "tags": "二種;〇×;訂正届出書;有価証券届出書;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p159/index.html"
@@ -2800,15 +2800,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 160,
       "field": "compliance",
-      "text": "譲渡性預金は、顧客金銭を銀行預金で保全する方式である。",
+      "text": "譲渡性預金（CD）は、第三者に譲渡することができる預金である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "譲渡性預金＝銀行預金で保全。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>譲渡性預金は信託保全の一手段で、顧客分別金信託とは仕組みが異なります。合算禁止・顧客分別金信託・譲渡性預金を金銭保全の3方式として整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;譲渡性預金;信託保全;standard",
+      "exp": "譲渡性預金（CD）は譲渡できる預金。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>譲渡性預金（CD）は譲渡できる預金。</strong><br>譲渡性預金（CD）は、銀行などが発行する、第三者に譲渡することができる預金です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。通常の預金は他人に譲渡することができませんが、譲渡性預金（CD：Certificate of Deposit）は、満期前でも第三者に譲渡できるようにした定期預金の一種です。主に企業や機関投資家が、短期の余裕資金を運用するために利用し、金額が大きく金利は市場の動向を反映して決まります。譲渡性預金は預金であって、金商法上の有価証券ではありません。短期金融市場（オープン市場）で取引される代表的な商品の一つで、コマーシャル・ペーパー（CP）などとあわせて出題されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>短期金融市場の商品「CD（譲渡性預金・預金）」「CP（コマーシャル・ペーパー・有価証券）」を区別しましょう。CDは預金なので有価証券ではない、という点がひっかけになります。</p></section>\n    </div>",
+      "tags": "二種;〇×;譲渡性預金;短期金融市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p160/index.html"
     },
