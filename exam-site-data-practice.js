@@ -16462,8 +16462,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ストップ高＝上限到達。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ストップ高は値幅制限の上限到達です。ストップ安（第1282問）・サーキットブレーカー（第1276問）と接続します。第1282問・第1283問・第1276問と合わせ、値幅制限／ストップ高／ストップ安を3段で比較してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ストップ高＝値幅制限の上限に到達。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストップ高＝値幅制限の上限に到達。</strong><br>ストップ高とは、値幅制限によって決められたその日の上限の価格まで、株価が上がった状態のことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所では、前日の終値などを基準値として、1日に動ける価格の幅（制限値幅）が株価の水準に応じて決められています。買い注文が殺到して株価がその上限に達すると、それより高い価格では売買できなくなります。ストップ高になった銘柄では、買い注文が売り注文を大きく上回り、買いたい人の多くが買えないことがあります。その日の取引の終わり（大引け）に、ストップ高の価格で売買を成立させ、売り注文を買い注文に比例して配分する仕組み（ストップ配分）がとられることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ストップ高は「値幅制限の上限に到達」「それより高い価格では売買できない」。基準値は原則として前日の終値です。</p></section>\n    </div>",
       "tags": "一種;〇×;ストップ高;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1281/index.html"
@@ -16479,8 +16479,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ストップ安＝下限到達。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ストップ安は値幅制限の下限到達です。ストップ高（第1281問）・空売り（第1057問）と関連して整理します。第1281問・第1283問と合わせ、ストップ高／ストップ安を「上限／下限」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ストップ安＝値幅制限の下限に到達。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストップ安＝値幅制限の下限に到達。</strong><br>ストップ安とは、値幅制限によって決められたその日の下限の価格まで、株価が下がった状態のことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。悪いニュースなどで売り注文が殺到し、株価が制限値幅の下限に達すると、それより安い価格では売買できなくなります。売りたい人の多くが売れないまま取引が終わることもあります。ストップ安が続くと、売りたくても売れない状態が何日も続き、損失が膨らむおそれがあります。信用取引の買建玉を持っている場合は、追証が発生することもあります。値幅制限は、一時的な混乱による極端な値動きを抑えるための仕組みです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ストップ安は「値幅制限の下限に到達」「それより安い価格では売買できない」。売れないリスク（流動性リスク）とも結びつけて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ストップ安;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1282/index.html"
@@ -16496,8 +16496,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "値幅制限＝1日の上下限。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>値幅制限は1日の価格変動の枠です。ストップ高・安（第1281問）・サーキットブレーカー（第1280問）と区別します。第1281問・第1280問と合わせ、値幅制限とサーキットブレーカーの違いを2行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "値幅制限＝1日の値動きの上限・下限。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>値幅制限＝1日の値動きの上限・下限。</strong><br>値幅制限とは、株価が1日に動ける範囲（上限と下限）を、前日の終値などを基準にあらかじめ決めておく取引所の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。制限値幅は株価の水準に応じて段階的に決められており、たとえば基準値が1,000円以上1,500円未満の銘柄は上下300円です。株価が高い銘柄ほど、値幅は大きくなります。値幅制限は、ニュースなどで投資家が過剰に反応し、株価が一日で極端に動くことを防ぎ、投資家に冷静に判断する時間を与えるための仕組みです。上限に達した状態をストップ高、下限に達した状態をストップ安といいます。制限値幅の表は取引所が定めています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>値幅制限の基準値は「原則として前日の終値」。上限＝ストップ高、下限＝ストップ安と対応させて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;値幅制限;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1283/index.html"
@@ -16507,14 +16507,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1284,
       "field": "products",
-      "text": "制度信用取引とは、証券会社が自己の保有株式等を顧客に貸し出して行う信用取引である。",
+      "text": "制度信用取引とは、対象銘柄や返済期限、品貸料などが取引所の規則で定められている信用取引である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "制度信用＝自己株貸出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>制度信用は証券会社の自己株貸出です。一般信用（第1277問）・信用取引（第1132問）と区別します。第1277問・第1132問・第1289問と合わせ、制度信用／一般信用を「貸出元」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "制度信用＝取引所の規則で条件が決まる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>制度信用＝取引所の規則で条件が決まる。</strong><br>制度信用取引とは、対象となる銘柄や返済期限（最長6か月）、品貸料（逆日歩）などが、取引所の規則によって決められている信用取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。制度信用取引で取引できる銘柄は、取引所が選定した制度信用銘柄に限られ、そのうち売建てもできる銘柄を貸借銘柄といいます。証券会社は、顧客に貸す資金や株式を証券金融会社から借りる貸借取引を利用できます。返済期限は最長6か月で延長はできず、期限までに反対売買や現引き・現渡しで決済する必要があります。株式が不足した場合には逆日歩が発生します。条件を顧客と証券会社が自由に決める一般信用取引とは、この点が大きく異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>制度信用取引の特徴「取引所が銘柄・条件を決める」「返済期限は最長6か月」「貸借取引を利用できる」「逆日歩が発生しうる」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;制度信用取引;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1284/index.html"
@@ -16530,8 +16530,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信用買い＝借金で買付。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用買いは資金を借りて買付します。信用売り（第1286問）・建玉（第1234問）と接続します。第1286問・第1234問・第1132問と合わせ、信用買い／信用売りを「借りるもの」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用買い＝お金を借りて買う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用買い＝お金を借りて買う。</strong><br>信用買い（買建て）とは、委託保証金を担保として証券会社から資金を借り、その資金で株式などを買い付ける信用取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信用買いでは、手元の資金の約3.3倍まで（委託保証金率30％の場合）の取引ができます。株価が上がったところで売却し（反対売買）、借りた資金を返して差額を利益とするほか、代金を払って株式を引き取る現引きで決済することもできます。資金を借りている間は金利（買方金利）がかかります。株価が下がると評価損が膨らみ、保証金の維持率が20％を下回れば追証が必要になります。少ない資金で大きな取引ができる反面、損失も大きくなることを理解しておく必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用買いの決済方法「反対売買（売って返す）」「現引き（代金を払って株を引き取る）」と、費用「買方金利」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;信用買い;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1285/index.html"
@@ -16547,8 +16547,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信用売り＝借株売却。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用売りは借株して売却（空売り）です。空売り（第1057問）・貸株（第1244問）・信用買い（第1285問）と接続します。第1057問・第1244問・第1285問と合わせ、信用売り→貸株→買戻しの流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用売り＝株を借りて売る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用売り＝株を借りて売る。</strong><br>信用売り（売建て）とは、委託保証金を担保として証券会社から株式を借り、その株式を市場で売る信用取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信用売りでは、株価が下がったところで買い戻して株式を返し（反対売買）、売った価格との差額が利益になります。手持ちの同じ銘柄の株式を渡して決済する現渡しという方法もあります。株式を借りている間は貸株料がかかり、制度信用取引で株式が不足すると逆日歩を支払うこともあります。株価が上がると損失が出ますが、株価の上昇には上限がないため、理論上は損失に限りがない点が大きなリスクです。損切りの判断が特に重要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用売りの決済方法「反対売買（買い戻して返す）」「現渡し（手持ちの株を渡す）」と、費用「貸株料・逆日歩」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;信用売り;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1286/index.html"
@@ -16564,8 +16564,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ポートフォリオ＝資産全体。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ポートフォリオは資産の組み合わせ全体です。分散投資（第1164問）・投資信託（第1061問）と接続します。第1164問・第1061問・第1290問と合わせ、ポートフォリオ→分散投資の関係を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ポートフォリオ＝保有資産の組み合わせ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ポートフォリオ＝保有資産の組み合わせ。</strong><br>ポートフォリオとは、株式・債券・投資信託・預金など、投資家が保有している金融資産の組み合わせ全体のことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。ポートフォリオ全体のリターンとリスクは、組み入れた資産の割合と、それぞれの資産の値動きの関係によって決まります。値動きの方向が異なる資産を組み合わせると、全体の価格のぶれ（リスク）を抑えることができます。このように、資産をどのような割合で組み合わせるかを決めることをアセット・アロケーション（資産配分）といいます。顧客の投資の目的や期間、リスクの許容度に合ったポートフォリオを考えることは、適合性の原則にもかなう勧誘の基本です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「ポートフォリオ＝資産の組み合わせ全体」「アセット・アロケーション＝資産配分を決めること」「分散投資＝リスクを抑える考え方」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ポートフォリオ;投資;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1287/index.html"
@@ -16580,12 +16580,12 @@ const PRACTICE_QUESTIONS = {
         "ストップ高は、値幅制限の上限価格に達した状態である。",
         "ストップ安は、値幅制限の下限価格に達した状態である。",
         "ストップ高とストップ安は、常に完全に同一の状態である。",
-        "値幅制限と関連して学ぶ概念である。",
-        "市場制度として整理する概念である。"
+        "値幅制限の基準値は、原則として前日の終値である。",
+        "ストップ高・ストップ安の価格で注文が残った場合、大引けに比例配分が行われることがある。"
       ],
       "ans": 2,
-      "exp": "ストップ高≠ストップ安。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ストップ高は上限到達、ストップ安は下限到達です。「常に完全同一」とは言えません。第1281問・第1282問・第1283問と合わせ、値幅制限→ストップ高／ストップ安の関係図を書いてください。（3）「ストップ高とストップ安は、常に完全に同一の状態である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「ストップ高は、値幅制限の上限価格に達した状態である」について、値幅制限の上限価格に達した状態である点は、第1281問の定義そのものです。ストップ高の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「ストップ安は、値幅制限の下限価格に達した状態である」について、値幅制限の下限価格に達した状態である点も、第1282問と整合する正しい記述です。ストップ安の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「値幅制限と関連して学ぶ概念である」について、値幅制限と関連して学ぶ概念である点も、第1283問と接続する正しい記述です。制度の関連として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「市場制度として整理する概念である」について、市場制度として整理する概念である点も、第1276問・第1280問と接続する正しい記述です。市場安定化制度の一環として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "ストップ高と安は向きが逆。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストップ高と安は向きが逆。</strong><br>ストップ高は値幅制限の上限まで株価が上がった状態、ストップ安は下限まで下がった状態で、向きが正反対の別の状態です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。ストップ高は買い注文が殺到して上限に達した状態、ストップ安は売り注文が殺到して下限に達した状態です。どちらも値幅制限という同じ制度から生まれますが、相場の状況はまったく逆になります。値幅制限の基準値は原則として前日の終値で、制限値幅は株価の水準に応じて決まっています。ストップ高やストップ安で注文が残った場合、大引けにその価格で売買を成立させ、比例配分する仕組みがとられることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">ストップ高は、値幅制限の上限価格に達した状態である。</span></p><p class=\"q-exp-choice-note\">ストップ高は、値幅制限によって決められたその日の上限の価格まで、株価が上がった状態です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">ストップ安は、値幅制限の下限価格に達した状態である。</span></p><p class=\"q-exp-choice-note\">ストップ安は、値幅制限によって決められたその日の下限の価格まで、株価が下がった状態です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">値幅制限の基準値は、原則として前日の終値である。</span></p><p class=\"q-exp-choice-note\">値幅制限の基準値は、原則として前日の終値であり、その価格をもとにその日の上限・下限が決まります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">ストップ高・ストップ安の価格で注文が残った場合、大引けに比例配分が行われることがある。</span></p><p class=\"q-exp-choice-note\">ストップ高・ストップ安の価格で注文が残った場合、大引けに比例配分（ストップ配分）が行われることがあります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「ストップ高＝買いが殺到・上限」「ストップ安＝売りが殺到・下限」と、基準値＝原則として前日の終値を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;ストップ高;ストップ安;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1288/index.html"
@@ -16598,14 +16598,14 @@ const PRACTICE_QUESTIONS = {
       "text": "制度信用取引・一般信用取引に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "制度信用取引と一般信用取引は、常に完全に同一の取引である。",
-        "制度信用取引は、証券会社が自己の保有株式等を顧客に貸し出して行う。",
+        "制度信用取引は、対象銘柄や返済期限などが取引所の規則で定められている。",
         "一般信用取引は、証券会社が顧客に資金のみを貸し出す取引である。",
         "いずれも現物取引の一種である。",
         "制度信用取引は、保証金の差入れが常に不要である。"
       ],
       "ans": 1,
-      "exp": "制度信用＝自己株貸出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>制度信用は自己株貸出です。両者同一・一般信用＝資金のみ・現物・保証金不要、は誤りです。第1284問・第1277問・第1132問と合わせ、制度信用／一般信用の比較表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「制度信用取引と一般信用取引は、常に完全に同一の取引である」について、『制度信用取引と一般信用取引は、常に完全に同一の取引である』という記述は誤りです。貸出元が証券会社の自己株か市場経由かで異なり、第1277問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「一般信用取引は、証券会社が顧客に資金のみを貸し出す取引である」について、『一般信用取引は、証券会社が顧客に資金のみを貸し出す取引である』という記述は誤りです。一般信用は有価証券の貸出であり、信用買いの資金貸出とは別です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも現物取引の一種である」について、『いずれも現物取引の一種である』という記述は誤りです。制度信用・一般信用はいずれも信用取引の分類であり、第1132問の信用取引に属します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「制度信用取引は、保証金の差入れが常に不要である」について、『制度信用取引は、保証金の差入れが常に不要である』という記述は誤りです。信用取引には原則として保証金（委託証拠金）の差入れが必要です。第1233問と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "制度信用は取引所の規則で条件が決まる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>制度信用は取引所の規則で条件が決まる。</strong><br>制度信用取引は、対象銘柄や返済期限（最長6か月）、品貸料などが取引所の規則で決められている信用取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。制度信用取引では、取引所が選定した銘柄を、取引所の規則で決められた条件で取引します。証券会社は、顧客に貸す資金や株式を証券金融会社から借りる貸借取引を利用できます。一般信用取引は、返済期限や金利・貸株料などを顧客と証券会社の間で決める信用取引で、無期限のものもあります。どちらも資金や株式を借りて行う取引で、委託保証金の差入れが必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">制度信用取引と一般信用取引は、常に完全に同一の取引である。</span></p><p class=\"q-exp-choice-note\">制度信用取引は取引所の規則で条件が決まり、一般信用取引は顧客と証券会社の間で条件を決めます。同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">一般信用取引は、証券会社が顧客に資金のみを貸し出す取引である。</span></p><p class=\"q-exp-choice-note\">一般信用取引でも、買建てのための資金だけでなく、売建てのための株式の貸付けも行われます。資金のみではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも現物取引の一種である。</span></p><p class=\"q-exp-choice-note\">信用取引は、資金や株式を借りて行う取引で、自分の資金で株式を売買する現物取引とは別の取引の形態です。誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">制度信用取引は、保証金の差入れが常に不要である。</span></p><p class=\"q-exp-choice-note\">制度信用取引でも一般信用取引でも、約定代金の30％以上かつ30万円以上の委託保証金の差入れが必要です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「制度信用＝取引所が条件を決める（6か月）」「一般信用＝顧客と証券会社が決める（無期限も可）」。どちらも委託保証金は必要です。</p></section>\n    </div>",
       "tags": "一種;五肢;制度信用取引;一般信用取引;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1289/index.html"
@@ -16621,11 +16621,11 @@ const PRACTICE_QUESTIONS = {
         "分散投資は、リスクを分散する考え方である。",
         "ポートフォリオと分散投資は、常に完全に同一の概念である。",
         "投資信託は、分散投資の手段となり得る。",
-        "複数の資産クラスを組み合わせる考え方と関連する。"
+        "分散投資では、値動きの異なる複数の資産を組み合わせる。"
       ],
       "ans": 2,
-      "exp": "ポートフォリオ≠分散投資。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ポートフォリオは資産全体、分散投資はリスク分散の考え方です。「常に完全同一」とは言えません。第1287問・第1164問・第1061問と合わせ、ポートフォリオ→分散投資→投信の関係を矢印3段で書いてください。（3）「ポートフォリオと分散投資は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「ポートフォリオは、複数の金融商品を組み合わせて保有する資産の全体である」について、複数の金融商品を組み合わせて保有する資産の全体である点は、第1287問の定義そのものです。ポートフォリオの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「分散投資は、リスクを分散する考え方である」について、リスクを分散する考え方である点も、第1164問と整合する正しい記述です。分散投資の趣旨として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「投資信託は、分散投資の手段となり得る」について、投資信託は分散投資の手段となり得る点も、第1061問と接続する正しい記述です。投信の役割として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「複数の資産クラスを組み合わせる考え方と関連する」について、複数の資産クラスを組み合わせる考え方と関連する点も、アセットアロケーションの基礎として正しい記述です。運用の考え方として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "ポートフォリオと分散投資は別の概念。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ポートフォリオと分散投資は別の概念。</strong><br>ポートフォリオは保有している資産の組み合わせ全体、分散投資は値動きの異なる複数の資産に投資してリスクを抑える考え方で、関係は深いものの同一の概念ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。ポートフォリオは「何をどれだけ持っているか」という資産の状態を表す言葉で、分散投資は「どのように組み合わせればリスクを抑えられるか」という投資の方法を表す言葉です。分散投資の考え方を使ってポートフォリオを組むことで、特定の資産の値下がりの影響を小さくできます。少ない金額でも多くの銘柄に分散できる投資信託は、分散投資の手段として広く使われています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">ポートフォリオは、複数の金融商品を組み合わせて保有する資産の全体である。</span></p><p class=\"q-exp-choice-note\">ポートフォリオは、株式・債券・投資信託など、投資家が保有している金融資産の組み合わせ全体です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">分散投資は、リスクを分散する考え方である。</span></p><p class=\"q-exp-choice-note\">分散投資は、複数の資産や銘柄に分けて投資することで、全体の価格変動のリスクを抑える考え方です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">投資信託は、分散投資の手段となり得る。</span></p><p class=\"q-exp-choice-note\">投資信託は、少ない金額でも多くの銘柄に分けて投資できるため、分散投資の手段として利用できます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">分散投資では、値動きの異なる複数の資産を組み合わせる。</span></p><p class=\"q-exp-choice-note\">分散投資では、値動きの方向や大きさが異なる複数の資産を組み合わせて、リスクを抑えます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「ポートフォリオ＝資産の状態（何をどれだけ）」「分散投資＝リスクを抑える方法」と、言葉の役割で区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;ポートフォリオ;分散投資;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1290/index.html"
@@ -16641,8 +16641,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "MMF＝短期運用投信。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>MMFは短期運用の投信です。投資信託（第1061問）・公社債投信と区別します。第1061問・第1085問（国債）と合わせ、MMF／株式投信／債券投信を「運用対象」で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "MMF＝短期金融商品で運用する投信。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>MMF＝短期金融商品で運用する投信。</strong><br>MMF（マネー・マネジメント・ファンド）とは、国債などの短期債券やコマーシャル・ペーパー、コールローンなど、満期までの期間が短く安全性の高い短期金融商品を中心に運用する投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。MMFは、株式を組み入れず、価格の変動が小さい短期金融商品で運用するため、安定した運用を目指す商品です。換金性も高く、日々の運用収益を分配して毎月まとめて再投資するのが一般的です。ただし、元本が保証されている商品ではなく、組み入れた債券の発行体が破綻した場合などには元本を割り込むことがあります。円建てのMMFは、マイナス金利政策の影響で2016年以降に繰上償還が相次ぎましたが、米ドル建てなどの外貨建てMMFは現在も販売されており、為替の変動リスクがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>MMFは「短期金融商品で運用」「株式を組み入れない」「元本保証なし」。外貨建てMMFには為替リスクがあることも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;MMF;短期金融;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1291/index.html"
@@ -16658,8 +16658,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "PTS＝取引所外売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PTSは取引所外の売買制度です。東証の市場区分（第1176問）・店頭取引と関連して整理します。第1176問・第1012問（新規公開）と合わせ、東証市場／PTS／店頭の3区分を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "PTS＝取引所以外の私設の取引の場。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PTS＝取引所以外の私設の取引の場。</strong><br>PTS（私設取引システム）とは、証券会社が運営する、取引所の市場とは別の電子的な売買の仕組みで、上場株式などを取引所の外で売買することができます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。PTSを運営するには、第一種金融商品取引業の登録に加えて、内閣総理大臣の認可が必要です。取引所の取引時間外の夜間に取引できたり、取引所より細かい単位の価格（呼値）で売買できたりする場合があります。顧客の注文を取引所とPTSのどちらで執行するかは、証券会社が定める最良執行方針にもとづいて決まります。証券会社は、顧客にとって最も有利な条件で注文を執行するための方針を定め、公表することが義務づけられています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>PTSは「証券会社が運営」「認可が必要」「夜間取引など取引所と異なる条件」。最良執行方針とあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;PTS;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1292/index.html"
@@ -16675,8 +16675,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "デュレーション＝金利感応度。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>デュレーションは金利リスクの指標です。国債（第1085問）・普通社債（第1075問）と接続します。第1085問・第1075問・第1299問と合わせ、金利上昇→債券価格→デュレーションの関係を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "デュレーション＝金利変動への価格の敏感さ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>デュレーション＝金利変動への価格の敏感さ。</strong><br>デュレーションとは、金利が変化したときに債券の価格がどれくらい変化するか（価格の感応度）を示す指標で、投資元本の平均回収期間という意味もあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。デュレーションが長い債券ほど、金利が少し動いただけで価格が大きく変わります。一般に、残存期間が長いほど、また表面利率が低いほど、デュレーションは長くなります。金利と債券価格は逆に動くため、金利が上がると債券価格は下がり、金利が下がると債券価格は上がります。たとえば修正デュレーションが5の債券は、金利が1％上がると価格がおよそ5％下がると見込まれます。利付債のデュレーションは残存期間より短く、割引債では残存期間と等しくなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>デュレーションは「残存期間が長いほど・表面利率が低いほど長い」「長いほど金利変動の影響が大きい」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;デュレーション;債券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1293/index.html"
@@ -16686,14 +16686,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1294,
       "field": "products",
-      "text": "ワラントとは、新株予約権付社債券等、一定条件で株式等を取得できる権利を表示する有価証券である。",
+      "text": "ワラントとは、あらかじめ決められた価格で株式などを取得できる権利（新株予約権など）を表示する有価証券である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ワラント＝権利表示証券。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ワラントは新株予約権等の表示証券です。新株予約権（第1024問）・CB（第1261問）と関連して整理します。第1024問・第1261問と合わせ、新株予約権／ワラント／CBを3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ワラント＝株式を取得できる権利の証券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ワラント＝株式を取得できる権利の証券。</strong><br>ワラントとは、あらかじめ決められた価格で、一定の期間内に株式などを取得できる権利（新株予約権など）を表示した有価証券です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。もともとは、新株引受権付社債（ワラント債）から社債の部分と切り離して売買された新株引受権の部分をワラントと呼んでいました。現在の会社法では、新株予約権がこれにあたり、新株予約権証券は金商法上の有価証券です。ワラントは、株価が権利行使価格を上回ると価値が大きく上がる一方、行使期間内に株価が権利行使価格を上回らなければ、価値がなくなることもあります。少ない投資金額で株価の動きを大きく受けるため、株式より値動きが激しい商品です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ワラント＝「株式を一定の価格で取得できる権利」。現在の新株予約権にあたり、価値がゼロになることもあるハイリスクな商品です。</p></section>\n    </div>",
       "tags": "一種;〇×;ワラント;有価証券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1294/index.html"
@@ -16709,8 +16709,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "インデックス投信＝指数連動。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>インデックス投信は指数連動型です。ETF（第1062問）・投資信託（第1061問）と接続します。第1061問・第1062問・第1298問と合わせ、インデックス投信／ETF／アクティブ投信を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "インデックス投信＝指数に連動を目指す。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>インデックス投信＝指数に連動を目指す。</strong><br>インデックス投信（インデックスファンド）とは、日経平均株価やTOPIXなどの指数（ベンチマーク）と同じような値動きを目指して運用する投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。指数を構成する銘柄をほぼ同じ割合で組み入れるなどの方法で、指数との連動を目指します。こうした運用をパッシブ運用といい、銘柄を一つひとつ調べて選ぶ必要が少ないため、信託報酬が比較的低いのが一般的です。これに対し、運用会社の判断で銘柄を選び、指数を上回る成果を目指す運用をアクティブ運用といいます。インデックス投信でも、指数が下がれば基準価額も下がり、元本が保証されるわけではありません。取引所に上場して市場で売買されるETFも、多くが指数に連動する運用を行っています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「パッシブ運用（指数に連動・低コスト）」と「アクティブ運用（指数を上回る成果を目指す）」を対比して覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;インデックス投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1295/index.html"
@@ -16720,14 +16720,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1296,
       "field": "products",
-      "text": "ノーロード投信とは、販売手数料（信託報酬以外の販売手数料）が不要な投資信託である。",
+      "text": "ノーロード投信とは、購入時の販売手数料がかからない投資信託である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ノーロード＝販売手数料不要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ノーロード投信は販売手数料不要型です。投資信託（第1061問）・基準価額（第1111問）と接続します。第1061問・第1111問と合わせ、ノーロード投信のコスト構造を信託報酬と区別して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ノーロード＝購入時の販売手数料なし。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ノーロード＝購入時の販売手数料なし。</strong><br>ノーロード投信とは、購入するときの販売手数料（申込手数料）がかからない投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。「ロード」は販売手数料のことで、ノーロードは「販売手数料なし」を意味します。インターネット証券などでは多くの投資信託がノーロードで販売されており、つみたて投資枠の対象商品も販売手数料がかからないものに限られています。ただし、販売手数料がかからなくても、保有している間は信託報酬（運用管理費用）が毎日差し引かれます。また、換金するときに信託財産留保額がかかる投資信託もあります。購入時だけでなく、保有中や換金時を含めた費用全体を比べることが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資信託の費用3つ「販売手数料（購入時）」「信託報酬（保有中）」「信託財産留保額（換金時）」。ノーロードは販売手数料がないだけで、信託報酬はかかります。</p></section>\n    </div>",
       "tags": "一種;〇×;ノーロード投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1296/index.html"
@@ -16743,8 +16743,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "自己株式＝自社株取得。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己株式は自社株の取得です。自己株券買付・株式分割（第1086問）と関連して整理します。第1086問・第1300問と合わせ、自己株式の取得理由を2例挙げてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "自己株式＝会社が持つ自社の株式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己株式＝会社が持つ自社の株式。</strong><br>自己株式（金庫株）とは、株式会社が取得して保有している自社の株式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社は、株主総会の決議などの手続きを経て、市場での買付けや公開買付けなどの方法で自社の株式を取得できます。取得できる金額には、配当と同じく分配可能額の範囲内という制限があります。会社が保有する自己株式には、議決権がなく、配当も支払われません。自己株式の取得により、市場に出回る株式が減って1株あたりの利益（EPS）が上がるため、株主還元策の一つとされています。取得した自己株式は、消却したり、新株の発行の代わりに処分したりできます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>自己株式は「議決権なし・配当なし」「取得は分配可能額の範囲内」「EPSを高める株主還元策」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;自己株式;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1297/index.html"
@@ -16760,11 +16760,11 @@ const PRACTICE_QUESTIONS = {
         "ノーロード投信は、販売手数料が不要な投資信託である。",
         "インデックス投信とノーロード投信は、常に完全に同一の投資信託である。",
         "いずれも投資信託の類型である。",
-        "ETFと関連して学ぶ商品である。"
+        "インデックス投信であっても、販売手数料がかかるものがある。"
       ],
       "ans": 2,
-      "exp": "指数連動≠ノーロード。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>インデックス投信は指数連動、ノーロード投信は販売手数料不要です。「常に完全同一」とは言えません。第1295問・第1296問・第1062問と合わせ、投信の分類軸（運用方針／コスト）を2列で整理してください。（3）「インデックス投信とノーロード投信は、常に完全に同一の投資信託である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「インデックス投信は、株価指数等に連動するよう運用する」について、株価指数等に連動するよう運用する点は、第1295問の定義そのものです。インデックス投信の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「ノーロード投信は、販売手数料が不要な投資信託である」について、販売手数料が不要な投資信託である点も、第1296問と整合する正しい記述です。ノーロード投信の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも投資信託の類型である」について、いずれも投資信託の類型である点も、第1061問と接続する正しい記述です。インデックス投信・ノーロード投信はいずれも投資信託の一分類として位置づけられ、投信分類として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「ETFと関連して学ぶ商品である」について、ETFと関連して学ぶ商品である点も、第1062問と接続する正しい記述です。指数連動商品として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "指数連動と手数料なしは別の分類。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>指数連動と手数料なしは別の分類。</strong><br>インデックス投信は「指数に連動する」という運用の方法による分類、ノーロード投信は「販売手数料がかからない」という費用による分類で、分ける基準が異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。インデックス投信でも販売手数料がかかるものがあり、ノーロード投信でもアクティブ運用のものがあります。同じ投資信託が「インデックス型でノーロード」ということもありますが、それぞれ別の観点による呼び名です。投資信託を比べるときは、運用の方法（インデックス型かアクティブ型か）と、費用（販売手数料・信託報酬・信託財産留保額）の両方を確認することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">インデックス投信は、株価指数等に連動するよう運用する。</span></p><p class=\"q-exp-choice-note\">インデックス投信は、日経平均株価やTOPIXなどの指数と同じような値動きを目指して運用されます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">ノーロード投信は、販売手数料が不要な投資信託である。</span></p><p class=\"q-exp-choice-note\">ノーロード投信は、購入するときの販売手数料（申込手数料）がかからない投資信託のことです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも投資信託の類型である。</span></p><p class=\"q-exp-choice-note\">インデックス投信もノーロード投信も、投資信託を特定の観点から分類したときの呼び名です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">インデックス投信であっても、販売手数料がかかるものがある。</span></p><p class=\"q-exp-choice-note\">インデックス投信であっても、販売会社によっては購入時の販売手数料がかかる場合があります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分類の基準を意識「インデックス／アクティブ＝運用の方法」「ノーロード／ロード＝販売手数料の有無」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;インデックス投信;ノーロード投信;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1298/index.html"
@@ -16783,8 +16783,8 @@ const PRACTICE_QUESTIONS = {
         "デュレーションは、投資信託の基準価額を算定する指標である。"
       ],
       "ans": 1,
-      "exp": "デュレーション＝金利感応度。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>デュレーションは債券の金利感応度です。配当利回り・満期同一・長いほど影響小・基準価額算定、は誤りです。第1293問・第1085問と合わせ、金利上昇時の債券価格変動とデュレーションの関係を口頭で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「デュレーションは、株式の配当利回りを示す指標である」について、『デュレーションは、株式の配当利回りを示す指標である』という記述は誤りです。デュレーションは債券の金利リスク指標であり、株式の配当利回りとは別です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「デュレーションと満期は、常に完全に同一の概念である」について、『デュレーションと満期は、常に完全に同一の概念である』という記述は誤りです。満期は償還までの期間、デュレーションは価格感応度であり、関連はあっても同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「デュレーションが長いほど、金利変動の影響は常に小さい」について、『デュレーションが長いほど、金利変動の影響は常に小さい』という記述は誤りです。一般にデュレーションが長いほど金利変動の価格影響は大きくなり得ます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「デュレーションは、投資信託の基準価額を算定する指標である」について、『デュレーションは、投資信託の基準価額を算定する指標である』という記述は誤りです。基準価額算定は第1111問の投信制度であり、デュレーションとは別です。</p></li></ul></section>\n    </div>",
+      "exp": "デュレーション＝金利感応度の指標。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>デュレーション＝金利感応度の指標。</strong><br>デュレーションは、金利の変化に対して債券の価格がどれくらい変化するかを示す指標です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。デュレーションが長い債券ほど、金利の変化によって価格が大きく変わります。残存期間が長いほど、また表面利率が低いほど、デュレーションは長くなります。デュレーションは「投資元本の平均回収期間」という意味も持ち、利付債では途中で利息を受け取るため残存期間より短くなり、利息のない割引債では残存期間と等しくなります。このため、満期（残存期間）とは同じではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">デュレーションは、株式の配当利回りを示す指標である。</span></p><p class=\"q-exp-choice-note\">デュレーションは債券の金利感応度を示す指標です。株式の配当利回りは、1株あたり配当金を株価で割って求めます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">デュレーションと満期は、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">利付債のデュレーションは、途中で利息を受け取るため残存期間より短くなり、満期と同じ概念ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">デュレーションが長いほど、金利変動の影響は常に小さい。</span></p><p class=\"q-exp-choice-note\">デュレーションが長いほど、金利の変化による債券価格の変動は大きくなります。影響が小さいとする点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">デュレーションは、投資信託の基準価額を算定する指標である。</span></p><p class=\"q-exp-choice-note\">投資信託の基準価額は、純資産総額を受益権の総口数で割って計算するもので、デュレーションとは関係ありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「デュレーションが長い＝金利変動の影響が大きい」。利付債は残存期間より短く、割引債は残存期間と等しいことも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;デュレーション;債券;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1299/index.html"
@@ -16803,8 +16803,8 @@ const PRACTICE_QUESTIONS = {
         "自己株式は、会社法上の概念である。"
       ],
       "ans": 2,
-      "exp": "自己株≠普通株。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己株式は取得済みの自社株、普通株式は基本の株式類型です。「常に完全同一」とは言えません。第1297問・第1272問と合わせ、普通株式／自己株式の違いを2行表にしてください。（3）「自己株式と普通株式は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「自己株式とは、株式会社が取得した自社の株式である」について、株式会社が取得した自社の株式である点は、第1297問の定義そのものです。自己株式の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「自己株式は、市場からの買付等により取得され得る」について、市場からの買付等により取得され得る点も、自己株券買付の典型例として正しい記述です。取得方法として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「自己株式の取得は、株主還元等の目的で行われ得る」について、株主還元等の目的で行われ得る点も、自己株買いの趣旨として正しい記述です。資本政策の一環として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「自己株式は、会社法上の概念である」について、会社法上の概念である点も、株式制度の位置づけとして正しい記述です。自己株式は会社法上の用語として整理され、普通株式（第1272問）等と併せて株式類型として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "自己株式と普通株式は別の概念。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己株式と普通株式は別の概念。</strong><br>自己株式は会社が取得して保有している自社の株式、普通株式は特別な定めのない標準的な種類の株式で、分類の観点が異なる別の概念です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。普通株式は株式の「種類」を表す言葉で、自己株式は株式を「誰が持っているか（会社自身）」を表す言葉です。会社が自社の普通株式を買い取れば、それは普通株式であると同時に自己株式でもあります。会社が保有する自己株式には議決権がなく、配当も支払われません。自己株式の取得は、株主への利益還元や資本効率の向上を目的として行われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">自己株式とは、株式会社が取得した自社の株式である。</span></p><p class=\"q-exp-choice-note\">自己株式（金庫株）とは、株式会社が自ら取得して保有している、自社が発行した株式のことです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">自己株式は、市場からの買付等により取得され得る。</span></p><p class=\"q-exp-choice-note\">自己株式は、市場での買付けや公開買付けなど、会社法の手続きに従った方法で取得されます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">自己株式の取得は、株主還元等の目的で行われ得る。</span></p><p class=\"q-exp-choice-note\">自己株式の取得は、1株あたり利益を高めるなど、株主への利益還元を目的として行われることがあります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">自己株式は、会社法上の概念である。</span></p><p class=\"q-exp-choice-note\">自己株式の取得の手続きや取得できる金額の上限（分配可能額）は、会社法で定められています。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「普通株式＝株式の種類」「自己株式＝会社自身が持っている株式」と、分類の観点の違いで整理しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;自己株式;株式;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1300/index.html"
