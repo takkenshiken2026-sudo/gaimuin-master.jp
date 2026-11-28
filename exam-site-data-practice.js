@@ -4523,8 +4523,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "公社債投信＝債券型投信。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公社債投信は債券型投信で、国債直接保有とは間接投資として区別します。公社債投信・国債・受益権を「直接投資／間接投資」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "公社債投信＝株式を組み入れない投信。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公社債投信＝株式を組み入れない投信。</strong><br>公社債投信は、国債・地方債・社債などの公社債を中心に運用し、約款上、株式を一切組み入れることができない投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資信託は、運用対象によって「公社債投資信託」と「株式投資信託」に分類されます。公社債投資信託は、信託約款で株式を組み入れないと定められた投資信託で、国債・地方債・社債・コマーシャル・ペーパーなどで運用されます。MRFやMMFも公社債投資信託の一種です。これに対し、株式投資信託は、約款上、株式を組み入れることができる投資信託です。実際には株式をほとんど組み入れず債券中心に運用していても、約款で株式を組み入れられるとしていれば株式投資信託に分類されます。分類は「実際の中身」ではなく「約款の定め」で決まる点に注意しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「公社債投信＝約款上、株式を一切組み入れない」「株式投信＝約款上、株式を組み入れられる（実際の組入比率は問わない）」という分類の基準がひっかけになりやすいポイントです。</p></section>\n    </div>",
       "tags": "二種;〇×;公社債投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p261/index.html"
@@ -4540,8 +4540,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "ノーロード≠無コスト。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ノーロードは購入時手数料がない投信で、信託報酬等のコストは発生します。ノーロード投信・信託報酬・販売手数料をコスト構造の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ノーロードでも信託報酬はかかる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ノーロードでも信託報酬はかかる。</strong><br>ノーロード投信は、購入時手数料がかからない投資信託のことです。保有している間にかかる信託報酬（運用管理費用）は、ノーロード投信でも差し引かれます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。投資信託にかかる主な費用には、購入するときに販売会社に支払う「購入時手数料」、保有している間に信託財産から毎日差し引かれる「信託報酬（運用管理費用）」、換金するときにかかることがある「信託財産留保額」などがあります。ノーロード投信の「ロード」は購入時手数料のことで、ノーロードとは購入時手数料がゼロであることを意味します。信託報酬は、委託会社・受託会社・販売会社が運用や管理、情報提供などの対価として受け取るもので、ノーロード投信でも必ずかかります。長期保有では信託報酬の差が成果に大きく影響します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資信託のコスト3つ「購入時手数料（買うとき）」「信託報酬（持っている間・毎日）」「信託財産留保額（売るとき・ファンドに残る）」を時点で区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ノーロード投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p262/index.html"
@@ -4557,8 +4557,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "裁定＝現物＋先物。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>裁定取引は現物市場と先物市場の価格差（ベーシス）を利用する手法です。裁定取引・日経225先物・上場株式を「現物／先物／価格差」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "裁定取引＝価格差を利用した売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>裁定取引＝価格差を利用した売買。</strong><br>裁定取引（アービトラージ）は、同じ価値を持つはずの現物と先物などの間に価格差が生じたとき、割高な方を売り、割安な方を買って、その差を利益にする取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、日経225先物の価格が、理論上の価格より割高になっている場合、先物を売ると同時に日経平均を構成する現物株式をまとめて買います。満期が近づくと先物と現物の価格は一致に向かうため、その時点で両方を手じまえば、最初の価格差が利益になります。裁定取引が活発に行われることで、現物と先物の価格のずれが小さくなり、価格の効率性が高まります。一方で、裁定取引の解消売買がまとまって行われると、満期日（SQ日）の前後に現物株式の価格が大きく動くことがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>デリバティブの3つの使い方「ヘッジ取引（リスクを減らす）」「スペキュレーション取引（値動きで利益を狙う）」「裁定取引（価格差を利用）」を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;裁定取引;日経225先物;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p263/index.html"
@@ -4574,8 +4574,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "アルゴ＝自動売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>アルゴ取引はプログラムによる自動売買で、リスク管理・最良執行と接点があります。アルゴリズム取引・SOR・リスク管理を3列比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "アルゴ取引＝プログラムによる自動売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>アルゴ取引＝プログラムによる自動売買。</strong><br>アルゴリズム取引は、あらかじめ決めたルールにもとづいて、コンピュータプログラムが注文の発注のタイミングや数量を自動的に判断して売買する取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。アルゴリズム取引は、機関投資家が大口の注文を目立たないよう小口に分けて執行したり、VWAPなどの目標価格に近づくよう売買したりするために広く利用されています。人の判断を介さずに大量の注文を素早く処理できる点が特徴です。その一方で、プログラムの誤りなどで想定外の大量の注文が出ると、市場が混乱するおそれがあります。このため、アルゴリズム取引のうち高速で取引を行う「高速取引行為」を行う者には、2018年から金商法にもとづく登録制が導入され、リスク管理体制の整備などが求められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>アルゴリズム取引のうち、高速取引行為（HFT）を行う者は「登録制（高速取引行為者）」で規制されています。目的（大口注文の分割執行など）とリスク（誤発注による市場の混乱）をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;アルゴリズム取引;SOR;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p264/index.html"
@@ -4591,8 +4591,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "開示＝総称。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ディスクロージャーは情報開示の総称で、目論見書等はその具体手段です。ディスクロージャー・目論見書・重要事項説明を「概念／手段」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ディスクロージャー＝情報の開示。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ディスクロージャー＝情報の開示。</strong><br>ディスクロージャーとは、企業や金融商品に関する情報を投資家に開示することで、投資家が正しく判断するための前提となる制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法の開示制度は、有価証券を発行するときの発行開示（有価証券届出書・目論見書）と、発行した後に継続して行う継続開示（有価証券報告書・半期報告書・臨時報告書など）に分かれます。また、取引所の規則にもとづく適時開示もあります。開示の方法は、投資家に直接交付する「直接開示」（目論見書など）と、行政に提出された書類を公衆縦覧に供する「間接開示」（有価証券報告書をEDINETで閲覧できるようにするなど）に分けられます。正確で十分な情報が開示されていることが、自己責任原則の前提にもなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>開示の分類「発行開示と継続開示」「直接開示と間接開示」の2つの軸で、主な書類を表に整理しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ディスクロージャー;目論見書;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p265/index.html"
@@ -4608,8 +4608,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "ラップ＝一任型。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ラップ口座は投資一任契約に基づき運用判断を委託者に一任する商品です。ラップ口座・投資一任契約・投資助言契約を「誰が判断するか」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ラップ口座＝投資一任契約の口座。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ラップ口座＝投資一任契約の口座。</strong><br>ラップ口座は、顧客が証券会社などと投資一任契約を結び、資産の運用を任せる口座です。最終判断が顧客にある投資助言とは異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。ラップ口座では、顧客が投資の目的やリスク許容度などを伝え、それにもとづいて業者が運用方針を提案し、顧客の同意を得たうえで、業者が個別の売買の判断を行って運用します。資産の管理、売買、運用状況の報告などのサービスがまとめて提供され、手数料も残高に応じた一括の報酬（フィー）の形で支払うのが一般的です。投資一任契約にもとづく運用なので、ラップ口座を提供する業者は投資運用業の登録が必要です。投資信託を組み合わせて運用するものはファンドラップと呼ばれます。運用を任せていても、結果としての損益は顧客に帰属します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「ラップ口座＝投資一任契約（判断は業者・投資運用業）」「投資顧問契約＝投資助言（判断は顧客）」と区別しましょう。手数料が残高に応じた一括報酬である点も特徴です。</p></section>\n    </div>",
       "tags": "二種;〇×;ラップ口座;投資一任契約;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p266/index.html"
@@ -4619,14 +4619,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 267,
       "field": "fil",
-      "text": "株式分割の事前開示は、株式分割決議後に速やかに行う適時開示義務である。",
+      "text": "上場会社が株式分割を決定した場合は、取引所の規則にもとづき、直ちにその内容を適時開示する必要がある。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分割決議→速やか開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式分割決議後は分割比率等を速やかに適時開示する義務があります。株式分割・適時開示・臨時報告書を開示フロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株式分割の決定は直ちに適時開示。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株式分割の決定は直ちに適時開示。</strong><br>上場会社が株式分割を決定したときは、取引所の規則にもとづいて、直ちにその内容を適時開示しなければなりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所の適時開示規則は、上場会社に対し、投資判断に重要な影響を与える会社の情報を、決定・発生した時点で直ちに開示するよう求めています。株式分割は、1株あたりの株価や投資単位を変える重要な事項なので、取締役会などで決定した時点で、分割の比率や基準日、効力発生日などを開示します。株式分割は、金商法上のインサイダー取引規制における重要事実（決定事実）にもあたります。決定から公表までの間に、その情報を知った会社関係者が株式を売買すると、インサイダー取引になるおそれがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適時開示は「決定した時点で直ちに」が原則です。株式分割・合併・新株発行などの決定事実は、インサイダー取引規制の重要事実にもあたる点とあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;株式分割の事前開示;適時開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p267/index.html"
@@ -4642,8 +4642,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "第二種少額＝媒介。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第二種少額電子募集取扱業は媒介に限定され、取扱は第一種少額側です。第一種少額・第二種少額・第二種業を「取扱／媒介」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "第二種少額電子募集取扱業＝ファンド型CF。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>第二種少額電子募集取扱業＝ファンド型CF。</strong><br>第二種少額電子募集取扱業は、インターネットを通じて少額のファンド持分などの募集の取扱いを行う業務で、第二種金融商品取引業の一種として登録要件が緩和されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。2015年に導入された投資型クラウドファンディングの制度により、インターネットを通じた少額の資金調達を仲介する業者の参入要件が緩和されました。このうち、ファンド持分などのみなし有価証券を扱うものが第二種少額電子募集取扱業務で、これだけを行う業者は第二種少額電子募集取扱業者として登録します。対象となるのは、発行総額が1億円未満、1人あたりの投資額が50万円以下などの少額の募集に限られます。少額であるかわりに、業者にはインターネット上での適切な情報提供や、発行者に対する審査などが求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資型クラウドファンディングの2類型「株式投資型（第一種少額電子募集取扱業）」「ファンド型（第二種少額電子募集取扱業）」と、「発行総額1億円未満・1人50万円以下」という数字を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;第二種少額電子募集取扱業;第二種金融商品取引業;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p268/index.html"
@@ -4659,8 +4659,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "株主代表＝株主提訴。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株主代表訴訟は会社法上の株主提訴制度で、会社自身の提訴とは別です。株主代表訴訟・議決権・株主総会を株主権の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株主代表訴訟＝株主が会社のために役員を訴える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株主代表訴訟＝株主が会社のために役員を訴える。</strong><br>株主代表訴訟は、会社が役員の責任を追及しない場合に、株主が会社に代わって役員に対する損害賠償請求の訴えを起こす制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取締役などの役員が任務を怠って会社に損害を与えた場合、本来は会社が役員を訴えて損害賠償を求めます。しかし、役員どうしのかばい合いなどで会社が訴えないこともあるため、会社法は株主が会社のために訴えを起こせる株主代表訴訟の制度を設けています。株主はまず会社に対して役員を訴えるよう請求し、会社が60日以内に訴えを起こさない場合に、自ら訴えを起こすことができます。勝訴した場合でも、賠償金は株主ではなく会社に支払われます。公開会社では、原則として6か月前から引き続き株式を保有している株主でなければ訴えを起こせません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主代表訴訟の流れ「会社に提訴を請求→60日以内に会社が提訴しない→株主が提訴」と、「賠償金は会社に支払われる」「公開会社は6か月の保有要件」を覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;株主代表訴訟;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p269/index.html"
@@ -4676,8 +4676,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "オペレ≠市場リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>オペレーショナルリスクは業務プロセス・人・システムの不備によるリスクです。市場リスク・信用リスク・オペレーショナルリスクを4類型表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "オペリスク＝事務・システム・人のリスク。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>オペリスク＝事務・システム・人のリスク。</strong><br>オペレーショナルリスクは、事務の誤り、システムの障害、不正行為など、業務の過程や人、システムの不備によって損失が生じるリスクです。株価変動による損失は市場リスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金融機関が抱える主なリスクは、株価や金利などの変動で保有資産の価値が下がる「市場リスク」、取引先の破綻などで損失が出る「信用リスク」、資金繰りがつかなくなる「流動性リスク」、そして業務の過程で生じる「オペレーショナルリスク」に分類されます。オペレーショナルリスクには、注文の入力ミス（誤発注）などの事務リスク、システムの停止や誤作動などのシステムリスク、従業員の不正、法令違反による損失、災害などがあります。第一種金融商品取引業者の自己資本規制比率の計算でも、市場リスク・取引先リスクと並んで、基礎的リスク（業務の遂行上生じるリスク）が考慮されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>リスクの4分類「市場リスク・信用リスク・流動性リスク・オペレーショナルリスク」と、それぞれの具体例を1つずつ言えるようにしましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;オペレーショナルリスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p270/index.html"
@@ -4693,8 +4693,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "グロース＝成長枠。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>グロースは3区分のうち成長企業向けで、プライム・スタンダードより基準が緩い面があります。グロース＝成長枠。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "グロース市場＝高い成長可能性の企業向け。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>グロース市場＝高い成長可能性の企業向け。</strong><br>グロース市場は、東京証券取引所の3つの市場区分のうち、高い成長可能性を持つ企業を対象とする市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。グロース市場は、高い成長可能性を実現するための事業計画とその進捗の適時・適切な開示が行われ、一定の市場評価が得られる一方で、事業実績の観点からは相対的にリスクが高い企業向けの市場とされています。設立から間もない新興企業の上場先として利用されます。上場の基準では、利益の額などの実績よりも、成長性を説明する事業計画や開示が重視されます。投資家にとっては高い成長が期待できる反面、業績の変動が大きく株価の値動きも激しくなりやすいため、リスクを理解して投資することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>東証の3市場の位置づけ「プライム＝グローバルな投資家向け」「スタンダード＝一定の流動性とガバナンス」「グロース＝高い成長可能性」を言葉で説明できるようにしましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;グロース市場;市場区分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p271/index.html"
@@ -4710,8 +4710,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "スタンダード≠プライム。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スタンダードは3区分の中核層で、プライムとは別の市場区分です。スタンダード≠プライム。正答は「誤っている」です。上場基準はおおむねプライム＞スタンダード＞グロースの序列です。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "スタンダードとプライムは別の市場。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スタンダードとプライムは別の市場。</strong><br>スタンダード市場とプライム市場は、東京証券取引所の別々の市場区分で、上場基準や求められるガバナンスの水準が異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。プライム市場は、多くの機関投資家の投資対象になり得る規模と流動性を持ち、より高いガバナンス水準を備えた企業向けの市場です。スタンダード市場は、公開された市場における投資対象として一定の時価総額や流動性を持ち、基本的なガバナンス水準を備えた企業向けの市場です。たとえば、上場維持のための流通株式時価総額の基準は、プライム市場が100億円以上であるのに対し、スタンダード市場は10億円以上とされています。コーポレートガバナンス・コードについても、プライム市場の上場会社には、より高い水準の対応が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>市場区分の基準の比較（流通株式時価総額：プライム100億円以上、スタンダード10億円以上、グロース5億円以上）を一度表で確認しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;スタンダード市場;プライム市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p272/index.html"
@@ -4727,8 +4727,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "FoF＝投信の投信。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>FoFは投信の投信で、下位・上位の二重の信託報酬が論点になります。FoF・投資信託・信託報酬を「入れ子構造」の図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ファンド・オブ・ファンズ＝投信に投資する投信。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ファンド・オブ・ファンズ＝投信に投資する投信。</strong><br>ファンド・オブ・ファンズは、株式や債券に直接投資するのではなく、複数の他の投資信託に投資する投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。ファンド・オブ・ファンズは、異なる運用会社や異なる資産クラスの投資信託を組み合わせることで、1本のファンドで幅広い分散投資ができる点がメリットです。バランス型ファンドなどで多く採用されています。一方で、ファンド・オブ・ファンズ自体の信託報酬に加えて、投資先の投資信託の信託報酬もかかるため、実質的なコストが高くなりやすい点に注意が必要です。目論見書では、投資先の費用を含めた「実質的な負担」が示されているので、比較の際に確認することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ファンド・オブ・ファンズは「分散投資がしやすい」反面「信託報酬が二重にかかる」と、メリットとデメリットをセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ファンド・オブ・ファンド;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p273/index.html"
@@ -4744,8 +4744,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "HFT⊂アルゴ取引。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>HFTは超高頻度で注文を出すアルゴ取引の類型です。アルゴリズム取引・HFT・SORを「速度／頻度」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "HFTは高速のアルゴリズム取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>HFTは高速のアルゴリズム取引。</strong><br>ハイ・フリークエンシー・トレーディング（HFT）は、コンピュータプログラムを使って、1秒間に何度も注文を出したり取り消したりする、非常に高速なアルゴリズム取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。HFTは、取引所のサーバーの近くにコンピュータを設置する（コロケーション）などして、ごくわずかな時間の差を利用して売買を繰り返します。市場に多くの注文を供給して流動性を高める面がある一方、相場の急変を加速させたり、システムの不具合で市場を混乱させたりするおそれも指摘されています。そのため、2018年施行の改正金商法で、高速取引行為を行う者には「高速取引行為者」としての登録が義務づけられました。登録を受けた者には、取引の記録の作成・保存、当局への報告、リスク管理体制の整備などが求められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>HFTの規制は「高速取引行為者の登録制（2018年〜）」「リスク管理体制の整備」「取引記録の作成・保存」がポイントです。アルゴリズム取引の一類型として理解しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ハイフリークエンシートレーディング;アルゴリズム取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p274/index.html"
@@ -4761,8 +4761,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "最良執行＝執行品質。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>最良執行は顧客注文の執行品質を確保する原則で、VWAP等が評価基準になります。正答は「正しい」です。最良執行の原則は、金融商品取引業者が顧客の売買注文について、価格・速度・約定可能性等で最良の条件を求める原則です。第255問のVWAP・第254問のブロックトレードと執行品質の文脈で接続します。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "最良執行＝最良の条件で注文を執行。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>最良執行＝最良の条件で注文を執行。</strong><br>最良執行義務は、証券会社などが、顧客の注文を最良の取引の条件で執行するための方針（最良執行方針）を定めて公表し、その方針に従って執行する義務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第40条の2は、金融商品取引業者等に対し、有価証券の売買などの注文について、最良の取引の条件で執行するための方針と方法（最良執行方針等）を定め、公表し、それに従って注文を執行することを求めています。最良の条件とは、価格だけでなく、手数料などのコスト、執行の速さ、執行の確実性なども含めて総合的に判断するものです。また、注文を執行した後、顧客から求められた場合には、最良執行方針に従って執行したことを書面などで説明しなければなりません。顧客から価格や市場の指定などがあった場合は、その指示に従って執行します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>最良執行の3つのポイント「方針を定めて公表」「価格・コスト・速さ・確実性を総合判断」「顧客の求めに応じて方針に従ったことを説明」を覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;最良執行の原則;VWAP;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p275/index.html"
@@ -4778,8 +4778,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "CB＝取引停止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>サーキットブレーカーは市場の急変時に取引を一時停止し、混乱を抑えます。サーキットブレーカー・ストップ高/安・値幅制限を「いつ止まるか」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "サーキットブレーカー＝取引の一時停止。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>サーキットブレーカー＝取引の一時停止。</strong><br>サーキットブレーカーは、先物取引などで価格が急激に変動したときに、取引を一時的に停止して、投資家に冷静な判断を促す制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。サーキットブレーカーという名前は、電気の流れすぎを防ぐ電気回路の遮断器に由来します。大阪取引所の株価指数先物などでは、価格が一定の幅を超えて動いた場合に取引を一時中断し、中断後は値幅の上限を拡大して取引を再開します。サーキットブレーカーの目的は、パニック的な売買が連鎖して相場が過度に動くのを防ぎ、投資家が情報を確認して冷静に判断できる時間をつくることです。株式の1日の値動きの範囲を制限する値幅制限とは別の仕組みですが、どちらも相場の急変から市場を守るための制度です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「サーキットブレーカー＝取引を一時停止（主に先物・オプション）」「値幅制限＝1日の値動きの範囲を制限（株式など）」と、仕組みの違いを押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;サーキットブレーカー;ストップ高;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p276/index.html"
@@ -4795,8 +4795,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "第一種少額＝取扱。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第一種少額はインターネット等による少額募集の取扱いに特化した第一種業です。第一種少額・第二種少額・第一種業を「取扱／媒介」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "第一種少額電子募集取扱業＝株式型CF。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>第一種少額電子募集取扱業＝株式型CF。</strong><br>第一種少額電子募集取扱業は、インターネットを通じて非上場株式などの少額の募集の取扱いを行う業務（株式投資型クラウドファンディング）で、第一種金融商品取引業の一種として登録要件が緩和されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式投資型クラウドファンディングでは、創業間もない企業などが、インターネット上で多数の投資家から少額ずつ資金を集め、株式を発行します。この募集の取扱いだけを行う業者は、第一種少額電子募集取扱業者として登録でき、最低資本金などの要件が通常の第一種業者より緩和されています。対象となるのは、発行総額が1億円未満、1人あたりの1社への投資額が年間50万円以下などの少額の募集に限られます（特定投資家などには上限の特例があります）。非上場株式は換金が難しく値下がりのリスクも大きいため、業者には発行者の審査やインターネット上での適切な情報提供が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株式投資型クラウドファンディングは「第一種少額電子募集取扱業」、ファンド型は「第二種少額電子募集取扱業」です。日本証券業協会の規則で非上場株式の勧誘が原則禁止されている中での例外の一つでもあります。</p></section>\n    </div>",
       "tags": "二種;〇×;第一種少額電子募集取扱業;第一種金融商品取引業;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p277/index.html"
@@ -4806,15 +4806,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 278,
       "field": "fil",
-      "text": "ファンドレビューは、基準価額を毎日算定する制度である。",
+      "text": "投資信託の基準価額は、委託会社が毎営業日計算し、公表される。",
       "opts": [
         "正しい",
         "誤っている"
       ],
-      "ans": 1,
-      "exp": "レビュー≠基準価額算定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ファンドレビューは投信委託者が運用状況を定期評価する制度で、基準価額算定とは別です。ファンドレビュー・基準価額・投信委託者を「誰が何をするか」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;ファンドレビュー;投信委託者;standard",
+      "ans": 0,
+      "exp": "基準価額は委託会社が毎営業日計算。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>基準価額は委託会社が毎営業日計算。</strong><br>投資信託の基準価額は、委託会社が毎営業日計算し、公表されます。投資家は新聞や運用会社のウェブサイトなどで確認できます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。基準価額は、組み入れた株式や債券などをその日の時価で評価して純資産総額を求め、それを受益権の総口数で割って計算します。この計算を行うのは委託会社（運用会社）で、受託会社（信託銀行）も同じ計算をして結果を照合します。計算された基準価額は、委託会社のウェブサイトや投資信託協会のサイト、新聞などで公表され、販売会社を通じて投資家に提供されます。投資家が投資信託を購入・換金する価格は、この基準価額にもとづいて決まります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>基準価額は「委託会社が計算」「毎営業日」「純資産総額÷総口数」の3点で覚えましょう。受託会社との照合で正確性を確保している点も押さえておきます。</p></section>\n    </div>",
+      "tags": "二種;〇×;基準価額;投信委託者;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p278/index.html"
     },
@@ -4823,15 +4823,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 279,
       "field": "fil",
-      "text": "訴訟持株は、株主代表訴訟の提訴要件と接点のある株式保有である。",
+      "text": "公開会社の株主が株主代表訴訟を提起するには、原則として6か月前から引き続き株式を保有している必要がある。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "訴訟持株＝提訴要件。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>訴訟持株は株主代表訴訟等の提訴要件を満たすための株式保有です。訴訟持株・株主代表訴訟・5％ルールを「目的」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;訴訟持株;株主代表訴訟;standard",
+      "exp": "公開会社の代表訴訟は6か月の保有が必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公開会社の代表訴訟は6か月の保有が必要。</strong><br>公開会社の株主が株主代表訴訟を起こすには、原則として6か月前から引き続き株式を保有していることが必要です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法第847条は、6か月（定款でこれより短い期間を定めた場合はその期間）前から引き続き株式を有する株主が、会社に対して役員の責任を追及する訴えを起こすよう請求できると定めています。公開会社でない会社（すべての株式に譲渡制限がある会社）では、この保有期間の要件はありません。保有期間の要件があるのは、訴訟を起こす目的で直前に株式を買い、会社や役員に不当な要求をするといった濫用を防ぐためです。株主は1株しか持っていなくても訴えを起こすことができ（単独株主権）、訴訟の手数料も一律1万3,000円とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主代表訴訟の要件「公開会社は6か月前から継続保有」「1株でも可（単独株主権）」「まず会社に提訴請求、60日以内に会社が訴えなければ株主が提訴」を整理しましょう。</p></section>\n    </div>",
+      "tags": "二種;〇×;株主代表訴訟;保有期間要件;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p279/index.html"
     },
@@ -4846,8 +4846,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "国債も信用リスクあり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>国債も発行者の信用リスクはゼロではなく、元本非保証です。市場・信用・流動性・オペレの4リスクを1枚にまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "国債にも信用リスクはある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>国債にも信用リスクはある。</strong><br>国債は債券の中で最も信用リスクが低いとされますが、発行する国の財政状況によっては利払いや償還が滞るおそれがあり、信用リスクがまったくないわけではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。信用リスク（デフォルト・リスク）とは、債券の発行体が財務状況の悪化などで、利息や元本を約束どおりに支払えなくなるリスクです。国債は国の信用にもとづいて発行されるため、日本国債のように信用力の高い国の国債は、信用リスクが極めて低いとされます。しかし、過去には財政危機に陥った国が国債の支払いを停止したり条件を変更したりした例もあります。外国の国債に投資する場合は、その国の財政状況や格付をよく確認する必要があります。また、国債にも金利の変動による価格変動リスクや、外国債券であれば為替変動リスクがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「信用リスクが低い」と「信用リスクがない」は別です。国債でも、価格変動リスク・為替変動リスク（外国債）は存在する点もあわせて押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;信用リスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p280/index.html"
