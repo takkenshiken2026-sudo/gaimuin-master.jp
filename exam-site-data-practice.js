@@ -12882,8 +12882,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "内部監査＝検証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部監査は業務の適正性を検証する仕組みです。内部管理責任者（統括）とは役割が異なります。第1072問・第1073問・第1088問と合わせ、業務規程／内部管理責任者／内部監査の3層図を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部監査＝独立した立場からの検証。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部監査＝独立した立場からの検証。</strong><br>内部監査は、業務の執行部門から独立した内部監査部門が、業務の適正さや内部管理の有効性を検証・評価し、改善を提言する活動です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。内部監査部門は、営業部門などの業務が法令や社内規程に従って行われているか、リスク管理や内部管理の仕組みが有効に機能しているかを、一定の期間ごとに監査します。監査の結果は経営陣に報告され、問題があれば改善が求められます。日々の業務の中で担当者どうしが互いにチェックする内部牽制や、営業単位ごとに置かれる内部管理責任者による点検が「日常のチェック」であるのに対し、内部監査は「独立した立場からの点検」です。重なり合うチェックの仕組みが、内部統制を支えています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>内部管理の仕組み「内部牽制（日常の相互チェック）」「内部管理責任者（営業単位の管理）」「内部監査（独立した検証）」の役割の違いを整理しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;内部監査;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1081/index.html"
@@ -12899,8 +12899,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "不当勧誘禁止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>不当勧誘の禁止は勧誘規制の基本です。適合性の原則・重要事項説明と併存する別ルールです。第1036問・第1065問と合わせ、適合性／不当勧誘禁止／顧客利益保護を1行ずつ対比メモしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "不当な勧誘は法令で禁止。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>不当な勧誘は法令で禁止。</strong><br>金融商品取引業者等は、虚偽の告知、断定的判断の提供、不適当な勧誘など、顧客の判断をゆがめたり保護に欠けたりする勧誘を行ってはなりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第38条は、顧客に虚偽のことを告げる行為、不確実な事項について断定的判断を提供したり確実であると誤解させるおそれのあることを告げたりして勧誘する行為などを禁止しています。店頭デリバティブ取引などについては、要請のない訪問・電話での勧誘（不招請勧誘）や、契約しない意思を示した顧客への再勧誘も禁止されています。また、第40条第1号の適合性の原則により、顧客の知識・経験・財産の状況・投資目的に照らして不適当な勧誘も禁止されています。日本証券業協会の規則でも、協会員の従業員が行ってはならない勧誘の方法が定められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>禁止される勧誘「虚偽告知」「断定的判断の提供」「不招請勧誘・再勧誘（一部の取引）」「適合性の原則に反する勧誘」を、条文番号とともに区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;不当勧誘;勧誘規制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1082/index.html"
@@ -12916,8 +12916,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "取引所市場＝取引所内。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>取引所金融商品市場は取引所での売買市場です。店頭売買（第1084問）とは場所・仕組みが異なります。第1084問・第1090問と合わせ、取引所売買／店頭売買を「場所・方式」で2行表に整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "取引所金融商品市場＝取引所が開設する市場。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引所金融商品市場＝取引所が開設する市場。</strong><br>取引所金融商品市場とは、内閣総理大臣の免許を受けた金融商品取引所が開設する、有価証券やデリバティブの売買の市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。東京証券取引所や大阪取引所などの取引所の市場では、取引参加者である証券会社を通じて多数の注文が集まり、価格優先・時間優先の原則にもとづいて売買が成立します。上場株式、ETF、REIT、先物・オプションなどが売買されています。取引所の市場以外で行われる店頭取引やPTSでの取引は、取引所外取引（場外取引）と呼ばれます。取引所は、上場審査や売買審査など、市場の公正さを守るための自主規制業務も担っています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「金融商品取引所＝免許制」「PTS＝認可制」「金融商品取引業者＝登録制」と、それぞれの開設・営業の要件を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;取引所金融商品市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1083/index.html"
@@ -12933,8 +12933,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "店頭≠取引所限定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>店頭売買は取引所外でも行われます。取引所の売買室のみに限定されるわけではありません。第1083問・第1090問と合わせ、上場株が取引所と店頭の両方で売買され得る点を具体例1銘柄で確認してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "店頭売買は取引所の外で行う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>店頭売買は取引所の外で行う。</strong><br>店頭売買（店頭取引）は、取引所の市場以外で、証券会社と顧客などが相対で行う売買です。取引所でのみ行われるとする記述は、意味を取り違えています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。店頭取引では、証券会社が顧客の取引相手となって、両者で合意した価格で売買するのが典型です。債券は銘柄の数が多く条件もさまざまなため、売買の大部分が店頭で行われています。取引所の市場で行われる取引は取引所取引と呼ばれ、多数の注文を集めて価格優先・時間優先の原則で売買が成立します。現在、取引所の売買はシステムで行われ、かつてのような立会場（売買室）での取引は行われていません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「取引所取引（多数の注文を集めて成立）」と「店頭取引（相対で価格を決める・債券が中心）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;店頭売買;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1084/index.html"
@@ -12950,8 +12950,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "国債＝国発債券。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>国債は国が発行する債券です。社債・転換社債とは発行主体・商品性格が異なります。第1075問・第1089問と合わせ、国債／社債／転換社債を発行主体軸で3行表に整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "国債＝国が発行する債券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>国債＝国が発行する債券。</strong><br>国債は、国が資金を調達するために発行する債券で、国の信用を背景としているため、債券の中で最も信用リスクが低いとされます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。国債は、償還までの期間によって、国庫短期証券（1年以内）、中期国債（2年・5年）、長期国債（10年）、超長期国債（20年・30年・40年）などに分けられます。個人向けには、変動10年・固定5年・固定3年の個人向け国債があります。個人向け国債は、発行から1年経過後は中途換金ができ、国が額面で買い取る仕組みのため、市場価格の変動による元本割れがない点が特徴です。一方、通常の国債を満期前に売却する場合は市場価格となり、金利が上がっていれば損失が出ることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>個人向け国債の3種類（変動10年・固定5年・固定3年）と、「1年経過後は中途換金可・国が額面で買い取る（直前2回分の利子相当額が差し引かれる）」という特徴を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;国債;債券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1085/index.html"
@@ -12967,8 +12967,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分割＝株数増・株価調整。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式分割は1株を複数株に分ける手法です。株主の持株比率は変わらず、1株あたり株価が調整されます。株式分割と株式併合（逆操作）を、発行済株式数・1株株価の変化で対比メモしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株式分割＝1株を複数の株に分ける。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株式分割＝1株を複数の株に分ける。</strong><br>株式分割は、1株を複数の株式に分けて発行済株式数を増やす手続で、理論上、1株あたりの株価は分割比率に応じて下がり、株主の持分の価値は変わりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば1株を3株に分割すると、株主の持株数は3倍になり、理論上の株価は3分の1になります。会社の資産や利益は変わらないので、株主が保有する株式全体の価値や持株比率は原則として変わりません。株式分割は、投資単位を引き下げて個人投資家が買いやすくする目的で行われることが多く、取締役会設置会社では取締役会の決議で行うことができます。分割を決定したときは、取引所の規則にもとづいて直ちに適時開示を行います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株式分割は「株数増・株価下がる・持分の価値は不変・取締役会決議で可」と覚え、株式併合（株数減・株主総会の特別決議）と対比しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;株式分割;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1086/index.html"
@@ -12984,8 +12984,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "ROE≠100%超固定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ROEは当期純利益÷自己資本の比率です。必ず100%超になるわけではなく、会社・期間により変動します。ROE・PER・PBRを「分子／分母」で1行ずつ書き、声に出して復習してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ROE＝自己資本に対する利益の割合。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ROE＝自己資本に対する利益の割合。</strong><br>ROE（自己資本利益率）は、当期純利益を自己資本で割った割合で、株主が出資したお金を使ってどれだけ効率よく利益を上げたかを示します。必ず100％を超えるものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。ROEは「当期純利益÷自己資本×100」で計算します。たとえば自己資本が1,000億円で当期純利益が80億円なら、ROEは8％です。日本の上場企業のROEは、一般に数％から十数％程度で、100％を超えることは通常ありません。ROEは、売上高純利益率（収益性）・総資産回転率（効率性）・財務レバレッジ（総資産÷自己資本）の3つの掛け算に分解できます。借入れを増やして自己資本を小さくしてもROEは上がるため、財務の安全性とあわせて見ることが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株式の主な指標の計算式「ROE＝当期純利益÷自己資本×100」「PER＝株価÷1株当たり純利益」「PBR＝株価÷1株当たり純資産」をまとめて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ROE;財務分析;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1087/index.html"
@@ -12998,14 +12998,14 @@ const PRACTICE_QUESTIONS = {
       "text": "内部監査・内部管理に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
         "内部監査は、業務の適正性等を検証・評価する。",
-        "内部管理責任者は、内部管理の統括・改善等を担う。",
+        "内部管理統括責任者は、会社全体の内部管理を統括する。",
         "内部監査と内部管理責任者は、常に完全に同一の役割である。",
         "内部監査は、コンプライアンス体制の一要素である。",
         "業務規程は、内部管理のために定める規程である。"
       ],
       "ans": 2,
-      "exp": "監査≠管理責任者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部監査は検証、内部管理責任者は統括です。同一役割ではありません。第1081問・第1073問・第1072問と合わせ、内部管理3語表を白紙から書けるか確認してください。（3）「内部監査と内部管理責任者は、常に完全に同一の役割である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「内部監査は、業務の適正性等を検証・評価する」について、業務の適正性等を検証・評価する点は、内部監査の定義そのものです。第1081問と整合する正しい理解であり、コンプライアンス体制の検証機能として試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「内部管理責任者は、内部管理の統括・改善等を担う」について、内部管理の統括・改善等を担う点は、内部管理責任者の位置づけそのものです。第1073問と接続する正しい記述として整理し、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「内部監査は、コンプライアンス体制の一要素である」について、内部監査はコンプライアンス体制の一要素である点も、内部管理の全体像として正しい理解です。業務規程・内部管理責任者と併存する正しい記述として整理し、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「業務規程は、内部管理のために定める規程である」について、業務規程は内部管理のために定める規程である点も、第1072問と整合する正しい記述です。内部監査の検証対象にもなり得る正しい理解として整理します。</p></li></ul></section>\n    </div>",
+      "exp": "内部監査と内部管理の責任者は別の役割。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部監査と内部管理の責任者は別の役割。</strong><br>内部監査は独立した部門による業務の検証・評価、内部管理の責任者は営業の現場や会社全体の内部管理を担う役割で、それぞれ別の役割です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。内部監査部門は、営業部門などから独立した立場で、内部管理の仕組みが有効に機能しているかを一定期間ごとに検証します。これに対して、内部管理統括責任者は会社全体の内部管理を統括し、営業単位ごとの内部管理責任者は日々の営業活動の適正を管理します。管理を行う人と、その管理が機能しているかを検証する人を分けることで、チェックが重層的に働きます。両者を同一の役割とする点が誤っています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">内部監査は、業務の適正性等を検証・評価する。</span></p><p class=\"q-exp-choice-note\">内部監査は、業務が適正かつ効率的に行われているか、内部管理が有効に機能しているかを検証・評価する活動です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">内部管理統括責任者は、会社全体の内部管理を統括する。</span></p><p class=\"q-exp-choice-note\">内部管理統括責任者は、協会規則にもとづいて置かれる、会社全体の内部管理を統括する責任者です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">内部監査は、コンプライアンス体制の一要素である。</span></p><p class=\"q-exp-choice-note\">内部監査は、法令遵守の体制や内部統制が機能しているかを確認する、コンプライアンス体制の重要な要素の一つです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">業務規程は、内部管理のために定める規程である。</span></p><p class=\"q-exp-choice-note\">業務規程（社内規程）は、業務を適正に運営し、内部管理を行うために、各社が定める社内のルールです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「内部管理統括責任者（会社全体）」「内部管理責任者（営業単位）」「内部監査部門（独立した検証）」の3つの役割を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;内部監査;内部管理;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1088/index.html"
@@ -13024,8 +13024,8 @@ const PRACTICE_QUESTIONS = {
         "必ず転換社債である。"
       ],
       "ans": 1,
-      "exp": "国債＝国発債。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>国債は国発の債券です。元本保証・社債同一・非有価証券・転換社債、はいずれも誤りです。第1085問・第1075問と合わせ、国債・社債・転換社債の発行主体と商品性格を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「国債は、すべて投資家の元本が保証される」について、国債も元本非保証の金融商品であり、金利変動・インフレ等の影響を受けます。「元本保証」とする記述は誤りです。国債は信用リスクが相対的に低い商品ですが、保証ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「普通社債と常に完全に同一の商品である」について、国債は国が発行する債券、普通社債は会社が発行する債券であり、発行主体が異なります。「完全同一」とする記述は誤りです。第1075問と区別します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「金融商品取引法上の有価証券に該当しない」について、国債は金融商品取引法上の有価証券に該当します。「該当しない」とする記述は、法令の定義と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「必ず転換社債である」について、転換社債は株式転換権付き社債であり、国債の典型類型ではありません。「必ず転換社債」とする記述は誤りです。第1055問と区別します。</p></li></ul></section>\n    </div>",
+      "exp": "国債＝国が発行する債券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>国債＝国が発行する債券。</strong><br>国債は国が発行する債券で、金商法上の有価証券に該当します。信用リスクは低いものの、元本が常に保証されているわけではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。国債は国の信用にもとづいて発行される債券で、利払いと満期の償還は国が約束しています。ただし、満期前に市場で売却すれば、金利の変動によって購入時より安い価格でしか売れず、損失が出ることがあります。国債は株式への転換権のない債券で、会社が発行する社債とは発行体が異なります。個人向け国債のように、国が額面で中途換金に応じる仕組みのものもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">国債は、すべて投資家の元本が保証される。</span></p><p class=\"q-exp-choice-note\">国債は信用リスクが極めて低い債券ですが、満期前に売却する場合は市場価格となるため、すべての国債で元本が保証されているわけではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">普通社債と常に完全に同一の商品である。</span></p><p class=\"q-exp-choice-note\">国債の発行体は国、普通社債の発行体は会社で、信用リスクの大きさも異なります。常に完全に同一の商品ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">金融商品取引法上の有価証券に該当しない。</span></p><p class=\"q-exp-choice-note\">国債証券は、金商法第2条で地方債証券や社債券などとともに有価証券として定められています。該当しないとする点が誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">必ず転換社債である。</span></p><p class=\"q-exp-choice-note\">国債は株式への転換権の付いていない債券で、会社が発行する転換社債とはまったく異なります。必ず転換社債とする点は誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>国債は「信用リスクは極めて低い」が「価格変動リスクはある」と、2つのリスクを分けて理解しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;国債;債券;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1089/index.html"
@@ -13044,8 +13044,8 @@ const PRACTICE_QUESTIONS = {
         "いずれも金融商品取引法の規律の対象となり得る。"
       ],
       "ans": 3,
-      "exp": "店頭≠取引所。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>店頭売買と取引所売買は売買の場・方式が異なります。同一方法ではありません。第1083問・第1084問と合わせ、取引所／店頭／デリバ市場の3市場表を完成させてください。（4）「店頭売買と取引所売買は、常に完全に同一の売買方法である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「店頭売買は、取引所外でも行われる」について、店頭売買は取引所外でも行われる点は、店頭売買の定義そのものです。第1084問と整合する正しい理解であり、証券会社店頭等での売買も含み、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「取引所売買は、取引所の金融商品市場で行われる」について、取引所売買は取引所の金融商品市場で行われる点も、第1083問と整合する正しい記述です。上場株式の典型売買方法として正しく理解し、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「いずれも有価証券等の売買方法である」について、いずれも有価証券等の売買方法である点も、市場の基本分類として正しい理解です。取引所・店頭の2方式として整理し、正しい記述として試験でも出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「いずれも金融商品取引法の規律の対象となり得る」について、いずれも金融商品取引法の規律の対象となり得る点も、市場取引の基本として正しい記述です。外務員業務の前提知識として正しく理解し、試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "店頭売買と取引所売買は別の方法。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>店頭売買と取引所売買は別の方法。</strong><br>取引所売買は取引所の市場で多数の注文を集めて行う売買、店頭売買は取引所の外で相対で行う売買で、売買の方法が異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。取引所売買では、価格優先・時間優先の原則にもとづいて、板寄せ方式やザラバ方式で売買が成立します。店頭売買では、証券会社が顧客の相手方となって価格を提示するなど、相対で価格が決まります。どちらも有価証券の売買の方法であり、金商法の規律の対象です。店頭売買であっても、証券会社は最良執行方針などのルールに従って顧客の注文を処理しなければなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">店頭売買は、取引所外でも行われる。</span></p><p class=\"q-exp-choice-note\">店頭売買は、取引所の市場以外で、証券会社と顧客などが相対で行う売買です。取引所外で行われるという正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">取引所売買は、取引所の金融商品市場で行われる。</span></p><p class=\"q-exp-choice-note\">取引所売買は、金融商品取引所が開設する取引所金融商品市場で、多数の注文を集めて行われる売買です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">いずれも有価証券等の売買方法である。</span></p><p class=\"q-exp-choice-note\">店頭売買も取引所売買も、株式や債券などの有価証券を売り買いするための方法の一つです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">いずれも金融商品取引法の規律の対象となり得る。</span></p><p class=\"q-exp-choice-note\">店頭売買も取引所売買も、金融商品取引法の規律の対象となり、業者は最良執行義務などを守る必要があります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「取引所売買＝オークション方式（板寄せ・ザラバ）」「店頭売買＝相対取引」と、債券は店頭売買が中心であることを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;店頭売買;取引所;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1090/index.html"
@@ -13061,8 +13061,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "PER＝株価/EPS。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PERは株価÷EPSの倍率です。PBR・ROEとは分子・分母が異なる別指標です。第1087問・第1092問・第1098問と合わせ、PER／PBR／ROEを分子・分母付きで3行表に完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "PER＝株価÷1株当たり純利益。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PER＝株価÷1株当たり純利益。</strong><br>PER（株価収益率）は、株価を1株当たり当期純利益（EPS）で割った指標で、株価が利益の何倍まで買われているかを示します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば株価が2,000円、1株当たり当期純利益が100円なら、PERは20倍です。同じ業種の他社や市場全体の平均と比べて、PERが低ければ利益に比べて株価が割安、高ければ割高と判断する目安になります。ただし、成長が期待される企業は将来の利益の増加を見込んでPERが高くなりやすいなど、PERの高低だけで投資の良し悪しを判断することはできません。PER・PBR・ROEには「PBR＝PER×ROE」という関係があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>PERの式「株価÷1株当たり当期純利益（EPS）」と、関係式「PBR＝PER×ROE」を、数字で計算できるようにしておきましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;PER;財務分析;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1091/index.html"
@@ -13078,8 +13078,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "PBR＝株価/純資産。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PBRは株価÷1株純資産の倍率です。PER（利益ベース）とは見る角度が異なります。第1091問・第1098問と合わせ、PER（収益）とPBR（資産）の違いを1行ずつ声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "PBR＝株価÷1株当たり純資産。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PBR＝株価÷1株当たり純資産。</strong><br>PBR（株価純資産倍率）は、株価を1株当たり純資産（BPS）で割った指標で、株価が会社の純資産の何倍で評価されているかを示します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば株価が1,500円、1株当たり純資産が1,000円なら、PBRは1.5倍です。PBRが1倍を下回ると、株価が帳簿上の解散価値（純資産）を下回っている状態とみなされ、割安の目安とされます。東京証券取引所は2023年に、PBRが1倍を下回る状態が続く上場会社などに対し、資本コストや株価を意識した経営の実現に向けた対応を求めました。PBRは、会社が資本を有効に使えているかを考えるうえでも重要な指標です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>PBRの式「株価÷1株当たり純資産（BPS）」と、「PBR1倍割れ＝株価が解散価値を下回る目安」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;PBR;財務分析;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1092/index.html"
@@ -13095,8 +13095,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "併合＝株数減・株価調整。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式併合は分割の逆操作です。第1086問の株式分割と対になる論点です。第1086問と合わせ、分割／併合で「発行済株式数・1株株価」がどう変わるか表に整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株式併合＝複数の株を1株にまとめる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株式併合＝複数の株を1株にまとめる。</strong><br>株式併合は、複数の株式を合わせて少ない数の株式にする手続で、発行済株式数が減り、理論上、1株あたりの株価は併合比率に応じて上がります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば10株を1株に併合すると、発行済株式数は10分の1になり、理論上の株価は10倍になります。株価が低すぎる場合に投資単位を適正な水準に引き上げる目的などで行われ、理論上、株主の持分の価値は変わりません。株式併合は、株主の持株数が減り、単元未満株や1株未満の端数が生じるなど株主の権利に影響するため、株主総会の特別決議が必要です。取締役会の決議で行える株式分割とは、手続の重さが異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「株式併合＝株数減・株価上がる・株主総会の特別決議」「株式分割＝株数増・株価下がる・取締役会決議で可」を対比表で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;株式併合;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1093/index.html"
@@ -13106,14 +13106,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1094,
       "field": "fil",
-      "text": "第二種外務員は、主に店頭における売買・募集・売出しの勧誘等に従事する外務員である。",
+      "text": "二種外務員は、有価証券関連デリバティブ取引に係る外務行為を行うことができない。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "二種外務＝店頭中心。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第二種外務員は店頭中心の外務業務です。第一種外務員（第1001問）より範囲が狭いイメージです。第1001問・第1078問・第1099問と合わせ、一種外務／二種外務の業務範囲差を10秒説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "二種外務員はデリバティブを扱えない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>二種外務員はデリバティブを扱えない。</strong><br>二種外務員は、有価証券関連デリバティブ取引や信用取引などに係る外務行為を行うことができません。これらを扱えるのは一種外務員です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の規則では、一種外務員はすべての外務行為を行うことができますが、二種外務員は、信用取引、有価証券関連デリバティブ取引（株価指数先物・オプションなど）、特定店頭デリバティブ取引などに係る外務行為を行うことができません。二種外務員が扱えるのは、株式・債券・投資信託などの現物取引が中心です。一種・二種の違いは、勤務場所や担当業務の名前ではなく、扱える取引の範囲で区別されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>外務員資格「一種＝すべての外務行為」「二種＝信用取引・デリバティブ以外」を確実に覚え、「店頭か外回りか」で区別するという誤りに注意しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;第二種外務員;外務員;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1094/index.html"
@@ -13129,8 +13129,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "適格機関＝プロ最上位。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適格機関投資家はプロ向け区分です。一般投資家・特定投資家より規制緩和の対象となり得ます。第1043問・第1067問と合わせ、一般→特定→適格機関投資家の規制緩和順を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "適格機関投資家はプロとして規制が緩和。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>適格機関投資家はプロとして規制が緩和。</strong><br>適格機関投資家は、有価証券投資の専門的な知識と経験を持つ機関投資家で、特定投資家（プロ）に該当し、一般投資家に比べて行為規制の一部が適用されません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。適格機関投資家には、第一種金融商品取引業者、投資運用業者、銀行、保険会社、投資法人などが含まれます。特定投資家が顧客の場合は、金商法第45条により、契約締結前交付書面の交付や適合性の原則などが適用されません。また、適格機関投資家だけを相手方とする適格機関投資家私募（プロ私募）では、有価証券届出書の提出が不要になります。特定投資家のうち、適格機関投資家・国・日本銀行は、申出によって一般投資家に移ることはできません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適格機関投資家は「特定投資家に該当」「一般投資家に移れない」「プロ私募の相手方」の3点で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;適格機関投資家;投資家区分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1095/index.html"
@@ -13140,15 +13140,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1096,
       "field": "products",
-      "text": "預託金は、先物・オプション取引の証拠金と同一の概念である。",
+      "text": "外国証券の取引を行うには、顧客と証券会社の間で外国証券取引口座を設定する必要がある。",
       "opts": [
         "正しい",
         "誤っている"
       ],
-      "ans": 1,
-      "exp": "預託金≠証拠金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>預託金は外国株等取引の担保、証拠金はデリバ取引の担保です。第1007問の論点と接続します。第1007問と合わせ、証拠金／保証金／預託金を「対象取引」の3列表で区別してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;預託金;デリバ;standard",
+      "ans": 0,
+      "exp": "外国証券の取引には専用の口座が必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>外国証券の取引には専用の口座が必要。</strong><br>外国証券の取引を行うには、日本証券業協会の規則にもとづき、顧客と証券会社の間で外国証券取引口座を設定する必要があります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の「外国証券の取引に関する規則」により、証券会社は、顧客と外国証券の取引を行う際には、外国証券取引口座に関する約款を交付し、顧客から約款にもとづく取引口座の設定の申込みを受けなければなりません。外国証券の取引では、為替の変動によって円での価値が変わる為替変動リスクや、外国の制度・税制の違いなど、国内の証券とは異なるリスクがあります。顧客には、こうしたリスクを含めて十分に説明することが求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>外国証券の取引のポイント「外国証券取引口座の設定（約款の交付・申込み）」「為替変動リスク」「外国の制度・税制の違い」を押さえましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;外国証券取引口座;外国証券;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1096/index.html"
     },
@@ -13157,15 +13157,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1097,
       "field": "solicitation",
-      "text": "訪問販売等においては、一定の勧誘規制（クーリング・オフ等）が適用される。",
+      "text": "店頭デリバティブ取引などについては、顧客から要請がないのに訪問や電話で勧誘すること（不招請勧誘）が禁止されている。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "訪販＝規制あり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>訪問販売等にはクーリング・オフ等の規制があります。第1066問のCO論点と接続します。第1066問・第1100問と合わせ、店頭販売／訪問販売の規制差を1行ずつ対比メモしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;訪問販売;勧誘規制;standard",
+      "exp": "店頭デリバティブなどは不招請勧誘禁止。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>店頭デリバティブなどは不招請勧誘禁止。</strong><br>店頭デリバティブ取引などについては、顧客から要請がないのに訪問や電話で勧誘すること（不招請勧誘）が、金商法で禁止されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第38条第4号は、一定の金融商品取引契約について、勧誘の要請をしていない顧客に対し、訪問したり電話をかけたりして勧誘することを禁止しています。対象は、個人顧客との店頭デリバティブ取引（FXなど）などのリスクの高い取引です。また、勧誘に先立って顧客が勧誘を受ける意思があるかを確認せずに勧誘することや、契約を結ばない意思を示した顧客に引き続き勧誘すること（再勧誘）も、一定の取引について禁止されています。株式や投資信託の売買には、訪問販売であってもクーリング・オフは適用されない点にも注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>勧誘の禁止行為「不招請勧誘（要請のない訪問・電話）」「勧誘受諾意思の確認の省略」「再勧誘」の対象となる取引（店頭デリバティブなど）を押さえましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;不招請勧誘;勧誘規制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1097/index.html"
     },
@@ -13183,8 +13183,8 @@ const PRACTICE_QUESTIONS = {
         "いずれも株式分析の指標として用いられる。"
       ],
       "ans": 2,
-      "exp": "3指標≠同一。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PER・PBR・ROEはそれぞれ分子・分母が異なる指標です。同一指標ではありません。第1091問・第1092問・第1087問と合わせ、Phase1財務3指標表を白紙から書けるか最終確認してください。（3）「ROE・PER・PBRは、常に完全に同一の財務指標である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「PERは株価を1株当たり当期純利益で除した比率である」について、PERは株価を1株当たり当期純利益で除した比率である点は、第1091問と整合する正しい理解です。株価収益率の定義そのものとして、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「PBRは株価を1株当たり純資産で除した比率である」について、PBRは株価を1株当たり純資産で除した比率である点も、第1092問と整合する正しい記述です。株価純資産倍率の定義どおり、正しい理解として整理します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「ROEは当期純利益を自己資本で除した比率である」について、ROEは当期純利益を自己資本で除した比率である点も、第1087問と整合する正しい理解です。自己資本利益率の定義として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「いずれも株式分析の指標として用いられる」について、いずれも株式分析の指標として用いられる点も、財務分析の基本として正しい記述です。バリュエーション・収益性の観点から併用され、正しい理解として整理します。</p></li></ul></section>\n    </div>",
+      "exp": "PER・PBR・ROEはそれぞれ別の指標。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PER・PBR・ROEはそれぞれ別の指標。</strong><br>PERは利益に対する株価の倍率、PBRは純資産に対する株価の倍率、ROEは自己資本に対する利益の割合で、それぞれ別の指標です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。PER＝株価÷1株当たり当期純利益、PBR＝株価÷1株当たり純資産、ROE＝当期純利益÷自己資本×100と、計算式も示す意味も異なります。3つの指標には「PBR＝PER×ROE」という関係があり、組み合わせて使うことで、株価の割安・割高や会社の収益力を多面的に分析できます。たとえばPERが15倍、ROEが8％なら、PBRは1.2倍になります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">PERは株価を1株当たり当期純利益で除した比率である。</span></p><p class=\"q-exp-choice-note\">PERは、株価を1株当たり当期純利益（EPS）で割って求め、株価が利益の何倍かを示す指標です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">PBRは株価を1株当たり純資産で除した比率である。</span></p><p class=\"q-exp-choice-note\">PBRは、株価を1株当たり純資産（BPS）で割って求め、株価が純資産の何倍かを示す指標です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">ROEは当期純利益を自己資本で除した比率である。</span></p><p class=\"q-exp-choice-note\">ROEは、当期純利益を自己資本で割って求め、自己資本に対してどれだけ利益を上げたかを示す指標です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">いずれも株式分析の指標として用いられる。</span></p><p class=\"q-exp-choice-note\">PER・PBR・ROEは、いずれも株価の水準や会社の収益力を分析するための株式投資の代表的な指標です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>3つの指標の関係式「PBR＝PER×ROE」を覚え、2つの値から残りの1つを計算できるようにしておきましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;PER;財務分析;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1098/index.html"
@@ -13197,14 +13197,14 @@ const PRACTICE_QUESTIONS = {
       "text": "第二種外務員に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "第一種外務員と常に完全に同一の業務範囲である。",
-        "主に店頭における売買・募集・売出しの勧誘等に従事する。",
+        "信用取引に係る外務行為を行うことができない。",
         "有価証券の引受けを原則として行える。",
         "日本証券業協会への登録は不要である。",
-        "第二種金融商品取引業に従事する外務員ではない。"
+        "第二種外務員は、第一種外務員よりも広い範囲の外務行為を行うことができる。"
       ],
       "ans": 1,
-      "exp": "二種外務＝店頭。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第二種外務員は店頭中心です。一種外務同一・引受・無登録・二種業非該当、はいずれも誤りです。第1094問・第1001問と合わせ、一種外務／二種外務の違いを具体業務例1つずつ付けて説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「第一種外務員と常に完全に同一の業務範囲である」について、第一種外務員はより広い外務業務に対応し、第二種外務員は主に店頭業務に限定されます。「完全同一」とする記述は誤りです。第1001問・第1094問と区別します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「有価証券の引受けを原則として行える」について、有価証券の引受けは第一種金融商品取引業の業務であり、外務員種別の問題ではありませんが、第二種外務員が引受を行うイメージは誤りです。第1074問と接続して整理します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「日本証券業協会への登録は不要である」について、外務員は日本証券業協会への登録が必要です。「登録不要」とする記述は、外務員制度の基本に反する誤りです。第1054問と接続します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「第二種金融商品取引業に従事する外務員ではない」について、第二種外務員は第二種金融商品取引業に係る外務業務に従事する外務員です。「二種業に従事しない」とする記述は、種別の定義を取り違えた誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "二種外務員は信用取引を扱えない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>二種外務員は信用取引を扱えない。</strong><br>二種外務員は、信用取引や有価証券関連デリバティブ取引などに係る外務行為を行うことができず、一種外務員より扱える範囲が限られています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。日本証券業協会の規則では、一種外務員はすべての外務行為を行えますが、二種外務員は信用取引やデリバティブ取引などを扱えません。外務員として外務行為を行うには、資格試験の合格に加えて、所属業者が外務員登録を受けることが必要です。有価証券の引受けは第一種金融商品取引業者という業者の業務であり、外務員個人の資格で行うものではありません。外務員の一種・二種と、金融商品取引業の第一種・第二種は別の概念です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">第一種外務員と常に完全に同一の業務範囲である。</span></p><p class=\"q-exp-choice-note\">一種外務員はすべての外務行為を行えますが、二種外務員は信用取引やデリバティブ取引を扱えません。業務範囲は同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">有価証券の引受けを原則として行える。</span></p><p class=\"q-exp-choice-note\">有価証券の引受けは第一種金融商品取引業者が行う業務で、二種外務員の資格によって行えるようになるものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">日本証券業協会への登録は不要である。</span></p><p class=\"q-exp-choice-note\">外務員として外務行為を行うには、所属業者が外務員登録原簿への登録を受ける必要があります。登録が不要とする点は誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">第二種外務員は、第一種外務員よりも広い範囲の外務行為を行うことができる。</span></p><p class=\"q-exp-choice-note\">二種外務員は信用取引やデリバティブ取引などを扱えないため、一種外務員より行える外務行為の範囲は狭くなります。記述は逆です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>外務員の資格の範囲「一種＝すべて」「二種＝信用・デリバティブ以外」と、外務員登録が必要なことを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;第二種外務員;外務員;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1099/index.html"
@@ -13223,8 +13223,8 @@ const PRACTICE_QUESTIONS = {
         "クーリング・オフは、一定期間内の契約解除制度である。"
       ],
       "ans": 3,
-      "exp": "勧誘規則≠同一。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>勧誘規則は複数のルールが併存します。適合性・説明・交付・COは目的が異なり同一ではありません。Phase1（1001〜1100）総仕上げ：適合性→重要事項説明→交付書面→契約→COの流れを矢印5段で書き、声に出して復習してください。（4）「適合性の原則・重要事項説明・契約締結前交付書面・クーリング・オフは、常に完全に同一のル…」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「適合性の原則は、不適当な勧誘を行わない原則である」について、適合性の原則は不適当な勧誘を行わない原則である点は、第1036問と整合する正しい理解です。勧誘・販売規則の柱として、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「重要事項説明は、商品のリスク等を説明する義務である」について、重要事項説明は商品のリスク等を説明する義務である点も、第1037問と整合する正しい記述です。Phase1の販売規則論点として正しく理解します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「自己責任原則は、投資判断の帰属を示す理念である」について、自己責任原則は投資判断の帰属を示す理念である点も、第1042問と整合する正しい理解です。説明義務・適合性と両立する正しい記述として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「クーリング・オフは、一定期間内の契約解除制度である」について、クーリング・オフは一定期間内の契約解除制度である点も、第1066問・第1097問と整合する正しい記述です。投資家保護の手段として正しく理解します。</p></li></ul></section>\n    </div>",
+      "exp": "勧誘・販売のルールはそれぞれ目的が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>勧誘・販売のルールはそれぞれ目的が違う。</strong><br>適合性の原則は勧誘の可否の判断、重要事項の説明は判断材料の提供、契約締結前交付書面は書面による情報提供、クーリング・オフは一定の契約の解除の制度で、それぞれ目的が異なる別のルールです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。勧誘・販売の場面では、まず適合性の原則で勧めてよいかを判断し、契約締結前交付書面を交付して重要事項を説明し、契約が成立したら契約締結時交付書面を交付します。クーリング・オフは、投資顧問契約など一定の契約について、契約後の一定期間に解除を認める制度です。これらは互いに関連しながらも、それぞれ別の目的を持つルールで、一つを守れば他が不要になるものではありません。自己責任原則は、こうしたルールによって十分な情報が提供されることを前提に成り立ちます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">適合性の原則は、不適当な勧誘を行わない原則である。</span></p><p class=\"q-exp-choice-note\">適合性の原則は、顧客の知識・経験・財産の状況・投資目的に照らして、不適当な勧誘を行わないというルールです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">重要事項説明は、商品のリスク等を説明する義務である。</span></p><p class=\"q-exp-choice-note\">重要事項の説明は、商品のリスクや手数料などを、顧客が理解できるように説明する義務です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">自己責任原則は、投資判断の帰属を示す理念である。</span></p><p class=\"q-exp-choice-note\">自己責任原則は、投資の判断とその結果を投資家自身が負うという、投資の基本的な理念を示すものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">クーリング・オフは、一定期間内の契約解除制度である。</span></p><p class=\"q-exp-choice-note\">クーリング・オフは、投資顧問契約など一定の契約について、契約後の一定期間内に無条件で解除できる制度です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>勧誘・販売の流れ「適合性の判断→書面交付・説明→契約→取引報告書」と、クーリング・オフは投資顧問契約などに限られることを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;勧誘規則;Phase1;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1100/index.html"
