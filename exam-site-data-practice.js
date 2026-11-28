@@ -5203,8 +5203,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "普通株＝1株1票。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>普通株式は標準型の株式で、会社法上1株1票が原則です。普通株・優先株・種類株を「議決権／配当優先」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "普通株式は1株（1単元）1議決権。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>普通株式は1株（1単元）1議決権。</strong><br>株主は、株主総会で、原則として1株につき1個の議決権を持ちます。単元株制度を採用している会社では、1単元につき1個の議決権です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法第308条第1項は、株主は株主総会において、その有する株式1株につき1個の議決権を有すると定めています（1株1議決権の原則）。ただし、単元株制度を採用している会社では、1単元につき1個の議決権となり、単元未満株には議決権がありません。上場会社の単元株式数は100株に統一されています。普通株式は、権利の内容に特別な定めのない標準的な株式で、議決権のほか、剰余金の配当や残余財産の分配を受ける権利を持ちます。これに対し、無議決権株式などの種類株式では、定款の定めによって議決権が制限されることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>議決権の数は「1株1議決権が原則」「単元株制度では1単元1議決権」「単元未満株・自己株式には議決権なし」とまとめて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;普通株式;議決権;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p301/index.html"
@@ -5220,8 +5220,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "優先株＝配当等で優先。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>優先株式は配当・残余財産で普通株より優先される設計が典型です。普通株・優先株を配当・残余財産・議決権の3行で比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "優先株＝配当などで普通株より優先。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>優先株＝配当などで普通株より優先。</strong><br>優先株式は、定款の定めにより、剰余金の配当や残余財産の分配を普通株式より優先して受けられる種類株式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。優先株式では、たとえば「普通株式より先に、1株あたり一定額の配当を受ける」といった内容が定款に定められます。会社が十分な利益を上げられなかった年でも、まず優先株主に配当が支払われ、残りがあれば普通株主に配当されます。優先株式には、未払いの配当を翌年以降に繰り越して支払う「累積型」と繰り越さない「非累積型」、優先配当を受けた後にさらに普通株主と同じ配当にも参加できる「参加型」とできない「非参加型」などの種類があります。議決権を制限した無議決権の優先株式として発行されることも多くあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>優先株式の分類「累積型／非累積型」「参加型／非参加型」を押さえ、議決権が制限されることが多い点もセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;優先株式;種類株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p302/index.html"
@@ -5237,8 +5237,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "SO⊂新株予約権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>SOは従業員等に付与される新株予約権の一類型で、取引所のコールオプションとは別です。新株予約権・SO・取引所コールオプションを「付与元／有価証券該当」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ストックオプションは新株予約権の一種。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストックオプションは新株予約権の一種。</strong><br>ストックオプションは、会社が役員や従業員に、報酬や意欲を高める目的で付与する新株予約権です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。新株予約権は、会社に対して行使することで、あらかじめ決められた権利行使価額で会社の株式の交付を受けられる権利です。ストックオプションは、この新株予約権を役員や従業員に付与するもので、株価が上がれば、権利を行使して取得した株式を売ることで利益が得られます。業績を上げて株価が上がるほど役職員の利益も大きくなるため、株主と同じ方向を向いて経営に取り組む動機づけになります。新株予約権は、ストックオプションのほか、株主に割り当てて資金を調達するライツ・オファリングや、新株予約権付社債などにも使われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>新株予約権の使い道「ストックオプション（役職員への報酬）」「ライツ・オファリング（株主への割当て）」「新株予約権付社債（転換社債など）」を整理しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;新株予約権;ストックオプション;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p303/index.html"
@@ -5254,8 +5254,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "利益相反＝開示・管理。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>利益相反取引は一律禁止ではなく、認識・開示・管理が求められます。利益相反の認識→開示→管理の流れを1枚のフロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "利益相反は開示などで管理する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>利益相反は開示などで管理する。</strong><br>利益相反のおそれがある取引は、顧客への開示、部門の分離、取引条件の変更などによって、顧客の利益が不当に害されないよう管理することが求められます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第36条第2項は、有価証券関連業を行う一定の業者に、顧客の利益が不当に害されることのないよう、利益相反のおそれのある取引を適切に管理するための体制を整備することを求めています。管理の方法としては、利益相反のおそれのある部門の間で情報の受渡しを制限する方法、取引の条件や方法を変更する方法、どちらかの取引を中止する方法、そして利益相反のおそれがあることを顧客に開示する方法などがあります。業者は利益相反管理方針の概要を公表しなければなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>利益相反の管理は「禁止」ではなく「管理」です。管理の4つの方法（情報遮断・条件変更・取引中止・開示）と、利益相反管理方針の概要の公表を覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;利益相反管理;顧客保護;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p304/index.html"
@@ -5271,8 +5271,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "勧誘規則＝加入業者に義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>勧誘規則は日本証券業協会の自主規制で、加入業者に遵守義務があります。金商法37条・40条と勧誘規則を「法令／協会規則」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "協会員は協会の規則を守る義務がある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>協会員は協会の規則を守る義務がある。</strong><br>日本証券業協会の自主規制規則は、協会員である証券会社などが守らなければならないルールです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会は、協会員の投資勧誘や顧客管理、広告、従業員の管理などについて、多くの自主規制規則を定めています。協会員は協会の定款や規則を守る義務があり、協会は協会員を監査して、規則に違反した協会員には過怠金の賦課、会員権の停止・制限、除名などの処分を行います。協会の規則は法律ではありませんが、金商法にもとづいて認可された協会が定めるもので、業界全体のルールとして実務に大きな影響を持っています。外務員にとっても、法令と協会規則の両方を守ることが求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ルールの二層構造「法令（国が定める）」と「自主規制規則（協会・取引所が定める）」をイメージし、協会規則違反には協会による処分がある、と覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;勧誘規則;日本証券業協会;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p305/index.html"
@@ -5288,8 +5288,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "高齢者勧誘＝特別配慮。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>高齢者勧誘は全面禁止ではなく、特別配慮・記録が要点です。高齢者勧誘で追加確認すべき3項目をリストアップしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "高齢顧客には慎重な手続で勧誘。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>高齢顧客には慎重な手続で勧誘。</strong><br>高齢の顧客に勧誘する場合には、協会の規則やガイドラインにもとづいて各社が定めた社内規則に従い、通常より慎重な手続と配慮が求められます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の規則は、協会員に対し、高齢顧客への勧誘による販売について社内規則を定め、それに従って適正な勧誘に努めるよう求めています。協会のガイドラインでは、勧誘してよい商品の範囲を決めておくこと、役席者による事前の承認、取引後の連絡による意向の確認、面談内容の記録などが示されています。高齢になると、判断能力や健康状態、資金の使い道が変化することがあるため、顧客の理解度や意向を丁寧に確認することが大切です。一方で、年齢だけで一律に取引を断るのではなく、一人ひとりの状況に応じて判断することが求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>高齢顧客への勧誘は「社内規則で手続を定める」「役席者の事前承認など」「全面禁止ではない」の3点で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;高齢者への勧誘;勧誘規則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p306/index.html"
@@ -5305,8 +5305,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "内管責≠分別管理担当。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内管責は社内管理の責任を担う役員等で、分別管理の実務担当とは別です。内管責・コンプライアンス・分別管理の役割を3行で書き分けてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部管理責任者は営業の管理役。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部管理責任者は営業の管理役。</strong><br>内部管理責任者は、営業単位ごとに置かれ、営業活動が法令や規則に従って適正に行われているかを管理する責任者です。顧客資産の分別管理の窓口担当者ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。日本証券業協会の規則により、協会員は、会社全体の内部管理を統括する内部管理統括責任者（役員）を置き、支店などの営業単位ごとに内部管理責任者を置かなければなりません。内部管理責任者は、外務員の勧誘や取引の状況を点検し、問題があれば是正を求めるなど、営業の現場の管理を担います。顧客資産の分別管理は、会社として行う義務で、その管理の状況は公認会計士などの監査を受けます。内部管理責任者が担うのは、営業活動の適正さの管理であり、分別管理の窓口となる役割ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>協会規則の責任者「内部管理統括責任者（会社全体・役員）」「内部管理責任者（営業単位）」「営業責任者（営業単位）」と、それぞれの役割を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;内部管理責任者;コンプライアンス;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p307/index.html"
@@ -5316,15 +5316,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 308,
       "field": "fil",
-      "text": "説の流布は、詐術を用いて相場を変動させる行為である。",
+      "text": "風説の流布は、詐術を用いて相場を変動させる行為である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 1,
-      "exp": "説の流布≠偽計。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>説の流布は事実に反する風説の流布、偽計行為は詐術による相場変動です。説の流布・偽計行為・相場操縦を手段のキーワード1つずつで区別してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;説の流布;不公正取引;standard",
+      "exp": "風説の流布＝うわさを流すこと。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>風説の流布＝うわさを流すこと。</strong><br>風説の流布は、根拠のないうわさや事実に反する情報を広めることです。人をだます策略（詐術）を用いるのは偽計にあたります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法第158条は、有価証券の売買などのため、または相場を変動させる目的で、風説を流布すること、偽計を用いること、暴行・脅迫をすることを禁止しています。この3つは並べて規定されていますが、行為の内容は異なります。風説の流布は、合理的な根拠のない情報（うわさ）を不特定または多数の人に広めることです。偽計は、他人をだまして誤解させるための計略や手段を用いることで、うその発表や架空の取引などが例です。問題文は、偽計の説明を風説の流布の説明としている点が誤っています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>第158条の3つの禁止行為「風説の流布（うわさを広める）」「偽計（だます策略）」「暴行・脅迫」を、行為の中身で区別して覚えましょう。</p></section>\n    </div>",
+      "tags": "二種;〇×;風説の流布;不公正取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p308/index.html"
     },
@@ -5339,8 +5339,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "偽計≠風説の流布。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>風説の流布は説の流布、偽計行為は詐術による相場変動です。不公正取引4類型を「手段のキーワード1つ」ずつ付けて対比してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "偽計＝人をだます策略。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>偽計＝人をだます策略。</strong><br>偽計は、他人を誤解させるための策略や手段を用いることです。事実に反するうわさを広めることは風説の流布にあたります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。偽計の例としては、架空の業務提携や実態のない増資を発表して株価をつり上げる、虚偽の内容の開示を行うといった行為が挙げられます。相手をだまして誤解させるという点が、偽計の特徴です。風説の流布は、合理的な根拠のないうわさを広めることを指します。どちらも金商法第158条で禁止されている不公正取引で、違反には刑事罰と課徴金が科されますが、問題文のように偽計を「風説を流す行為」と説明するのは、両者を取り違えています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>偽計と風説の流布は同じ条文（第158条）に並んでいる分、入れ替えのひっかけが多い論点です。「うわさ＝風説の流布」「だます策略＝偽計」と一言で区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;偽計行為;不公正取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p309/index.html"
@@ -5356,8 +5356,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "バックオフィス＝事務部門。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>バックオフィスは決済・記帳等の事務部門で、フロント（営業）と対比されます。フロント・バックオフィス・ミドルオフィスを役割1行ずつの表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "バックオフィス＝事務・決済の部門。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>バックオフィス＝事務・決済の部門。</strong><br>バックオフィスは、証券会社で、取引の決済、記帳、顧客資産の管理、書類の作成などの事務を担う部門です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社の業務は、顧客と直接やり取りして勧誘や注文の受付を行うフロントオフィス（営業部門）、リスク管理や法令遵守の管理を行うミドルオフィス、そして約定後の決済や記帳、取引報告書の作成などを行うバックオフィスに分けられることがあります。バックオフィスは、顧客の資産を正確に管理し、取引を確実に決済するための重要な役割を担っています。フロントとバックを分けることで、営業担当者が一人で取引から決済まで処理することによる不正や誤りを防ぐ効果もあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「フロント（営業）」「ミドル（リスク管理・コンプライアンス）」「バック（決済・事務）」の役割分担と、分けることで内部牽制が働く点を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;バックオフィス;業務体制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p310/index.html"
@@ -5373,8 +5373,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "優先株⊂種類株。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>優先株式は定款で権利内容が異なる種類株式の代表例です。普通株・種類株・優先株の包含関係を図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "優先株は種類株式の代表例。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>優先株は種類株式の代表例。</strong><br>種類株式とは、権利内容の異なる複数の種類の株式のことで、優先株式はその代表的な例です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法第108条は、剰余金の配当、残余財産の分配、議決権を行使できる事項、譲渡の制限、会社による取得などについて、内容の異なる2つ以上の種類の株式を発行できるとしています。発行するには、その内容を定款で定める必要があります。配当や残余財産の分配で優先される優先株式のほか、逆に後回しにされる劣後株式、議決権のない無議決権株式、一定の決議に拒否権を持つ拒否権付株式（いわゆる黄金株）なども種類株式です。普通株式と種類株式を組み合わせて発行することで、会社は資金調達と経営の安定を両立させることができます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>種類株式の例「優先株式・劣後株式・無議決権株式・拒否権付株式（黄金株）・譲渡制限株式」を並べて覚えましょう。発行には定款の定めが必要です。</p></section>\n    </div>",
       "tags": "二種;〇×;種類株式;優先株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p311/index.html"
@@ -5390,8 +5390,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "地方債≠国債。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>地方債は地方公共団体発行、国債は国発行で発行者が異なります。国債・地方債・社債を発行者1列の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "地方債＝地方公共団体、国債＝国。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>地方債＝地方公共団体、国債＝国。</strong><br>地方債は都道府県や市町村などの地方公共団体が発行する債券、国債は国が発行する債券で、発行者は異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。債券は発行者によって、国が発行する国債、地方公共団体が発行する地方債、政府関係機関などが発行する政府関係機関債（財投機関債など）、民間の会社が発行する社債などに分類されます。国債・地方債・政府関係機関債をまとめて公共債といいます。地方債は、道路や学校、上下水道などの公共施設の整備の財源などとして発行されます。国債と同様に信用リスクは低いとされますが、発行者が異なるため、利回りや流動性には差があります。一般に、地方債の利回りは同じ期間の国債よりやや高めです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>公共債の3分類「国債（国）」「地方債（地方公共団体）」「政府関係機関債（政府関係機関）」と、民間債の「社債・金融債」を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;地方債;国債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p312/index.html"
@@ -5407,8 +5407,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "自己株＝自社取得株。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己株式は自社取得株であり、議決権行使は原則制限されます。自己株式の定義と議決権制限を2行メモにまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "自己株式＝会社が持つ自社の株式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己株式＝会社が持つ自社の株式。</strong><br>自己株式とは、株式会社が取得して保有している自社の株式のことです。いわゆる自社株買いによって取得されます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式会社は、株主総会の決議などの手続を経て、分配可能額の範囲内で自己株式を取得することができます。上場会社は、市場での買付けや公開買付けによって自社株買いを行います。取得した自己株式には、株主総会での議決権がなく、剰余金の配当も行われません。会社は自己株式をそのまま保有する（金庫株）ことも、消却して発行済株式数を減らすことも、新株の発行の代わりに処分（売却）することもできます。自社株買いは、1株あたりの利益を高める株主還元策として使われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>自己株式は「取得に手続と財源規制あり」「議決権・配当なし」「保有・消却・処分ができる」の3点で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;自己株式;会社法;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p313/index.html"
@@ -5423,9 +5423,9 @@ const PRACTICE_QUESTIONS = {
         "正しい",
         "誤っている"
       ],
-      "ans": 0,
-      "exp": "金販法＝クーリング・オフ等。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金販法は販売場面の消費者保護で、クーリング・オフ等を規定します。金販法・金商法を「クーリング・オフ／37条説明」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "ans": 1,
+      "exp": "金融商品販売法にクーリング・オフはない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融商品販売法にクーリング・オフはない。</strong><br>金融商品販売法（現・金融サービス提供法）が定めるのは、重要事項の説明義務や損害賠償責任などです。クーリング・オフの規定はありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金融サービス提供法（旧・金融商品販売法）の中心は、金融商品の販売業者等が元本欠損のおそれなどの重要事項を説明する義務、断定的判断の提供の禁止、これらに違反した場合の損害賠償責任と損害額の推定、勧誘方針の策定と公表の義務などです。クーリング・オフは、金商法第37条の6で投資顧問契約について定められているほか、特定商取引法や保険業法などにも規定がありますが、金融商品販売法には規定されていません。株式や投資信託などの売買には、クーリング・オフは適用されません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>法律ごとの中身「金融サービス提供法＝説明義務・損害賠償・勧誘方針」「金商法＝投資顧問契約のクーリング・オフなど」を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;金販法;クーリング・オフ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p314/index.html"
@@ -5441,8 +5441,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "目的だけでは不十分。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適合性の原則は知識・経験・財産・目的等を総合的に確認します。第40条の確認要素4つをリストアップしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "適合性は4要素を総合して判断。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>適合性は4要素を総合して判断。</strong><br>適合性の原則では、顧客の知識・経験・財産の状況・投資目的を総合して判断します。投資目的を確認するだけでは足りません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法第40条第1号は、顧客の知識、経験、財産の状況及び契約を締結する目的に照らして不適当な勧誘を禁止しています。4つの要素はどれも欠かすことができず、投資目的が商品に合っていても、財産の状況からみて投資額が過大であったり、商品を理解できるだけの知識がなかったりすれば、不適当な勧誘になり得ます。たとえば「資産を大きく増やしたい」という目的の顧客でも、老後の生活資金しか持っていない場合には、リスクの高い商品を多額に勧めることは適当とはいえません。業者は顧客カードなどで4つの要素を把握し、総合的に判断する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適合性の原則は「4要素の総合判断」です。どれか1つだけで足りるとする選択肢は誤りと判断しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;投資目的;適合性の原則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p315/index.html"
@@ -5458,8 +5458,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "経験豊富≠確認不要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>経験が豊富でも適合性の原則による確認は必要です。投資経験・プロの投資家・適合性の原則の関係を3行で書いてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "経験豊富でも適合性の判断は必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>経験豊富でも適合性の判断は必要。</strong><br>投資経験が豊富な顧客であっても、一般投資家である限り、適合性の原則にもとづく判断は必要です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。投資経験は適合性の原則の判断要素の一つですが、経験が豊富だからといって、ほかの要素の確認を省くことはできません。経験が豊富でも、その商品の仕組みを理解できるだけの知識があるか、財産の状況に照らして投資額が適切か、投資目的に合っているかを確認する必要があります。適合性の原則が適用されないのは、顧客が特定投資家である場合です（金商法第45条）。一般投資家であれば、投資経験の多さにかかわらず、適合性の原則が適用されます。経験豊富な一般投資家が要件を満たせば、申出によって特定投資家に移ることはできますが、それには所定の手続が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適合性の原則が外れるのは「特定投資家」の場合だけです。「経験豊富」「資産が多い」「本人が希望」などの理由で一般投資家への確認を省けるとする選択肢は誤りです。</p></section>\n    </div>",
       "tags": "二種;〇×;投資経験;適合性の原則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p316/index.html"
@@ -5475,8 +5475,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一種外務員＞二種外務員。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第一種外務員は第一種業に係る外務業務に対応し、第二種より範囲が広いです。第一種外務員・第二種外務員・第一種業・第二種業を対応表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "一種外務員は二種より広い範囲を扱える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一種外務員は二種より広い範囲を扱える。</strong><br>一種外務員はすべての外務行為を行うことができ、信用取引やデリバティブ取引などを扱えない二種外務員より、行える範囲が広い資格です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の規則では、一種外務員は有価証券の売買、信用取引、有価証券関連デリバティブ取引などのすべての外務行為を行うことができます。二種外務員は、信用取引、有価証券関連デリバティブ取引、特定店頭デリバティブ取引などに係る外務行為を行うことができません。ただし、一種外務員であっても、所属する業者が行うことのできる業務の範囲を超えて外務行為を行うことはできません。資格の範囲と、所属業者の業務の範囲の両方の枠の中で外務行為を行う、と理解しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>外務員の行為の範囲は「資格の種類（一種・二種）」と「所属業者の業務の範囲」の2つの枠で決まる、と整理しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;第一種外務員;第二種外務員;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p317/index.html"
@@ -5492,8 +5492,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "公表後≠未公開。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公表済みの重要事実は未公開重要事実ではありません。重要事実・未公開重要事実・適時開示をタイムラインで整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "公表されれば「未公表」ではなくなる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公表されれば「未公表」ではなくなる。</strong><br>重要事実が適時開示などの方法で公表された後は、未公表の重要事実として扱われることはありません。インサイダー取引規制の対象は公表前の売買です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。インサイダー取引規制（金商法第166条）は、会社関係者などが重要事実を知って、それが公表される前に売買することを禁止しています。上場会社がTDnetで開示したり、2つ以上の報道機関に公開してから12時間が経過したりすれば、その重要事実は公表されたことになります。公表された後は、すべての投資家がその情報を利用できる状態になるため、その事実を知って売買しても規制の対象にはなりません。「必ず」「常に」と例外を認めない言い回しは、誤りの選択肢によく使われる表現です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>重要事実の「公表」の方法（TDnetでの開示・2以上の報道機関への公開後12時間経過・法定開示書類の公衆縦覧）を正確に覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;重要事実;未公開重要事実;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p318/index.html"
@@ -5503,14 +5503,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 319,
       "field": "fil",
-      "text": "5％ルールは、保有割合が1％変更されるごとに都度報告する制度である。",
+      "text": "大量保有報告書を提出した後は、株券等の保有割合が変動しても、追加の報告は一切不要である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 1,
-      "exp": "5％ルール≠1％変更報告。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>5％超の初回報告と1％変更報告は別の義務です。大量保有報告書・変更報告書をトリガー条件で対比表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "大量保有報告の後も変更報告が必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>大量保有報告の後も変更報告が必要。</strong><br>大量保有報告書を提出した後に、保有割合が1％以上増減した場合などには、変更報告書を提出しなければなりません。追加の報告が一切不要ということはありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。大量保有報告制度（いわゆる5％ルール）では、上場会社の株券等の保有割合が5％を超えたときに大量保有報告書を提出し、その後、保有割合が1％以上増加または減少した場合や、記載した重要な事項に変更があった場合には、5営業日以内に変更報告書を提出する必要があります。保有割合が変動するたびに市場に知らせることで、投資家は大口の株主がどのように株式を買い増したり売ったりしているかを把握できます。保有割合が5％以下になった場合も、変更報告書の提出が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>大量保有報告制度は「5％超で報告書」「1％以上の増減で変更報告書」「どちらも5営業日以内」の3点セットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;5％ルール;大量保有報告;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p319/index.html"
@@ -5526,8 +5526,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "内部牽制＝社内チェック。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部牽制は内部統制の構成要素で、誤り・不正防止の社内チェックです。内部牽制・内部監査・コンプライアンスを役割1行ずつの表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部牽制＝相互チェックで不正を防ぐ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部牽制＝相互チェックで不正を防ぐ。</strong><br>内部牽制は、業務を複数の人や部門に分担させ、互いにチェックし合うことで、誤りや不正を防ぐ仕組みです。内部統制を構成する重要な要素の一つです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、取引を行う担当者と、その記録や決済を行う担当者を分ける、一定の金額を超える取引には上司の承認を必要とする、といった方法が内部牽制にあたります。一人の担当者がすべてを処理できる状態だと、誤りに気づきにくく、不正も隠しやすくなるからです。証券会社では、営業部門とバックオフィスの分離、内部管理責任者による点検、内部監査部門による監査などを通じて、内部牽制が働くようにしています。内部牽制は、内部統制の仕組みの中で日常的に機能するチェック機能といえます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>内部牽制の具体例「職務の分離」「承認手続」「相互の確認」を押さえ、内部統制・内部監査との関係（内部牽制は日常の仕組み、内部監査は独立した立場からの検証）も整理しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;内部牽制;内部統制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p320/index.html"
