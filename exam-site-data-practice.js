@@ -4183,8 +4183,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "私募投信＝限定募集。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>私募投信は公募投信と募集形態・勧誘規制が異なる投信商品です。公募投信・私募投信・有価証券の私募を「商品か発行か」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "私募投信＝限られた投資家向けの投信。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>私募投信＝限られた投資家向けの投信。</strong><br>私募投信は、適格機関投資家や特定投資家、少数の投資家など、限られた投資家だけを対象に私募の方法で取得勧誘される投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資信託は、広く一般の投資家に勧誘する「公募投信」と、限られた相手方にだけ勧誘する「私募投信」に分かれます。私募投信には、適格機関投資家だけを相手方とするもの（プロ私募）、特定投資家を相手方とするもの、49名以下の少人数を相手方とするもの（一般投資家私募）があります。私募投信は、勧誘の相手方が限られるため有価証券届出書の提出が不要で、投資家のニーズに合わせた柔軟な運用ができる一方、情報開示の範囲は公募投信より限られます。年金基金や金融機関などの機関投資家向けのものが多くあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資信託の分類「公募投信（不特定多数・届出が必要）」「私募投信（限られた相手方・届出不要）」と、私募の3類型を有価証券の私募と同じ枠組みで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;私募投信;特定投資家;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p241/index.html"
@@ -4200,8 +4200,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "MMF≠元本保証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>MMFは短期金融商品に投資する投信で、元本保証はありません。MMF・投資信託・元本非保証を「短期性／保証の有無」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "MMFは元本保証の商品ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>MMFは元本保証の商品ではない。</strong><br>MMF（マネー・マネジメント・ファンド）は、短期の公社債などで運用する投資信託で、元本保証のある商品ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。MMFは、国内外の短期の公社債やコマーシャル・ペーパーなど、安全性と流動性の高い資産で運用し、比較的安定した運用を目指す公社債投資信託です。しかし投資信託である以上、組み入れた資産の発行体の破綻などによって元本割れが生じる可能性があり、元本は保証されていません。実際に、2001年には国内の一部のMMFが、組入れていた社債の発行会社の破綻によって元本割れを起こしました。また、マイナス金利政策の影響で運用が難しくなり、国内の多くのMMFは2016年ごろまでに繰上償還されています。外貨建てのMMFは現在も販売されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>MMF・MRFなどの公社債投信は「安定性が高い」商品ですが、「元本保証」ではありません。安全性の高さと元本保証を混同した選択肢に注意しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;MMF;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p242/index.html"
@@ -4217,8 +4217,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "純資産総額＝NAV総額。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>純資産総額はNAV総額で、受益権口数で割ると基準価額（1口あたり）になります。純資産総額・基準価額・受益権口数を「総額÷口数」の式で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "純資産総額＝信託財産の時価総額。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>純資産総額＝信託財産の時価総額。</strong><br>純資産総額は、投資信託の信託財産に組み入れた資産を時価で評価し、そこから費用などの負債を差し引いた額です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。純資産総額は、株式や債券などの組入資産を時価で評価した額に、受け取る予定の配当や利息などを加え、信託報酬などの未払いの費用を差し引いて計算します。投資信託の規模を表す指標で、目論見書や運用報告書に記載されます。純資産総額を受益権の総口数で割ると基準価額（1口あたりの価額）が求められます。純資産総額は、組入資産の値動きだけでなく、投資家の購入（資金流入）や解約（資金流出）によっても増減します。そのため、純資産総額が増えていても、それだけで運用成績が良いとは限りません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「純資産総額＝ファンドの大きさ」「基準価額＝1口あたりの値段」と役割を区別し、基準価額＝純資産総額÷総口数の式を覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;純資産総額;基準価額;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p243/index.html"
@@ -4234,8 +4234,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "特別気配＝需給不均衡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特別気配は板寄せの需給不均衡時に次の約定可能価格等を示す気配です。板寄せ方式・特別気配・ストップ高/安を寄付前後のフロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "特別気配＝売買が成立しないときの気配。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特別気配＝売買が成立しないときの気配。</strong><br>特別気配は、板寄せの際などに売り注文と買い注文の数量が大きく偏り、売買が成立しない場合に、取引所が売買を成立させやすくするために表示する気配値段です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、好材料が出て買い注文が売り注文を大きく上回ると、その価格では売買が成立しません。このとき取引所は、直前の価格から一定の幅だけ高い価格を「特別買い気配」として表示し、新たな売り注文を呼び込みます。それでも売買が成立しなければ、一定の時間ごとに気配値段を段階的に引き上げていきます。売り注文が多い場合は「特別売り気配」となり、気配値段が段階的に引き下げられます。特別気配は、価格が急に大きく飛ぶことを防ぎながら、需給が釣り合う価格を探すための仕組みです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「特別買い気配＝買いが多い（気配を引き上げ）」「特別売り気配＝売りが多い（気配を引き下げ）」と覚えましょう。値幅制限の範囲を超えて気配が動くことはありません。</p></section>\n    </div>",
       "tags": "二種;〇×;特別気配;板寄せ方式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p244/index.html"
@@ -4251,8 +4251,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "立会外分売＝時間外・届出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>立会外分売は時間外執行で市場への影響を抑え、届出等の要件があります。立会外分売・ブロックトレード・VWAPを「時間外か一括か」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "立会外分売＝時間外に大口株を小口で売る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>立会外分売＝時間外に大口株を小口で売る。</strong><br>立会外分売は、大株主などが保有する大量の株式を、取引時間外に、あらかじめ決めた価格で多数の投資家に小口に分けて売り出す方法です。実施には取引所への届出が必要です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。大量の株式を通常の取引時間中に売り注文として出すと、株価が大きく下がるおそれがあります。立会外分売では、取引時間外に、直前の終値などをもとに割り引いた価格で、多数の投資家に少しずつ売り出すことで、株価への影響を抑えながら株式を売却できます。立会外分売は、株主数を増やして上場維持基準を満たす目的や、創業者などの大株主が持株を減らす目的で行われます。実施する証券会社は、事前に取引所に届け出て、分売の価格や数量、1人あたりの購入の上限などを公表します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>大口の売買の方法「立会外分売（多数の投資家へ小口で売る）」「ブロックトレード（大口を一括で売買する）」「売出し（引受けを通じて販売）」の違いを整理しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;立会外分売;ブロックトレード;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p245/index.html"
@@ -4268,8 +4268,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "名義書換≠約定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>名義書換は株主名簿の名義更新で、約定・受渡とは別の実務手続です。約定・受渡・名義書換を「取引の流れ」の3段階表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定・受渡・名義書換は別の手続。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定・受渡・名義書換は別の手続。</strong><br>名義書換は、株式を取得した人が会社に対して株主であることを主張できるよう、株主名簿の記載を変更する手続です。売買の約定とは別の手続です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。株式の取引は、売買が成立する約定、代金と株式を受け渡す受渡、そして株主名簿の名義が書き換えられる名義書換という段階を経ます。株主名簿に記載されていなければ、会社から配当を受け取ったり、株主総会の招集通知を受けたりすることができません。上場株式の場合は、振替制度のもとで口座の記録が書き換えられ、権利確定日などに証券保管振替機構（ほふり）から会社に株主の情報が通知（総株主通知）されることで、株主名簿が書き換えられます。投資家が自ら名義書換の手続をする必要はありませんが、約定と名義書換が別の段階であることに変わりはありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株式の取引の流れ「約定→受渡（T+2）→（振替口座の記録）→総株主通知→株主名簿の書換え」を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;名義書換;株主名簿;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p246/index.html"
@@ -4285,8 +4285,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "認可協会＝自主規制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>認可協会は金商法上の業協会で、日本証券業協会が代表例です。金融商品取引業協会・認可協会・日本証券業協会・金融庁を3層図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "認可協会＝内閣総理大臣の認可を受けた協会。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>認可協会＝内閣総理大臣の認可を受けた協会。</strong><br>認可金融商品取引業協会は、金商法にもとづき内閣総理大臣の認可を受けた自主規制団体で、日本証券業協会がこれにあたります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、金融商品取引業者などが、有価証券の売買などを公正かつ円滑にし、投資者を保護するために、内閣総理大臣の認可を受けて協会を設立できると定めています。日本証券業協会は、この認可金融商品取引業協会として、証券会社や登録金融機関などを協会員としています。日本証券業協会は、協会員の業務に関する自主規制規則の制定、協会員への監査や処分、外務員の資格試験と登録事務、店頭有価証券に関する業務、証券教育の推進などを行っています。協会の規則に違反した協会員には、過怠金や除名などの処分が科されることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>日本証券業協会の主な役割「自主規制規則の制定」「協会員の監査・処分」「外務員の資格試験・登録事務」を覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;認可金融商品取引業協会;日本証券業協会;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p247/index.html"
@@ -4296,15 +4296,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 248,
       "field": "fil",
-      "text": "継続的能力は、上場会社の継続開示と同一の概念である。",
+      "text": "金融商品取引業の登録は、申請者が業務を適確に遂行するための体制を整備していない場合などには拒否される。",
       "opts": [
         "正しい",
         "誤っている"
       ],
-      "ans": 1,
-      "exp": "継続的能力≠継続開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>継続的能力は業者登録の維持要件、継続開示は発行会社の情報開示です。継続的能力・金融商品取引業者・適時開示を「誰の要件か」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;継続的能力;金融商品取引業者;standard",
+      "ans": 0,
+      "exp": "体制が不十分なら登録は拒否される。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>体制が不十分なら登録は拒否される。</strong><br>金融商品取引業の登録を申請しても、業務を適確に遂行するための体制が整っていない場合などには、内閣総理大臣は登録を拒否しなければなりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第29条の4は、登録の拒否事由を定めています。たとえば、過去に登録を取り消されてから5年を経過していない者、金融商品取引業を適確に遂行するに足りる人的構成を有しない者、業務を適確に遂行するための体制が整備されていない者、他に行う事業が公益に反する者などは、登録を受けることができません。第一種金融商品取引業や投資運用業では、これに加えて、株式会社であること、最低資本金や純財産額の要件、自己資本規制比率が120％以上であることなど、財務面の要件も満たす必要があります。こうした要件によって、顧客の資産を扱う業者の質を確保しているのです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>登録拒否事由は「人（役員・人的構成）」「体制（業務の遂行体制）」「お金（資本金・純財産・自己資本規制比率）」の3つの面から定められている、と整理しましょう。</p></section>\n    </div>",
+      "tags": "二種;〇×;登録拒否事由;金融商品取引業者;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p248/index.html"
     },
@@ -4319,8 +4319,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "通報者保護＝報復禁止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>通報者保護は金商法上の内部通報体制の一環で、報復禁止・秘密保持が中心です。コンプライアンス・内部通報・通報者保護をフロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "公益通報者は不利益な扱いから守られる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公益通報者は不利益な扱いから守られる。</strong><br>公益通報者保護法は、勤め先の法令違反などを通報した労働者を、解雇や降格などの不利益な取扱いから保護する法律です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。公益通報者保護法は、労働者などが、勤務先の一定の法令違反行為について、社内の窓口や行政機関、報道機関などに通報した場合に、それを理由とする解雇の無効や、降格・減給などの不利益な取扱いの禁止を定めています。2022年の改正により、常時使用する労働者が300人を超える事業者には、内部通報に適切に対応するための体制の整備が義務づけられ、通報に対応する担当者には通報者を特定できる情報の守秘義務も課されました。証券会社でも、法令違反を早期に発見して是正するために、内部通報制度が重要な役割を果たしています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>公益通報者保護法のポイント「通報を理由とする解雇は無効」「不利益な取扱いの禁止」「300人超の事業者は体制整備が義務」を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;通報者保護制度;コンプライアンス;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p249/index.html"
@@ -4336,8 +4336,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "勧誘方針＝公表義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>勧誘方針は勧誘規則に基づき公表が求められる会社の上位指針です。勧誘方針・勧誘規則・適合性の原則を「方針→規則→個別勧誘」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "勧誘方針は定めて公表する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>勧誘方針は定めて公表する。</strong><br>金融商品の販売業者は、勧誘の適正さを確保するための勧誘方針を定め、公表しなければなりません。この義務は金融サービス提供法（旧・金融商品販売法）に定められています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金融サービス提供法は、金融商品の販売等を行う業者に、勧誘方針を定めて公表することを義務づけています。勧誘方針には、勧誘の対象となる者の知識・経験・財産の状況・契約の目的に照らして配慮すべき事項、勧誘の方法や時間帯に関して配慮すべき事項などを記載します。勧誘方針を定めなかったり公表しなかったりした業者には、過料が科されます。証券会社では、ホームページや店頭などで勧誘方針を公表し、顧客が確認できるようにしています。勧誘方針は、適合性の原則や顧客本位の業務運営の考え方を、会社としてどう実践するかを示すものでもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>勧誘方針は「金融サービス提供法（旧・金融商品販売法）」が根拠で、「策定と公表の義務」「違反には過料」がポイントです。</p></section>\n    </div>",
       "tags": "二種;〇×;勧誘方針;勧誘規則;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p250/index.html"
@@ -4353,8 +4353,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "日経225先物＝指数先物。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>日経225先物は指数を原資産とする先物で、個別株先物やオプションとは別です。（外務員必携·要項で根拠条文を確認してください。日経225先物・先物取引・値洗いを「原資産／義務／日次精算」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "日経225先物＝日経平均の先物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>日経225先物＝日経平均の先物。</strong><br>日経225先物は、日経平均株価を原資産とする株価指数先物取引で、大阪取引所に上場しています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日経225先物は、将来の決められた期日（限月）に、日経平均株価をあらかじめ決めた価格で売買することを約束する取引です。実際に株式を受け渡すのではなく、反対売買による差金決済か、満期日の最終清算数値（SQ）による決済で損益を清算します。取引単位は日経平均株価の1,000倍で、より小さな単位で取引できる日経225miniや、さらに小さい日経225マイクロ先物もあります。少ない証拠金で大きな取引ができるため、保有株式の値下がりに備える（ヘッジ）目的や、相場の値動きで利益を狙う目的で利用されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株価指数先物の決済方法「差金決済（反対売買）」と「SQ（特別清算指数）での最終決済」を押さえましょう。取引単位は日経平均の1,000倍です。</p></section>\n    </div>",
       "tags": "二種;〇×;日経225先物;先物取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p251/index.html"
@@ -4370,8 +4370,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "値洗い＝日次精算。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>値洗いは建玉の評価損益を日次で確定し、証拠金口座に反映する仕組みです。値洗い・証拠金・追加証拠金をデリバ取引の日次フロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "値洗い＝毎日の評価損益の精算。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>値洗い＝毎日の評価損益の精算。</strong><br>値洗いは、先物取引などで、建玉を毎日の清算価格で評価し直し、評価損益を証拠金の受払いで精算する仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。先物取引では、取引所の清算機関（日本証券クリアリング機構）が、毎日の取引終了後に、各取引参加者の建玉をその日の清算価格で評価します。前日からの値動きで生じた評価損益は、その日のうちに現金で受払いされます。これが値洗いです。値洗いによって損失が出ると、その分だけ証拠金が減ります。証拠金が必要額を下回ると、追加の証拠金を差し入れなければなりません。毎日精算することで損失が溜まりすぎないようにし、取引相手が支払えなくなるリスクを抑えているのです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>先物取引のキーワード「値洗い（毎日精算）」「証拠金」「清算機関（日本証券クリアリング機構）」をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;値洗い;先物取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p252/index.html"
@@ -4387,8 +4387,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "市場区分≠業種。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>市場区分はプライム・スタンダード・グロース等の上場レベル分類で、業種分類とは別です。市場区分・プライム市場・業種分類を2列比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "市場区分と業種分類は別のもの。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>市場区分と業種分類は別のもの。</strong><br>東京証券取引所の市場区分（プライム・スタンダード・グロース）は、企業の規模・流動性・ガバナンスなどにもとづく区分で、業種ごとの分類ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。市場区分は、上場会社がどの市場に上場するかを示すもので、流通株式の時価総額や比率、ガバナンスの水準などの基準で区分されます。2022年4月の市場再編で、プライム市場・スタンダード市場・グロース市場の3つになりました。業種による分類は、東証が定める33業種などの業種別分類で、市場区分とは別の考え方です。同じ業種の会社でも、プライム市場に上場している会社もあれば、グロース市場に上場している会社もあります。TOPIXなどの業種別株価指数は、この業種分類にもとづいて算出されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「市場区分＝どの市場か（プライム・スタンダード・グロース）」「業種分類＝何の事業か（33業種など）」と区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;市場区分;プライム市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p253/index.html"
@@ -4404,8 +4404,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ブロック＝大口一括。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ブロックトレードは大口一括執行で、市場への価格影響を抑える手法です。ブロックトレード・立会外分売・VWAPを「一括か時間外か」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ブロックトレード＝大口を一括で売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ブロックトレード＝大口を一括で売買。</strong><br>ブロックトレードは、大量の株式などをまとめて一度に売買する取引で、市場の価格への影響を抑えるために、取引時間外や立会外取引などで行われることがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。機関投資家などが大量の株式を売買するとき、通常の取引所の立会いで一度に注文を出すと、株価が大きく動いてしまいます。そこで、証券会社が売り手と買い手を見つけて一括で売買を成立させたり、証券会社自身が相手方となって一括で引き受けたりする方法がとられます。東京証券取引所には、立会時間外に大口の取引を行うための立会外取引の仕組み（ToSTNeT）があり、ブロックトレードなどに使われています。顧客の大口の注文を受けた証券会社は、最良執行方針に従い、価格や執行の確実性などを考えて執行方法を選びます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>大口取引の手法「ブロックトレード（一括売買）」「立会外分売（小口に分けて多数に売る）」「VWAP取引（平均価格での執行）」の違いを押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ブロックトレード;立会外分売;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p254/index.html"
@@ -4421,8 +4421,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "VWAP＝出来高加重。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>VWAPは出来高で加重した平均価格で、執行品質のベンチマークに使われます。VWAP・最良執行の原則・ブロックトレードを執行品質の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "VWAP＝出来高で重み付けした平均価格。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>VWAP＝出来高で重み付けした平均価格。</strong><br>VWAP（売買高加重平均価格）は、一定期間に約定した価格を、それぞれの売買高（出来高）で重み付けして平均した価格で、単純な平均価格ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。VWAPは「（約定価格×約定株数）の合計÷約定株数の合計」で計算します。たとえば、100円で9,000株、110円で1,000株が約定した場合、単純平均は105円ですが、VWAPは（90万円＋11万円）÷1万株＝101円になります。たくさん取引された価格ほど強く反映されるのが特徴です。VWAPは、機関投資家などが大口の注文を執行する際の目標価格や、執行の良し悪しを評価する基準として使われます。証券会社は、顧客の注文をその日のVWAPに近い価格で執行することを約束するVWAP取引などを提供しています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>VWAPの計算式「Σ（価格×出来高）÷Σ出来高」を覚え、単純平均との違いを数値例で確認しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;VWAP;最良執行;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p255/index.html"
@@ -4438,8 +4438,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "STP＝直通自動化。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>STPはフロントからバックオフィスまで人手を介さず直通処理する方式です。STP・約定・受渡・バックオフィスを業務フロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "STP＝注文から決済まで自動処理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>STP＝注文から決済まで自動処理。</strong><br>STP（ストレート・スルー・プロセッシング）は、注文の受付から約定、照合、決済までの一連の事務を、人の手を介さずに自動で処理する仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券取引の事務は、注文の受付、約定、約定内容の照合、決済、記録など、多くの段階に分かれています。各段階で人が手作業でデータを入力し直すと、時間がかかるうえに入力ミスなどの事務リスクが生じます。STPは、システムどうしを連携させて、データを一度入力すれば後の処理まで自動的に引き継がれるようにする仕組みです。受渡日の短縮（T+2）を実現するためにも、事務処理の効率化と正確性の向上が欠かせず、STPの推進が重要とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>STPの目的「事務処理の効率化」「事務ミス（事務リスク）の削減」「決済期間の短縮への対応」を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;STP;バックオフィス;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p256/index.html"
@@ -4455,8 +4455,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "口頭のみでは不可。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>原則書面交付、条件を満たせば電磁的方法も可能で、口頭のみでは足りません。書面交付・電磁的方法・重要事項説明を情報提供の3手段表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "書面の交付義務は口頭では果たせない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>書面の交付義務は口頭では果たせない。</strong><br>契約締結前交付書面などの交付義務は、書面を交付するか、顧客の承諾を得て電磁的方法で提供することで果たすもので、口頭で説明するだけでは足りません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法は、契約締結前交付書面や契約締結時交付書面などについて、書面で交付することを原則とし、顧客の承諾を得た場合には、書面に代えて電子メールやウェブサイトでの閲覧などの電磁的方法で提供できるとしています。書面や電磁的方法での提供が求められるのは、顧客が後から内容を確認できるようにし、言った・言わないのトラブルを防ぐためです。口頭での説明は書面の内容を理解してもらうために必要ですが、書面の交付の代わりにはなりません。電磁的方法を使う場合も、事前に顧客の承諾を得る必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>書面交付の方法は「書面」か「顧客の承諾を得た電磁的方法」の2つです。「口頭のみ」「承諾なしで電子提供」はどちらも不可、と覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;書面の交付又は電磁的方法による提供;重要事項説明;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p257/index.html"
@@ -4472,8 +4472,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "基準日＝権利確定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>基準日当日に株主名簿に記載された者が権利者となります。基準日・権利付き最終日・配当を権利確定のタイムラインにしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "基準日＝株主の権利を確定する日。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>基準日＝株主の権利を確定する日。</strong><br>基準日は、配当を受け取る権利や株主総会で議決権を行使する権利などを持つ株主を確定するために、会社が定める日です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式は毎日売買されて株主が入れ替わるため、会社は一定の日を基準日と定め、その日に株主名簿に記載されている株主を、配当や議決権などの権利を行使できる株主とします。権利確定日とも呼ばれ、多くの会社では決算日（3月末など）を基準日としています。上場株式を買って基準日の株主になるには、受渡しが基準日までに完了している必要があります。受渡日は約定日から起算して3営業日目なので、基準日の2営業日前（権利付最終日）までに買い付けなければなりません。権利付最終日の翌営業日は権利落ち日で、理論上、配当などの分だけ株価が下がります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「基準日（権利確定日）」「権利付最終日（基準日の2営業日前）」「権利落ち日（その翌営業日）」の関係を、カレンダーで確認しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;基準日;配当;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p258/index.html"
@@ -4489,8 +4489,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "公告≠金商法開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>電子公告は会社法上の公告、有価証券報告書は金商法上の継続開示です。電子公告・有価証券報告書・適時開示を「会社法／金商法」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "電子公告（会社法）と有報（金商法）は別。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>電子公告（会社法）と有報（金商法）は別。</strong><br>電子公告は、会社法にもとづく公告をインターネット上で行う方法です。金商法にもとづく継続開示書類である有価証券報告書とは、根拠も目的も異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。会社法は、会社が株主や債権者に知らせるべき事項（決算の内容、合併、資本金の減少など）を公告する方法として、官報への掲載、日刊新聞紙への掲載、電子公告の3つを定め、会社は定款でいずれかを選びます。電子公告は、会社のウェブサイトなどに一定期間掲載する方法です。有価証券報告書は、金商法にもとづいて上場会社などが事業年度ごとに提出し、EDINETで公衆縦覧される開示書類で、投資家の投資判断に役立てることを目的としています。会社法の公告と金商法の開示は、対象となる人や目的が違う、別々の制度です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「会社法＝株主・債権者への公告（官報・新聞・電子公告）」「金商法＝投資家への開示（有価証券報告書など・EDINET）」「取引所規則＝適時開示（TDnet）」の3つを区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;電子公告;適時開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p259/index.html"
@@ -4506,8 +4506,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "内部統制≠違反ゼロ。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部統制は違反リスクを下げる仕組みであり、100％防止を保証するものではありません。内部統制システム・コンプライアンス・内部統制報告書を「設計／運用／評価」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部統制は違反をゼロにする保証ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部統制は違反をゼロにする保証ではない。</strong><br>内部統制システムは、法令違反や不正、誤りを防ぎ、早く見つけるための仕組みですが、整えれば違反が絶対に起こらないことを保証するものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。内部統制とは、業務の有効性・効率性、財務報告の信頼性、法令などの遵守、資産の保全という目的を達成するために、会社の中に組み込まれた仕組みや手続のことです。社内規程の整備、権限の分離、承認手続、内部監査などがこれにあたります。しかし、内部統制には限界があります。担当者が共謀して不正を行ったり、経営者が仕組みを無視したり、想定していない事態が起きたりすれば、違反を防げないこともあります。そのため、内部統制は一度整えたら終わりではなく、運用状況を点検し、問題があれば改善し続けることが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>内部統制の4つの目的「業務の有効性・効率性」「財務報告の信頼性」「法令等の遵守」「資産の保全」を覚え、「限界がある（絶対ではない）」という点もあわせて押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;内部統制システム;コンプライアンス;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p260/index.html"
