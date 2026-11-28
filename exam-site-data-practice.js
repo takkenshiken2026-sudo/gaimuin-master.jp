@@ -16820,8 +16820,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "公社債投信＝債券中心投信。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公社債投信は債券中心の投信です。投資信託（第1061問）・MMF（第1291問）・株式型投信と区別します。第1061問・第1291問・第1308問と合わせ、公社債投信／株式型投信／MMFを運用対象で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "公社債投信＝株式を組み入れない投信。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公社債投信＝株式を組み入れない投信。</strong><br>公社債投信とは、国債・地方債・社債などの公社債やコマーシャル・ペーパーなどの短期金融商品で運用し、株式を一切組み入れない投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資信託は、運用の対象によって公社債投信と株式投信に分けられます。約款上、株式を一切組み入れることができないものが公社債投信で、少しでも株式を組み入れることができるものは、実際には債券中心に運用していても株式投信に分類されます。公社債投信は、株式を組み入れないため価格の変動が比較的小さいのが特徴ですが、元本が保証されるわけではなく、金利の上昇や組入債券の発行体の信用力の低下で基準価額が下がることがあります。MMFや外貨建てMMFも公社債投信の一種です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資信託の分類「公社債投信＝株式を一切組み入れられない」「株式投信＝株式を組み入れることができる（少しでも可能なら株式投信）」を正確に覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;公社債投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1301/index.html"
@@ -16831,14 +16831,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1302,
       "field": "products",
-      "text": "REIT（不動産投資信託）とは、主に不動産等に投資する投資法人の受益権を表示する有価証券である。",
+      "text": "J-REIT（不動産投資信託）は、主に不動産に投資する投資法人が発行する投資証券で、取引所に上場して売買される。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "REIT＝不動産受益権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>REITは不動産投資法人の受益権です。投資信託（第1061問）・ETF（第1062問）と接続します。第1063問・第1124問・第1309問と合わせ、REIT／一般投信／ETFの運用対象を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "J-REIT＝不動産に投資する投資法人の投資証券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>J-REIT＝不動産に投資する投資法人の投資証券。</strong><br>REIT（不動産投資信託）とは、投資家から集めた資金でオフィスビルや商業施設、マンションなどの不動産に投資し、賃料収入や売却益を投資家に分配する商品で、日本のJ-REITは投資法人が発行する投資証券として取引所に上場しています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。J-REITは会社型の投資信託で、投資家は投資法人の「投資証券」を購入して投資主になります。上場しているため、株式と同じように取引所の取引時間中に市場価格で売買できます。投資法人は、利益の90％超を分配するなどの要件を満たすと法人税が実質的にかからないため、収益の大部分が投資家に分配されます。一方で、不動産市況や金利の変動、災害などによって価格や分配金が変動するリスクがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>J-REITは「会社型（投資法人）」「投資証券（受益証券ではない）」「上場して市場で売買」「利益の90％超を分配」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;REIT;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1302/index.html"
@@ -16854,8 +16854,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "優先株＝優先的地位の株式。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>優先株は種類株式の代表例です。普通株式（第1272問）・種類株式（第1271問）と接続します。第1076問・第1271問・第1272問と合わせ、普通株／優先株／種類株の関係を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "優先株＝配当などを優先して受ける株式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>優先株＝配当などを優先して受ける株式。</strong><br>優先株（優先株式）とは、剰余金の配当や会社が解散したときの残余財産の分配を、普通株式より優先して受けられる種類株式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。優先株は、会社法が認める種類株式の一つで、その内容は定款で定めます。普通株式より先に、あらかじめ決められた額や率の配当を受けられるのが一般的です。その代わりに、株主総会での議決権が制限されている（議決権制限株式とする）ことが多く、経営への影響力を持たずに安定した配当を求める投資家に向いています。会社にとっては、経営の支配権に影響を与えずに資金を調達できる手段になります。逆に、配当などが普通株式より後回しになる株式を劣後株式といいます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>優先株は「配当・残余財産で優先」「議決権が制限されることが多い」。反対の劣後株式とセットで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;優先株;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1303/index.html"
@@ -16871,8 +16871,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "配当＝株主への分配。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>配当は株主への利益還元です。分配金（第1112問・第1307問）・自己株式（第1297問）と区別します。第1077問・第1307問と合わせ、配当（株式）／分配金（投信）の違いを2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "配当＝会社が株主に利益を分ける。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>配当＝会社が株主に利益を分ける。</strong><br>配当（剰余金の配当）とは、株式会社が利益などをもとに、株主に対して、持っている株式の数に応じて金銭などを分配することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。配当は原則として株主総会の決議で決められ、配当できる金額は会社法の分配可能額の範囲内に限られます。金銭で支払うのが一般的ですが、金銭以外の財産で配当する現物配当も認められています。配当を受け取れるのは、会社が定めた基準日（権利確定日）に株主名簿に記載されている株主です。上場株式の配当には、原則として20.315％の税金が源泉徴収されます。株価に対する1年間の配当の割合を配当利回りといいます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>配当のポイント「原則として株主総会で決議」「分配可能額の範囲内」「基準日の株主が受け取る」「税率20.315％」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;配当;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1304/index.html"
@@ -16888,8 +16888,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "株式併合＝株数減少。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式併合は株数を減らす手続です。株式分割（第1086問）・第1310問と対比して整理します。第1093問・第1086問・第1310問と合わせ、株式併合／株式分割の株数変化を矢印で対比してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株式併合＝複数の株を1株にまとめる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株式併合＝複数の株を1株にまとめる。</strong><br>株式併合とは、たとえば10株を1株にまとめるように、複数の株式を合わせて少ない数の株式にし、発行済株式の総数を減らす手続きです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式併合を行うと株式の数は減りますが、会社の価値は変わらないため、理論上は1株あたりの株価が併合の比率に応じて上がります。たとえば10株を1株に併合すると、株価は理論上10倍になります。株式併合は、株主の持ち株が端数になって権利を失うおそれがあるなど、株主への影響が大きいため、株主総会の特別決議が必要です。株式の数を増やす株式分割とは、方向が逆の手続きです。株式併合は、売買単位をそろえるためなどに行われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「株式併合＝株数が減る・株価は上がる・特別決議が必要」「株式分割＝株数が増える・株価は下がる」と対比して覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;株式併合;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1305/index.html"
@@ -16905,8 +16905,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "空売り＝保証金必要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>空売りも信用取引の一種で保証金が必要です。第1057問・信用売り（第1286問）・委託証拠金（第1233問）と接続します。第1057問・第1233問・第1286問と合わせ、空売り→委託証拠金→建玉の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "空売りにも保証金が必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>空売りにも保証金が必要。</strong><br>空売り（信用売り）は、証券会社から株式を借りて売る信用取引であり、ほかの信用取引と同じように委託保証金の差入れが必要です。保証金なしで自由に行えるわけではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。信用取引で新規に建玉する際には、売建てであっても約定代金の30％以上かつ30万円以上の委託保証金を差し入れなければなりません。株価が上がって評価損が出て、維持率が20％を下回れば追証も必要になります。また、空売りには、相場の急落を防ぐための規制があります。たとえば、一定の場合には直近の価格以下での空売りが制限される価格規制（アップティック・ルール）や、空売りであることを明示する義務などがあり、自由に行えるわけではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>空売りも「委託保証金（30％・30万円）が必要」「追証もある」「価格規制や明示義務がある」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;空売り;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1306/index.html"
@@ -16922,8 +16922,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分配金＝投信からの還元。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>分配金は投信の還元です。基準価額（第1111問）・配当（第1304問）と区別します。第1112問・第1111問・第1304問と合わせ、分配金／基準価額／配当の主体を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "分配金＝投資信託から受益者への分配。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>分配金＝投資信託から受益者への分配。</strong><br>分配金（収益分配金）とは、投資信託の決算のときに、信託財産の運用で得た収益などから受益者（投資家）に支払われる金銭です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。分配金は信託財産から支払われるため、分配金が支払われると、その分だけ基準価額が下がります。分配金の額や支払うかどうかは、運用会社が決算ごとに収益の状況などをみて決め、分配が行われないこともあります。追加型投資信託の分配金には、運用の利益から支払われる普通分配金（課税）と、投資家の元本の一部が戻ってくる元本払戻金（特別分配金・非課税）があります。分配金を多く受け取ったからといって、運用がうまくいっているとは限らない点に注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分配金は「信託財産から支払われる→その分基準価額が下がる」。普通分配金（課税）と元本払戻金（非課税）の区別も押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;分配金;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1307/index.html"
@@ -16939,11 +16939,11 @@ const PRACTICE_QUESTIONS = {
         "株式型投資信託は、株式等を主な運用対象とする。",
         "公社債投信と株式型投資信託は、常に完全に同一の投資信託である。",
         "いずれも投資信託の類型である。",
-        "MMFとは運用対象が異なる投信類型である。"
+        "MMFは、公社債投信の一種である。"
       ],
       "ans": 2,
-      "exp": "債券型≠株式型投信。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公社債投信は債券中心、株式型投信は株式中心です。「常に完全同一」とは言えません。第1301問・第1061問・第1291問と合わせ、投信類型を運用対象の列で3行表にしてください。（3）「公社債投信と株式型投資信託は、常に完全に同一の投資信託である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「公社債投信は、公社債等を主な運用対象とする」について、公社債等を主な運用対象とする点は、第1301問の定義そのものです。公社債投信の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「株式型投資信託は、株式等を主な運用対象とする」について、株式等を主な運用対象とする点も、株式型投信の定義として正しい記述です。運用対象の違いを押さえる正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも投資信託の類型である」について、いずれも投資信託の類型である点も、第1061問と接続する正しい記述です。公社債投信・株式型投信はいずれも投資信託の一分類として位置づけられ、投信分類として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「MMFとは運用対象が異なる投信類型である」について、MMFとは運用対象が異なる投信類型である点も、第1291問と整合する正しい記述です。短期金融商品中心のMMFと債券・株式型投信は運用対象が異なり、投信分類として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "公社債投信と株式投信は運用対象が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公社債投信と株式投信は運用対象が違う。</strong><br>公社債投信は株式を一切組み入れずに公社債などで運用する投資信託、株式投信は株式を組み入れることができる投資信託で、同一の投資信託ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。投資信託は、約款で株式を組み入れることができるかどうかによって公社債投信と株式投信に分けられます。株式を少しでも組み入れることができれば、実際には債券中心に運用していても株式投信に分類されます。公社債投信は価格の変動が比較的小さい一方、株式投信は株価の変動の影響を受けるため、値動きが大きくなりやすいという違いがあります。MMFや外貨建てMMFは、公社債投信の一種です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">公社債投信は、公社債等を主な運用対象とする。</span></p><p class=\"q-exp-choice-note\">公社債投信は、国債や社債などの公社債や短期金融商品で運用し、株式を一切組み入れない投資信託です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">株式型投資信託は、株式等を主な運用対象とする。</span></p><p class=\"q-exp-choice-note\">株式投信は、株式を組み入れることができる投資信託で、株式を中心に運用するものが多くあります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも投資信託の類型である。</span></p><p class=\"q-exp-choice-note\">公社債投信も株式投信も、運用の対象（株式を組み入れられるかどうか）によって投資信託を分類したときの類型です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">MMFは、公社債投信の一種である。</span></p><p class=\"q-exp-choice-note\">MMFは、短期の公社債や短期金融商品で運用し、株式を組み入れない公社債投信の一種です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株式を「一切組み入れられない＝公社債投信」「少しでも組み入れられる＝株式投信」。MMFは公社債投信です。</p></section>\n    </div>",
       "tags": "一種;五肢;公社債投信;投資信託;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1308/index.html"
@@ -16956,14 +16956,14 @@ const PRACTICE_QUESTIONS = {
       "text": "REITに関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "REITは、株式型投資信託と常に完全に同一の商品である。",
-        "REITは、主に不動産等に投資する投資法人の受益権を表示する有価証券である。",
+        "J-REITは、主に不動産に投資する投資法人が発行する投資証券である。",
         "REITは、国債のみに投資する投資信託である。",
         "REITは、保証金を差し入れて行う信用取引である。",
         "REITは、投資信託の基準価額を算定する指標である。"
       ],
       "ans": 1,
-      "exp": "REIT＝不動産受益権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>REITは不動産投資法人の受益権です。株式型投信同一・国債のみ・信用取引・基準価額指標、は誤りです。第1302問・第1063問と合わせ、REITの運用対象と還元の仕組みを2行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「REITは、株式型投資信託と常に完全に同一の商品である」について、『REITは、株式型投資信託と常に完全に同一の商品である』という記述は誤りです。REITは不動産投資法人の受益権であり、一般の株式型投信とは運用対象・商品構造が異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「REITは、国債のみに投資する投資信託である」について、『REITは、国債のみに投資する投資信託である』という記述は誤りです。REITの主な運用対象は不動産等であり、国債中心の公社債投信（第1301問）とは別です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「REITは、保証金を差し入れて行う信用取引である」について、『REITは、保証金を差し入れて行う信用取引である』という記述は誤りです。信用取引は第1006問の取引類型であり、REITという有価証券商品とは別の概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「REITは、投資信託の基準価額を算定する指標である」について、『REITは、投資信託の基準価額を算定する指標である』という記述は誤りです。基準価額は第1111問の投信制度であり、REITの定義とは関係ありません。</p></li></ul></section>\n    </div>",
+      "exp": "J-REIT＝投資法人の投資証券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>J-REIT＝投資法人の投資証券。</strong><br>J-REITは、主に不動産に投資する投資法人が発行する投資証券で、取引所に上場して売買されます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。J-REITは会社型の投資信託で、投資家は投資法人の投資証券を購入して投資主になります。投資法人はオフィスビルや商業施設などの不動産から得た賃料収入などを、分配金として投資主に支払います。取引所に上場しているため、株式と同じように市場価格で売買でき、指値注文や成行注文も使えます。不動産市況や金利の変動によって価格や分配金が変わるリスクがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">REITは、株式型投資信託と常に完全に同一の商品である。</span></p><p class=\"q-exp-choice-note\">J-REITは不動産に投資する投資法人の投資証券で、株式を中心に運用する株式投信とは運用の対象が異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">REITは、国債のみに投資する投資信託である。</span></p><p class=\"q-exp-choice-note\">J-REITは主にオフィスビルや商業施設などの不動産に投資する商品で、国債だけに投資するものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">REITは、保証金を差し入れて行う信用取引である。</span></p><p class=\"q-exp-choice-note\">J-REITは投資法人の投資証券という有価証券であり、保証金を差し入れて行う信用取引という取引の方法ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">REITは、投資信託の基準価額を算定する指標である。</span></p><p class=\"q-exp-choice-note\">J-REITは有価証券そのものです。投資信託の基準価額は、純資産総額を総口数で割って計算するもので、指標ではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>J-REITは「投資法人の投資証券」「上場して市場価格で売買」「賃料収入などを分配」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;REIT;投資信託;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1309/index.html"
@@ -16979,11 +16979,11 @@ const PRACTICE_QUESTIONS = {
         "株式分割は、発行済株式の総数を増加させる手続である。",
         "株式併合と株式分割は、常に完全に同一の手続である。",
         "いずれも株式の総数を変更する資本政策である。",
-        "株式分割は、第1086問で学ぶ手続である。"
+        "株式分割を行うと、1株当たりの株価は理論上、分割の比率に応じて下がる。"
       ],
       "ans": 2,
-      "exp": "併合≠分割。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式併合は株数減少、株式分割は株数増加です。「常に完全同一」とは言えません。第1305問・第1086問と合わせ、株式併合／株式分割の株数変化を＋／−で1行ずつ書いてください。（3）「株式併合と株式分割は、常に完全に同一の手続である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「株式併合は、発行済株式の総数を減少させる手続である」について、発行済株式の総数を減少させる手続である点は、第1305問の定義そのものです。株式併合の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「株式分割は、発行済株式の総数を増加させる手続である」について、発行済株式の総数を増加させる手続である点も、株式分割（第1086問）の定義として正しい記述です。併合と対比する正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも株式の総数を変更する資本政策である」について、いずれも株式の総数を変更する資本政策である点も、会社の資本政策として正しい記述です。併合・分割はいずれも株数調整の手段として位置づけられ、資本政策として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「株式分割は、第1086問で学ぶ手続である」について、株式分割は第1086問で学ぶ手続である点も、学習の接続として正しい記述です。分割の復習ポイントとして正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "株式併合と分割は方向が逆。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株式併合と分割は方向が逆。</strong><br>株式併合は複数の株式をまとめて株数を減らす手続き、株式分割は1株を複数の株式に分けて株数を増やす手続きで、方向が逆の別の手続きです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。株式併合では株数が減り、理論上は1株あたりの株価が上がります。株式分割では株数が増え、理論上は1株あたりの株価が下がります。どちらも会社の価値そのものは変わりません。手続きにも違いがあり、株式併合は株主への影響が大きいため株主総会の特別決議が必要ですが、株式分割は原則として取締役会の決議で行うことができます。株式分割は、1株あたりの株価を下げて投資しやすくする目的で行われることが多い手続きです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">株式併合は、発行済株式の総数を減少させる手続である。</span></p><p class=\"q-exp-choice-note\">株式併合は、複数の株式を合わせて少ない数の株式にし、発行済株式の総数を減らす手続きです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">株式分割は、発行済株式の総数を増加させる手続である。</span></p><p class=\"q-exp-choice-note\">株式分割は、1株を複数の株式に分けることで、会社の発行済株式の総数を増やす手続きのことです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも株式の総数を変更する資本政策である。</span></p><p class=\"q-exp-choice-note\">株式併合も株式分割も、発行済株式の総数を変更するための会社の手続き（資本政策）です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">株式分割を行うと、1株当たりの株価は理論上、分割の比率に応じて下がる。</span></p><p class=\"q-exp-choice-note\">株式分割を行うと、会社の価値は変わらないため、1株あたりの株価は理論上、分割の比率に応じて下がります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>決議の違い「株式併合＝株主総会の特別決議」「株式分割＝原則として取締役会の決議」も押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;株式併合;株式分割;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1310/index.html"
@@ -16999,8 +16999,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "PER＝株価/EPS。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PERは株価÷EPSの倍率です。PBR（第1312問）・ROE（第1313問）とは分子・分母が異なります。第1091問・第1312問・第1318問と合わせ、PER／PBR／ROEを分子・分母付きで3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "PER＝株価÷1株当たり純利益。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PER＝株価÷1株当たり純利益。</strong><br>PER（株価収益率）は、株価を1株当たり当期純利益（EPS）で割って求める指標で、株価が1株あたりの利益の何倍まで買われているかを示します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば株価が2,000円、1株当たり当期純利益が100円の会社のPERは20倍です。1株当たり当期純利益は、当期純利益を発行済株式数で割って求めます。一般に、同じ業種の会社どうしで比べて、PERが低いほど利益に比べて株価が割安、高いほど割高と判断されます。ただし、将来の成長が期待される会社はPERが高くなりやすいため、PERだけで投資判断をするのではなく、ほかの指標や業種の平均とあわせて見ることが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>PER＝株価÷EPS（倍）。「低いほど利益に比べて割安」の目安。計算問題で使えるように覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;PER;財務分析;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1311/index.html"
@@ -17016,8 +17016,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "PBR＝株価/純資産。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PBRは株価÷BPSの倍率です。PER（第1311問）とは見る角度（利益vs資産）が異なります。第1092問・第1311問・第1318問と合わせ、PER（収益）とPBR（資産）の違いを1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "PBR＝株価÷1株当たり純資産。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PBR＝株価÷1株当たり純資産。</strong><br>PBR（株価純資産倍率）は、株価を1株当たり純資産（BPS）で割って求める指標で、株価が1株あたりの純資産の何倍まで買われているかを示します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば株価が800円、1株当たり純資産が1,000円の会社のPBRは0.8倍です。1株当たり純資産は、純資産（自己資本）を発行済株式数で割って求めます。PBRが1倍のときは、株価と1株あたりの解散価値（会社を解散して資産を株主に分けたときの価値）が等しいとされます。1倍を下回ると、株価が解散価値より低い、つまり割安と判断されることがあります。東京証券取引所は、PBRが1倍を下回る上場会社などに対し、資本の効率を意識した経営を求めています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>PBR＝株価÷BPS（倍）。「1倍＝解散価値と同じ」「1倍割れ＝割安の目安」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;PBR;財務分析;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1312/index.html"
@@ -17033,8 +17033,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ROE＝利益/自己資本。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ROEは利益÷自己資本の収益性指標です。PER（第1311問）・PBR（第1312問）と区別します。第1087問・第1311問・第1312問と合わせ、ROE／PER／PBRの分子・分母を表に整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ROE＝純利益÷自己資本。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ROE＝純利益÷自己資本。</strong><br>ROE（自己資本利益率）は、当期純利益を自己資本で割って求める指標で、株主から預かった資本を使ってどれだけ効率よく利益を上げたかを示します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば自己資本が1,000億円、当期純利益が80億円の会社のROEは8％です。ROEが高いほど、株主の資本を効率よく使って利益を上げているといえます。ROEは「売上高純利益率×総資産回転率×財務レバレッジ（総資産÷自己資本）」に分解できます。借入れを増やして自己資本の比率を下げてもROEは上がるため、財務の安全性とあわせて見ることが大切です。また、PBR＝PER×ROEという関係もあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ROE＝当期純利益÷自己資本×100（％）。「PBR＝PER×ROE」の関係も計算問題で使えるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ROE;財務分析;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1313/index.html"
@@ -17050,8 +17050,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "NISA＝非課税枠。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>NISAは非課税枠制度です。特定口座（第1315問）・つみたてNISA（第1115問）と接続します。第1114問・第1115問・第1319問と合わせ、NISA／特定口座／一般口座を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "NISA＝非課税枠の範囲で非課税。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>NISA＝非課税枠の範囲で非課税。</strong><br>NISA（少額投資非課税制度）は、NISA口座で購入した上場株式や投資信託などから得られる配当・分配金や譲渡益が、決められた非課税枠の範囲内で非課税になる制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。2024年からの制度では、年間の投資枠はつみたて投資枠120万円・成長投資枠240万円の合計360万円で、生涯にわたって使える非課税保有限度額は1,800万円（うち成長投資枠は1,200万円まで）です。非課税で持ち続けられる期間に期限はありません。一方で、NISA口座で生じた損失は、ほかの口座の利益との損益通算や繰越控除ができません。また、上場株式の配当をNISAで非課税にするには、証券会社の口座で受け取る株式数比例配分方式を選ぶ必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>NISAの数字「年間360万円（つみたて120万・成長240万）」「生涯1,800万円（成長1,200万まで）」「保有期間は無期限」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;NISA;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1314/index.html"
@@ -17067,8 +17067,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "特定口座＝源泉徴収。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定口座は源泉徴収口座です。NISA（第1314問）・一般口座（第1193問）と区別します。第1187問・第1314問・第1319問と合わせ、一般口座／特定口座／NISA口座の税務処理を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "特定口座＝証券会社が損益を計算。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特定口座＝証券会社が損益を計算。</strong><br>特定口座とは、上場株式などの譲渡損益を証券会社が計算し、源泉徴収ありを選べば税金の源泉徴収や還付まで証券会社が行う口座の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。特定口座は1つの証券会社につき1口座開設でき、「源泉徴収あり」と「源泉徴収なし」のいずれかを選びます。源泉徴収ありを選ぶと、譲渡益に対して20.315％の税金が差し引かれ、原則として確定申告をする必要がありません。源泉徴収ありの特定口座では、配当や分配金を口座に受け入れることで、口座の中の譲渡損と配当を自動で通算することもできます。源泉徴収なしの場合は、証券会社が作成する年間取引報告書を使って確定申告を行います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>特定口座は「1社につき1口座」「源泉徴収あり（原則申告不要）・なし（年間取引報告書で申告）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;特定口座;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1315/index.html"
@@ -17084,8 +17084,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "分散＝リスク低減。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>分散投資はリスク低減の考え方です。ポートフォリオ（第1287問）・元本欠損リスク（第1162問）と接続します。第1164問・第1287問・第1290問と合わせ、分散投資→ポートフォリオ→投信の接点を1行ずつ書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "分散投資でリスクを抑える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>分散投資でリスクを抑える。</strong><br>分散投資とは、投資する資産・銘柄・地域・時期などを分けることで、特定の投資先の値下がりの影響を小さくし、全体のリスクを抑えようとする考え方です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、1社の株式だけに投資していると、その会社の業績が悪化したときに大きな損失を受けますが、値動きの異なる複数の銘柄や、株式と債券などの異なる資産に分けて投資すれば、損失の一部をほかの資産で補える可能性があります。購入の時期を分けて、毎月一定額ずつ買う方法（ドル・コスト平均法）も、時間の分散の一種です。ただし、分散投資によってもリスクをゼロにすることはできず、市場全体が下落するようなリスクは残ります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分散の4つの方法「資産」「銘柄」「地域」「時期（ドル・コスト平均法）」。分散してもリスクはゼロにならない点も押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;分散投資;投資判断;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1316/index.html"
@@ -17101,8 +17101,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "転換社債＝転換権付。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>転換社債（CB）は転換権付社債です。CB（第1261問）・普通社債（第1075問）と接続します。第1055問・第1261問・第1320問と合わせ、普通社債／転換社債／CBを3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "転換社債＝株式に転換できる社債。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>転換社債＝株式に転換できる社債。</strong><br>転換社債（CB）とは、あらかじめ決められた転換価額で、発行会社の株式に転換することができる社債で、会社法上は転換社債型新株予約権付社債といいます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。転換社債の保有者は、転換するまでは社債権者として利息を受け取り、満期には額面で償還を受けることができます。株価が転換価額を上回れば、株式に転換して値上がり益を得ることができます。このように、債券としての安定性と株式としての値上がりの可能性をあわせ持つことから、普通社債よりも表面利率が低めに設定されるのが一般的です。転換すると社債はなくなり、保有者は株主になります。転換の時期は保有者が選べます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>転換社債は「債券の安定性＋株式の値上がりの可能性」。その分、普通社債より表面利率は低めです。</p></section>\n    </div>",
       "tags": "一種;〇×;転換社債;社債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1317/index.html"
@@ -17121,8 +17121,8 @@ const PRACTICE_QUESTIONS = {
         "いずれも財務分析の指標である。"
       ],
       "ans": 2,
-      "exp": "PER≠PBR。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>PERは利益ベース、PBRは資産ベースの指標です。「常に完全同一」とは言えません。第1311問・第1312問・第1313問と合わせ、PER／PBR／ROEの分子・分母を表に完成させてください。（3）「PERとPBRは、常に完全に同一の指標である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「PERは、株価を1株当たり当期純利益で除した比率である」について、株価を1株当たり当期純利益で除した比率である点は、第1311問の定義そのものです。PERの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「PBRは、株価を1株当たり純資産で除した比率である」について、株価を1株当たり純資産で除した比率である点も、第1312問と整合する正しい記述です。PBRの定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「ROEは、当期純利益を自己資本で除した比率である」について、当期純利益を自己資本で除した比率である点も、第1313問のROE定義として正しい記述です。収益性指標として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「いずれも財務分析の指標である」について、いずれも財務分析の指標である点も、株式分析の基本として正しい記述です。PER・PBR・ROEはいずれも財務分析で用いられ、指標群として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "PERとPBRは別の指標。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>PERとPBRは別の指標。</strong><br>PERは株価を1株当たり当期純利益で割った指標、PBRは株価を1株当たり純資産で割った指標で、比べる対象（利益か純資産か）が異なる別の指標です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。PERは利益の面から、PBRは資産の面から株価の割安・割高を判断する指標です。たとえば株価1,000円、1株当たり当期純利益50円、1株当たり純資産800円の会社では、PERは20倍、PBRは1.25倍となります。両者の間には「PBR＝PER×ROE」という関係があり、上の例ではROEは6.25％となります。ROEは当期純利益を自己資本で割った、資本の効率を示す指標です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">PERは、株価を1株当たり当期純利益で除した比率である。</span></p><p class=\"q-exp-choice-note\">PERは、株価を1株当たり当期純利益（EPS）で割って求める、利益の面からみた株価の指標です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">PBRは、株価を1株当たり純資産で除した比率である。</span></p><p class=\"q-exp-choice-note\">PBRは、株価を1株当たり純資産（BPS）で割って求める、資産の面からみた株価の指標です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">ROEは、当期純利益を自己資本で除した比率である。</span></p><p class=\"q-exp-choice-note\">ROEは、当期純利益を自己資本で割って求め、株主の資本を使ってどれだけ利益を上げたかを示します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">いずれも財務分析の指標である。</span></p><p class=\"q-exp-choice-note\">PER・PBR・ROEは、いずれも会社の株価や収益力を評価するために使われる財務分析の指標です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「PER＝株価÷EPS」「PBR＝株価÷BPS」「ROE＝純利益÷自己資本」と「PBR＝PER×ROE」を計算できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;PER;PBR;ROE;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1318/index.html"
@@ -17141,8 +17141,8 @@ const PRACTICE_QUESTIONS = {
         "特定口座であれば、確定申告は常に不要である。"
       ],
       "ans": 1,
-      "exp": "特定口座＝源泉徴収。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定口座は源泉徴収口座です。NISA無制限非課税・口座同一・元本保証・申告不要、は誤りです。第1314問・第1315問・第1193問と合わせ、3口座の税務処理の違いを表に整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「NISAは、すべての譲渡益が無制限に非課税となる制度である」について、『NISAは、すべての譲渡益が無制限に非課税となる制度である』という記述は誤りです。NISAは一定の非課税枠の範囲内での非課税であり、第1314問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「一般口座と特定口座は、常に完全に同一の口座である」について、『一般口座と特定口座は、常に完全に同一の口座である』という記述は誤りです。一般口座は確定申告、特定口座は源泉徴収等と税務処理が異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「NISA口座であれば、元本は常に保証される」について、『NISA口座であれば、元本は常に保証される』という記述は誤りです。NISAは税制上の非課税枠であり、金融商品の元本保証とは無関係です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「特定口座であれば、確定申告は常に不要である」について、『特定口座であれば、確定申告は常に不要である』という記述は誤りです。特定口座には源泉徴収あり・なしの選択があり、常に申告不要とは限りません。</p></li></ul></section>\n    </div>",
+      "exp": "特定口座は証券会社が源泉徴収などを行う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特定口座は証券会社が源泉徴収などを行う。</strong><br>特定口座は、上場株式などの譲渡損益を証券会社が計算し、源泉徴収ありを選べば税金の源泉徴収なども証券会社が行う口座の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。特定口座の源泉徴収ありを選ぶと、売却のたびに損益が計算され、利益が出れば20.315％の税金が差し引かれ、損失が出れば差し引かれた税金が戻ってきます。ただし、他の証券会社の口座との損益通算や、損失の繰越控除を行う場合は、特定口座であっても確定申告が必要です。一般口座は投資家が自分で損益を計算して申告する口座、NISA口座は非課税枠の範囲で非課税になる口座で、それぞれ仕組みが異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">NISAは、すべての譲渡益が無制限に非課税となる制度である。</span></p><p class=\"q-exp-choice-note\">NISAで非課税になるのは、年間の投資枠と生涯の非課税保有限度額の範囲内で購入した商品の利益に限られます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">一般口座と特定口座は、常に完全に同一の口座である。</span></p><p class=\"q-exp-choice-note\">一般口座は投資家が自分で損益を計算して申告する口座、特定口座は証券会社が損益を計算する口座で、仕組みが異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">NISA口座であれば、元本は常に保証される。</span></p><p class=\"q-exp-choice-note\">NISAは利益が非課税になる制度で、元本を保証するものではありません。値下がりすれば損失が生じます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">特定口座であれば、確定申告は常に不要である。</span></p><p class=\"q-exp-choice-note\">特定口座でも、他の証券会社の口座との損益通算や損失の繰越控除を行う場合には、確定申告が必要になります。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>特定口座でも確定申告が必要な場面「他の証券会社の口座との損益通算」「損失の繰越控除」を覚えておきましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;NISA;特定口座;税制;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1319/index.html"
@@ -17155,14 +17155,14 @@ const PRACTICE_QUESTIONS = {
       "text": "転換社債・CBに関する次の記述のうち、誤っているものはどれか。",
       "opts": [
         "転換社債は、一定条件で株式に転換できる社債である。",
-        "CB（コンバーティブル・ボンド）は、転換社債の一種である。",
+        "CB（コンバーティブル・ボンド）は、転換社債の英語の略称である。",
         "転換社債と普通社債は、常に完全に同一の社債である。",
-        "転換社債は、第1261問のCB論点と関連する。",
-        "いずれも社債・債券の類型に関わる。"
+        "転換社債は、株式に転換するまでは社債として利息を受け取ることができる。",
+        "普通社債は、株式に転換する権利が付いていない社債である。"
       ],
       "ans": 2,
-      "exp": "転換社債≠普通社債。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>転換社債は転換権付、普通社債は転換権なしです。「常に完全同一」とは言えません。第1317問・第1075問・第1261問と合わせ、普通社債／転換社債／CBの違いを2行表にしてください。（3）「転換社債と普通社債は、常に完全に同一の社債である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「転換社債は、一定条件で株式に転換できる社債である」について、一定条件で株式に転換できる社債である点は、第1317問の定義そのものです。転換社債の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「CB（コンバーティブル・ボンド）は、転換社債の一種である」について、CB（コンバーティブル・ボンド）は転換社債の一種である点も、第1261問と整合する正しい記述です。CBと転換社債の関係として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「転換社債は、第1261問のCB論点と関連する」について、第1261問のCB論点と関連する点も、学習の接続として正しい記述です。Phase3のCB復習として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「いずれも社債・債券の類型に関わる」について、いずれも社債・債券の類型に関わる点も、商品分類として正しい記述です。転換社債・普通社債はいずれも社債の類型として位置づけられ、債券分類として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "転換社債と普通社債は別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>転換社債と普通社債は別物。</strong><br>転換社債は株式に転換できる権利が付いた社債、普通社債はその権利が付いていない社債で、商品の性格が異なり同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。普通社債は、決められた利息を受け取り、満期に額面で償還を受けることだけを目的とした社債です。転換社債は、それに加えて株式に転換する権利を持つため、株価が上がれば値上がり益を得られる可能性があります。この転換の権利がある分、転換社債の表面利率は普通社債より低めに設定されるのが一般的です。また、転換社債の価格は株価の影響を受けて動くため、普通社債より値動きが大きくなることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">転換社債は、一定条件で株式に転換できる社債である。</span></p><p class=\"q-exp-choice-note\">転換社債は、あらかじめ決められた転換価額で、発行会社の株式に転換できる権利が付いた社債です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">CB（コンバーティブル・ボンド）は、転換社債の英語の略称である。</span></p><p class=\"q-exp-choice-note\">CBはコンバーチブル・ボンドの略称で、日本語の転換社債と同じものを指す言葉として使われます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">転換社債は、株式に転換するまでは社債として利息を受け取ることができる。</span></p><p class=\"q-exp-choice-note\">転換社債は、株式に転換するまでは社債として利息を受け取り、満期には額面で償還を受けられます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">普通社債は、株式に転換する権利が付いていない社債である。</span></p><p class=\"q-exp-choice-note\">普通社債は、株式に転換する権利が付いていない、利息と元本の償還を受けることを目的とした社債です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「普通社債＝利息と償還だけ」「転換社債＝利息と償還＋株式への転換権（その分、利率は低め）」と比べて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;転換社債;CB;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1320/index.html"
