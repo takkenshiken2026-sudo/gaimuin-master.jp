@@ -14672,8 +14672,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信用リスク＝相手方リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用リスクは相手方のデフォルトリスクです。市場リスク（第1177問）・流動性リスクと区別します。第1177問・第1188問と合わせ、市場／信用／流動性リスクを定義1行ずつ白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用リスク＝相手の支払不能による損失。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用リスク＝相手の支払不能による損失。</strong><br>信用リスクとは、取引の相手や債券の発行体の財務状況が悪化し、約束どおりの支払いを受けられなくなったり、信用力の低下で資産の価値が下がったりして損失を被るリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば社債を保有している場合、発行会社が経営破綻すれば利払いや償還が滞り（デフォルト）、元本を回収できないことがあります。破綻に至らなくても、格付が引き下げられると社債の市場価格が下がり、損失が出ることがあります。信用力の目安として、格付会社の格付が使われ、格付が低いほど信用リスクが高い分、利回りは高くなる傾向があります。デリバティブ取引など相対の取引では、取引の相手が支払えなくなるカウンターパーティ・リスクも信用リスクの一種です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用リスクの2つの面「デフォルト（支払不能）」と「格下げによる価格下落」を押さえ、格付と利回りの関係（格付が低いほど利回りは高い）も覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;信用リスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1181/index.html"
@@ -14689,8 +14689,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "流動性＝売買困難リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>流動性リスクは売買実行リスクです。市場リスク（第1177問）・信用リスク（第1181問）と別類型です。第1177問・第1181問と合わせ、リスク4類型（市場・信用・流動性・オペ）を表形式で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "流動性リスク＝売りたいときに売れない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>流動性リスク＝売りたいときに売れない。</strong><br>流動性リスクとは、市場の混乱や取引量の少なさなどにより、希望する価格や時期に売買できず、損失を被るリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引量の少ない株式、非上場株式、一部の社債などは、売りたいときに買い手が見つかりにくく、大きく値下げしないと売れないことがあります。相場が急落したときには、ふだんは売買の多い商品でも、一時的に流動性が低下することがあります。金融機関にとっては、必要な資金を調達できなくなる資金繰りのリスクも流動性リスクに含まれます。顧客に商品を勧める際は、換金のしやすさ（解約や売却の制限の有無など）も説明しておくことが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>流動性リスクの2つの意味「市場流動性（売買しにくい）」と「資金流動性（資金繰りがつかない）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;流動性リスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1182/index.html"
@@ -14706,8 +14706,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "オペリスク＝業務不備。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>オペレーショナルリスクは業務・システムリスクです。市場リスク（第1177問）と混同しないよう整理します。第1165問・第1177問と合わせ、内部牽制→オペリスク低減の因果を矢印2段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "オペリスク＝業務・人・システムの不備。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>オペリスク＝業務・人・システムの不備。</strong><br>オペレーショナルリスクとは、業務の過程、役職員の行動、システムが不適切であったり機能しなかったりすること、または外部の出来事によって損失が生じるリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。代表的な例として、注文の入力ミス（誤発注）や事務処理の誤りなどの事務リスク、システムの停止や誤作動、サイバー攻撃などのシステムリスク、従業員の不正、法令違反による損失、災害による業務の停止などがあります。オペレーショナルリスクは、職務分掌による内部牽制、事務の自動化（STP）、システムの二重化、業務継続計画（BCP）の整備などで抑えます。市場の価格変動による市場リスクとは、発生の原因がまったく異なるリスクです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>オペレーショナルリスクの具体例「誤発注」「システム障害」「不正」「災害」を挙げ、対策（内部牽制・STP・BCP）と結びつけて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;オペレーショナルリスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1183/index.html"
@@ -14717,14 +14717,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1184,
       "field": "products",
-      "text": "スタンダード市場は、東証の中堅企業向けの市場区分の一つである。",
+      "text": "スタンダード市場は、東京証券取引所の市場区分の一つで、一定の時価総額と流動性、基本的なガバナンス水準を備えた企業向けの市場である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "スタンダード＝中堅向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スタンダードは中堅向け市場です。プライム（第1176問）・グロース（第1166問）と上場基準が異なります。第1176問・第1166問と合わせ、プライム／スタンダード／グロースを対象企業の観点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "スタンダード市場は東証の市場区分の一つ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スタンダード市場は東証の市場区分の一つ。</strong><br>スタンダード市場は、東京証券取引所のプライム・スタンダード・グロースの3つの市場区分の一つで、一定の時価総額と流動性、基本的なガバナンス水準を備えた企業向けの市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。スタンダード市場は、公開された市場における投資対象として一定の時価総額（流動性）を持ち、上場企業としての基本的なガバナンス水準を備えつつ、持続的な成長と中長期的な企業価値の向上にコミットする企業向けの市場とされています。上場維持の基準として、流通株式時価総額10億円以上、流通株式比率25％以上などが求められます。プライム市場（100億円以上・35％以上）より基準は緩やかで、グロース市場より厳しい位置づけです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>3市場の基準の比較（流通株式時価総額：プライム100億円・スタンダード10億円・グロース5億円）を目安に、位置づけを整理しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;スタンダード市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1184/index.html"
@@ -14740,8 +14740,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ミドル＝中間業務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ミドルオフィスはフロント（第1174問）とバック（第1175問）の中間的業務です。第1174問・第1178問と合わせ、フロント／ミドル／バックの役割を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ミドルオフィス＝リスク管理などを担う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ミドルオフィス＝リスク管理などを担う。</strong><br>ミドルオフィスは、営業部門（フロント）と事務部門（バックオフィス）の間に位置し、リスク管理や法令遵守の管理などを担う部門です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。ミドルオフィスは、フロントが行う取引のリスクを測定し、限度額を超えていないかを確認したり、取引が法令や社内規程に沿って行われているかを点検したりします。営業の推進とは別の立場からチェックすることで、会社全体のリスクをコントロールします。フロント・ミドル・バックに役割を分けることで、一人の担当者が取引から管理・決済まですべてを行うことを防ぎ、誤りや不正を防ぐ内部牽制の効果が生まれます。これが職務分掌の考え方です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「フロント（営業）・ミドル（リスク管理・コンプライアンス）・バック（決済・事務）」の役割分担を一言ずつ説明できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ミドルオフィス;業務体制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1185/index.html"
@@ -14757,8 +14757,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "行政処分＝監督制裁。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>行政処分は監督当局の制裁です。刑事罰・民事損害賠償とは別の枠組みです。第1190問と合わせ、行政処分の轻重（注意→業務停止→登録取消）を階段図で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "行政処分＝金融庁による業者への措置。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>行政処分＝金融庁による業者への措置。</strong><br>行政処分は、金融庁などが、法令違反や不適切な業務運営などを理由に、金融商品取引業者に対して行う措置で、業務改善命令、業務停止命令、登録の取消しなどがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、業者の業務の運営や財産の状況に問題がある場合などに、業務の方法の変更や改善のための措置を命じること、業務の全部または一部の停止を命じること、登録を取り消すことなどを認めています。外務員に対しても、登録の取消しや職務停止の処分があります。行政処分は、刑事罰（裁判所が科す）や、顧客からの損害賠償請求（民事責任）とは別のものです。証券会社への検査は主に証券取引等監視委員会が行い、問題があれば金融庁に行政処分を勧告します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>業者への責任追及の3つのルート「行政処分（金融庁）」「刑事罰（裁判所）」「民事の損害賠償」と、証券取引等監視委員会の勧告の役割を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;行政処分;監督;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1186/index.html"
@@ -14774,8 +14774,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "特定口座＝源泉徴収。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定口座は譲渡所得の源泉徴収口座です。NISA（第1114問）・一般口座と区別します。第1114問・第1115問と合わせ、一般口座／特定口座／NISA口座を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "特定口座＝証券会社が損益を計算する口座。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特定口座＝証券会社が損益を計算する口座。</strong><br>特定口座は、上場株式などの年間の譲渡損益を証券会社が計算し、源泉徴収ありを選べば税金の納付まで証券会社が行う口座です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。特定口座には「源泉徴収あり」と「源泉徴収なし（簡易申告口座）」があります。源泉徴収ありを選ぶと、譲渡益に対する20.315％の税金が差し引かれ、年の途中で損失が出れば差し引かれた税金が戻ってきます。原則として確定申告は不要です。源泉徴収なしを選んだ場合は、証券会社が作成する年間取引報告書を使って、自分で簡単に確定申告ができます。源泉徴収ありの口座でも、他の証券会社の口座との損益通算や損失の繰越控除を行うには、確定申告が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>特定口座の2種類「源泉徴収あり（原則申告不要）」「源泉徴収なし（年間取引報告書で簡易に申告）」と、申告が必要になる場面（他口座との損益通算・繰越控除）を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;特定口座;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1187/index.html"
@@ -14794,8 +14794,8 @@ const PRACTICE_QUESTIONS = {
         "オペレーショナルリスクは、業務プロセス等の不備により損失を被るリスクである。"
       ],
       "ans": 2,
-      "exp": "信用≠市場。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用リスクは相手方、市場リスクは価格変動です。「常に完全同一」とは言えません。第1177問・第1181問・第1182問と合わせ、リスク4類型の発生要因を1行ずつ書いてください。（3）「信用リスクと市場リスクは、常に完全に同一のリスクである」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「信用リスクは、取引先等の信用力の低下により損失を被るリスクである」について、取引先等の信用力の低下により損失を被る点は、信用リスクの定義そのものです。第1181問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「市場リスクは、金利・株価・為替等の変動により損失を被るリスクである」について、金利・株価・為替等の変動により損失を被る点も、第1177問と接続する正しい記述です。市場リスクの定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「流動性リスクは、想定した価格・タイミングで売買できず損失を被るリスクである」について、想定した価格・タイミングで売買できず損失を被る点も、第1182問と整合する正しい記述です。流動性リスクの典型像として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「オペレーショナルリスクは、業務プロセス等の不備により損失を被るリスクである」について、業務プロセス等の不備により損失を被る点も、第1183問と接続する正しい記述です。オペレーショナルリスクの定義として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "信用リスクと市場リスクは別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用リスクと市場リスクは別物。</strong><br>信用リスクは取引の相手や発行体の信用力の低下による損失、市場リスクは金利・株価・為替などの市場の価格変動による損失で、発生の原因が異なる別のリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。たとえば社債を保有している場合、金利が上がって社債の価格が下がるのは市場リスク、発行会社の業績悪化で格付が下がり価格が下がる、あるいは支払いが滞るのは信用リスクです。同じ社債でも、価格が下がる理由によってリスクの種類が異なります。金融機関は、市場リスク・信用リスク・流動性リスク・オペレーショナルリスクを分けて管理しています。それぞれ原因と対策が違うため、区別して理解することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">信用リスクは、取引先等の信用力の低下により損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">信用リスクは、取引の相手や債券の発行体の信用力が低下したり、支払いが滞ったりすることで損失を被るリスクです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">市場リスクは、金利・株価・為替等の変動により損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">市場リスクは、金利・株価・為替などの市場の価格が変動することで、保有資産の価値が下がり損失を被るリスクです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">流動性リスクは、想定した価格・タイミングで売買できず損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">流動性リスクは、取引量の少なさや市場の混乱などで、希望する価格や時期に売買できずに損失を被るリスクです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">オペレーショナルリスクは、業務プロセス等の不備により損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">オペレーショナルリスクは、事務の誤りやシステムの障害、不正など、業務の過程などの不備で損失を被るリスクです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>同じ社債の値下がりでも「金利上昇＝市場リスク」「格下げ・破綻＝信用リスク」と、原因でリスクを分けて考えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;信用リスク;市場リスク;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1188/index.html"
@@ -14808,14 +14808,14 @@ const PRACTICE_QUESTIONS = {
       "text": "スタンダード市場に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "プライム市場と常に完全に同一の市場区分である。",
-        "東証の中堅企業向けの市場区分の一つである。",
+        "東京証券取引所の3つの市場区分の一つで、一定の時価総額と流動性を備えた企業向けの市場である。",
         "グロース市場と常に完全に同一の市場区分である。",
         "上場していない企業のみが対象となる市場である。",
         "投資結果について業者が元本を保証する市場である。"
       ],
       "ans": 1,
-      "exp": "スタンダード＝中堅向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スタンダードは中堅向け市場です。プライム同一・グロース同一・非上場・元本保証、はいずれも誤りです。第1184問・第1176問・第1166問と合わせ、東証3市場の対象企業イメージを1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「プライム市場と常に完全に同一の市場区分である」について、プライム市場は大型・成熟企業向け、スタンダード市場は中堅企業向けであり、上場基準・対象が異なります。第1176問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「グロース市場と常に完全に同一の市場区分である」について、グロース市場は成長企業向け、スタンダード市場は中堅企業向けであり、別の市場区分です。第1166問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「上場していない企業のみが対象となる市場である」について、スタンダード市場は上場企業の株式等が取引される市場区分であり、非上場企業のみが対象という記述は誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資結果について業者が元本を保証する市場である」について、市場区分は取引の場・上場基準を示すものであり、投資結果の元本保証を意味するものではありません。商品リスクと混同する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "スタンダード市場は東証の市場区分。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スタンダード市場は東証の市場区分。</strong><br>スタンダード市場は、東京証券取引所のプライム・スタンダード・グロースの3つの市場区分の一つで、プライム市場やグロース市場とは基準が異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。スタンダード市場は、一定の時価総額と流動性を持ち、基本的なガバナンス水準を備えた企業向けの市場で、上場維持の基準として流通株式時価総額10億円以上などが求められます。プライム市場はより厳しい基準を満たす企業向け、グロース市場は高い成長可能性を持つ企業向けで、それぞれ別の市場区分です。いずれも上場企業の株式が売買される市場であり、業者が元本を保証する市場ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">プライム市場と常に完全に同一の市場区分である。</span></p><p class=\"q-exp-choice-note\">スタンダード市場とプライム市場は、上場基準や求められるガバナンス水準が異なる別の市場区分です。同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">グロース市場と常に完全に同一の市場区分である。</span></p><p class=\"q-exp-choice-note\">グロース市場は高い成長可能性を持つ企業向けで、スタンダード市場とは対象企業も上場基準も異なる別の市場区分です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">上場していない企業のみが対象となる市場である。</span></p><p class=\"q-exp-choice-note\">スタンダード市場は上場した企業の株式が売買される市場で、上場していない企業のみが対象となる市場ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資結果について業者が元本を保証する市場である。</span></p><p class=\"q-exp-choice-note\">スタンダード市場は株式を売買する取引所の市場で、業者が投資結果や元本を保証する市場ではありません。保証は禁止されています。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>東証の3市場「プライム（最も厳しい）」「スタンダード（一定の流動性・基本的なガバナンス）」「グロース（高い成長可能性）」を整理しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;スタンダード市場;市場;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1189/index.html"
@@ -14834,8 +14834,8 @@ const PRACTICE_QUESTIONS = {
         "刑事罰・民事責任とは別の行政的制裁である。"
       ],
       "ans": 2,
-      "exp": "行政処分＝証券会社も対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>行政処分は証券会社等の金融商品取引業者にも適用されます。「銀行のみ」は誤りです。第1186問・第1160問と合わせ、犯収法違反→行政処分→刑事責任の関係を矢印3段で書いてください。（3）「行政処分は、銀行にのみ適用され証券会社には適用されない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「金融庁等が法令違反等に対し科す制裁措置である」について、金融庁等が法令違反等に対し科す制裁措置である点は、行政処分の定義そのものです。第1186問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「業務停止命令等が含まれる場合がある」について、業務停止命令等が含まれる場合がある点も、行政処分の典型類型として正しい記述です。監督制裁の実効性確保として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「登録取消し等の処分が含まれる場合がある」について、登録取消し等の処分が含まれる場合がある点も、行政処分の最重類型として正しい記述です。業者登録の取消は監督上の重大制裁として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「刑事罰・民事責任とは別の行政的制裁である」について、刑事罰・民事責任とは別の行政的制裁である点も、責任体系の整理として正しい記述です。三つの責任（刑事・民事・行政）を分ける正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "行政処分は証券会社にも適用。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>行政処分は証券会社にも適用。</strong><br>行政処分の対象は銀行に限られません。証券会社などの金融商品取引業者も、金商法にもとづいて金融庁などから行政処分を受けることがあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。金商法は、金融商品取引業者が法令に違反した場合や、業務の運営・財産の状況に問題がある場合などに、内閣総理大臣（金融庁）が業務改善命令、業務停止命令、登録の取消しなどの処分を行えると定めています。第一種金融商品取引業者の自己資本規制比率が120％を下回れば業務の方法の変更などを、100％を下回れば業務の停止を命じられることがあり、3か月以内に回復しなければ登録が取り消されることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">金融庁等が法令違反等に対し科す制裁措置である。</span></p><p class=\"q-exp-choice-note\">行政処分は、金融庁などが法令違反や不適切な業務運営などを理由に、業者に対して行う行政上の措置です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">業務停止命令等が含まれる場合がある。</span></p><p class=\"q-exp-choice-note\">金融商品取引業者に対する行政処分には、一定期間業務の全部または一部を停止させる業務停止命令が含まれます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">登録取消し等の処分が含まれる場合がある。</span></p><p class=\"q-exp-choice-note\">金融商品取引業者に対する行政処分には、業者としての登録そのものを取り消す登録の取消しが含まれます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">刑事罰・民事責任とは別の行政的制裁である。</span></p><p class=\"q-exp-choice-note\">行政処分は行政が行う措置であり、裁判所が科す刑事罰や、民事上の損害賠償責任とは別の制裁です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>自己資本規制比率と処分の関係「120％未満＝変更命令など」「100％未満＝業務停止」「3か月以内に回復しなければ登録取消しも」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;行政処分;監督;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1190/index.html"
@@ -14851,8 +14851,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "業務停止＝行政処分。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務停止命令は行政処分の一類型です。登録取消し（第1192問）・刑事罰と区別します。第1186問・第1190問・第1192問と合わせ、行政処分の轻重階段を白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "業務停止命令＝一定期間の業務の停止。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>業務停止命令＝一定期間の業務の停止。</strong><br>業務停止命令は、金融庁などが金融商品取引業者に対し、6か月以内の期間を定めて、業務の全部または一部の停止を命じる行政処分です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。重大な法令違反や、顧客の利益を害する不適切な業務運営があった場合などに業務停止命令が出されます。たとえば、損失補てんや不正な勧誘が組織的に行われていた場合に、一部の支店や特定の業務について新規の勧誘を停止させる、といった形で命じられます。業務停止命令は、業務を続けながら改善を求める業務改善命令より重く、業者としての登録をなくす登録の取消しより軽い処分です。処分の内容は金融庁から公表されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>行政処分の重さの順「業務改善命令→業務停止命令（6か月以内）→登録の取消し」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;業務停止命令;行政処分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1191/index.html"
@@ -14868,8 +14868,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "登録取消＝最重制裁。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>登録取消しは最重の行政処分類型の一つです。業務停止命令（第1191問）と区別します。第1191問・第1198問と合わせ、業務停止→登録取消の順序を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "登録の取消し＝最も重い行政処分。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>登録の取消し＝最も重い行政処分。</strong><br>登録の取消しは、金融商品取引業者としての登録そのものをなくす行政処分です。取り消されると、その業者は金融商品取引業を営むことができなくなります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。登録の取消しは、登録の拒否事由に該当していたことが判明した場合、不正な手段で登録を受けた場合、重大な法令違反があった場合、業務停止命令に違反した場合などに行われます。登録を取り消された者は、取消しの日から5年を経過するまで、あらためて金融商品取引業の登録を受けることができません。登録の取消しは、業務改善命令や業務停止命令より重い、最も厳しい処分です。外務員の登録の取消しとは別の、業者に対する処分です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>登録の取消しの効果「業を続けられない」「5年間は再登録できない（登録拒否事由）」をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;登録取消し;行政処分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1192/index.html"
@@ -14885,8 +14885,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一般口座＝確定申告。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一般口座は確定申告型の口座です。特定口座（第1187問）・NISA（第1114問）と区別します。第1187問・第1114問と合わせ、一般／特定／NISA口座を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "一般口座は自分で計算して申告。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一般口座は自分で計算して申告。</strong><br>一般口座は、証券会社が年間の譲渡損益を計算しない課税口座で、投資家が自分で損益を計算して確定申告により納税します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。一般口座では、証券会社は源泉徴収も年間の損益計算も行いません。投資家は、取引報告書などをもとに、取得価額と売却価額から自分で譲渡損益を計算し、確定申告をする必要があります。特定口座で扱えない一部の商品を取引する場合や、特定口座を開設しない場合に一般口座が使われます。特定口座（証券会社が計算）やNISA口座（非課税）とは、課税の仕組みが異なります。損失を他の口座の利益と通算する場合も確定申告が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>口座と課税の関係「特定口座・源泉あり（申告不要）」「特定口座・源泉なし（簡易に申告）」「一般口座（自分で計算して申告）」「NISA口座（非課税）」を表で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;一般口座;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1193/index.html"
@@ -14896,14 +14896,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1194,
       "field": "fil",
-      "text": "有価証券とは、経済価値の分配又は償還を目的とする権利を表示した証券である。",
+      "text": "金融商品取引法は、規制の対象となる有価証券の種類を、株券・社債券・投資信託の受益証券などとして列挙している。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "有価証券＝金商法の中心。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有価証券は金商法の中心概念です。届出書（第1135問）・有報（第1172問）の前提として整理します。第1135問・第1080問・第1200問と合わせ、有価証券→株式／社債／投信の包含関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金商法は有価証券の種類を列挙している。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金商法は有価証券の種類を列挙している。</strong><br>金融商品取引法は、規制の対象となる有価証券を、株券・社債券・国債証券・投資信託の受益証券などとして具体的に列挙しています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第2条第1項は、国債証券、地方債証券、社債券、株券、新株予約権証券、投資信託の受益証券、投資法人の投資証券などを有価証券として列挙しています。券面が発行されていなくても、振替制度で管理されている権利は有価証券とみなされます。さらに第2条第2項は、信託の受益権や、ファンドの持分（集団投資スキーム持分）なども有価証券とみなしています（みなし有価証券）。一方、銀行預金や保険契約は有価証券に含まれず、それぞれ銀行法や保険業法などで規制されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>有価証券の範囲「第2条第1項（株券・社債券など）」「第2条第2項（みなし有価証券：ファンド持分など）」と、含まれないもの（預金・保険）を整理しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;有価証券;基本;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1194/index.html"
@@ -14919,8 +14919,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "法令遵守＝ルール遵守。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>法令遵守はコンプライアンスの核心です。コンプライアンス（第1151問）・内部統制（第1152問）と接続します。第1151問・第1072問と合わせ、法令遵守→コンプラ→内部統制の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "法令遵守＝ルールを守って業務を行う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>法令遵守＝ルールを守って業務を行う。</strong><br>法令遵守（コンプライアンス）とは、金融商品取引業者が、法令だけでなく、自主規制規則や社内規程なども守って業務を行うことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社が守るべきルールには、金商法や犯罪収益移転防止法などの法令、日本証券業協会や取引所の自主規制規則、各社の業務規程などがあります。さらに、顧客の利益を大切にする職業倫理も求められます。法令遵守のために、会社は内部管理統括責任者や内部管理責任者を置き、研修や業務の点検、内部監査を行います。違反があれば、会社が行政処分を受けるだけでなく、外務員個人も登録の取消しや職務停止の処分を受けることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>法令遵守の対象「法令・自主規制規則・社内規程・職業倫理」と、違反した場合の処分（会社への行政処分・外務員への処分）を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;法令遵守;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1195/index.html"
@@ -14936,8 +14936,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "記録保存＝犯収法義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>記録保存は犯収法の義務です。取引時確認（第1154問）・疑わしい取引の届出とセットで整理します。第1160問・第1154問と合わせ、犯収法の義務（確認→保存→届出）を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "確認記録・取引記録は7年保存。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>確認記録・取引記録は7年保存。</strong><br>証券会社などは、犯罪収益移転防止法にもとづき、取引時確認をした内容の記録（確認記録）と、取引の内容の記録（取引記録）を作り、どちらも7年間保存しなければなりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。確認記録には、確認した本人特定事項や取引の目的、確認の方法などを記録し、取引関係が終了した日などから7年間保存します。取引記録には、取引の日付や内容、金額などを記録し、取引が行われた日から7年間保存します。記録を残すことで、後から捜査機関などが資金の流れを追跡できるようになり、マネー・ローンダリングやテロ資金供与の防止に役立ちます。取引時確認、記録の保存、疑わしい取引の届出が、犯収法の3つの柱です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>犯収法の記録「確認記録（取引関係の終了日などから7年）」「取引記録（取引の日から7年）」と、3つの義務の柱を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;記録保存;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1196/index.html"
@@ -14953,8 +14953,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "職務分掌≠内部牽制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>職務分掌は役割分担、内部牽制はチェックの仕組みです。関連はあっても同一ではありません。第1165問・第1152問と合わせ、職務分掌／内部牽制／内部監査を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "職務分掌は内部牽制の手段。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>職務分掌は内部牽制の手段。</strong><br>職務分掌は誰がどの仕事を担当するかを分けること、内部牽制は分担した担当者どうしが互いにチェックして誤りや不正を防ぐ仕組みで、職務分掌は内部牽制を実現する手段の一つです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。たとえば、取引の申請・承認・記帳をそれぞれ別の担当者が行うよう職務を分けることで、担当者どうしの間にチェックが働きます。職務分掌は「仕事の分け方」、内部牽制は「分けた結果として働くチェックの仕組み」と整理できます。内部牽制は、職務分掌のほか、権限管理（承認の範囲と経路を決める）や相互の確認などを組み合わせて実現されます。両者は密接に関係しますが、同一の制度ではありません。両者の関係を正しく区別しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「職務分掌（担当を分ける）」「権限管理（決められる範囲を決める）」→「内部牽制（相互チェックが働く）」という関係で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;職務分掌;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1197/index.html"
@@ -14973,8 +14973,8 @@ const PRACTICE_QUESTIONS = {
         "刑事罰とは別の行政的制裁である。"
       ],
       "ans": 2,
-      "exp": "業務停止≠登録取消。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務停止は業務の一時停止、登録取消は登録の抹消です。「常に完全同一」とは言えません。第1191問・第1192問・第1186問と合わせ、行政処分の階段図（注意→業務停止→登録取消）を完成させてください。（3）「業務停止命令と登録取消しは、常に完全に同一の行政処分である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「業務停止命令は、一定期間業務の停止を命ずる行政処分である」について、一定期間業務の停止を命ずる点は、業務停止命令の定義そのものです。第1191問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「登録取消しは、業者の登録を取り消す行政処分である」について、業者の登録を取り消す点も、第1192問と接続する正しい記述です。登録取消しは業務停止より重い制裁類型であり、本問で誤りと求める肢ではありません。一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも金融庁等が科し得る行政処分である」について、金融庁等が科し得る行政処分である点も、第1186問と整合する正しい記述です。監督当局の制裁権として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「刑事罰とは別の行政的制裁である」について、刑事罰とは別の行政的制裁である点も、第1190問と接続する正しい記述です。責任体系の整理として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "業務停止と登録取消しは重さが違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>業務停止と登録取消しは重さが違う。</strong><br>業務停止命令は一定期間業務を止めさせる処分、登録の取消しは業者としての登録そのものをなくす処分で、内容も重さも異なる別の行政処分です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。業務停止命令を受けた業者は、停止の期間が終われば業務を再開できますが、登録を取り消された業者は金融商品取引業を続けることができず、5年間は再び登録を受けることもできません。どちらも金融庁などが行う行政処分で、刑事罰や民事の損害賠償責任とは別のものです。処分の重さは、業務改善命令、業務停止命令、登録の取消しの順に重くなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">業務停止命令は、一定期間業務の停止を命ずる行政処分である。</span></p><p class=\"q-exp-choice-note\">業務停止命令は、6か月以内の期間を定めて、業務の全部または一部の停止を命じる行政処分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">登録取消しは、業者の登録を取り消す行政処分である。</span></p><p class=\"q-exp-choice-note\">登録の取消しは、金融商品取引業者としての登録そのものを取り消す、最も重い段階の行政処分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも金融庁等が科し得る行政処分である。</span></p><p class=\"q-exp-choice-note\">業務停止命令と登録の取消しは、いずれも金融庁などが金融商品取引業者に対して行うことのできる行政処分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">刑事罰とは別の行政的制裁である。</span></p><p class=\"q-exp-choice-note\">業務停止命令と登録の取消しは行政が行う措置で、裁判所が科す刑事罰とは別の種類の制裁です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>行政処分の3段階「業務改善命令（改善）」「業務停止命令（6か月以内の停止）」「登録の取消し（5年間再登録不可）」を比較表で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;業務停止命令;登録取消し;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1198/index.html"
@@ -14993,8 +14993,8 @@ const PRACTICE_QUESTIONS = {
         "特定口座は、証券会社等が源泉徴収を行わない口座である。"
       ],
       "ans": 1,
-      "exp": "一般＝確定申告。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一般口座は確定申告型、特定口座は源泉徴収型です。NISA非課税・同一制度、はいずれも誤りです。第1193問・第1187問・第1114問と合わせ、口座3種の税務処理を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「一般口座と特定口座は、常に完全に同一の口座制度である」について、第1193問・第1187問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「特定口座は、NISA口座と常に完全に同一の口座制度である」について、特定口座は譲渡所得の源泉徴収口座、NISA口座は非課税枠の口座であり、別制度です。第1114問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「一般口座は、上場株式等の譲渡所得が非課税となる口座である」について、一般口座は非課税口座ではなく、確定申告等により投資家が納税します。NISA口座（第1114問）と混同する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「特定口座は、証券会社等が源泉徴収を行わない口座である」について、特定口座は証券会社等が源泉徴収・還付等を行う口座制度です。「源泉徴収を行わない」とする記述は、第1187問の定義と矛盾する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "一般口座＝自分で申告して納税。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一般口座＝自分で申告して納税。</strong><br>一般口座は、投資家が自分で譲渡損益を計算し、確定申告によって納税する口座です。特定口座やNISA口座とは課税の仕組みが異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。一般口座では、証券会社は年間の損益計算も源泉徴収も行わないため、投資家が取得価額や売却価額をもとに自分で損益を計算して確定申告します。特定口座は証券会社が損益を計算し、源泉徴収ありを選べば納税まで行う口座です。NISA口座は配当や譲渡益が非課税になる口座です。3つの口座の違いを、税金の計算と納付を誰が行うかで整理しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">一般口座と特定口座は、常に完全に同一の口座制度である。</span></p><p class=\"q-exp-choice-note\">一般口座は投資家が自分で損益を計算して申告する口座、特定口座は証券会社が計算する口座で、仕組みが異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">特定口座は、NISA口座と常に完全に同一の口座制度である。</span></p><p class=\"q-exp-choice-note\">特定口座は譲渡益に課税される課税口座、NISA口座は配当や譲渡益が非課税になる口座で、同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">一般口座は、上場株式等の譲渡所得が非課税となる口座である。</span></p><p class=\"q-exp-choice-note\">一般口座は課税口座であり、上場株式などの譲渡益には20.315％の税金がかかります。非課税になるのはNISA口座です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">特定口座は、証券会社等が源泉徴収を行わない口座である。</span></p><p class=\"q-exp-choice-note\">特定口座の源泉徴収ありを選ぶと、証券会社が譲渡益にかかる税金を源泉徴収します。源泉徴収を行わないとする点が誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「税金の計算と納付を誰が行うか」で口座を区別「一般口座＝投資家」「特定口座・源泉あり＝証券会社」「NISA＝非課税」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;一般口座;特定口座;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1199/index.html"
@@ -15009,12 +15009,12 @@ const PRACTICE_QUESTIONS = {
         "株式・社債・投信受益権等が含まれる。",
         "金融商品取引法上の中心概念である。",
         "有価証券と預金は、常に完全に同一の金融商品である。",
-        "経済価値の分配又は償還を目的とする権利を表示した証券である。",
+        "金融商品取引法第2条で、株券や社債券などの種類が列挙されている。",
         "有価証券届出書・有価証券報告書等の対象となる。"
       ],
       "ans": 2,
-      "exp": "有価証券≠預金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有価証券は株式・債券等、預金は銀行預金です。「常に完全同一」とは言えません。第1194問・第1135問と合わせ、有価証券の法定定義を声に出して復唱してください。（3）「有価証券と預金は、常に完全に同一の金融商品である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「株式・社債・投信受益権等が含まれる」について、株式・社債・投信受益権等が含まれる点は、有価証券の典型例として正しい理解です。第1194問と整合する正しい記述であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「金融商品取引法上の中心概念である」について、金融商品取引法上の中心概念である点も、法令理解の出発点として正しい記述です。届出・開示制度の前提として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「経済価値の分配又は償還を目的とする権利を表示した証券である」について、経済価値の分配又は償還を目的とする権利を表示した証券である点も、第1194問の定義そのものです。正しい理解として整理し、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「有価証券届出書・有価証券報告書等の対象となる」について、有価証券届出書・有価証券報告書等の対象となる点も、第1135問・第1172問と接続する正しい記述です。開示制度との関係として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "有価証券と預金は別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有価証券と預金は別物。</strong><br>有価証券は金融商品取引法で規制される株券や社債券などで、銀行預金は銀行法にもとづく預金契約です。両者は同一の金融商品ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。金商法第2条は、株券、社債券、国債証券、投資信託の受益証券などを有価証券として列挙しています。銀行預金はこれに含まれず、元本が保証され、預金保険制度で一定額まで保護される点でも、価格が変動する有価証券とは性質が異なります。有価証券は金商法の中心的な概念で、その発行には有価証券届出書、発行後には有価証券報告書などの開示が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">株式・社債・投信受益権等が含まれる。</span></p><p class=\"q-exp-choice-note\">株券・社債券・投資信託の受益証券などは、金商法第2条で有価証券として列挙されている典型的なものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">金融商品取引法上の中心概念である。</span></p><p class=\"q-exp-choice-note\">有価証券は、開示規制や不公正取引規制など、金融商品取引法の規制の対象を決める中心的な概念です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">金融商品取引法第2条で、株券や社債券などの種類が列挙されている。</span></p><p class=\"q-exp-choice-note\">金商法第2条は、株券や社債券、国債証券など、有価証券にあたるものの種類を具体的に列挙しています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">有価証券届出書・有価証券報告書等の対象となる。</span></p><p class=\"q-exp-choice-note\">有価証券の募集・売出しには有価証券届出書、発行後の継続開示には有価証券報告書などの開示書類が求められます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「有価証券（金商法・価格が変動）」と「預金（銀行法・元本保証・預金保険）」の違いを、根拠となる法律とあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;有価証券;基本;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1200/index.html"
