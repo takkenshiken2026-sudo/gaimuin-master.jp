@@ -16104,8 +16104,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "CB＝転換社債。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>CBは転換社債の略称です。転換社債（第1055問）・普通社債（第1075問）と区別します。第1055問・第1075問・第1268問と合わせ、CB／転換社債／普通社債を「転換前の性質」で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "CB＝株式に転換できる社債。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>CB＝株式に転換できる社債。</strong><br>CB（転換社債）は、あらかじめ決められた転換価額で発行会社の株式に転換できる権利が付いた社債で、会社法上は「転換社債型新株予約権付社債」といいます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。CBは、転換するまでは社債として利息を受け取ることができ、満期まで持てば額面で償還されます。株価が転換価額を上回れば、株式に転換したり、CBそのものを市場で売ったりして値上がり益を得ることができます。株価の上昇による利益と、社債としての安定性をあわせ持つため、普通社債より表面利率は低めに設定されるのが一般的です。株価が転換価額を大きく下回ると、CBの価格は社債としての価値（債券価値）に近づいていきます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>CBの2つの顔「社債（利息・償還）」「株式への転換（値上がり益）」と、会社法上の名称「転換社債型新株予約権付社債」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;CB;転換社債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1261/index.html"
@@ -16121,8 +16121,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ラップ＝一任型口座。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ラップ口座は一任型の運用口座です。投資一任契約（第1241問）・投資助言業（第1236問）と区別します。第1241問・第1236問・第1269問と合わせ、ラップ口座／一任契約／助言契約の判断帰属を1列で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ラップ口座＝投資一任で運用する口座。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ラップ口座＝投資一任で運用する口座。</strong><br>ラップ口座とは、顧客が証券会社などと投資一任契約を結び、資産の配分や銘柄の選択、売買の判断を任せて、顧客ごとに運用してもらう口座型のサービスです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。顧客は面談やアンケートで投資の目的やリスクの許容度を伝え、業者がそれに合った運用の方針を提案します。契約後は、業者が方針に沿って売買を行い、定期的に運用の状況を報告します。手数料は、売買のたびにかかるのではなく、預かり資産の残高に応じた報酬（投資一任報酬など）としてまとめて支払う形が一般的です。投資信託だけで運用するものはファンドラップと呼ばれます。運用の結果、元本を割り込むこともあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ラップ口座の特徴「投資一任契約」「顧客ごとの運用」「残高に応じた報酬」「ファンドラップ＝投資信託で運用」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;ラップ口座;投資一任契約;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1262/index.html"
@@ -16138,8 +16138,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "追加型＝口数増減可。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>追加型は口数が増減し得ます。単位型投信（第1264問）・投資信託（第1061問）と区別します。第1061問・第1264問・第1270問と合わせ、追加型／単位型を「口数の増減」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "追加型＝いつでも買え、口数が増える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>追加型＝いつでも買え、口数が増える。</strong><br>追加型投資信託（オープン型）とは、運用が始まった後も、投資家がいつでも追加で購入でき、それによって受益権の総口数が増えることのある投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。追加型投資信託は、購入のたびにその日の基準価額で受益権が追加されて信託財産が大きくなり、解約されれば口数が減ります。現在、日本で販売されている投資信託の大部分は追加型で、積立投資にも使われています。追加型投資信託の収益分配金には、元本の払戻しにあたる部分（元本払戻金・特別分配金）が含まれることがあり、この部分は非課税になります。個別元本と分配後の基準価額を比べて判断する点が、単位型との大きな違いです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>追加型投資信託の特徴「いつでも購入できる」「口数が増減する」「元本払戻金（特別分配金）は非課税」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;追加型投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1263/index.html"
@@ -16155,8 +16155,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "単位型＝口数固定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>単位型は口数固定が原則です。追加型投信（第1263問）・基準価額（第1111問）と接続します。第1263問・第1111問と合わせ、追加型／単位型の違いを声に出して復唱してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "単位型＝募集期間だけ買え、口数は固定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>単位型＝募集期間だけ買え、口数は固定。</strong><br>単位型投資信託（ユニット型）とは、最初の募集期間にだけ購入でき、運用が始まった後は追加の購入ができないため、受益権の総口数が増えない投資信託です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。単位型投資信託は、募集期間中に集まった資金を一つの単位として運用します。運用開始後に新たな資金が入らないため、運用の計画を立てやすい一方、投資家はその後に買い増すことができません。多くの場合、あらかじめ信託期間（償還日）が決まっており、途中で換金したい場合は解約の請求を行います。解約によって口数が減ることはありますが、追加の購入によって口数が増えることはない点が、追加型との違いです。現在は追加型が主流です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「単位型＝募集期間のみ購入・口数は増えない」「追加型＝いつでも購入・口数は増減」と対比して覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;単位型投信;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1264/index.html"
@@ -16172,8 +16172,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "損益通算＝損益相殺。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>損益通算は譲渡損益の相殺です。特定口座（第1187問）・一般口座（第1193問）と接続します。第1187問・第1193問・第1269問と合わせ、損益通算→譲渡益課税→源泉徴収の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "損益通算＝利益と損失を相殺。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>損益通算＝利益と損失を相殺。</strong><br>損益通算とは、ある取引で出た利益と別の取引で出た損失を差し引きして、課税の対象となる所得を計算することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、A社株式の売却で50万円の利益、B社株式の売却で30万円の損失が出た場合、損益通算により課税の対象は20万円になります。上場株式等の譲渡損失は、上場株式等の配当（申告分離課税を選んだもの）や特定公社債の利子とも損益通算できます。損益通算しても引ききれない上場株式等の譲渡損失は、確定申告をすることで翌年以降3年間繰り越して、将来の利益から差し引くことができます（繰越控除）。NISA口座で生じた損失は、損益通算も繰越控除もできない点に注意しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>損益通算のポイント「上場株式等の配当・特定公社債の利子とも通算できる」「引ききれない損失は3年間繰越控除」「NISAの損失は対象外」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;損益通算;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1265/index.html"
@@ -16189,8 +16189,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "源泉徴収＝天引き納税。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>源泉徴収は支払時の天引き納税です。配当（第1077問）・特定口座（第1187問）と接続します。第1077問・第1187問・第1265問と合わせ、配当・譲渡益の源泉徴収を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "源泉徴収＝支払う側が税金を天引き。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>源泉徴収＝支払う側が税金を天引き。</strong><br>源泉徴収とは、給与や配当などを支払う者が、支払いの際にあらかじめ税金を差し引いて、受け取る人に代わって納める仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場株式の配当を受け取るときは、20.315％（所得税15％・復興特別所得税0.315％・住民税5％）が差し引かれた金額が支払われます。特定口座で源泉徴収ありを選べば、株式の譲渡益についても同じ税率で源泉徴収されます。源泉徴収で課税が完了する場合は確定申告をしなくてもよく、手間が省けます。ただし、上場株式の配当については、確定申告をして総合課税や申告分離課税を選ぶことで、配当控除や損益通算を利用することもできます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場株式等の配当・譲渡益の税率「20.315％（所得税15％＋復興特別所得税0.315％＋住民税5％）」を内訳まで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;源泉徴収;税制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1266/index.html"
@@ -16206,8 +16206,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "追加型≠単位型。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>追加型は口数増減可、単位型は口数固定が原則です。同一ではありません。第1263問・第1264問と合わせ、追加型／単位型の口数ルールを2行比較表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "追加型と単位型は別の投資信託。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>追加型と単位型は別の投資信託。</strong><br>追加型投資信託は運用開始後もいつでも購入でき口数が増減する投資信託、単位型投資信託は募集期間にだけ購入でき口数が増えない投資信託で、仕組みが異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。追加型投資信託は、投資家が追加で購入するたびに信託財産に資金が加わり、受益権の口数が増えます。単位型投資信託は、最初に集めた資金を一つの単位として運用し、その後の追加の購入は受け付けません。また、収益分配金の課税でも違いがあり、元本払戻金（特別分配金）を非課税とする仕組みは追加型投資信託に適用されます。購入できる時期と口数の増減が異なるため、常に完全に同一の投資信託とはいえません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「追加型（オープン型）＝いつでも購入・口数増減」「単位型（ユニット型）＝募集期間のみ・追加不可」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;追加型投信;単位型投信;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1267/index.html"
@@ -16226,8 +16226,8 @@ const PRACTICE_QUESTIONS = {
         "転換権行使前から、株主としての議決権を行使できる。"
       ],
       "ans": 4,
-      "exp": "転換前≠株主。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>CBは転換前は社債性です。転換権行使前に議決権を行使できるわけではありません。第1261問・第1055問・第1256問と合わせ、CBの転換前後の権利変化を3段フローにしてください。（5）「転換権行使前から、株主としての議決権を行使できる」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「一定条件で株式に転換できる社債である」について、一定条件で株式に転換できる社債である点は、第1261問の定義そのものです。CBの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「転換社債と同一概念である」について、転換社債と同一概念である点も、CBが転換社債の略称であることと整合する正しい記述です。第1055問と接続する正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「転換権行使前は、社債としての性質を持つ」について、転換権行使前は社債としての性質を持つ点も、転換前後の権利変化として正しい記述です。ハイブリッド商品の理解として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「有価証券に該当する」について、有価証券に該当する点も、社債として金商法上の有価証券に含まれる位置づけと整合する正しい記述です。第1194問の有価証券概念と接続する正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "CBは転換するまで株主ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>CBは転換するまで株主ではない。</strong><br>CB（転換社債）は、株式に転換するまでは社債であり、保有者は社債権者です。株主ではないため、転換する前に株主としての議決権を行使することはできません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（5）です。CBの保有者が株主総会で議決権を行使したり、株主として配当を受け取ったりできるのは、転換して株式を取得した後です。転換するまでは、社債の利息を受け取り、満期には額面で償還を受ける立場にあります。CBは、会社法上は「転換社債型新株予約権付社債」と呼ばれ、社債に新株予約権が付いたものとして扱われます。社債券と同様に、金商法上の有価証券に該当します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">一定条件で株式に転換できる社債である。</span></p><p class=\"q-exp-choice-note\">CBは、発行時にあらかじめ決められた転換価額で、発行会社の株式に転換することができる社債です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">転換社債と同一概念である。</span></p><p class=\"q-exp-choice-note\">CBはコンバーチブルボンドの略で、日本語では転換社債と呼ばれ、どちらも同じものを指します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">転換権行使前は、社債としての性質を持つ。</span></p><p class=\"q-exp-choice-note\">CBは、転換権を行使するまでは社債として利息を受け取り、満期には額面で償還を受けることができます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">有価証券に該当する。</span></p><p class=\"q-exp-choice-note\">CB（転換社債型新株予約権付社債）は、社債券として金融商品取引法上の有価証券に該当します。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>CBの保有者は「転換前＝社債権者（利息・償還）」「転換後＝株主（議決権・配当）」と、立場が変わることを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;CB;転換社債;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1268/index.html"
@@ -16246,8 +16246,8 @@ const PRACTICE_QUESTIONS = {
         "投資一任契約において、最終的な売買判断は顧客が行う。"
       ],
       "ans": 1,
-      "exp": "ラップ＝一任型。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ラップ口座は一任型で運用者に一任します。助言型・判断帰属同一・預金同一・一任で顧客判断、は誤りです。第1262問・第1241問・第1236問と合わせ、ラップ／一任／助言の判断帰属表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「ラップ口座は、投資助言契約に基づき最終判断は顧客が行う」について、『ラップ口座は、投資助言契約に基づき最終判断は顧客が行う』という記述は誤りです。ラップ口座は投資一任契約に基づく商品であり、第1236問の助言契約とは判断帰属が異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「投資一任契約と投資助言契約は、最終判断の帰属が同一である」について、『投資一任契約と投資助言契約は、最終判断の帰属が同一である』という記述は誤りです。一任は運用者、助言は顧客が判断し、第1238問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「ラップ口座は、預金と常に完全に同一の商品である」について、『ラップ口座は、預金と常に完全に同一の商品である』という記述は誤りです。ラップ口座は有価証券等の運用商品であり、預金契約とは商品性格が異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資一任契約において、最終的な売買判断は顧客が行う」について、『投資一任契約において、最終的な売買判断は顧客が行う』という記述は誤りです。一任契約は運用者に一任され、第1241問の定義と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "ラップ口座は運用判断を一任。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ラップ口座は運用判断を一任。</strong><br>ラップ口座は、顧客が投資一任契約を結び、資産の配分や銘柄の選択などの運用判断を業者に任せて運用してもらうサービスです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。ラップ口座では、業者が顧客の意向に沿って運用の方針を決め、その範囲で売買を行います。顧客が個々の取引を判断する必要はなく、運用の結果は定期的に報告されます。ラップ口座は、投資の結果によって元本を割り込むことがある投資商品で、元本が保証された預金とは異なります。手数料は、預かり資産の残高に応じた報酬として支払う形が一般的です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">ラップ口座は、投資助言契約に基づき最終判断は顧客が行う。</span></p><p class=\"q-exp-choice-note\">ラップ口座は投資一任契約にもとづくサービスで、業者が運用判断を行います。投資助言契約で顧客が判断するものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">投資一任契約と投資助言契約は、最終判断の帰属が同一である。</span></p><p class=\"q-exp-choice-note\">投資一任契約では業者が、投資助言契約では顧客が最終的な判断を行い、判断する人が異なります。同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">ラップ口座は、預金と常に完全に同一の商品である。</span></p><p class=\"q-exp-choice-note\">ラップ口座は株式や投資信託などで運用され、元本を割り込むことがあります。元本が保証された預金とは異なる商品です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資一任契約において、最終的な売買判断は顧客が行う。</span></p><p class=\"q-exp-choice-note\">投資一任契約は、投資の判断を業者に任せる契約です。最終的な売買の判断を顧客が行うとしている点が誤っています。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>ラップ口座は「投資一任契約」「顧客ごとの運用」「元本保証なし」。投資助言契約との違いを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;ラップ口座;投資一任契約;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1269/index.html"
@@ -16262,12 +16262,12 @@ const PRACTICE_QUESTIONS = {
         "損益通算は、譲渡損益等について利益と損失を相殺する制度である。",
         "源泉徴収は、所得の支払時に税金を天引きする制度である。",
         "損益通算と源泉徴収は、常に完全に同一の制度である。",
-        "特定口座制度と関連して学ぶ税制である。",
+        "特定口座（源泉徴収あり）では、口座内の譲渡損益の通算と源泉徴収が証券会社によって行われる。",
         "配当の支払いにも源泉徴収が適用される場合がある。"
       ],
       "ans": 2,
-      "exp": "損益通算≠源泉徴収。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>損益通算は損益相殺、源泉徴収は天引き納税です。「常に完全同一」とは言えません。第1265問・第1266問・第1187問と合わせ、損益通算／源泉徴収／特定口座の関係図を書いてください。（3）「損益通算と源泉徴収は、常に完全に同一の制度である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「損益通算は、譲渡損益等について利益と損失を相殺する制度である」について、譲渡損益等について利益と損失を相殺する制度である点は、第1265問の定義そのものです。損益通算の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「源泉徴収は、所得の支払時に税金を天引きする制度である」について、所得の支払時に税金を天引きする制度である点も、第1266問と整合する正しい記述です。源泉徴収の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「特定口座制度と関連して学ぶ税制である」について、特定口座制度と関連して学ぶ税制である点も、第1187問と接続する正しい記述です。口座制度との関係として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「配当の支払いにも源泉徴収が適用される場合がある」について、配当の支払いにも源泉徴収が適用される場合がある点も、第1077問と接続する正しい記述です。配当税制として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "損益通算と源泉徴収は別の制度。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>損益通算と源泉徴収は別の制度。</strong><br>損益通算は利益と損失を差し引きして課税所得を計算する仕組み、源泉徴収は支払いの際に税金を天引きして納める仕組みで、目的も働きも異なる別の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。損益通算は「いくらに課税するか」を決める計算のルールで、源泉徴収は「どうやって納めるか」という納税の方法です。両者は性質がまったく異なります。ただし、特定口座の源泉徴収ありを選ぶと、口座の中での譲渡益と譲渡損の通算と、税金の源泉徴収が証券会社によって自動的に行われ、両方の仕組みが一緒に働きます。口座の中に配当を受け入れれば、配当と譲渡損の通算も行われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">損益通算は、譲渡損益等について利益と損失を相殺する制度である。</span></p><p class=\"q-exp-choice-note\">損益通算は、ある取引の利益と別の取引の損失を差し引きして、課税の対象となる所得の金額を計算する仕組みです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">源泉徴収は、所得の支払時に税金を天引きする制度である。</span></p><p class=\"q-exp-choice-note\">源泉徴収は、給与や配当などを支払う者が、支払いの際に税金を差し引いて国などに納める仕組みです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">特定口座（源泉徴収あり）では、口座内の譲渡損益の通算と源泉徴収が証券会社によって行われる。</span></p><p class=\"q-exp-choice-note\">特定口座の源泉徴収ありでは、口座内の譲渡損益の通算と源泉徴収が証券会社によって自動で行われます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">配当の支払いにも源泉徴収が適用される場合がある。</span></p><p class=\"q-exp-choice-note\">上場株式の配当を受け取るときにも、20.315％の税金が源泉徴収された金額が支払われます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「損益通算＝課税所得の計算ルール」「源泉徴収＝納税の方法」と役割で区別し、特定口座ではその両方が自動で行われると覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;損益通算;源泉徴収;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1270/index.html"
@@ -16283,8 +16283,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "種類株＝普通株以外。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>種類株式は優先株式等を含みます。優先株（第1076問）・普通株式（第1272問）と区別します。第1076問・第1272問・第1278問と合わせ、普通株／優先株／種類株の包含関係を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "種類株式＝定款で内容を変えた株式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>種類株式＝定款で内容を変えた株式。</strong><br>種類株式とは、会社が定款で定めることにより、配当や議決権などの権利の内容を普通株式と異なるものにした株式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社法は、剰余金の配当や残余財産の分配を優先・劣後させる株式、議決権を行使できる事項を制限した株式（議決権制限株式）、会社が取得することができる株式（取得条項付株式）など、さまざまな種類の株式の発行を認めています。代表例の優先株式は、配当を普通株式より優先して受け取れる代わりに、議決権が制限されることが多い株式です。種類株式を発行するには、その内容と発行可能な数を定款で定める必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>種類株式の代表例「優先株式・劣後株式（配当・残余財産）」「議決権制限株式」「取得請求権付株式・取得条項付株式」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;種類株式;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1271/index.html"
@@ -16300,8 +16300,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "普通株＝1株1議決権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>普通株式は基本の株式類型です。議決権（第1256問）・種類株式（第1271問）と接続します。第1256問・第1271問・第1077問と合わせ、普通株の権利（議決権・配当）を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "普通株式＝標準的な株式。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>普通株式＝標準的な株式。</strong><br>普通株式とは、権利の内容に特別な定めのない、株式会社の標準的な株式で、原則として1株（単元株制度を採用している会社では1単元）につき1個の議決権があります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。普通株式の株主は、株主総会での議決権、剰余金の配当を受ける権利、会社が解散したときに残った財産の分配を受ける権利などを、持っている株式の数に応じて平等に持ちます。証券取引所で売買される株式の多くは普通株式です。上場会社の多くは単元株制度を採用しており、売買単位は100株に統一されています。この場合、議決権は100株（1単元）につき1個となり、1単元に満たない単元未満株には議決権がありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>普通株式の権利は持ち株数に応じて平等（株主平等の原則）。単元株制度では「1単元（100株）＝1議決権」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;普通株式;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1272/index.html"
@@ -16317,8 +16317,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "株主名簿＝株主記録。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株主名簿は株主の記録です。議決権（第1256問）・株主総会（第1255問）と接続します。第1255問・第1256問・第1279問と合わせ、株主名簿→議決権行使の流れを矢印2段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "株主名簿＝会社が作る株主の名簿。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株主名簿＝会社が作る株主の名簿。</strong><br>株主名簿とは、株式会社が、株主の氏名・名称や住所、保有する株式の数などを記載して備え置く名簿です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。会社は、株主名簿にもとづいて株主総会の招集通知を送り、配当を支払います。権利を受ける株主を決めるため、会社は基準日を定め、その日に株主名簿に記載されている株主に権利を与えます。株主名簿の管理は、信託銀行などの株主名簿管理人に委託されるのが一般的です。上場株式では、証券保管振替機構からの通知（総株主通知）にもとづいて株主名簿が書き換えられます。名簿の記載は、株主が会社に権利を主張するための前提にもなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主名簿の役割「招集通知・配当の宛先」「基準日の株主を確定」と、株主名簿管理人・総株主通知の流れを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;株主名簿;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1273/index.html"
@@ -16334,8 +16334,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "社債券＝社債の表示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>社債券は社債の表示証券です。普通社債（第1075問）・CB（第1261問）と接続します。第1075問・第1261問と合わせ、社債券／普通社債／CBを3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "社債券＝社債を表す有価証券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>社債券＝社債を表す有価証券。</strong><br>社債券とは、会社が発行する社債の権利（元本の償還や利息の支払いを受ける権利）を表示する有価証券です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。社債券は金商法第2条で有価証券として列挙されており、普通社債のほか、CB（転換社債型新株予約権付社債）なども社債券にあたります。現在、多くの社債は券面を発行せず、振替制度で口座の記録によって管理されています。社債を保有する人（社債権者）は、会社から利息と元本の償還を受ける債権者で、株主のような議決権はありません。会社が破綻した場合、社債権者は株主より先に財産の分配を受けられますが、元本が全額戻るとは限りません（信用リスク）。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「社債権者＝債権者（利息・償還）」「株主＝出資者（議決権・配当）」の違いと、破綻時は社債権者が株主より優先されることを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;社債券;社債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1274/index.html"
@@ -16352,7 +16352,7 @@ const PRACTICE_QUESTIONS = {
       ],
       "ans": 0,
       "exp": "TOB＝公開買付け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>TOBは公開買付けの英語略称です。公開買付け（第1013問）・公開買付届出書（第1022問）と接続します。第1013問・第1022問・第1021問（MBO）と合わせ、TOB／MBOの違いを2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>TOB＝公開買付け。</strong><br>TOB（テイクオーバー・ビッド）とは公開買付けのことで、買付けの期間・価格・株数などを公告して、取引所の市場の外で不特定多数の株主から株式を買い付ける方法です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場会社の株式を市場外で買い付けて、買付け後の株券等所有割合が3分の1を超える場合などには、公開買付けによることが義務づけられています。公開買付けを行う者は、公開買付開始公告を行い、公開買付届出書を提出します。公開買付けの期間は20営業日以上60営業日以内で、すべての株主に同じ価格で買い付けるのが原則です。買付けの対象となった会社は、公開買付けに対する意見を表明する意見表明報告書を提出します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>TOBの数字「3分の1超で義務」「期間は20〜60営業日」と、提出書類「公開買付届出書（買う側）」「意見表明報告書（対象会社）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;TOB;公開買付け;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1275/index.html"
@@ -16362,14 +16362,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1276,
       "field": "products",
-      "text": "サーキットブレーカーとは、株価が急激に変動した場合に、取引を一時停止する制度である。",
+      "text": "サーキットブレーカー制度とは、先物取引などで価格が急激に変動した場合に、取引を一時中断する制度である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "サーキット＝取引停止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>サーキットブレーカーは急変時の取引停止です。ストップ高・ストップ安（値幅制限）と関連して整理します。第1280問と合わせ、値幅制限／ストップ高／サーキットブレーカーを3段で比較してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "サーキットブレーカー＝先物などの一時中断。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>サーキットブレーカー＝先物などの一時中断。</strong><br>サーキットブレーカー制度とは、株価指数先物取引などで価格が急激に変動し、一定の幅に達した場合に、取引を一時的に中断して投資家に冷静な判断を促す制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本では、大阪取引所の日経225先物取引などで採用されており、価格が基準値から一定の幅に達すると取引が一時中断され、その後、制限の幅を広げて取引が再開されます。中断の間に、投資家は情報を確認し、冷静に判断する時間を持つことができます。個別の株式については、1日に動ける価格の幅をあらかじめ決めておく値幅制限（ストップ高・ストップ安）の仕組みがあり、サーキットブレーカーとは別の制度です。両者の違いを押さえましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「サーキットブレーカー＝先物などの取引の一時中断」「値幅制限＝個別株式の1日の値動きの上限・下限（ストップ高・ストップ安）」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;サーキットブレーカー;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1276/index.html"
@@ -16379,14 +16379,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1277,
       "field": "products",
-      "text": "一般信用取引とは、証券会社が市場から借りた有価証券等を顧客に貸し出して行う信用取引である。",
+      "text": "一般信用取引とは、返済期限や金利・貸株料などを、顧客と証券会社との間で自由に決めることができる信用取引である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一般信用＝市場経由貸出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一般信用は市場経由の貸出です。信用取引（第1132問）・貸株（第1244問）と接続します。第1132問・第1244問と合わせ、制度信用／一般信用の違いを「貸出元」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "一般信用取引＝条件を自由に決める。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一般信用取引＝条件を自由に決める。</strong><br>一般信用取引とは、返済期限や金利・貸株料などの条件を、顧客と証券会社との間で自由に決めることができる信用取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。制度信用取引は、対象となる銘柄や返済期限（最長6か月）、品貸料（逆日歩）などが取引所の規則で決められており、証券会社は証券金融会社から資金や株式を借りる貸借取引を利用できます。一般信用取引では、返済期限を証券会社ごとに決められ、無期限のものもあります。制度信用取引の対象にならない銘柄も取引できる場合がある一方、貸借取引は利用できず、証券会社が自分で株式を調達するため、売建てできる銘柄や数量が限られることがあります。また、逆日歩は発生しません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「制度信用＝取引所が条件を決める（6か月・逆日歩あり・貸借取引）」「一般信用＝顧客と証券会社が条件を決める（無期限も可・逆日歩なし）」と比べて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;一般信用取引;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1277/index.html"
@@ -16405,8 +16405,8 @@ const PRACTICE_QUESTIONS = {
         "普通株式は、株式会社の最も基本的な株式である。"
       ],
       "ans": 2,
-      "exp": "種類株≠普通株。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>種類株式は普通株式以外の類型です。「常に完全同一」とは言えません。第1271問・第1272問・第1076問と合わせ、普通株／種類株／優先株の包含図を完成させてください。（3）「種類株式と普通株式は、常に完全に同一の株式である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「種類株式は、定款により内容が異なる株式である」について、定款により内容が異なる株式である点は、第1271問の定義そのものです。種類株式の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「普通株式は、原則として1株につき1個の議決権を有する」について、原則として1株につき1個の議決権を有する点も、第1272問と整合する正しい記述です。普通株式の基本として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「優先株式は、種類株式の一種である」について、優先株式は種類株式の一種である点も、第1076問と接続する正しい記述です。株式類型の包含関係として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「普通株式は、株式会社の最も基本的な株式である」について、株式会社の最も基本的な株式である点も、第1272問の定義そのものです。普通株式の位置づけとして正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "種類株式と普通株式は内容が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>種類株式と普通株式は内容が違う。</strong><br>種類株式は、定款の定めによって配当や議決権などの内容を普通株式と異ならせた株式であり、普通株式と常に同一の株式ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。たとえば優先株式は、配当を普通株式より優先して受け取れる一方、議決権が制限されることが多く、普通株式とは権利の内容が異なります。会社は資金調達の目的などに応じて、こうした種類株式を発行します。普通株式は、特別な定めのない標準的な株式で、原則として1株（単元株制度では1単元）につき1個の議決権を持ちます。種類株式は、定款でその内容と発行可能な数を定めて発行します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">種類株式は、定款により内容が異なる株式である。</span></p><p class=\"q-exp-choice-note\">種類株式は、会社が定款で定めることにより、配当や議決権などの権利の内容を変えた株式です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">普通株式は、原則として1株につき1個の議決権を有する。</span></p><p class=\"q-exp-choice-note\">普通株式は、原則として1株（単元株制度を採用する会社では1単元）につき1個の議決権を持つ株式です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">優先株式は、種類株式の一種である。</span></p><p class=\"q-exp-choice-note\">優先株式は、配当や残余財産の分配を普通株式より優先して受けられる、種類株式の代表例です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">普通株式は、株式会社の最も基本的な株式である。</span></p><p class=\"q-exp-choice-note\">普通株式は、配当や議決権などの権利の内容に特別な定めのない、株式会社の最も基本的で標準的な株式です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>優先株式は「配当が優先される代わりに議決権が制限されることが多い」。普通株式との違いを権利の内容で説明できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;種類株式;普通株式;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1278/index.html"
@@ -16425,8 +16425,8 @@ const PRACTICE_QUESTIONS = {
         "株主名簿は、投資信託の受益権者のみを記載する名簿である。"
       ],
       "ans": 1,
-      "exp": "株主名簿＝株主記録。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株主名簿は会社が備える株主記録です。取引履歴のみ・総会不要・名簿＝議決権・投信のみ、は誤りです。第1273問・第1255問・第1256問と合わせ、株主名簿の役割を3行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「株主名簿は、証券会社が顧客の取引履歴のみを記載する帳簿である」について、『株主名簿は、証券会社が顧客の取引履歴のみを記載する帳簿である』という記述は誤りです。株主名簿は株式会社が備える株主の名簿であり、証券会社の取引帳簿とは別です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「株主名簿があれば、株主総会は常に不要である」について、『株主名簿があれば、株主総会は常に不要である』という記述は誤りです。株主名簿は株主の記録であり、株主総会（第1255問）を代替するものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「株主名簿と議決権は、常に完全に同一の概念である」について、『株主名簿と議決権は、常に完全に同一の概念である』という記述は誤りです。株主名簿は記録、議決権は権利であり、関連はあっても同一概念ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「株主名簿は、投資信託の受益権者のみを記載する名簿である」について、『株主名簿は、投資信託の受益権者のみを記載する名簿である』という記述は誤りです。株主名簿は株式会社の株主を記載する名簿であり、投信の受益権者名簿とは別です。</p></li></ul></section>\n    </div>",
+      "exp": "株主名簿は株式会社が備える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株主名簿は株式会社が備える。</strong><br>株主名簿は、株式会社が株主の氏名・名称や住所、保有する株式の数などを記載して備え置く名簿です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。会社は株主名簿にもとづいて株主総会の招集通知を送り、配当を支払います。基準日に株主名簿に記載されている株主が、議決権や配当を受ける権利を持ちます。株主名簿の管理は株主名簿管理人（信託銀行など）に委託されることが多く、上場株式では証券保管振替機構からの総株主通知にもとづいて書き換えられます。株主名簿に記載されていない人は、原則として会社に対して株主であることを主張できません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">株主名簿は、証券会社が顧客の取引履歴のみを記載する帳簿である。</span></p><p class=\"q-exp-choice-note\">株主名簿は株式会社が株主について作成する名簿です。証券会社が顧客の取引履歴を記録する帳簿ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">株主名簿があれば、株主総会は常に不要である。</span></p><p class=\"q-exp-choice-note\">株主名簿は株主を把握するための名簿にすぎず、会社の重要な事項は引き続き株主総会で決議する必要があります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">株主名簿と議決権は、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">株主名簿は株主の氏名や住所などを記載した名簿、議決権は株主が株主総会で投票する権利で、両者はまったく別の概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">株主名簿は、投資信託の受益権者のみを記載する名簿である。</span></p><p class=\"q-exp-choice-note\">株主名簿は株式会社の株主を記載する名簿です。投資信託の受益者だけを記載する名簿ではありません。誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株主名簿は「株式会社が作成」「基準日の株主に権利を与える」「株主名簿管理人に委託できる」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;株主名簿;議決権;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1279/index.html"
@@ -16438,15 +16438,15 @@ const PRACTICE_QUESTIONS = {
       "field": "products",
       "text": "サーキットブレーカー・市場制度に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "株価が急激に変動した場合に、取引を一時停止する制度である。",
+        "先物取引などで価格が急激に変動した場合に、取引を一時中断する制度である。",
         "市場の混乱を防ぐ目的で導入されている。",
         "サーキットブレーカーと値幅制限は、常に完全に同一の制度である。",
-        "東京証券取引所等の市場で運用される。",
-        "ストップ高・ストップ安と関連して学ぶ制度である。"
+        "大阪取引所の株価指数先物取引などで採用されている。",
+        "個別株式の値幅制限（ストップ高・ストップ安）とは別の仕組みである。"
       ],
       "ans": 2,
-      "exp": "サーキット≠値幅制限。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>サーキットブレーカーは急変時の取引停止、値幅制限は価格の上下限です。「常に完全同一」とは言えません。第1276問と合わせ、値幅制限／ストップ高／サーキットブレーカーの3制度を比較表にしてください。（3）「サーキットブレーカーと値幅制限は、常に完全に同一の制度である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「株価が急激に変動した場合に、取引を一時停止する制度である」について、株価が急激に変動した場合に取引を一時停止する制度である点は、第1276問の定義そのものです。サーキットブレーカーの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「市場の混乱を防ぐ目的で導入されている」について、市場の混乱を防ぐ目的で導入されている点も、制度趣旨として正しい記述です。導入目的の理解として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「東京証券取引所等の市場で運用される」について、東京証券取引所等の市場で運用される点も、実務上の適用場面として正しい記述です。市場制度の位置づけとして正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「ストップ高・ストップ安と関連して学ぶ制度である」について、ストップ高・ストップ安と関連して学ぶ制度である点も、値幅制限・市場安定化制度として正しい記述です。関連制度として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "サーキットブレーカーと値幅制限は別。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>サーキットブレーカーと値幅制限は別。</strong><br>サーキットブレーカー制度は先物取引などで価格が急変したときに取引を一時中断する仕組み、値幅制限は個別株式などの1日の値動きの上限・下限を決めておく仕組みで、別の制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。値幅制限では、前日の終値などを基準に1日に動ける価格の幅が決まっており、上限に達するとストップ高、下限に達するとストップ安となって、それを超える価格では売買できません。サーキットブレーカー制度は、日経225先物取引などで価格が一定の幅に達したときに取引をいったん止め、制限の幅を広げてから再開する仕組みです。どちらも市場の過度な混乱を防ぐ目的は共通していますが、仕組みは異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">先物取引などで価格が急激に変動した場合に、取引を一時中断する制度である。</span></p><p class=\"q-exp-choice-note\">サーキットブレーカー制度は、先物取引などで価格が急激に変動したときに、取引を一時的に中断する制度です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">市場の混乱を防ぐ目的で導入されている。</span></p><p class=\"q-exp-choice-note\">サーキットブレーカー制度は、投資家に冷静な判断を促し、市場の過度な混乱を防ぐ目的で導入されています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">大阪取引所の株価指数先物取引などで採用されている。</span></p><p class=\"q-exp-choice-note\">サーキットブレーカー制度は、大阪取引所の日経225先物取引などの株価指数先物取引で採用されています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">個別株式の値幅制限（ストップ高・ストップ安）とは別の仕組みである。</span></p><p class=\"q-exp-choice-note\">個別株式の値幅制限（ストップ高・ストップ安）は、サーキットブレーカー制度とは別の仕組みです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>どちらも「市場の混乱を防ぐ」目的は同じでも、「サーキットブレーカー＝一時中断」「値幅制限＝1日の値動きの上限・下限」と仕組みで区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;サーキットブレーカー;市場;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1280/index.html"
