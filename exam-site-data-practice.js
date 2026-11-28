@@ -18252,8 +18252,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "業務停止＝行政処分。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務停止命令は行政処分の一類型です。登録取消し（第1382問）・刑事罰と区別します。第1374問・第1388問・第1382問と合わせ、行政処分の轻重階段を白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "業務停止命令＝期間を決めて業務を止める。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>業務停止命令＝期間を決めて業務を止める。</strong><br>業務停止命令とは、金融庁などが、法令違反などのあった金融商品取引業者に対して、6か月以内の期間を定めて、業務の全部または一部の停止を命じる行政処分です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。業務停止命令は、業務改善命令では足りないような重い違反があった場合に出されます。会社全体の業務を止めるとは限らず、特定の支店や特定の業務（たとえば新規の顧客への勧誘）に限って停止を命じることもあります。業務停止の期間中は、命じられた範囲の業務を行うことができず、会社の収益や信用に大きな影響を与えます。業務停止命令に違反すると、登録の取消しなど、さらに重い処分の対象となります。処分は公表されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>業務停止命令は「6か月以内」「全部または一部の停止」。違反すれば登録の取消しにつながることも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;業務停止命令;行政処分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1381/index.html"
@@ -18269,8 +18269,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "登録取消＝最重制裁。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>登録取消しは最重の行政処分類型の一つです。業務停止命令（第1381問）と区別します。第1381問・第1388問と合わせ、業務停止→登録取消の順序を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "登録取消し＝業者の資格をなくす処分。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>登録取消し＝業者の資格をなくす処分。</strong><br>登録の取消しとは、金融庁などが、金融商品取引業者としての登録そのものを取り消す行政処分で、行政処分の中で最も重いものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。登録を取り消された業者は、金融商品取引業を営むことができなくなり、顧客との取引を終了させるための手続き（顧客の資産の返還など）を行う必要があります。登録の取消しの日から5年を経過しない者は、再び登録を受けることができません（登録拒否事由）。また、取り消された会社の役員であった者も、一定期間、ほかの金融商品取引業者の役員になれないなどの制限を受けます。顧客の資産は、分別管理によって原則として顧客に返還されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>登録の取消しは「最も重い行政処分」「取消しから5年間は再登録できない」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;登録取消し;行政処分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1382/index.html"
@@ -18286,8 +18286,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "法令遵守＝ルール遵守。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>法令遵守はコンプライアンスの核心です。コンプライアンス（第1361問）・内部統制（第1362問）と接続します。第1361問・第1072問と合わせ、法令遵守→コンプラ→内部統制の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "法令遵守＝決められたルールを守る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>法令遵守＝決められたルールを守る。</strong><br>法令遵守とは、金融商品取引業者やその役職員が、金商法などの法令のほか、自主規制規則や社内規程などのルールを守って業務を行うことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。外務員は、勧誘のルール（適合性の原則・説明義務・断定的判断の提供の禁止など）や、顧客の情報の管理、取引時確認などのルールを日常の業務の中で守る必要があります。ルールを知らなかったことは言い訳になりません。そのため、証券会社は定期的な研修を行い、日本証券業協会も外務員に資格の更新のための研修の受講を義務づけています。法令遵守は、顧客と市場からの信頼を保つための基本です。一人ひとりの意識が会社全体の信頼を支えます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>外務員は「5年ごとに資格更新研修」を受講する必要があり、受講しないと資格の効力が停止されます。法令遵守を支える仕組みとして押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;法令遵守;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1383/index.html"
@@ -18303,8 +18303,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "記録保存＝犯収法義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>記録保存は犯収法の義務です。取引時確認（第1364問）・疑わしい取引の届出（第1389問）とセットで整理します。第1160問・第1364問と合わせ、犯収法の義務（確認→保存→届出）を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "犯収法の記録は7年間保存。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>犯収法の記録は7年間保存。</strong><br>記録保存とは、犯罪収益移転防止法にもとづき、証券会社などが取引時確認の記録（確認記録）と取引の記録（取引記録）を作成し、7年間保存することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。確認記録は取引関係が終了した日などから、取引記録は取引が行われた日から、それぞれ7年間保存します。顧客の本人確認書類の写しなども、確認記録とあわせて保存されます。記録を保存しておくことで、捜査機関などが後から資金の流れをさかのぼって追跡できるようになります。記録の保存は、取引時確認や疑わしい取引の届出とともに、マネー・ローンダリングやテロ資金供与を防ぐための重要な義務です。保存の方法は電子データでも構いません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>保存期間は「確認記録・取引記録ともに7年間」。起算日（確認記録＝取引関係の終了日など、取引記録＝取引の日）も区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;記録保存;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1384/index.html"
@@ -18320,8 +18320,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "反社排除＝必須体制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>反社排除は日証協規則等で必須のコンプラ項目です。コンプライアンス（第1361問）・法令遵守（第1383問）と接続します。第1155問・第1361問と合わせ、反社排除の3要素（照会・体制・研修）を列挙してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "反社会的勢力との関係は遮断する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>反社会的勢力との関係は遮断する。</strong><br>反社会的勢力の排除とは、暴力団などの反社会的勢力と一切の関係を持たないよう、証券会社が取引の開始前の確認や社内の体制の整備を行うことで、日本証券業協会の規則などで求められています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本証券業協会の規則では、協会員は口座開設などの際に、顧客が反社会的勢力でないことを確認し、約款に反社会的勢力でないことの確約と、該当した場合に契約を解除できる条項（暴力団排除条項）を入れることが求められています。協会は、警察庁などから提供される情報をもとにした照会の仕組みを設け、証券会社はこれを利用して確認を行います。取引の開始後に反社会的勢力であることがわかった場合は、速やかに関係を解消します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>反社会的勢力の排除の3点「取引開始前の確認（照会）」「約款の暴力団排除条項」「判明したら速やかに関係を解消」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;反社会的勢力排除;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1385/index.html"
@@ -18331,14 +18331,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1386,
       "field": "compliance",
-      "text": "顧客本位の業務運営は、日本証券業協会が求める業務運営の基本方針の一つである。",
+      "text": "顧客本位の業務運営に関する原則は、金融庁が策定し、金融事業者に顧客の最善の利益を図ることを求めるものである。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "顧客本位＝日証協方針。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客本位は日証協の基本方針です。適合性の原則（第1356問）・顧客利益保護と接続します。第1161問・第1356問・第1361問と合わせ、顧客本位→適合性→コンプラの3語関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客本位の原則は金融庁が策定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客本位の原則は金融庁が策定。</strong><br>顧客本位の業務運営に関する原則は、金融庁が2017年に策定したもので、金融事業者に、顧客の最善の利益を図ることなどを求めています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。この原則は、法令のように一律に守らせるルールではなく、各金融事業者が採用するかどうかを決め、採用した場合は自社の取組方針を定めて公表する「プリンシプル・ベース」の考え方をとっています。原則には、顧客の最善の利益の追求、利益相反の適切な管理、手数料などの明確化、重要な情報のわかりやすい提供、顧客にふさわしいサービスの提供などが盛り込まれています。また、2024年に施行された改正金融サービス提供法では、顧客の最善の利益を考えて誠実かつ公正に業務を行う義務が、法律上の義務として定められました。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客本位の業務運営に関する原則は「金融庁が策定（2017年）」「プリンシプル・ベース」「取組方針の策定・公表」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;顧客本位の業務運営;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1386/index.html"
@@ -18354,8 +18354,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "職務分掌≠内部牽制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>職務分掌は役割分担、内部牽制はチェックの仕組みです。関連はあっても同一ではありません。第1165問・第1362問と合わせ、職務分掌／内部牽制／内部監査を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "職務分掌は内部牽制を働かせる手段。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>職務分掌は内部牽制を働かせる手段。</strong><br>職務分掌は誰がどの仕事を担当するかを決めて仕事を分けること、内部牽制は担当者どうしが互いにチェックし合い、誤りや不正を防ぐ仕組みのことで、同一の制度ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。たとえば、注文を受ける担当者と、その注文の決済を処理する担当者を別の人にする（職務分掌）と、一方が誤ったり不正をしたりしても、もう一方が気づくことができます（内部牽制）。このように、職務分掌は内部牽制を働かせるための手段の一つであり、両者は「手段」と「効果」の関係にあります。内部牽制は、職務分掌のほか、承認の手続きや相互の確認、内部監査などによっても実現されます。両者の関係を正しく区別しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「職務分掌＝仕事を分ける（手段）」「内部牽制＝互いにチェックが働く（効果）」という関係で覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;職務分掌;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1387/index.html"
@@ -18374,8 +18374,8 @@ const PRACTICE_QUESTIONS = {
         "刑事罰とは別の行政的制裁である。"
       ],
       "ans": 2,
-      "exp": "業務停止≠登録取消。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務停止は業務の一時停止、登録取消は登録の抹消です。「常に完全同一」とは言えません。第1381問・第1382問・第1374問と合わせ、行政処分の階段図（注意→業務停止→登録取消）を完成させてください。（3）「業務停止命令と登録取消しは、常に完全に同一の行政処分である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「業務停止命令は、一定期間業務の停止を命ずる行政処分である」について、一定期間業務の停止を命ずる点は、第1381問の定義そのものです。業務停止命令の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「登録取消しは、業者の登録を取り消す行政処分である」について、業者の登録を取り消す点も、第1382問と接続する正しい記述です。登録取消しは業務停止より重い制裁類型として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも金融庁等が科し得る行政処分である」について、金融庁等が科し得る行政処分である点も、第1374問と整合する正しい記述です。監督当局の制裁権として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「刑事罰とは別の行政的制裁である」について、刑事罰とは別の行政的制裁である点も、第1190問と接続する正しい記述です。責任体系の整理として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "業務停止と登録取消しは重さが違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>業務停止と登録取消しは重さが違う。</strong><br>業務停止命令は期間を決めて業務を止めさせる処分、登録の取消しは業者としての資格そのものをなくす処分で、処分の内容も重さも異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。業務停止命令を受けた業者は、停止の期間が終われば業務を再開できます。これに対し、登録を取り消された業者は金融商品取引業を営めなくなり、5年間は再び登録を受けることもできません。どちらも金融庁などが行う行政処分で、裁判所が科す刑事罰とは別のものです。同じ違反について、行政処分と刑事罰の両方が科されることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">業務停止命令は、一定期間業務の停止を命ずる行政処分である。</span></p><p class=\"q-exp-choice-note\">業務停止命令は、6か月以内の期間を定めて、業務の全部または一部の停止を命じる行政処分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">登録取消しは、業者の登録を取り消す行政処分である。</span></p><p class=\"q-exp-choice-note\">登録の取消しは、金融商品取引業者としての登録そのものを取り消す、最も重い行政処分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも金融庁等が科し得る行政処分である。</span></p><p class=\"q-exp-choice-note\">業務停止命令も登録の取消しも、金融庁などが金融商品取引業者に対して行うことのできる処分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">刑事罰とは別の行政的制裁である。</span></p><p class=\"q-exp-choice-note\">業務停止命令や登録の取消しは行政上の制裁であり、裁判所が科す刑事罰とは別のものです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>行政処分の重さ「業務改善命令＜業務停止命令（6か月以内）＜登録の取消し（5年間再登録不可）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;業務停止命令;登録取消し;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1388/index.html"
@@ -18390,12 +18390,12 @@ const PRACTICE_QUESTIONS = {
         "犯罪収益移転防止法に基づく制度である。",
         "マネーロンダリング対策の一環である。",
         "疑わしい取引の届出は、銀行にのみ義務付けられ証券会社には義務がない。",
-        "取引時確認・記録保存と併せて学ぶ義務である。",
-        "当局等への届出を要する場合がある。"
+        "取引時確認や確認記録・取引記録の保存と並ぶ、特定事業者の義務の一つである。",
+        "取引で受け取った財産が犯罪収益である疑いがある場合などに、行政庁への届出が必要となる。"
       ],
       "ans": 2,
-      "exp": "届出＝証券会社も対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>届出義務は証券会社等の特定事業者にもあります。「銀行のみ」は誤りです。第1201問・第1160問・第1364問と合わせ、犯収法義務チェックリストを白紙から完成させてください。（3）「疑わしい取引の届出は、銀行にのみ義務付けられ証券会社には義務がない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「犯罪収益移転防止法に基づく制度である」について、犯罪収益移転防止法に基づく制度である点は、犯収法の義務体系そのものです。第1160問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「マネーロンダリング対策の一環である」について、マネーロンダリング対策の一環である点も、第1363問と接続する正しい記述です。AML対策の実効性確保として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「取引時確認・記録保存と併せて学ぶ義務である」について、取引時確認・記録保存と併せて学ぶ義務である点も、第1384問と整合する正しい記述です。犯収法の3義務として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「当局等への届出を要する場合がある」について、当局等への届出を要する場合がある点も、第1201問の定義どおりの正しい記述です。届出制度の趣旨として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "証券会社も疑わしい取引を届け出る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証券会社も疑わしい取引を届け出る。</strong><br>疑わしい取引の届出は、犯罪収益移転防止法が特定事業者に課す義務で、証券会社も特定事業者として届出の義務を負います。銀行だけに義務があるとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。証券会社は、顧客の取引で受け取った財産が犯罪による収益である疑いがある場合や、顧客がマネー・ローンダリングを行っている疑いがある場合に、行政庁に届け出なければなりません。届出を判断するために、証券会社は顧客の属性や取引の状況を継続的に確認し、不自然な取引がないかを監視しています。届け出たことを顧客などに漏らすことは禁止されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">犯罪収益移転防止法に基づく制度である。</span></p><p class=\"q-exp-choice-note\">疑わしい取引の届出は、犯罪収益移転防止法にもとづいて、特定事業者に義務づけられた制度です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">マネーロンダリング対策の一環である。</span></p><p class=\"q-exp-choice-note\">疑わしい取引の届出は、犯罪による収益の流れを把握し、マネー・ローンダリングを防ぐための対策の一つです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">取引時確認や確認記録・取引記録の保存と並ぶ、特定事業者の義務の一つである。</span></p><p class=\"q-exp-choice-note\">疑わしい取引の届出は、取引時確認や確認記録・取引記録の作成と保存と並ぶ、特定事業者の義務です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">取引で受け取った財産が犯罪収益である疑いがある場合などに、行政庁への届出が必要となる。</span></p><p class=\"q-exp-choice-note\">取引で受け取った財産が犯罪による収益である疑いがある場合などには、行政庁への届出が必要になります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>疑わしい取引の届出は「証券会社にも義務」「届出先は行政庁」「届け出たことを漏らさない」の3点を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;疑わしい取引の届出;マネロン;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1389/index.html"
@@ -18410,12 +18410,12 @@ const PRACTICE_QUESTIONS = {
         "株式・社債・投信受益権等が含まれる。",
         "金融商品取引法上の中心概念である。",
         "有価証券と預金は、常に完全に同一の金融商品である。",
-        "経済価値の分配又は償還を目的とする権利を表示した証券である。",
+        "金融商品取引法第2条で、株券や社債券などの種類が列挙されている。",
         "有価証券届出書・有価証券報告書等の対象となる。"
       ],
       "ans": 2,
-      "exp": "有価証券≠預金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有価証券は株式・債券等、預金は銀行預金です。「常に完全同一」とは言えません。第1194問・第1135問と合わせ、有価証券の法定定義を声に出して復唱してください。（3）「有価証券と預金は、常に完全に同一の金融商品である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「株式・社債・投信受益権等が含まれる」について、株式・社債・投信受益権等が含まれる点は、有価証券の典型例として正しい理解です。第1194問と整合する正しい記述であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「金融商品取引法上の中心概念である」について、金融商品取引法上の中心概念である点も、法令理解の出発点として正しい記述です。届出・開示制度の前提として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「経済価値の分配又は償還を目的とする権利を表示した証券である」について、経済価値の分配又は償還を目的とする権利を表示した証券である点も、第1194問の定義そのものです。正しい理解として整理し、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「有価証券届出書・有価証券報告書等の対象となる」について、有価証券届出書・有価証券報告書等の対象となる点も、第1135問・第1172問と接続する正しい記述です。開示制度との関係として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "有価証券と預金は別の商品。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有価証券と預金は別の商品。</strong><br>有価証券は金融商品取引法の対象となる株券・社債券・投資信託の受益証券などで、銀行預金は銀行法にもとづく預金契約です。両者は同一の金融商品ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。預金は元本が保証され、預金保険制度によって一定額まで保護されます。一方、有価証券は価格が変動し、元本を割り込むことがあります。規制する法律も、有価証券は金商法、預金は銀行法と異なります。なお、外貨預金やデリバティブを組み込んだ仕組預金のように、元本を割り込むおそれのある特定預金については、金商法の販売・勧誘のルールが準用されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">株式・社債・投信受益権等が含まれる。</span></p><p class=\"q-exp-choice-note\">株券・社債券・投資信託の受益証券などは、金融商品取引法第2条で有価証券として列挙されています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">金融商品取引法上の中心概念である。</span></p><p class=\"q-exp-choice-note\">有価証券は、開示規制や業者の登録など、金融商品取引法の規制の範囲を決める中心的な概念です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">金融商品取引法第2条で、株券や社債券などの種類が列挙されている。</span></p><p class=\"q-exp-choice-note\">金融商品取引法第2条は、株券や社債券、国債証券など、有価証券にあたるものを具体的に列挙しています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">有価証券届出書・有価証券報告書等の対象となる。</span></p><p class=\"q-exp-choice-note\">有価証券の募集・売出しには有価証券届出書、発行後の継続開示には有価証券報告書が求められます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「有価証券＝金商法・価格が変動」「預金＝銀行法・元本保証」。特定預金（外貨預金など）には金商法の行為規制が準用されます。</p></section>\n    </div>",
       "tags": "一種;五肢;有価証券;基本;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1390/index.html"
@@ -18431,8 +18431,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "業者＝登録業者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融商品取引業者は登録業者です。第一種業（第1002問）・第二種業（第1074問）の上位概念として整理します。第1002問・第1074問・第1374問と合わせ、業者→業態→外務員の包含関係を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融商品取引業者＝登録を受けて業を行う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融商品取引業者＝登録を受けて業を行う。</strong><br>金融商品取引業者とは、内閣総理大臣（金融庁）の登録を受けて、金融商品取引業を行う者のことです。登録を受けずに金融商品取引業を行うことはできません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社（第一種金融商品取引業者）のほか、ファンドの自己募集などを行う第二種金融商品取引業者、投資助言・代理業者、投資運用業者が金融商品取引業者にあたります。業者の一覧は金融庁のウェブサイトで公表されています。登録を受けていない業者（無登録業者）が株式やファンドを勧誘する被害が多く報告されています。無登録で金融商品取引業を行うことは刑事罰の対象となり、無登録業者が行った未公開株などの売付けは、原則として無効とされます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>勧誘してきた業者が登録を受けているかは「金融庁のウェブサイト」で確認できます。無登録業者による未公開株の売付けは原則無効です。</p></section>\n    </div>",
       "tags": "一種;〇×;金融商品取引業者;業者;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1391/index.html"
@@ -18448,8 +18448,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "権限管理＝権限の明確化。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>権限管理は内部管理の要素です。職務分掌（第1387問）・内部牽制（第1394問）と接続します。第1387問・第1394問と合わせ、職務分掌→権限管理→内部牽制の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "権限管理＝決められる範囲を明確にする。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>権限管理＝決められる範囲を明確にする。</strong><br>権限管理とは、業務ごとに、誰がどこまでの判断や承認を行えるかを明確に決め、その範囲を超えた行為や不正・誤りを防ぐための管理です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、取引の金額によって承認者を変える（一定額を超えると部長の承認が必要など）、システムの操作の権限を担当者ごとに限定する、といった方法があります。権限があいまいだと、一人の担当者が重要な判断を独断で行ったり、本来の権限を超えて取引したりするおそれがあります。権限を明確にし、その記録を残すことで、問題が起きたときに責任の所在もはっきりします。権限の設定は、人事異動のたびに見直すことが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>権限管理の効果「権限を超えた行為を防ぐ」「責任の所在を明確にする」。職務分掌・内部牽制と組み合わせて働きます。</p></section>\n    </div>",
       "tags": "一種;〇×;権限管理;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1392/index.html"
@@ -18465,8 +18465,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "時書面＝契約時。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>時書面は契約時の最終確認です。前書面（第1071問）・重要事項説明（第1037問）とタイミングが異なります。第1071問・第1079問・第1398問と合わせ、37条説明→前書面→時書面の時系列を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "契約締結時交付書面＝取引の結果を確認する書面。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>契約締結時交付書面＝取引の結果を確認する書面。</strong><br>契約締結時交付書面とは、金融商品取引契約が成立したときに、証券会社が遅滞なく顧客に交付し、成立した取引の内容を確認させるための書面です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式の売買であれば、取引報告書として、約定の日、銘柄、売り買いの別、数量、単価、約定代金、手数料、受渡日などが記載されます。電子交付に顧客が同意している場合は、電子的な方法で交付することもできます。顧客は書面を受け取ったら内容を確認し、注文した内容と違う点があれば、すぐに証券会社に問い合わせることが大切です。契約前にリスクや手数料を説明するための契約締結前交付書面とは、交付の時期と役割が異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>契約締結時交付書面（取引報告書）は「契約成立後、遅滞なく交付」「電子交付も可（顧客の同意が必要）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;契約締結時交付書面;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1393/index.html"
@@ -18482,8 +18482,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "内部牽制＝予防チェック。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部牽制は日常の予防チェックです。内部監査（第1081問）・内部統制（第1362問）と区別します。第1081問・第1362問・第1387問と合わせ、内部牽制／内部監査／内部統制を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "内部牽制＝社内で互いにチェックする仕組み。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部牽制＝社内で互いにチェックする仕組み。</strong><br>内部牽制とは、仕事を複数の担当者や部門に分け、互いにチェックが働くようにすることで、業務の誤りや不正を防ぐ社内の仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、取引を実行する担当者と記録する担当者を分ける、重要な取引には別の人の承認を必要とする、現金や有価証券の管理は複数の担当者で行う、といった方法がとられます。一人の担当者が最初から最後まで業務を行うと、誤りに気づきにくく、不正も隠しやすくなります。内部牽制は、職務分掌や権限管理と組み合わせて働く仕組みで、内部統制の重要な要素です。長期間同じ担当者に同じ業務を任せないよう、定期的な異動や休暇の取得も有効とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>内部牽制の具体例「実行と記録の担当を分ける」「承認を別の人が行う」「複数人で管理する」「定期的な異動・休暇」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;内部牽制;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1394/index.html"
@@ -18499,8 +18499,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "許容度＝許容リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>リスク許容度は適合性判断の要素です。適合性の原則（第1356問）・元本欠損リスク（第1162問）と併せて整理します。第1356問・第1359問・第1163問と合わせ、適合性判断の3要素（知識・経験・許容度）を声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "リスク許容度＝どこまで損失に耐えられるか。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>リスク許容度＝どこまで損失に耐えられるか。</strong><br>リスク許容度とは、顧客が投資によってどの程度の価格の変動や損失まで受け入れられるかという度合いのことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。リスク許容度は、年齢、収入や資産の状況、投資の経験、投資できる期間、家族の状況、そして本人の考え方（損失への抵抗感）などによって決まります。一般に、資産に余裕があり投資できる期間が長い人ほど、リスク許容度は高いとされます。証券会社は、顧客カードなどで顧客の状況を把握し、リスク許容度に合った商品を勧める必要があります。リスク許容度を大きく超える商品を勧めることは、適合性の原則に反するおそれがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>リスク許容度を決める要素「年齢」「収入・資産」「投資経験」「投資期間」「損失への考え方」を挙げられるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;リスク許容度;適合性;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1395/index.html"
@@ -18516,8 +18516,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "部門分離＝利益相反防止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務部門分離は利益相反防止の措置です。フロント／バック（第1366問）・利益相反管理（第1064問）と接続します。第1366問・第1064問・第1400問と合わせ、部門分離→利益相反管理→顧客利益保護の流れを書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "部門の分離で利益相反と情報の悪用を防ぐ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>部門の分離で利益相反と情報の悪用を防ぐ。</strong><br>業務部門の分離とは、利益相反や未公表の情報の不正な利用を防ぐために、利害が対立しうる業務を行う部門を、組織や情報の面で分けておく措置です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社では、企業の資金調達などを支援する部門（投資銀行部門）が企業の未公表の情報を知ることがあります。その情報が株式を勧誘する営業部門や自己売買の部門に流れないよう、部屋や情報システムを分け、情報を共有できる人を限定します。金商法は、証券会社に法人関係情報の適切な管理と、利益相反管理体制の整備を求めています。部門の分離は、こうした体制の中心となる方法の一つです。情報の管理状況は、内部管理部門が点検します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>部門の分離は「投資銀行部門と営業・自己売買部門の間の情報隔壁（チャイニーズ・ウォール）」が代表例です。</p></section>\n    </div>",
       "tags": "一種;〇×;業務部門分離;内部管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1396/index.html"
@@ -18533,8 +18533,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "グロース＝成長企業向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>グロースは成長企業向け市場です。プライム（第1379問）・スタンダード（第1184問）と上場基準が異なります。第1379問・第1184問・第1166問と合わせ、プライム／スタンダード／グロースを対象企業の観点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "グロース＝高い成長可能性を持つ企業向け。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>グロース＝高い成長可能性を持つ企業向け。</strong><br>グロース市場は、東京証券取引所の3つの市場区分の一つで、高い成長可能性を実現するための事業計画と進捗の適時・適切な開示を行う、比較的若い成長企業などを対象とする市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。グロース市場は、プライム市場やスタンダード市場に比べて上場時の利益などの基準が緩やかで、赤字の企業でも上場できる場合があります。その代わりに、事業計画や成長の見通しを継続的に開示することが求められます。上場維持の基準には、流通株式時価総額5億円以上などがあるほか、上場から一定期間が経過した後には時価総額の基準も設けられています。成長への期待が大きい反面、業績や株価の変動が大きい企業も多く、投資のリスクは比較的高いといえます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>東証3市場の流通株式時価総額の基準「プライム100億円・スタンダード10億円・グロース5億円」と、グロースは赤字でも上場できる場合があることを覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;グロース市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1397/index.html"
@@ -18553,8 +18553,8 @@ const PRACTICE_QUESTIONS = {
         "いずれも投資結果について業者が元本を保証する根拠となる書面である。"
       ],
       "ans": 1,
-      "exp": "時書面＝契約時確認。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>時書面は契約時の確認書面です。前書面同一・成立後交付・説明で不要・元本保証、はいずれも誤りです。第1393問・第1071問・第1037問と合わせ、説明／前書面／時書面を「いつ・何を」で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「契約締結前交付書面と契約締結時交付書面は、常に完全に同一の書面である」について、契約締結前交付書面は契約前の情報提供、契約締結時交付書面は契約時の内容確認であり、別制度です。第1207問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「契約締結前交付書面は、契約成立後にのみ交付すれば足りる」について、契約締結前交付書面は契約成立前に交付する制度であり、成立後のみで足りるわけではありません。第1071問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「重要事項説明があれば、契約締結時交付書面の交付は不要である」について、重要事項説明（第1037問）は説明義務、交付書面は書面交付の法定要件であり、別ルールです。「説明があれば不要」とする記述は誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「いずれも投資結果について業者が元本を保証する根拠となる書面である」について、交付書面は情報開示・契約確認の制度であり、投資結果の元本保証を定めるものではありません。商品リスクと混同する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "取引成立時に契約締結時交付書面。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引成立時に契約締結時交付書面。</strong><br>契約締結時交付書面は、取引が成立したときに遅滞なく交付し、顧客に成立した取引の内容を確認させるための書面です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。顧客は契約締結時交付書面（取引報告書）によって、自分の注文どおりに取引が成立したかを確認できます。電子交付に同意していれば、電子的な方法で受け取ることもできます。これに対し、契約締結前交付書面は、契約を結ぶ前に、手数料やリスクなどの重要な事項を説明するために交付する書面です。どちらの書面も、業者が投資の結果を保証するものではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">契約締結前交付書面と契約締結時交付書面は、常に完全に同一の書面である。</span></p><p class=\"q-exp-choice-note\">契約締結前交付書面は契約前にリスクなどを説明する書面、契約締結時交付書面は成立した取引を確認する書面で、別のものです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">契約締結前交付書面は、契約成立後にのみ交付すれば足りる。</span></p><p class=\"q-exp-choice-note\">契約締結前交付書面は、顧客が判断する材料とするため、契約を結ぶ前に交付しなければならない書面です。誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">重要事項説明があれば、契約締結時交付書面の交付は不要である。</span></p><p class=\"q-exp-choice-note\">重要事項を説明していても、取引が成立した後には契約締結時交付書面を交付する必要があり、省略はできません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">いずれも投資結果について業者が元本を保証する根拠となる書面である。</span></p><p class=\"q-exp-choice-note\">書面はリスクや取引の内容を伝えるためのもので、業者が元本や投資の結果を保証することは禁止されています。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>書面の交付の時期「前交付書面＝契約の前（判断の材料）」「時交付書面＝成立後、遅滞なく（結果の確認）」を確実に覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;契約締結時交付書面;契約締結前交付書面;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1398/index.html"
@@ -18564,17 +18564,17 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1399,
       "field": "fil",
-      "text": "金融商品・有価証券に関する次の記述のうち、誤っているものはどれか。",
+      "text": "金融商品取引法の規制対象に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "金融商品は、有価証券・デリバティブ等を含む概念である。",
-        "有価証券は、金融商品取引法上の中心概念である。",
-        "金融商品と有価証券は、常に完全に同一の概念である。",
-        "有価証券派生商品は、金融商品に含まれる。",
+        "金融商品取引法は、有価証券の取引とデリバティブ取引を規制の対象としている。",
+        "有価証券は、金融商品取引法上の中心的な概念である。",
+        "金融商品取引法は、有価証券の取引のみを規制し、デリバティブ取引は規制の対象としていない。",
+        "株価指数先物取引などのデリバティブ取引は、金融商品取引法の規制の対象に含まれる。",
         "株式・社債等は、有価証券に該当する。"
       ],
       "ans": 2,
-      "exp": "金融商品≠有価証券。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融商品は広い概念、有価証券はその中核です。「常に完全同一」とは言えません。第1222問・第1390問・第1352問と合わせ、金融商品→有価証券→派生商品の包含関係図を完成させてください。（3）「金融商品と有価証券は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「金融商品は、有価証券・デリバティブ等を含む概念である」について、有価証券・デリバティブ等を含む概念である点は、第1222問の定義そのものです。金融商品の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「有価証券は、金融商品取引法上の中心概念である」について、金融商品取引法上の中心概念である点も、第1390問と接続する正しい記述です。法令理解の出発点として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「有価証券派生商品は、金融商品に含まれる」について、有価証券派生商品は金融商品に含まれる点も、第1352問と整合する正しい記述です。商品分類として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「株式・社債等は、有価証券に該当する」について、株式・社債等は有価証券に該当する点も、第1390問と接続する正しい記述です。有価証券の典型例として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "金商法はデリバティブ取引も対象。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金商法はデリバティブ取引も対象。</strong><br>金融商品取引法は、有価証券の取引だけでなく、先物やオプションなどのデリバティブ取引も規制の対象としています。有価証券の取引だけを規制するとしている点が誤りです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。金商法は、それまでの証券取引法や金融先物取引法などをまとめて作られた法律で、有価証券の取引とデリバティブ取引について、業者の登録や行為のルール、開示のルール、不公正取引の禁止などを定めています。株価指数先物取引や国債先物取引、オプション取引、金利スワップなどの取引も、金商法の規制の対象です。有価証券は、その中で規制の範囲を決める中心的な概念として位置づけられています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">金融商品取引法は、有価証券の取引とデリバティブ取引を規制の対象としている。</span></p><p class=\"q-exp-choice-note\">金商法は、有価証券の取引とデリバティブ取引の両方を規制の対象として、共通のルールを定めています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">有価証券は、金融商品取引法上の中心的な概念である。</span></p><p class=\"q-exp-choice-note\">有価証券は、開示規制や業者の行為規制など、金融商品取引法の規制の範囲を決める中心的な概念です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">株価指数先物取引などのデリバティブ取引は、金融商品取引法の規制の対象に含まれる。</span></p><p class=\"q-exp-choice-note\">株価指数先物取引などのデリバティブ取引は、金融商品取引法の規制の対象に含まれています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">株式・社債等は、有価証券に該当する。</span></p><p class=\"q-exp-choice-note\">株券や社債券は、金融商品取引法第2条で有価証券として列挙されている代表的なものです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金商法の規制対象は「有価証券の取引」と「デリバティブ取引」。旧証券取引法・金融先物取引法などを統合した法律と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;金融商品;有価証券;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1399/index.html"
@@ -18590,11 +18590,11 @@ const PRACTICE_QUESTIONS = {
         "業務部門を適切に分離する。",
         "業務部門分離は、常に不要である。",
         "フロント・バックの役割分担と関連する。",
-        "利益相反管理と接続する論点である。"
+        "利益相反管理体制の整備のための方法の一つである。"
       ],
       "ans": 2,
-      "exp": "部門分離＝必要な措置。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務部門分離は利益相反防止のため必要な措置です。「常に不要」は誤りです。第1396問・第1064問・第1366問と合わせ、部門分離→利益相反管理の因果図を書いてください。（3）「業務部門分離は、常に不要である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「利益相反等を防ぐための措置である」について、利益相反等を防ぐための措置である点は、第1396問の立法目的そのものです。業務部門分離の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「業務部門を適切に分離する」について、業務部門を適切に分離する点も、第1396問の定義どおりの正しい記述です。部門分離の内容として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「フロント・バックの役割分担と関連する」について、フロント・バックの役割分担と関連する点も、第1366問・第1367問と接続する正しい記述です。業務体制の基本として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「利益相反管理と接続する論点である」について、利益相反管理と接続する論点である点も、第1064問と整合する正しい記述です。コンプラ体制の構成要素として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "部門の分離は必要な措置。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>部門の分離は必要な措置。</strong><br>業務部門の分離は、利益相反や未公表の情報の不正な利用を防ぐための措置で、証券会社の利益相反管理体制や法人関係情報の管理の中で必要とされます。「常に不要」とする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。証券会社は、企業の資金調達を支援する業務、株式を勧誘する営業、自社の資金で売買する自己売買など、利害が対立しうる業務を同時に行っています。部門を分けて情報の行き来を管理しなければ、顧客の利益を害したり、インサイダー取引が起きたりするおそれがあります。そのため、金商法は利益相反のおそれのある取引を管理する体制の整備を求めています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">利益相反等を防ぐための措置である。</span></p><p class=\"q-exp-choice-note\">業務部門の分離は、顧客との利益相反や、未公表の情報の不正な利用を防ぐために行われる措置です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">業務部門を適切に分離する。</span></p><p class=\"q-exp-choice-note\">利害が対立しうる業務を行う部門を、組織や情報の面で適切に分けておくことが業務部門の分離です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">フロント・バックの役割分担と関連する。</span></p><p class=\"q-exp-choice-note\">営業（フロント）と決済・事務（バック）の役割を分けるのと同じく、部門を分けて牽制を働かせる考え方です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">利益相反管理体制の整備のための方法の一つである。</span></p><p class=\"q-exp-choice-note\">業務部門の分離は、金融商品取引法が求める利益相反管理体制を整備するための方法の一つです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>利益相反の管理方法「部門の分離」「取引の条件や方法の変更」「一方の取引の中止」「顧客への開示」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;業務部門分離;利益相反;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1400/index.html"
