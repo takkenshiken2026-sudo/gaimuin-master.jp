@@ -3843,8 +3843,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "Call＝買う権利。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>Callは原資産を買う権利で、Put（売る権利）・先物とは区別します。Call・Put・先物・SOを「権利／義務／対象」の4列比較表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "コール＝買う権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>コール＝買う権利。</strong><br>コールオプションは、決められた期日（または期間内）に、決められた価格（権利行使価格）で原資産を買う権利です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。コールオプションの買い手は、売り手にプレミアム（オプション料）を支払って「買う権利」を手に入れます。原資産の価格が権利行使価格より上がれば、権利を行使して安く買えるので利益が出ます。価格が上がらなければ権利を放棄すればよく、損失は支払ったプレミアムだけで済みます。コールオプションの売り手は、プレミアムを受け取る代わりに、買い手が権利を行使したときに原資産を権利行使価格で売る義務を負います。相場が大きく上がると、売り手の損失は理論上限りなく大きくなる可能性があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「コール＝買う権利（値上がりで利益）」「プット＝売る権利（値下がりで利益）」です。買い手は権利、売り手は義務、という関係もあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;コールオプション;オプション取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p221/index.html"
@@ -3860,8 +3860,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "Put＝売る権利。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>Putは原資産を売る権利、Callは買う権利です。第221問と合わせ、Call＝Buy・Put＝Sellの対句を声に出して確認してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "プット＝売る権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>プット＝売る権利。</strong><br>プットオプションは、決められた価格で原資産を売る権利です。買う権利はコールオプションです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。プットオプションの買い手は、プレミアムを支払って「売る権利」を手に入れます。原資産の価格が権利行使価格より下がれば、市場より高い権利行使価格で売ることができるため利益が出ます。保有している株式の値下がりに備える保険のような使い方もできます。プットオプションの売り手は、プレミアムを受け取る代わりに、買い手が権利を行使したときに原資産を権利行使価格で買い取る義務を負います。問題文はプットとコールを取り違えています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>相場観との組合せ「上がると思う＝コールの買い・プットの売り」「下がると思う＝プットの買い・コールの売り」を表にしておくと、応用問題に対応しやすくなります。</p></section>\n    </div>",
       "tags": "二種;〇×;プットオプション;コールオプション;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p222/index.html"
@@ -3877,8 +3877,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "損益通算＝年内相殺。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>損益通算は課税口座の譲渡損益を同一年内で相殺する税制上の制度です。損益通算・繰越控除・NISA非課税を「対象口座」の1列で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "損益通算＝利益と損失の相殺。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>損益通算＝利益と損失の相殺。</strong><br>損益通算とは、同じ年のうちに生じた上場株式などの譲渡益と譲渡損失を差し引きして、課税の対象となる所得を計算することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、ある年にA株で50万円の利益、B株で30万円の損失が出た場合、損益通算すると課税の対象は差し引き20万円になります。上場株式などの譲渡損益は、上場株式の配当（申告分離課税を選択したもの）や特定公社債の利子などとも損益通算することができます。損益通算をしても損失が残った場合は、確定申告をすることで、翌年以降3年間にわたって繰り越し、将来の利益から差し引くことができます（繰越控除）。ただし、NISA口座で生じた損失は、損益通算も繰越控除もできません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>損益通算と繰越控除の違い「損益通算＝同じ年の中で相殺」「繰越控除＝残った損失を翌年以降3年間繰り越す」を区別し、NISAの損失は対象外であることも覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;損益通算;譲渡益課税;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p223/index.html"
@@ -3894,8 +3894,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ザラバ＝順次約定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ザラバは寄付後も板に注文が載り価格・時間優先で順次約定します。寄付・ザラバ方式・板寄せ方式を「約定のタイミング」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ザラバ＝取引時間中に次々と約定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ザラバ＝取引時間中に次々と約定。</strong><br>ザラバ方式は、寄付の後の取引時間中に、出された注文を価格優先・時間優先の原則に従って次々と付け合わせて約定させる方式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。寄付で始値が決まった後は、新しく出された注文が、すでに板に出ている反対側の注文と条件が合えば、その都度売買が成立します。これがザラバ方式で、取引時間中の売買の大部分はこの方式で行われます。ザラバ方式では、より有利な価格の注文が優先され（価格優先の原則）、同じ価格であれば先に出された注文が優先されます（時間優先の原則）。これに対して、寄付や大引けなどでは、注文を集めて一つの価格で一斉に約定させる板寄せ方式が使われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「板寄せ＝集めて一斉に（寄付・大引けなど）」「ザラバ＝その都度次々に（取引時間中）」と、使われる場面で区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ザラバ方式;寄付;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p224/index.html"
@@ -3905,14 +3905,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 225,
       "field": "solicitation",
-      "text": "受渡日は、原則として約定日から3営業日後である。",
+      "text": "上場株式の普通取引の受渡日は、原則として約定日から起算して3営業日目である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受渡日＝T+3。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>上場株の受渡日は原則T+3（約定日から3営業日後）が定番です。約定日（T）・受渡日（T+3）・日計り取引の決済日を3行で比較してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡日は約定日から起算して3営業日目。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡日は約定日から起算して3営業日目。</strong><br>上場株式の普通取引の受渡日は、約定日から起算して3営業日目（約定日の2営業日後、T+2）です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本の上場株式の受渡しは、2019年7月16日の約定分から、それまでの「約定日から起算して4営業日目（T+3）」から、「約定日から起算して3営業日目（T+2）」に短縮されました。決済までの期間を短くすることで、取引相手が決済できなくなるリスクを減らすためです。たとえば月曜日に約定した場合、受渡日は水曜日になります（間に休日がない場合）。配当や株主優待を受けるには、権利確定日に株主名簿に載っている必要があるため、権利確定日の2営業日前（権利付最終日）までに買い付ける必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「受渡日＝約定日から起算して3営業日目」と「権利付最終日＝権利確定日の2営業日前」はセットで覚えましょう。古い制度（T+3）の数字を使ったひっかけに注意します。</p></section>\n    </div>",
       "tags": "二種;〇×;受渡日;受渡;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p225/index.html"
@@ -3928,8 +3928,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "自己取引＝自己の計算。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>自己取引は自己の計算、取次は自己の名で他人の計算です。自己取引・取次・代理・媒介を「誰の計算か」の1列で書き分けてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "自己取引＝自己の計算で行う売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己取引＝自己の計算で行う売買。</strong><br>自己取引（ディーリング）は、証券会社が自分の資金と判断で、自己の計算で行う売買です。他人（顧客）の計算で行う売買は取次（ブローカー業務）です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。証券会社の業務には、顧客の注文を取引所に取り次ぐブローカー業務（委託売買）と、自社の資金で有価証券を売買するディーラー業務（自己売買）があります。自己取引では、売買による利益も損失も証券会社自身に帰属します。証券会社が同じ銘柄について顧客の注文と自社の売買を扱うと、顧客より先に自社が有利な価格で売買するといった利益相反が生じるおそれがあります。そのため、顧客の注文を知りながら自己の売買を優先させる行為（フロントランニング）などは禁止されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>証券会社の4大業務「ブローカー（委託売買）」「ディーラー（自己売買）」「アンダーライター（引受け）」「セリング（募集・売出しの取扱い）」を覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;自己取引;取次;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p226/index.html"
@@ -3939,15 +3939,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 227,
       "field": "fil",
-      "text": "形式主義の排除は、取引の実質を重視し形式だけで判断しない考え方である。",
+      "text": "新たに発行される有価証券の取得勧誘は、原則として50名以上の者を相手方として行う場合に「募集」に該当する。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "実質重視の原則。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>実質重視の原則で、形式上私募でも実質公募ならみなし公募等が適用されます。形式主義の排除・みなし公募・私募をフロー図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;形式主義の排除;みなし公募;standard",
+      "exp": "50名以上への勧誘は「募集」。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>50名以上への勧誘は「募集」。</strong><br>新たに発行される有価証券の取得を勧誘する場合、勧誘の相手方が50名以上であれば、原則として「募集（公募）」にあたります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法では、新たに発行される有価証券の取得の申込みを勧誘すること（取得勧誘）のうち、50名以上の者を相手方として行う場合などを「募集」としています。募集で発行価額の総額が1億円以上であれば、原則として有価証券届出書の提出が必要です。勧誘の相手方が適格機関投資家だけの場合や、49名以下の少人数の場合などで、一定の転売制限などの要件を満たすものは「私募」として扱われ、届出は不要です。人数は実際に取得した人数ではなく、勧誘した相手方の人数で数える点に注意しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>募集の判定は「取得した人数」ではなく「勧誘した相手方の人数（50名以上）」で行う、という点がひっかけになりやすいポイントです。</p></section>\n    </div>",
+      "tags": "二種;〇×;募集;私募;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p227/index.html"
     },
@@ -3956,15 +3956,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 228,
       "field": "fil",
-      "text": "有価証券の売買等の規制は、金融商品取引法第2章に位置する規制である。",
+      "text": "インサイダー取引や相場操縦の禁止は、金融商品取引法の「有価証券の取引等に関する規制」の章に定められている。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "売買規制＝第2章。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第2章は有価証券の売買等の規制、不公正取引は第4章等と章立てが異なります。金商法の第2章・第4章・業者規制章を章番号付きで1枚にまとめてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;有価証券の売買等の規制;金融商品取引法;standard",
+      "exp": "不公正取引の禁止は金商法の取引規制の章。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>不公正取引の禁止は金商法の取引規制の章。</strong><br>インサイダー取引や相場操縦などの禁止は、金融商品取引法の「有価証券の取引等に関する規制」を定めた章（第6章）に置かれています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金融商品取引法は、総則（第1章）、企業内容等の開示（第2章）、公開買付け（第2章の2）、大量保有の開示（第2章の3）、金融商品取引業者等（第3章）、金融商品取引業協会（第4章）、金融商品取引所（第5章）、有価証券の取引等に関する規制（第6章）などから構成されています。第6章には、不正行為の包括的な禁止（第157条）、風説の流布・偽計の禁止（第158条）、相場操縦の禁止（第159条）、インサイダー取引の禁止（第166条・第167条）などが定められています。条文の番号と内容のつながりを知っておくと、規制の全体像がつかみやすくなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>章の番号そのものより、「開示規制（第2章）」「業者規制（第3章）」「不公正取引規制（第6章）」という大きな分類と、主な条文番号を結びつけて覚えるのが効率的です。</p></section>\n    </div>",
+      "tags": "二種;〇×;不公正取引;金融商品取引法;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p228/index.html"
     },
@@ -3979,8 +3979,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "第三者TOB＝発行者以外。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第三者TOBは発行会社以外の者が行う公開買付けで、MBOとは実施者が異なります。（外務員必携·要項で根拠条文を確認してください。第三者TOB・MBO・公開買付けを「実施者」の1列で比較してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "発行会社以外が行うTOB。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>発行会社以外が行うTOB。</strong><br>発行者以外の者による公開買付けとは、対象となる株券等を発行した会社以外の者（投資家・他の会社・経営陣など）が行う公開買付けです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。公開買付けには、金商法上、2つの種類があります。一つは、発行者以外の者が対象会社の株券等を買い付ける「発行者以外の者による株券等の公開買付け」（第27条の2以下）で、M&amp;Aなどで一般に「TOB」と呼ばれるのはこちらです。もう一つは、上場会社が自らの株式を取得するために行う「発行者による上場株券等の公開買付け」（第27条の22の2以下）で、自己株式の取得の方法の一つです。なお、経営陣が自社を買収するMBOで行われる公開買付けは、経営陣側が設立した会社などが行うため、発行者以外の者による公開買付けにあたります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>公開買付けの2種類「発行者以外の者による公開買付け（通常のTOB・MBOを含む）」「発行者による公開買付け（自己株式の取得）」を区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;発行者以外の者による公開買付け;公開買付け;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p229/index.html"
@@ -3996,8 +3996,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "適正確保≠損益保証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>業務の適正な確保は業務運営の適正確保義務であり、損益保証ではありません。（外務員必携·要項で根拠条文を確認してください。業務の適正な確保・コンプライアンス・37条説明を「保証するか／体制か」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "業務の適正確保は損益の保証ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>業務の適正確保は損益の保証ではない。</strong><br>業者に求められる業務の適正な確保とは、法令を守り、顧客を保護するための体制を整えて業務を行うことです。投資家の損益を保証する義務ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法は、金融商品取引業者に対し、顧客に対して誠実かつ公正に業務を行う義務（第36条）や、業務を適確に遂行するための体制の整備を求めています。日本証券業協会の規則でも、内部管理体制の整備や役職員への研修などが求められています。これらは、業者が顧客の利益を不当に害さないよう業務の進め方を正しく保つためのものです。投資の結果としての損益を保証することは、むしろ損失補てん等の禁止（第39条）に触れます。業務の適正さと、投資の成果の保証とは、まったく別のことです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>業者の基本的な義務「誠実公正義務（第36条）」と「損失補てん等の禁止（第39条）」を条文番号とともに対で覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;業務の適正な確保;コンプライアンス;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p230/index.html"
@@ -4013,8 +4013,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "MBO＝経営陣買収。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>MBOはManagement Buy-Outの略で、経営陣主導の買収・非公開化が典型です。MBO・TOB・新規公開を「初上場か買収か・誰が主導か」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "MBO＝経営陣による買収。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>MBO＝経営陣による買収。</strong><br>MBO（マネジメント・バイアウト）は、会社の経営陣が、自ら資金を出したりファンドなどの支援を受けたりして、自社の株式を買い取ることです。上場会社では非公開化を伴うことが多くあります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場会社のMBOでは、経営陣が設立した会社などが公開買付けを行って株式を買い集め、その後、残った株式も取得して上場を廃止するのが一般的な流れです。株主の短期的な利益にとらわれず、長期的な視点で経営改革を進めることなどが目的とされます。ただし、MBOでは、会社のことをよく知る経営陣が買い手となるため、買付価格を低く抑えたいという経営陣の利益と、高く売りたい株主の利益が対立します（利益相反）。そのため、独立した特別委員会の設置など、公正な手続を確保するための取組みが求められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>MBOのキーワード「経営陣が買い手」「非公開化」「株主との利益相反」を押さえましょう。従業員が買い手になるEBOという言葉もあります。</p></section>\n    </div>",
       "tags": "二種;〇×;MBO;TOB;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p231/index.html"
@@ -4030,8 +4030,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "SO≠Call。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>SOは会社付与の新株予約権、Callは市場のデリバティブで別制度です。SO・新株予約権・Callを「誰が付与するか／どこで売買するか」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ストックオプションは新株予約権。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ストックオプションは新株予約権。</strong><br>ストックオプションは、会社が役員や従業員に報酬として付与する新株予約権です。取引所で売買される株価指数オプションなどとは別のものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。ストックオプションを付与された役員や従業員は、決められた期間内に、あらかじめ決められた価格（権利行使価額）で自社の株式を取得できます。会社の業績が上がって株価が上昇すれば、権利を行使して利益を得られるため、仕事への意欲を高める報酬として使われます。一方、取引所のオプション取引は、日経平均株価などを原資産とするデリバティブ取引で、投資家どうしが権利を売買するものです。ストックオプションは会社法にもとづいて会社が発行する新株予約権であり、通常は譲渡が制限され、取引所で売買されることはありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「ストックオプション＝会社が役職員に付与する新株予約権（会社法）」「取引所のオプション＝デリバティブ取引（金商法）」と、根拠と当事者で区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;ストックオプション;コールオプション;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p232/index.html"
@@ -4047,8 +4047,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "源泉徴収＝天引き。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>源泉徴収は支払者が税金を天引きし、特定口座（源泉あり）では確定申告が簡略化されます。源泉徴収・特定口座・一般口座を「誰が税金を処理するか」の1列で整理してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "源泉徴収＝税金をあらかじめ差し引く。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>源泉徴収＝税金をあらかじめ差し引く。</strong><br>源泉徴収は、支払いをする者が、支払いの際に税金を差し引いて国などに納める仕組みです。特定口座（源泉徴収あり）では、証券会社が譲渡益にかかる税金を差し引いて納めます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。特定口座で源泉徴収ありを選んだ場合、上場株式などを売って利益が出ると、証券会社がその利益に対する税金（20.315％）を差し引いて、顧客に代わって納付します。同じ年のうちに損失が出た場合は、すでに差し引かれた税金が還付されるなど、口座の中で自動的に損益が調整されます。上場株式の配当金や投資信託の分配金も、支払いの際に20.315％が源泉徴収されます。源泉徴収ありの特定口座を使えば、原則として確定申告をする必要がありませんが、他の証券会社の口座との損益通算や損失の繰越控除を行いたい場合は、確定申告が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場株式等の税率「20.315％（所得税15％・復興特別所得税0.315％・住民税5％）」と、源泉徴収ありの特定口座でも確定申告が必要になる場面を押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;源泉徴収;特定口座;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p233/index.html"
@@ -4064,8 +4064,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "板寄せ＝一斉約定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>板寄せは一斉約定、ザラバは順次約定です。寄付・板寄せ方式・ザラバ方式を「約定のタイミング」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "板寄せ＝注文を集めて一つの価格で約定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>板寄せ＝注文を集めて一つの価格で約定。</strong><br>板寄せ方式は、一定時間に集まった売り注文と買い注文を突き合わせ、売りと買いの数量が釣り合う一つの価格を決めて、一斉に売買を成立させる方式です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。板寄せ方式は、寄付（取引の開始時）や大引け（取引の終了時）、売買が一時停止された後の再開時などに使われます。成行注文を優先して約定させ、そのうえで、ある価格より高い買い注文と安い売り注文がすべて約定し、その価格の注文についても一定の条件を満たす価格を約定価格として決めます。板寄せ方式で決まる価格は、その時点での売りと買いの需給を集約した価格になります。これに対し、取引時間中は、注文が入るたびに付け合わせて約定させるザラバ方式で売買が行われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>板寄せは「寄付・大引け・売買再開時」に使われる、と使われる場面とセットで覚えましょう。ザラバとの違いは頻出です。</p></section>\n    </div>",
       "tags": "二種;〇×;板寄せ方式;ザラバ方式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p234/index.html"
@@ -4081,8 +4081,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "逆指値＝トリガー後発動。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆指値はトリガー到達後に成行・指値へ切り替わる2段構造の注文です。指値・成行・逆指値を「いつ・どの価格で発注されるか」の3段フローにしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "逆指値＝条件到達で注文が発動。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆指値＝条件到達で注文が発動。</strong><br>逆指値注文は、株価があらかじめ決めた価格（トリガー価格）に達したときに、成行や指値の注文を発動させる注文です。最初から指定した価格で即時に約定する注文ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。通常の指値注文は「この価格以下で買う」「この価格以上で売る」という注文ですが、逆指値注文はその逆で、「株価がこの価格以上に上がったら買う」「この価格以下に下がったら売る」という条件付きの注文です。たとえば、保有している株式が一定の価格まで下がったら自動的に売る注文を出しておけば、損失が大きく膨らむのを防ぐこと（損切り）ができます。逆指値注文は取引所のルールではなく、証券会社が提供する注文方法なので、取扱いの有無や条件は証券会社ごとに異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「指値＝有利な価格で売買したいとき」「逆指値＝不利な方向への動きに備えたいとき（損切りなど）」と、使う目的で区別しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;逆指値注文;指値注文;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p235/index.html"
@@ -4098,8 +4098,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "証券ローン＝株券調達。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>証券ローンは株主等から借り入れた株を信用売りの貸株原資に回す仕組みです。信用売り・貸株・証券ローンを「株券の流れ」の図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "証券ローン＝株券などの貸し借り。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証券ローン＝株券などの貸し借り。</strong><br>証券ローン（株券等貸借取引）は、株券などの有価証券を一定期間貸し借りする取引で、証券会社が信用売りに必要な株券を調達する手段の一つとしても利用されます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券ローンでは、株券などを保有する機関投資家などが貸し手となり、借り手は貸借料を支払ったり担保を差し入れたりして株券を借ります。借り手は、借りた株券を売却したり決済に充てたりした後、期限までに同じ種類・数量の株券を返します。信用取引では、制度信用取引の場合は証券金融会社からの貸借取引で株券を調達できますが、一般信用取引の場合や、それだけでは足りない場合には、証券会社が証券ローンなどを利用して株券を調達します。機関投資家にとっては、保有株を貸すことで貸借料の収入を得られる利点があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株券の調達手段「貸借取引（証券金融会社・制度信用）」と「証券ローン（市場参加者どうしの貸し借り）」を区別しておきましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;証券ローン;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p236/index.html"
@@ -4115,8 +4115,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "適格機関≠一般。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適格機関投資家は専門的投資家の一類型で、一般投資家とは区分が異なります。一般・特定・プロ・適格機関投資家を1枚の区分表に並べてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "適格機関投資家は特定投資家（プロ）。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>適格機関投資家は特定投資家（プロ）。</strong><br>適格機関投資家は、証券会社・銀行・保険会社など有価証券投資の専門的な知識と経験を持つ機関投資家で、特定投資家（プロ）に該当します。一般投資家とは異なる区分です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。適格機関投資家は、金融商品取引業者（第一種業者・投資運用業者）、銀行、保険会社、投資法人、一定の要件を満たす事業会社などで、内閣府令で定められています。金商法上、特定投資家の中でも、申出によって一般投資家に移ることができない区分です。適格機関投資家は、私募の一つである適格機関投資家私募（プロ私募）の相手方にもなります。適格機関投資家だけを相手方とする勧誘は、届出が不要な私募として扱われます。一般投資家とは保護の必要性の程度が大きく異なるため、同一の区分ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>特定投資家のうち「適格機関投資家・国・日本銀行」は一般投資家に移れない、という点と、適格機関投資家私募（プロ私募）の相手方になる点をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;適格機関投資家;特定投資家;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p237/index.html"
@@ -4132,8 +4132,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "顧客／自己は分離。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客勘定と自己勘定は分離管理が原則で、混同は利益相反リスクを招きます。顧客勘定・自己勘定・分別管理を「帳簿／資産」の2層表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客の取引と自社の取引は分けて管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客の取引と自社の取引は分けて管理。</strong><br>証券会社は、顧客の注文による取引（顧客勘定）と、自社の資金で行う取引（自己勘定）を区別して管理しなければなりません。混同して管理することは認められません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。顧客の取引と自社の取引を区別せずに管理すると、自社に有利な取引を顧客に付け替えたり、顧客の資産を自社の取引に流用したりする不正が起こりやすくなります。そのため、顧客の資産は分別管理の義務にもとづいて自社の財産と区分し、取引の記録も勘定を分けて管理します。また、顧客の注文を処理する前に、その情報を利用して自社が売買すること（フロントランニング）などの行為も禁止されています。顧客の利益を守り、取引の公正さを確保するために、顧客勘定と自己勘定の区別は証券会社の業務の基本です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「顧客勘定と自己勘定の区別」「顧客資産の分別管理」「フロントランニングの禁止」は、どれも顧客の利益を守るためのルールとしてまとめて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;顧客勘定;自己取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p238/index.html"
@@ -4149,8 +4149,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "業協会＝総称。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融商品取引業協会は上位概念で、日本証券業協会等の認可協会を含みます。金融商品取引業協会・認可協会・日本証券業協会を3層の図にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融商品取引業協会には認可と認定がある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融商品取引業協会には認可と認定がある。</strong><br>金融商品取引業協会は、金商法上の業者団体の総称で、内閣総理大臣の認可を受けた認可金融商品取引業協会と、認定を受けた認定金融商品取引業協会があります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。認可金融商品取引業協会は、金融商品取引業者などが設立し、内閣総理大臣の認可を受けた協会で、現在は日本証券業協会がこれにあたります。協会員の業務に関する自主規制規則の制定、協会員への監査や処分、外務員の資格試験と登録事務などを行います。認定金融商品取引業協会は、一般社団法人などが内閣総理大臣の認定を受けたもので、投資信託協会、日本投資顧問業協会、金融先物取引業協会、第二種金融商品取引業協会などがあります。それぞれの業態に応じた自主規制を担っています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「認可協会＝日本証券業協会」「認定協会＝投資信託協会・日本投資顧問業協会など」と、代表例を結びつけて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;金融商品取引業協会;日本証券業協会;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p239/index.html"
@@ -4166,8 +4166,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "反社遮断≠全取引禁止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>対象は反社会的勢力との関係遮断であり、一般顧客との適正な取引は継続します。反社会的勢力排除・反社会的勢力との取引禁止・本人確認を「対象／目的」の表にしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "取引を断つのは反社会的勢力だけ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引を断つのは反社会的勢力だけ。</strong><br>反社会的勢力との取引の禁止は、暴力団などの反社会的勢力との関係を断つためのもので、一般の顧客との取引を禁止するものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。日本証券業協会の規則は、協会員が反社会的勢力と取引を行わないよう、口座開設時の確認、約款への暴力団排除条項の導入、反社会的勢力であることが判明した場合の取引の解消などを求めています。対象は、暴力団、暴力団員、暴力団関係企業、総会屋などの反社会的勢力です。一般の顧客との取引は、法令や規則に従って適正に行えばよく、反社会的勢力の排除がそれを妨げるものではありません。かえって、反社会的勢力を排除することは、一般の顧客が安心して取引できる市場を守ることにつながります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>反社排除の対象は「暴力団・暴力団員・関係企業・総会屋など」の反社会的勢力です。「すべての取引」「一般顧客にも」と対象を広げた選択肢は誤りと判断しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;反社会的勢力との取引禁止;反社会的勢力排除;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p240/index.html"
