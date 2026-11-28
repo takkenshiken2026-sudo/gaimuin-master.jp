@@ -13,8 +13,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "預金は有価証券の外。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金商法第2条の有価証券は株式・債券・投信受益権などが中心で、銀行預金や保険契約は別枠組みです。窓口で「投信と定期預金は同じですか」と聞かれたら、まず有価証券該当性から答えられるようにしておきましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、預金は銀行法上の預金契約であり、金商法第2条の有価証券（株式・債券・受益権など）には含まれません。問題文は誤りなので「正しい」は選べません。</p></li></ul></section>\n    </div>",
+      "exp": "預金は有価証券ではない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>預金は有価証券ではない。</strong><br>銀行預金は銀行法にもとづく預金契約で、金融商品取引法（金商法）上の有価証券には含まれません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法第2条は、規制の対象となる「有価証券」を列挙しています。代表例は株券、社債券、国債証券、地方債証券、投資信託の受益証券などで、券面が発行されていない権利（振替制度で管理される株式など）も有価証券とみなされます。一方、銀行預金は銀行と預金者との預金契約にもとづく債権で、有価証券の列挙には入っていません。預金は預金保険制度で一定額まで保護され、元本が保証されている点でも、価格が変動する有価証券とは性質が異なります。窓口で扱う商品であっても、すべてが有価証券になるわけではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「有価証券＝金商法の規制対象」「預金・保険＝銀行法・保険業法の対象」と、根拠になる法律で分けて覚えましょう。外貨預金や保険も有価証券ではありませんが、仕組預金など一部の商品は金商法の行為規制が準用される点も試験で問われます。</p></section>\n    </div>",
       "tags": "二種;〇×;有価証券;金融商品",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p001/index.html"
@@ -30,8 +30,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "株に元本保証はない。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>株式は会社への出資を表し、満期償還や元本保証の仕組みはありません。価格変動リスクは投資家側に残ります。株と社債を並べたとき、右側に「償還請求権」「元本非保証」を書けるか確認してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、社債のように返済が約束される商品ではないため、「正しい」は誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "株式に元本保証はない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>株式に元本保証はない。</strong><br>株式は会社への出資を表す権利で、満期も元本の返済もありません。株価が下がれば投資元本を割り込みます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。株式は、株主が会社に出資したことで得る地位（株主権）を表すものです。株主には、配当を受け取る権利（剰余金配当請求権）や株主総会で議決権を行使する権利などがありますが、出資したお金を会社に返してもらう権利はありません。株式を現金化するには市場などで売却するしかなく、売却価格は株価次第です。業績悪化で株価が下がれば損失が出ますし、会社が倒産すれば株式の価値はほぼゼロになります。配当も業績や会社の判断で減ったりなくなったりします。満期に額面で償還される社債とは、この点が根本的に違います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株式＝「出資（返済なし・配当は変動）」、社債＝「借入（満期に償還・利息は約定）」と対にして覚えます。「元本保証」「必ず」「確実に」といった言葉が株式に付いていたら、誤りを疑いましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;株式;金融商品",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p002/index.html"
@@ -47,8 +47,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "37条と40条は別レイヤー。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第37条は判断材料の提供、第40条は勧誘の適否の判断です。説明したからといって適合性確認が消えるわけではありません。メモ帳に「37＝何を伝えるか」「40＝勧めてよいか」の2行だけ書き、声に出してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、第37条の説明があっても、第40条の適合性による勧誘判断は別途必要です。顧客状況に合わない勧誘はできないため、「正しい」は当たりません。</p></li></ul></section>\n    </div>",
+      "exp": "説明しても適合性の確認は別に必要。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>説明しても適合性の確認は別に必要。</strong><br>重要事項の説明と適合性の原則は、目的の異なる別々のルールです。説明をしたからといって適合性の確認は省けません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。重要事項の説明は、商品のリスク・手数料・仕組みなど、顧客が判断するための情報を伝えるルールです。金融サービス提供法（旧・金融商品販売法）の説明義務や、金商法の契約締結前交付書面の交付義務などがこれにあたります。これに対して適合性の原則（金商法第40条第1号）は、顧客の知識・経験・財産の状況・投資の目的に照らして、そもそもその商品を勧めてよいかを判断するルールです。たとえば投資経験のない高齢の顧客に複雑なデリバティブ商品を勧めることは、どれだけ丁寧に説明しても不適当な勧誘になり得ます。「伝える義務」と「勧めてよいかの判断」は両方満たす必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>適合性の原則＝「この人に勧めてよいか」、説明義務＝「何をどう伝えるか」です。ひっかけの典型は「説明すれば足りる」「書面を渡せば適合性は不要」という言い回しなので、片方でもう片方を省ける表現が出たら誤りと判断しましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;適合性の原則;勧誘",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p003/index.html"
@@ -64,8 +64,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "自己責任≠説明不要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資の結果は投資家の責任ですが、それは業者の説明義務や勧誘の適正義務をなくす意味ではありません。顧客に「損しても補填しません」と伝える場面と、「リスクを説明する」場面は、別の会話として切り分けて練習しましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、自己責任原則は損失の負担先を示すもので、重要事項説明義務を免除するものではありません。説明なしで販売できるわけではないので「正しい」は誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "自己責任でも説明義務は残る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>自己責任でも説明義務は残る。</strong><br>自己責任原則は「投資の結果は投資者が負う」という考え方で、業者の説明義務を免除するものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。自己責任原則とは、投資者が自らの判断で投資を行い、その結果生じた利益や損失を自ら引き受けるという考え方です。業者が損失を補てんしないことの裏付けにもなる、証券取引の基本原則です。ただし、投資者が正しく判断するためには、前提として十分な情報が必要です。そのため業者には、リスクや手数料などの重要事項を説明する義務や、契約締結前交付書面を交付する義務が課されています。自己責任原則は、こうした情報提供が適正に行われていることを前提に成り立つ原則であり、業者の義務を軽くする根拠にはなりません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「自己責任原則」と「業者の誠実義務・説明義務」はセットで成り立つ、と覚えます。「自己責任なので説明は不要」「自己責任なので不当な勧誘も許される」といった選択肢は誤りです。</p></section>\n    </div>",
       "tags": "二種;〇×;自己責任原則;勧誘",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p004/index.html"
@@ -75,14 +75,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 5,
       "field": "fil",
-      "text": "一般投資家は、特定投資家・プロの投資家以外の投資家区分である。",
+      "text": "一般投資家とは、特定投資家（いわゆるプロ）以外の投資家をいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一般＝残りの区分。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一般投資家は3区分のうち保護規制が最も手厚く、特定・プロ以外に当てはまる区分です。一般・特定・プロを縦に並べ、書面要件の厳しさがどう変わるか矢印で書いてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、一般投資家は特定投資家・プロの投資家以外に当てはまる区分という法令の定義どおりの記述です。「誤っている」とすると3区分の整理自体を否定することになります。</p></li></ul></section>\n    </div>",
+      "exp": "一般投資家＝特定投資家（プロ）以外。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一般投資家＝特定投資家（プロ）以外。</strong><br>金商法の投資家区分は大きく「特定投資家（プロ）」と「一般投資家（アマ）」に分かれ、特定投資家にあたらない投資家が一般投資家です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、知識・経験・財産の面で自分を守る力が十分にあると考えられる投資家を「特定投資家（いわゆるプロ）」とし、それ以外を「一般投資家（いわゆるアマ）」として扱います。特定投資家には、適格機関投資家・国・日本銀行のほか、上場会社や一定の法人などが含まれます。一般投資家は保護の必要性が高いため、契約締結前交付書面の交付や適合性の原則などの行為規制がすべて適用されます。なお、一定の要件を満たす個人や法人は申出によって特定投資家に移ることができ、逆に一部の特定投資家は申出によって一般投資家として扱ってもらうこともできます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>プロ（特定投資家）とアマ（一般投資家）の二分法が基本です。「適格機関投資家・国・日銀はアマに移れない」「アマからプロへ移れる個人には資産等の要件がある」という移行ルールも頻出です。</p></section>\n    </div>",
       "tags": "二種;〇×;一般投資家;金商法",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p005/index.html"
@@ -92,14 +92,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 6,
       "field": "fil",
-      "text": "第二種外務員は、主として店頭における外務業務に従事する外務員である。",
+      "text": "二種外務員は、信用取引やデリバティブ取引などに係る外務行為を行うことができない。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "二種外務員＝店頭中心。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第二種外務員は店頭での外務業務を中心に担当する登録種別で、二種業の現場イメージに近いです。所属業者の登録業務と、自分の外務員種別をセットで言えるか、口頭で30秒説明してみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、「誤っている」とするのは定義と合いません。正答肢の記述と照合して確認する。</p></li></ul></section>\n    </div>",
+      "exp": "二種は信用取引・デリバティブ不可。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>二種は信用取引・デリバティブ不可。</strong><br>二種外務員は、一種外務員と違って信用取引やデリバティブ取引などに係る外務行為を行うことができません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。外務員資格は日本証券業協会の規則で定められており、一種外務員はすべての外務行為を行うことができます。これに対して二種外務員は、信用取引、有価証券関連デリバティブ取引（先物・オプションなど）、特定店頭デリバティブ取引などに係る外務行為を行うことができません。外務員とは、証券会社などの役員・使用人のうち、勧誘や注文の受託など顧客と直接関わる行為（外務行為）を行う人で、金融商品取引業者等が外務員登録原簿に登録する必要があります（金商法第64条）。二種外務員でも株式・債券・投資信託など現物の取引は扱えますが、扱える範囲が限定されている点が一種との違いです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「一種＝すべて」「二種＝信用・デリバティブ除く」と覚えます。勤務場所（店頭か外回りか）で区別されるわけではありません。外務員は登録を受けてはじめて外務行為ができる点もあわせて押さえましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;第二種外務員;金商法",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p006/index.html"
@@ -115,9 +115,9 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "成立後の無条件解除。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>クーリング・オフは契約後に顧客が一定期間、無条件で解除できる消費者保護の仕組みです（金販法など）。同じ投信販売でも「契約前に伝えること」と「契約後に使える権利」を、時系列の紙1枚に並べてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、クーリング・オフは契約成立後一定期間に顧客が無条件で解除できる制度です。金販法などに根拠がある正しい記述なので「誤っている」は選べません。</p></li></ul></section>\n    </div>",
-      "tags": "二種;〇×;クーリング・オフ;金販法",
+      "exp": "クーリング・オフ＝一定期間内の無条件解除。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>クーリング・オフ＝一定期間内の無条件解除。</strong><br>クーリング・オフは、契約後の一定期間内なら理由を問わず契約を解除できる制度です。金商法では投資顧問契約が対象です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。クーリング・オフは、契約を結んだ後でも一定期間内であれば、顧客が理由を示さず、違約金も負わずに契約を解除できる制度です。訪問販売など、顧客が冷静に判断しにくい状況で契約してしまった場合の保護を目的としています。金商法では、投資顧問契約（投資助言を受ける契約）について、契約締結時交付書面を受け取った日から10日以内であれば書面で解除できるとされています（第37条の6）。一方、株式や投資信託などの有価証券の売買には、価格が日々変動するためクーリング・オフは適用されません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金商法のクーリング・オフは「投資顧問契約」「書面受領から10日」「書面で解除」の3点セットです。「株式の売買もクーリング・オフできる」という選択肢は誤りなので注意しましょう。</p></section>\n    </div>",
+      "tags": "二種;〇×;クーリング・オフ;金商法",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p007/index.html"
     },
@@ -132,8 +132,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "保護は手続きで、損失補填ではない。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客保護は情報提供・適合性・資産管理などのプロセスで実現するもので、運用損失の補填を意味しません。損失が出た顧客への説明で、「なぜ保証されないのか」と「業者が何をしていたか」を分けて話せるか確認してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、顧客保護は情報提供・適合性・分別管理などの手続で実現するもので、投資損失の補填を業者に課すものではありません。「正しい」は金商法の趣旨と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "投資結果の保証はむしろ禁止。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資結果の保証はむしろ禁止。</strong><br>業者が顧客の投資結果を保証することは、損失補てんの禁止に触れる行為です。顧客保護は保証ではなく、適正な説明や資産管理で図られます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法第39条は、業者が顧客に対して損失を補てんすること、あらかじめ利益を保証したり損失を補てんすることを約束することを禁止しています（損失補てん等の禁止）。顧客から要求されて約束する場合も含めて禁止されており、顧客側が要求して約束させることも禁止の対象です。顧客の利益保護は、重要事項の説明、適合性の原則にもとづく勧誘、顧客資産の分別管理、不公正な取引の禁止といった仕組みで図られます。投資の結果を保証することは、市場の公正さをゆがめ、自己責任原則にも反するため、保護どころか禁止されている行為です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「損失補てん・利回り保証・事前の約束」はすべて禁止、顧客から求められても禁止、と覚えます。例外は、事故（業者側の違法・不当な行為）による損失を確認を受けて補てんする場合です。</p></section>\n    </div>",
       "tags": "二種;〇×;顧客の利益保護;金商法",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p008/index.html"
@@ -152,8 +152,8 @@ const PRACTICE_QUESTIONS = {
         "投資信託は、必ず毎年同額の分配金が支払われる。"
       ],
       "ans": 1,
-      "exp": "集合運用・受益権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投信は多くの投資家の資金をまとめて運用し、その持分が受益権として表示されます。投信を勧める前に、受益権の性質・元本非保証・預金との違いの3点を30秒で説明できるか試してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「投資信託の受益権は、有価証券に該当しない」について、投資信託の受益権は金商法第2条上の有価証券に該当します。「該当しない」とする（1）は法令の定義と逆であり、本問。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「投資信託の元本は、委託会社が保証する」について、投資信託の元本は運用結果で上下し、委託会社が保証するものではありません。「委託会社が保証する」とする（3）は元本非保証の原則と矛盾する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「投資信託の受益権は、預金と同一の扱いである」について、受益権は金商法の有価証券、預金は銀行法上の商品であり、規制枠組みも保護内容も異なります。「預金と同一の扱い」とする（4）は商品区分を取り違えた誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資信託は、必ず毎年同額の分配金が支払われる」について、分配金の額はファンドの運用状況・分配方針により変動し、毎年同額が支払われるわけではありません。「必ず毎年同額」とする（5）は運用実態と合わない誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "投信＝集めて運用し成果を分配。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投信＝集めて運用し成果を分配。</strong><br>投資信託は、多くの投資家から集めた資金をまとめて専門家が運用し、その成果を受益者に分配する仕組みです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。投資信託（委託者指図型）では、投資家から集めた資金を、運用会社（委託会社）が指図して信託銀行（受託会社）が保管・管理し、株式や債券などに分散投資します。運用で得た収益は、受益権の口数に応じて投資家（受益者）に分配され、値上がり・値下がりは基準価額に反映されます。少額でも分散投資ができ、運用を専門家に任せられる点がメリットです。一方で元本保証はなく、運用成果によっては元本を割り込むことがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">投資信託の受益権は、有価証券に該当しない。</span></p><p class=\"q-exp-choice-note\">投資信託の受益証券（受益権）は、金商法第2条で有価証券として定められています。有価証券に該当しないとする点が誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">投資信託の元本は、委託会社が保証する。</span></p><p class=\"q-exp-choice-note\">投資信託は実績分配型の商品で、運用の損益はすべて受益者に帰属します。委託会社が元本を保証することはなく、保証すれば損失補てんの約束にもなりかねません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">投資信託の受益権は、預金と同一の扱いである。</span></p><p class=\"q-exp-choice-note\">投資信託は元本が変動する有価証券であり、元本保証や預金保険の対象となる預金とは扱いがまったく異なります。銀行の窓口で買っても預金にはなりません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資信託は、必ず毎年同額の分配金が支払われる。</span></p><p class=\"q-exp-choice-note\">分配金は運用状況などに応じて決められ、金額が変わったり支払われなかったりすることがあります。「必ず毎年同額」とする点が誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投信の三者関係「販売会社（売る）・委託会社（運用を指図）・受託会社（保管）」を図にして覚えましょう。「元本保証」「必ず分配」「預金と同じ」は投信の典型的なひっかけです。</p></section>\n    </div>",
       "tags": "二種;五肢;投資信託;金融商品",
       "qtype": "choice",
       "publicPath": "q/practice/p009/index.html"
@@ -166,14 +166,14 @@ const PRACTICE_QUESTIONS = {
       "text": "重要事項説明に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
         "顧客の判断に必要な重要事項を説明する義務である。",
-        "金商法第37条に関連する規制である。",
+        "金融サービス提供法（旧・金融商品販売法）にも、重要事項の説明義務が定められている。",
         "説明があれば、投資結果を業者が保証できる。",
         "リスクや手数料なども説明対象となり得る。",
         "自己責任原則と矛盾するものではない。"
       ],
       "ans": 2,
-      "exp": "説明あっても結果保証なし。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>重要事項説明は顧客が判断するための情報提供であり、結果の保証にはつながりません。37条説明のチェックリストを作るとき、「保証しないこと」も顧客に伝える一文を入れておくと実務に近づきます。（3）「説明があれば、投資結果を業者が保証できる」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「顧客の判断に必要な重要事項を説明する義務である」について、重要事項説明は顧客の判断に必要な情報を提供する義務であり、記述どおり正しい内容です。「誤っているもの」として選ぶ正答（3）にはなりません。正しい対策であり、本問が求める「誤っているもの」には該当しない。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「金商法第37条に関連する規制である」について、金商法第37条が根拠である点は法令の整理として妥当です。誤った記述ではないため、本問の正答には当たりません。正しい対策であり、本問が求める「誤っているもの」には該当しない。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「リスクや手数料なども説明対象となり得る」について、リスクや手数料も説明対象となり得る点は37条の趣旨と合致します。誤りではないので「誤っているもの」には選べません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「自己責任原則と矛盾するものではない」について、自己責任原則と矛盾しない考え方であり、説明義務と結果の負担先を分けた正しい理解です。投資結果を業者が保証できるわけではない点が、誤りである正答（3）との決定的な違いです。</p></li></ul></section>\n    </div>",
+      "exp": "説明しても結果は保証できない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>説明しても結果は保証できない。</strong><br>重要事項の説明は顧客が判断するための情報提供であり、説明をしても投資結果を保証することはできません。保証は損失補てんの約束として禁止されます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。重要事項の説明義務は、元本割れのおそれ、その原因となるリスク、手数料などを顧客に理解してもらうためのものです。説明を尽くしても、投資の結果は顧客自身が負う（自己責任原則）ことに変わりはありません。むしろ、投資結果を保証すること（利益の保証や損失補てんの約束）は金商法第39条の損失補てん等の禁止に触れます。「説明したから保証できる」という発想は、説明義務と損失補てんの禁止を取り違えたものです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">顧客の判断に必要な重要事項を説明する義務である。</span></p><p class=\"q-exp-choice-note\">重要事項の説明義務は、顧客の投資判断に必要な情報（リスクや手数料など）を伝える義務です。説明義務の趣旨そのものを述べた正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">金融サービス提供法（旧・金融商品販売法）にも、重要事項の説明義務が定められている。</span></p><p class=\"q-exp-choice-note\">金融サービス提供法（旧・金融商品販売法）は、元本欠損のおそれなどの重要事項の説明義務と、説明を怠った場合の損害賠償責任を定めています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">リスクや手数料なども説明対象となり得る。</span></p><p class=\"q-exp-choice-note\">リスク（価格変動・信用リスクなど）や手数料は、顧客の判断に大きく影響するため、説明すべき重要事項の中心になります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">自己責任原則と矛盾するものではない。</span></p><p class=\"q-exp-choice-note\">十分な説明を受けたうえで顧客が自ら判断し、結果を負うのが自己責任原則です。説明義務は自己責任原則の前提となるもので、両者は矛盾しません。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「誤っているもの」を選ぶ問題では、正しい肢を一つずつ消していきます。説明義務の根拠法は金融サービス提供法（旧・金融商品販売法）と金商法の行為規制、と整理しておきましょう。</p></section>\n    </div>",
       "tags": "二種;五肢;重要事項説明;勧誘",
       "qtype": "choice",
       "publicPath": "q/practice/p010/index.html"
@@ -189,8 +189,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "社債＝満期償還の債権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>社債は会社に対する金銭債権であり、契約に基づき満期に元本償還を請求できます。社債を勧めるとき「返ってくる権利はあるが、必ず払われる保証ではない」と言い換えられるか練習しましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、社債は満期に元本償還を請求できる債権であり、契約に基づく返済権利があります。発行体の信用リスクはあっても、償還請求権自体は社債の基本です。「誤っている」は当たりません。</p></li></ul></section>\n    </div>",
+      "exp": "社債は満期に償還を受けられる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>社債は満期に償還を受けられる。</strong><br>社債は会社がお金を借りるために発行する債券で、社債権者は満期に元本の償還を、それまでの間は利息を受け取る権利を持ちます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。社債は、会社が投資家からお金を借りる際に発行する債券です。発行時に利率・利払日・償還日などの条件が決められ、社債権者は約定どおりの利息と、満期（償還日）に額面金額での償還を受ける権利を持ちます。ただし、これは「権利がある」という意味であって、必ず支払われる保証ではありません。発行会社の経営が悪化すると、利払いや償還が約束どおりに行われないことがあります（信用リスク、デフォルト）。また満期前に売却する場合は、そのときの市場価格で売ることになるため、金利の変動などで損失が出ることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>社債の3つのリスク「信用リスク（倒産・格下げ）」「価格変動リスク（金利上昇で価格下落）」「流動性リスク（売りにくい）」をセットで押さえましょう。償還を受ける権利と、元本保証とは別物です。</p></section>\n    </div>",
       "tags": "二種;〇×;社債;債券",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p011/index.html"
@@ -206,8 +206,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "ETFは市場で日中売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>ETFは上場投資信託で、受益権を取引所で日中売買できます。同じ投信でも「口座で1日1回申解」と「上場して板で売買」の違いを、具体商品名1つずつ当てはめてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、一般投信の1日1回申解とは異なる点です。「誤っている」は誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "ETFは株式と同じく取引所で売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ETFは株式と同じく取引所で売買。</strong><br>ETF（上場投資信託）は取引所に上場している投資信託で、株式と同じように取引時間中に市場価格で売買できます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。ETFは、日経平均株価やTOPIXなどの指数に連動するよう運用される投資信託で、金融商品取引所に上場しています。そのため証券会社を通じて、株式と同じく取引時間中にリアルタイムの市場価格で売買でき、指値注文や成行注文も使えます。信用取引の対象にもなります。一般の（非上場の）投資信託は、1日1回算出される基準価額で販売会社を通じて購入・換金するため、注文時点では約定価格がわかりません。ETFは市場価格で取引される点、売買時に株式と同様の委託手数料がかかる点で、一般の投資信託と異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「上場投信＝株式と同じ買い方（市場価格・指値可）」「非上場投信＝基準価額で1日1回」と対比して覚えます。ETFの価格は基準価額そのものではなく、需給で決まる市場価格である点もひっかけになります。</p></section>\n    </div>",
       "tags": "二種;〇×;ETF;投資信託",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p012/index.html"
@@ -223,8 +223,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "特定＝要件あり・緩和あり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定投資家は一定の資産・知識等の要件を満たす区分で、一般投資家より規制が緩和される面があります。区分変更の手続を調べるとき、一般→特定へ移る要件と、緩和される書面の差を1行ずつメモしてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、「誤っている」は法令の整理と合いません。正答肢の記述と照合して確認する。</p></li></ul></section>\n    </div>",
+      "exp": "特定投資家には行為規制の一部が不適用。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特定投資家には行為規制の一部が不適用。</strong><br>特定投資家（プロ）は自分を守る力があるとされるため、契約締結前交付書面の交付や適合性の原則などの行為規制の一部が適用されません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第45条により、顧客が特定投資家である場合には、広告等の規制、契約締結前・締結時の書面交付義務、適合性の原則などの規定が適用されません。プロ同士の取引にまで一般投資家と同じ手続を求めると、かえって取引の妨げになるためです。ただし、すべての規制が外れるわけではありません。虚偽のことを告げる行為や、断定的判断を提供して勧誘する行為の禁止、損失補てん等の禁止などは、特定投資家との取引でも適用されます。「緩和される面がある」という表現は、この一部不適用の仕組みを正しく言い表しています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>特定投資家に「不適用」になるのは主に情報格差を埋めるためのルール（書面交付・広告規制・適合性など）、「適用が残る」のは市場の公正さに関わるルール（虚偽告知・損失補てんの禁止など）と分けて覚えましょう。</p></section>\n    </div>",
       "tags": "二種;〇×;特定投資家;投資家区分",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p013/index.html"
@@ -240,8 +240,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "前書面は契約前。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>契約締結前交付書面は、契約の前に商品概要やリスク等を書面で渡す制度です。契約の流れを左から右へ書き、「前書面→説明→契約→時書面」の順を指でなぞって確認してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、契約締結前交付書面は名称のとおり契約成立前に交付する制度です。成立後で足りると読むのは時点の誤りなので、「正しい」は選べません。</p></li></ul></section>\n    </div>",
+      "exp": "契約締結前交付書面は「契約の前」に。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>契約締結前交付書面は「契約の前」に。</strong><br>契約締結前交付書面は、その名のとおり契約を結ぶ前に交付しなければならない書面です。契約後に渡しても義務を果たしたことになりません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。金商法第37条の3は、金融商品取引業者等が金融商品取引契約を締結しようとするときは、あらかじめ顧客に書面を交付しなければならないと定めています。書面には、業者の商号、契約の概要、手数料、元本割れのおそれとその理由などが記載されます。この書面の目的は、顧客が内容を理解したうえで契約するかどうかを決められるようにすることです。契約が成立した後に交付しても、判断材料としての役割を果たせません。なお、契約成立後には別途「契約締結時交付書面（取引報告書など）」の交付義務があり（第37条の4）、両者は交付の時期も目的も異なる書面です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「締結前交付書面＝判断材料（事前）」「締結時交付書面＝取引内容の報告（事後）」と時系列で並べて覚えましょう。上場株式などでは、1年以内に上場有価証券等書面を交付していれば締結前交付書面を省略できる例外もあります。</p></section>\n    </div>",
       "tags": "二種;〇×;契約締結前交付書面;勧誘",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p014/index.html"
@@ -251,14 +251,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 15,
       "field": "fil",
-      "text": "第二種金融商品取引業は、有価証券の売買の媒介・代理等を行う業態である。",
+      "text": "第二種金融商品取引業には、投資信託の受益証券などの自己募集や、集団投資スキーム持分などのみなし有価証券の売買・媒介等が含まれる。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "二種業＝仲介が中心。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第二種金融商品取引業は、顧客の委託に基づく売買の媒介・代理などが中心の業態です。銀行窓口の投信販売と証券会社の注文執行を、それぞれ二種業のどの業務に当たるか一言で言えますか。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、第二種金融商品取引業は有価証券の売買の媒介・代理等を行う業態として定められています。二種受験の中核となる正しい定義です。「誤っている」は外します。</p></li></ul></section>\n    </div>",
+      "exp": "二種業＝自己募集・みなし有価証券など。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>二種業＝自己募集・みなし有価証券など。</strong><br>第二種金融商品取引業には、投資信託の受益証券などの自己募集や、集団投資スキーム持分などのみなし有価証券の売買・媒介などが含まれます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は金融商品取引業を、第一種金融商品取引業、第二種金融商品取引業、投資助言・代理業、投資運用業の4つに分けています。このうち第二種金融商品取引業は、投資信託の受益証券などを発行者自身が募集する「自己募集」や、ファンド持分（集団投資スキーム持分）などのいわゆるみなし有価証券の売買・媒介・募集の取扱いなどを行う業務です。これに対し、株式や社債などの流動性の高い有価証券の売買・媒介、引受け、有価証券の管理などを行うのが第一種金融商品取引業で、いわゆる証券会社が該当します。第二種業は扱う商品が流動性の低いものなどに限られる分、登録要件も第一種業より緩やかです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「一種業＝証券会社（株・債券の売買・引受け）」「二種業＝自己募集・ファンド持分」「投資助言・代理業」「投資運用業」の4分類を表にしておきましょう。二種業と「二種外務員」は名前が似ていますが別の概念です。</p></section>\n    </div>",
       "tags": "二種;〇×;第二種金融商品取引業;金商法",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p015/index.html"
@@ -274,8 +274,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "未公表の事実＋取引は原則NG。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>未公開重要事実を知った状態での有価証券等の取引は、第166条等により原則禁止されます。ニュースで決算修正が報じられた翌日の売買と、公表前に役員が売ったケースを、紙に2行で書き分けてみてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、インサイダー規制の骨子どおりの記述です。「誤っている」は当たりません。</p></li></ul></section>\n    </div>",
+      "exp": "未公表の重要事実を知って売買＝禁止。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>未公表の重要事実を知って売買＝禁止。</strong><br>上場会社の未公表の重要事実を職務などで知った人が、公表前にその会社の株式などを売買することは、インサイダー取引として禁止されています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第166条は、上場会社の役員・従業員・大株主・取引先などの「会社関係者」や、その人から情報を伝えられた「情報受領者」が、業務等に関する重要事実を知って、それが公表される前に当該会社の株式などを売買することを禁止しています。重要事実には、新株発行、合併、業績予想の大幅な修正などが含まれます。重要事実を知る人だけが有利に売買できると、一般の投資家が不利益を受け、市場の公正さと信頼が損なわれるためです。公表された後であれば売買は禁止されません。問題文の「原則として」は、適用除外となる取引（一定の要件を満たす持株会での買付けなど）があることを踏まえた表現です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>インサイダー取引の要件は「誰が（会社関係者・情報受領者）」「何を知って（重要事実）」「いつ（公表前）」「何を（その会社の株式等）」の4つです。公表とは、TDnetでの開示や2つ以上の報道機関への公開後12時間の経過などをいいます。</p></section>\n    </div>",
       "tags": "二種;〇×;インサイダー取引;金商法",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p016/index.html"
@@ -291,8 +291,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "顧客資産は混同禁止。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>第43条により、業者は顧客の金銭・有価証券を自己財産と混同して管理してはなりません。「お預かりしたお金は会社のお金ではない」と顧客に説明するとき、分別管理と信託保全のどちらの話か意識してみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、分別管理の基本です。「誤っている」は誤りです。正答肢の記述と照合して確認する。</p></li></ul></section>\n    </div>",
+      "exp": "顧客資産は自社の財産と分けて管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客資産は自社の財産と分けて管理。</strong><br>金融商品取引業者は、顧客から預かった金銭や有価証券を自社の財産と区分して管理しなければなりません（分別管理義務）。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法第43条の2は、有価証券関連業を行う金融商品取引業者に、顧客から預かった有価証券や金銭を自己の財産と区分して管理すること（分別管理）を義務づけています。預かった有価証券は保管場所を分けるなどして管理し、預かった金銭は「顧客分別金」として信託銀行などに信託します。分別管理の目的は、万一業者が破綻しても、顧客の資産が業者の債権者への支払いにあてられず、顧客に返還されるようにすることです。分別管理で返還しきれない場合に備えて、日本投資者保護基金が一人あたり1,000万円までを補償する仕組みもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「分別管理（業者の義務）」と「投資者保護基金（上限1,000万円の補償）」を二段構えの顧客保護として覚えましょう。分別管理は元本保証ではないことも、よく問われるポイントです。</p></section>\n    </div>",
       "tags": "二種;〇×;分別管理;顧客資産",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p017/index.html"
@@ -308,8 +308,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "反社排除は必須体制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>反社会的勢力排除は日証協規則等で体制整備が求められる必須のコンプライアンス項目です。口座開設時に確認する書類と、反社チェックがどの段階で走るか、社内フロー図を思い浮かべてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、任意の社内ルールにすぎないとするのは制度の位置づけを誤って軽く読んでいます。</p></li></ul></section>\n    </div>",
+      "exp": "反社排除は協会規則上の義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>反社排除は協会規則上の義務。</strong><br>反社会的勢力との関係遮断は、日本証券業協会の規則などで求められる義務であり、各社が任意に決める社内ルールではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。日本証券業協会は「反社会的勢力との関係遮断に関する規則」を定め、協会員に対して、反社会的勢力との取引の防止、契約書や約款への暴力団排除条項の導入、口座開設時の確認、社内体制の整備などを求めています。政府の指針や各都道府県の暴力団排除条例も、事業者に関係遮断を求めています。証券取引が反社会的勢力の資金源やマネー・ローンダリングに利用されると、市場の信頼が損なわれます。そのため、取引開始後に相手が反社会的勢力だと判明した場合も、速やかに関係を解消することが求められます。会社の判断で採用するかどうかを決められるものではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>反社排除は「協会規則」「暴排条項」「取引開始前の確認」「判明したら関係解消」の流れで覚えましょう。犯罪収益移転防止法（本人確認・疑わしい取引の届出）とあわせて出題されることもあります。</p></section>\n    </div>",
       "tags": "二種;〇×;反社会的勢力排除;コンプライアンス",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p018/index.html"
@@ -328,8 +328,8 @@ const PRACTICE_QUESTIONS = {
         "社債は株式と異なり、出資者としての地位を表すものではない。"
       ],
       "ans": 2,
-      "exp": "返済義務≠支払保証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>社債は返済義務はあっても、支払不能（デフォルト）のリスクがあり、元本・利息が法的に保証されるわけではありません。社債の説明で「会社は返済義務を負うが、必ず払えるとは限らない」の一文を自然に言えるか試してください。（3）「社債の元本と利息は、発行会社により法的に保証される」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「社債は有価証券に該当する」について、社債は金商法上の有価証券の典型例であり、記述は正しいです。「誤っているもの」を選ぶ本問で正答（3）にはなりません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「社債保有者は、満期に元本の償還を請求できる」について、社債保有者は満期に元本償還を請求できる点は債権の基本であり、正しい記述です。誤りではないため正答には当たりません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「転換社債は、一定条件で株式に転換できる場合がある」について、転換社債は条件次第で株式に転換できる場合があり、社債の派生形態として正しい記述です。正答（3）の「法的保証」とは別論点です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「社債は株式と異なり、出資者としての地位を表すものではない」について、社債は債権者の地位を表し、株式のような出資者地位ではない点は正しい区別です。</p></li></ul></section>\n    </div>",
+      "exp": "社債の元利払いは保証されない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>社債の元利払いは保証されない。</strong><br>社債の元本と利息は、発行会社が支払う約束をしているにすぎず、会社が破綻すれば支払われないこともあります。「法的に保証される」は誤りです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。社債権者は、発行条件にもとづいて利息と償還金を受け取る権利を持ちますが、それは発行会社の支払能力に依存します。業績が悪化して経営破綻すれば、利払いや償還が約束どおりに行われない（デフォルト）ことがあり、これを信用リスクといいます。社債の信用力の目安として、格付会社による格付が使われます。格付が低い社債ほど信用リスクが高い分、利回りは高くなる傾向があります。発行会社が「保証」しているのではなく、「支払う義務を負っている」と理解しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">社債は有価証券に該当する。</span></p><p class=\"q-exp-choice-note\">社債券は金商法第2条で有価証券として列挙されています。正しい記述なので、本問の正答（誤っているもの）にはなりません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">社債保有者は、満期に元本の償還を請求できる。</span></p><p class=\"q-exp-choice-note\">社債権者は、発行条件で定められた償還日に額面金額での償還を求める権利を持ちます。社債の基本的な性質を述べた正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">転換社債は、一定条件で株式に転換できる場合がある。</span></p><p class=\"q-exp-choice-note\">転換社債型新株予約権付社債（いわゆる転換社債）は、あらかじめ決められた条件（転換価額）で株式に転換できる社債です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">社債は株式と異なり、出資者としての地位を表すものではない。</span></p><p class=\"q-exp-choice-note\">株式は出資者（株主）としての地位を表すのに対し、社債は会社に対する債権（お金を貸した立場）を表します。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>債券で「保証」という言葉が出たら要注意です。国債・地方債・政府保証債と比べて社債は信用リスクが高い、という序列もあわせて押さえましょう。</p></section>\n    </div>",
       "tags": "二種;五肢;社債;債券",
       "qtype": "choice",
       "publicPath": "q/practice/p019/index.html"
@@ -345,11 +345,11 @@ const PRACTICE_QUESTIONS = {
         "重要事項説明があれば、交付は不要である。",
         "契約締結前に、商品の概要・リスク等を記載した書面を交付する。",
         "契約締結時交付書面と同一の書面である。",
-        "特定投資家には一切交付不要である。"
+        "顧客から請求があった場合に限り交付すればよい。"
       ],
       "ans": 2,
-      "exp": "前書面＝契約前の書面。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>締結前書面は、契約前に商品の概要・リスク等を記載した書面を顧客に渡す制度です。前書面と時書面を、それぞれ「いつ・何を・誰に」で2行ずつ書き比べてみましょう。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「契約成立後に交付すれば足りる」について、「契約成立後に交付すれば足りる」は前書面の時点を誤っています。本問は「正しいもの」を選ぶ設問なので、この肢は正答になりません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「重要事項説明があれば、交付は不要である」について、重要事項説明（第37条）があっても、契約締結前交付書面の交付は別の法定要件です。「交付は不要」とする記述は正しくありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「契約締結時交付書面と同一の書面である」について、契約締結時交付書面は締結の場面で確認する別制度であり、前書面と同一の書面ではありません。同一であるとするのは誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「特定投資家には一切交付不要である」について、特定投資家でも書面交付要件は完全にゼロではなく、区分により軽減されるにすぎません。「一切交付不要」は誤った記述です。</p></li></ul></section>\n    </div>",
+      "exp": "契約締結前交付書面＝契約前の判断材料。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>契約締結前交付書面＝契約前の判断材料。</strong><br>契約締結前交付書面は、契約の前に、商品の概要・手数料・リスクなどを記載して顧客に交付する書面です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。金商法第37条の3により、金融商品取引業者等は、契約を結ぶ前に、業者の商号、契約の概要、手数料などの費用、元本割れのおそれとその理由などを記載した書面を顧客に交付しなければなりません。顧客がリスクや費用を理解したうえで契約するかどうかを判断できるようにするための書面で、交付に加えて、顧客の知識・経験などに応じて理解できるように説明することも求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">契約成立後に交付すれば足りる。</span></p><p class=\"q-exp-choice-note\">契約成立後に交付しても、顧客が契約するかを判断する材料になりません。交付の時期は「契約締結前」であり、成立後でよいとする点が誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">重要事項説明があれば、交付は不要である。</span></p><p class=\"q-exp-choice-note\">口頭で重要事項を説明しても、書面の交付義務は免除されません。書面の交付と説明は、両方行う必要があります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">契約締結時交付書面と同一の書面である。</span></p><p class=\"q-exp-choice-note\">契約締結時交付書面は、契約成立後に取引の内容を報告する書面（取引報告書など）で、契約締結前交付書面とは交付の時期も目的も別です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">顧客から請求があった場合に限り交付すればよい。</span></p><p class=\"q-exp-choice-note\">契約締結前交付書面は、顧客の請求の有無にかかわらず交付しなければなりません。請求があった場合に限るとする点が誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「締結前＝判断材料」「締結時＝結果の報告」と時系列で覚えます。特定投資家が顧客の場合は締結前交付書面の交付義務が適用されない、という例外もあわせて押さえましょう。</p></section>\n    </div>",
       "tags": "二種;五肢;契約締結前交付書面;勧誘",
       "qtype": "choice",
       "publicPath": "q/practice/p020/index.html"

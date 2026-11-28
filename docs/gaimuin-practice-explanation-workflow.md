@@ -1,5 +1,17 @@
 # 証外マスター — 実践演習「オリジナル解説」手順
 
+> **2026-11 以降の正本は v2（全面書き直し版）です。**
+> 解説は `data/practice_explanations_v2/*.json`（20問ずつ）に手書きし、
+> `python3 tools/practice_explanations_v2.py apply` で `data/practice_questions.csv` に反映します。
+> 品質チェックは `python3 tools/practice_explanations_v2.py audit`（build_all でも実行・ERROR 0 必須）、
+> 進捗は `python3 tools/practice_explanations_v2.py status`。
+>
+> - v2 の問は専用レイアウト（ひとことで／結論／正解の理由／他の選択肢／覚え方・ひっかけ注意）で表示される
+> - 「第N問」参照・旧定型句は禁止。〇×の正解の理由は200字以上、五肢は150字以上＋誤肢ごとに50字以上
+> - 問題文・選択肢・正答に誤りがあれば `fix`（列→新しい値）と `fix_note`（理由）で直す
+> - 下記の旧手順（`gaimuin_practice_explanation_texts.py` → batch → apply）は **使わない**。
+>   旧 batch を apply し直すと v2 の内容が上書きされるため注意
+
 二種実践演習の解説は **機械生成・一括テンプレ禁止**。問題と同様、問ごとに手書きする。
 
 関連: [practice-tier2-workflow.md](../sites/gaimuin-master/practice-tier2-workflow.md)（作問全体） / [question-static-pages.md](./question-static-pages.md)（CSV 列仕様）
