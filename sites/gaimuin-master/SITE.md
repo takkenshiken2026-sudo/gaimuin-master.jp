@@ -62,6 +62,7 @@ python3 tools/sync_from_template.py --target ~/Projects/gaimuin-master --build
 | `glossary_terms.csv` | 300+ | **300件**／**編集合格 0/300**（2026-06-21 全文リセット・準備中スタブ）／expert batch33〜で再執筆 |
 | `guide_articles.csv` | 50以内 | **50本 published**（通常47＋アフィリ3） |
 | 実践演習（二種） | 70問（本番相当）→拡充620 | **620問デプロイ済み**（Phase3 batch50〜62）／[作問手順](practice-tier2-workflow.md) |
+| 実践演習の解説（一種・二種 1,120問） | 全問を丁寧な解説に | **v2 で全1,120問書き直し・一次情報でファクトチェック済み**（2026-11）／正本 `data/practice_explanations_v2/` |
 | 過去問 | 年度別 | 非表示（hidePast） |
 | アフィリエイト | ~10 本 | **3本 published**（textbooks / problem-books / mock-exam）／残7 slug は未着手 |
 
@@ -78,3 +79,19 @@ python3 tools/sync_from_template.py --target ~/Projects/gaimuin-master --build
 
 - 日付: 2026-06-18
 - 備考: 二種実践演習 **620問デプロイ済み**（Phase3 batch50〜62）。用語 expert batch31 まで進行中。
+
+## テンプレ同期時の注意（2026-11 追加）
+
+実践演習の解説 v2 のため、次の **テンプレ同期対象（`template_sync_manifest.txt`）のファイルを本番側で改修** している。
+テンプレ（exam-site-shell）から `sync_from_template.py` を実行すると上書きされ、改修が失われる。
+
+| ファイル | 本番側の改修内容 | 上書きされた場合の影響 |
+|---|---|---|
+| `tools/build_practice_ichimon_pages.py` | 実践演習ページの robots を noindex → index, follow | 実践演習 1,120 ページが再び noindex になる |
+| `tools/q_explanation.py` | v2 解説の行は `practice_explanations_v2.build_v2_explanation_html` で描画 | 解説ページの構成（ひとことで／正解の理由／他の選択肢／覚え方）が旧形式に戻る |
+| `tools/csv_to_exam_site_past_js.py` | 学習アプリ用 `exp` を「要約＋一言説明」に | ○×一問一答の解説が短い要約だけに戻る |
+| `tools/build_all.py` | `tools/practice_explanations_v2.py audit` をビルドに追加 | v2 解説の品質チェックが走らなくなる |
+
+`index.html`（学習アプリで `expHtml` を表示する改修）は site-only のため上書きされない。
+
+**同期の前に必ず:** テンプレ側の `tools/template_site_only.paths` に、本リポジトリの同ファイル末尾「証外マスター」節と同じ行を追加する（または上記4ファイルの改修をテンプレへ取り込む）。追加できない場合は、同期後に `git diff` で上記4ファイルを元に戻すこと。

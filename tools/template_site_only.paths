@@ -107,3 +107,13 @@ tools/export_guide_articles_csv.py
 tools/seo_batch2_data.py
 tools/seo_batch3_guides.py
 tools/seo_batch4_guides.py
+
+# --- 証外マスター（gaimuin-master）---
+# 実践演習の解説 v2（2026-11）で本番側を改修したファイル。
+# ※ 同期時に効くのはテンプレ（exam-site-shell）側の本ファイル。テンプレにも同じ行を追加すること。
+tools/q_explanation.py
+tools/csv_to_exam_site_past_js.py
+tools/build_all.py
+tools/build_practice_ichimon_pages.py
+tools/practice_explanations_v2.py
+data/practice_explanations_v2/
