@@ -20036,14 +20036,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1481,
       "field": "products",
-      "text": "プライム市場は、東証の大型・成熟企業向けの市場区分である。",
+      "text": "プライム市場は、東京証券取引所の市場区分の中で最も上場基準が厳しく、より高いガバナンス水準を備えた企業向けの市場である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "プライム＝大型株向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>プライムは東証の上位列です。グロース（第1397問）・スタンダード（第1433問）と区別します。第1397問・第1433問・第1379問と合わせ、プライム／スタンダード／グロースを上場基準の観点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "プライム＝最上位の市場区分。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>プライム＝最上位の市場区分。</strong><br>プライム市場は、東京証券取引所の3つの市場区分の中で最も上場基準が厳しく、多くの機関投資家の投資対象になりうる規模の時価総額と流動性、より高いガバナンス水準を備えた企業向けの市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。プライム市場の上場維持の基準には、流通株式時価総額100億円以上、流通株式比率35％以上、1日平均売買代金0.2億円以上などがあります。国内外の機関投資家が安心して投資できる市場を目指しています。プライム市場の上場会社には、コーポレートガバナンス・コードのより高い水準の原則への対応が求められ、独立社外取締役を取締役会の3分の1以上選任することや、気候変動に関する情報の開示の充実などが求められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>プライム市場の基準「流通株式時価総額100億円以上」「流通株式比率35％以上」「独立社外取締役3分の1以上」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;プライム市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1481/index.html"
@@ -20059,8 +20059,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "約定＝取引成立。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立の段階です。受渡（第1473問）・委託契約（第1375問）と接続して整理します。第1473問・第1375問・第1489問と合わせ、委託→約定→受渡の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定＝売買が成立した状態。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定＝売買が成立した状態。</strong><br>約定とは、出された売り注文と買い注文が取引所などで合致し、売買が成立して、銘柄・数量・価格が確定することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。指値注文であれば指定した価格以上（売り）・以下（買い）の相手が現れたとき、成行注文であればそのときの最良気配の相手と、約定が成立します。注文を出しただけでは約定とはならず、相手の注文と合致して初めて約定します。約定した後、証券会社は約定の内容を顧客に通知し、契約締結時交付書面（取引報告書）を交付します。同じ注文が一度に全部約定せず、何回かに分かれて約定することもあります（一部約定）。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>注文を出す（受託）→相手の注文と合致（約定）→取引報告書の交付→受渡、の流れを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;約定;取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1482/index.html"
@@ -20076,8 +20076,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受渡日＝決済日。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡日は決済実行日です。約定（第1482問）・受渡（第1473問）と接続し、約定日と区別します。第1482問・第1473問・第1490問と合わせ、約定日（T）→受渡日（T+3）の関係を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡日＝代金と証券を交換する日。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡日＝代金と証券を交換する日。</strong><br>受渡日とは、約定した取引について、買い手が代金を支払い、売り手が有価証券を引き渡して決済する日です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場株式の普通取引では、受渡日は約定日から起算して3営業日目です。土日や祝日は営業日に数えないため、たとえば金曜日に約定した取引の受渡日は、祝日がなければ翌週の火曜日になります。株式を買う場合は受渡日までに代金を入金しておく必要があり、売った場合は受渡日に売却代金が口座に入金されます。株主としての権利は受渡日に移るため、配当などを受け取るには、受渡日が権利確定日までに来るように買い付ける必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡日は「約定日から起算して3営業日目」。株主の権利が移るのも受渡日、という点を権利付き最終日の考え方と結びつけましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;受渡日;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1483/index.html"
@@ -20093,8 +20093,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "約定≠受渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立、受渡は決済実行です。段階が異なり、同一ではありません。第1482問・第1465問と合わせ、約定日（T）と受渡日（原則T+3）の関係を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定と受渡は役割の違う段階。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定と受渡は役割の違う段階。</strong><br>約定は売買契約が成立して条件が決まる段階、受渡はその契約にもとづいて代金と有価証券をやりとりし決済する段階で、取引の流れの中で別々の段階です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。普通取引では、約定日から受渡日までに2営業日あります。この間に、証券会社や清算機関は取引の内容を照合し、決済の準備を行います。受渡を約定日に行う当日決済取引でも、約定（条件の確定）と受渡（決済）という2つの段階があること自体は変わりません。そのため、約定と受渡が常に完全に同一の段階であるとはいえません。約定日と受渡日の間に、取引報告書の交付や代金の準備などが行われることも、両者が別の段階である理由です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>どの取引の方法でも「約定（条件の確定）」と「受渡（決済）」の2段階がある、と理解しておきましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;約定;受渡;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1484/index.html"
@@ -20110,8 +20110,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "マネロン＝合法化。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>マネロンは犯罪収益の合法化です。犯収法・取引時確認（第1154問）と接続します。第1154問・第1474問・第1160問と合わせ、マネロン→取引時確認→届出の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "マネロン＝不正な資金を正当に見せかける。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>マネロン＝不正な資金を正当に見せかける。</strong><br>マネー・ローンダリング（資金洗浄）とは、詐欺や麻薬取引などの犯罪で得たお金の出所をわからなくし、正当な経済活動で得た資金であるかのように見せかける行為です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。典型的な手口には、他人名義や架空名義の口座を使う、多くの口座の間で資金を移動させる、有価証券を売買して現金の形を変える、海外に送金する、といったものがあります。マネー・ローンダリングを放置すると、犯罪組織に資金が流れ続け、金融システムへの信頼も損なわれます。証券会社は、犯収法にもとづく取引時確認や疑わしい取引の届出を通じて、その防止に協力する責任を負っています。不審な点に気づいたら、社内の担当部署に速やかに報告しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>マネロンの典型的な手口「他人名義・架空名義の口座」「口座間の資金移動」「有価証券の売買による形の変更」「海外送金」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;マネーロンダリング;AML;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1485/index.html"
@@ -20127,8 +20127,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "反社排除＝必須体制。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>反社排除は日証協規則等で必須のコンプラ項目です。任意ルールではありません。第1054問・第1385問・第1159問と合わせ、反社排除の体制要素を3つ挙げてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "反社の排除は必須の取組み。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>反社の排除は必須の取組み。</strong><br>反社会的勢力の排除は、日本証券業協会の規則や政府の指針などにより、証券会社に求められている必須の取組みです。任意の社内ルールにすぎないとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。日本証券業協会の規則では、協会員に、反社会的勢力との関係を遮断するための社内の体制を整えること、口座開設の際に顧客が反社会的勢力でないかを確認すること、約款に暴力団排除条項を設けることなどが求められています。政府の「企業が反社会的勢力による被害を防止するための指針」も、反社会的勢力とは取引を含めた一切の関係を遮断することを求めています。取引の開始後に反社会的勢力であることがわかった場合も、速やかに取引を解消する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>反社会的勢力の排除は「協会規則による義務」。体制の整備、口座開設時の確認、暴力団排除条項の3点がポイントです。</p></section>\n    </div>",
       "tags": "一種;〇×;反社会的勢力排除;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1486/index.html"
@@ -20138,14 +20138,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1487,
       "field": "compliance",
-      "text": "顧客本位の業務運営は、日本証券業協会が求める業務運営の基本方針の一つである。",
+      "text": "顧客本位の業務運営に関する原則は、金融庁が策定し、金融事業者に顧客の最善の利益を図ることを求めるものである。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "顧客本位＝日証協方針。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客本位は日証協の基本方針です。顧客利益保護（第1065問）・適合性（第1133問）と接続します。第1065問・第1386問・第1479問と合わせ、顧客本位→顧客利益保護→適合性の3語関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客本位の原則＝金融庁が策定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客本位の原則＝金融庁が策定。</strong><br>顧客本位の業務運営に関する原則は、金融庁が策定したもので、金融事業者が顧客の最善の利益を図ることなどを、原則として示しています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。この原則は、金融事業者がそれぞれの規模や業務の特性に応じて取組みを考え、取組方針と成果を公表する「プリンシプル・ベース」の方法をとっています。原則を採用した事業者は、採用しない原則があればその理由を説明します（コンプライ・オア・エクスプレイン）。日本証券業協会もこの原則を踏まえ、協会員に顧客本位の業務運営の推進を求めています。2024年には、金融サービス提供法の改正により、顧客の最善の利益を考えて誠実かつ公正に業務を行う義務が、法律上も定められました。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客本位の業務運営に関する原則は「金融庁が策定」「プリンシプル・ベース」「取組方針と成果の公表」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;顧客本位の業務運営;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1487/index.html"
@@ -20164,8 +20164,8 @@ const PRACTICE_QUESTIONS = {
         "職務分掌は、内部牽制を実現する手段の一つである。"
       ],
       "ans": 2,
-      "exp": "牽制≠監査。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>内部牽制は予防、内部監査は点検・評価です。「常に完全同一」とは言えません。第1394問・第1081問・第1152問と合わせ、内部牽制／内部監査／内部統制の関係図を書いてください。（3）「内部牽制と内部監査は、常に完全に同一の仕組みである」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「内部牽制は、業務の誤り・不正を防ぐための社内チェックの仕組みである」について、業務の誤り・不正を防ぐための社内チェックの仕組みである点は、内部牽制の定義そのものです。第1394問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「内部監査は、内部管理の運用状況等を点検・評価する機能である」について、内部管理の運用状況等を点検・評価する機能である点も、第1081問と接続する正しい記述です。内部監査の位置づけとして正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「内部統制システムの構成要素に、内部牽制が関与する場合がある」について、内部統制システムの構成要素に内部牽制が関与する場合がある点も、第1152問と整合する正しい記述です。内統→牽制の関係として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「職務分掌は、内部牽制を実現する手段の一つである」について、職務分掌は内部牽制を実現する手段の一つである点も、内部管理の基本として正しい記述です。役割分担による牽制として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "内部牽制と内部監査は別の仕組み。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>内部牽制と内部監査は別の仕組み。</strong><br>内部牽制は、日々の業務の中で担当者どうしが互いにチェックし、誤りや不正を防ぐ仕組み、内部監査は、業務から独立した部門が、内部管理の体制が正しく機能しているかを点検・評価する仕組みで、同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。内部牽制は業務の流れの中に組み込まれた「日常のチェック」で、内部監査は業務の外から行う「事後の点検・評価」です。内部監査部門は、営業や事務の部門から独立し、点検の結果を経営陣に報告して改善を求めます。どちらも内部統制システムを支える重要な仕組みですが、行う人と時期、目的が異なります。両者の違いを押さえましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">内部牽制は、業務の誤り・不正を防ぐための社内チェックの仕組みである。</span></p><p class=\"q-exp-choice-note\">内部牽制は、仕事を分担して担当者どうしが互いにチェックし、業務の誤りや不正を防ぐ社内の仕組みです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">内部監査は、内部管理の運用状況等を点検・評価する機能である。</span></p><p class=\"q-exp-choice-note\">内部監査は、業務から独立した部門が、内部管理の体制や業務の運用状況を点検・評価する機能です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">内部統制システムの構成要素に、内部牽制が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">内部牽制は、職務分掌や権限管理などとともに、内部統制システムを構成する要素の一つです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">職務分掌は、内部牽制を実現する手段の一つである。</span></p><p class=\"q-exp-choice-note\">職務分掌は、仕事の担当を分けることで互いのチェックを働かせる、内部牽制を実現する手段の一つです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「内部牽制＝業務の中の日常のチェック」「内部監査＝独立部門による点検・評価」と、行う人と時期で区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;内部牽制;内部監査;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1488/index.html"
@@ -20180,12 +20180,12 @@ const PRACTICE_QUESTIONS = {
         "約定と受渡は、常に完全に同一の段階である。",
         "約定とは、売買等の申込みが成立し、売買代金・数量等が確定することである。",
         "受渡とは、申込みを行う段階である。",
-        "日計り取引は、原則として数週間後に受渡する。",
+        "当日決済取引は、原則として約定日から数週間後に受渡する。",
         "約定があれば、受渡は常に不要である。"
       ],
       "ans": 1,
-      "exp": "約定＝条件確定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立の段階です。約定受渡同一・受渡＝申込・日計り数週間後・受渡不要、はいずれも誤りです。第1482問・第1473問・第1467問と合わせ、一般売買と日計り取引の決済タイミングを比較表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「約定と受渡は、常に完全に同一の段階である」について、『約定と受渡は、常に完全に同一の段階である』という記述は誤りです。約定は取引成立、受渡は決済実行であり別段階です。第1484問と整合する区別として、本問で正しいものとして選ぶ肢（2）ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「受渡とは、申込みを行う段階である」について、『受渡とは、申込みを行う段階である』という記述は誤りです。受渡は代金と有価証券等の引渡しの段階であり、第1473問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「日計り取引は、原則として数週間後に受渡する」について、『日計り取引は、原則として数週間後に受渡する』という記述は誤りです。日計り取引は原則当日中に受渡します。第1467問の定義と矛盾する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「約定があれば、受渡は常に不要である」について、『約定があれば、受渡は常に不要である』という記述は誤りです。約定後に受渡が行われるのが通常の取引フローであり、決済段階を省略する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "約定＝売買成立と条件確定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定＝売買成立と条件確定。</strong><br>約定とは、売り注文と買い注文が合致して売買が成立し、取引の数量や価格などが確定することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。約定によって売買契約が成立し、その後、受渡日に代金と有価証券を引き渡す受渡が行われて取引が完了します。普通取引では、受渡日は約定日から起算して3営業日目です。約定と受渡は別の段階で、どちらも欠かすことはできません。約定日に受渡を行う当日決済取引という方法もありますが、数週間後に受渡するものではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">約定と受渡は、常に完全に同一の段階である。</span></p><p class=\"q-exp-choice-note\">約定は条件が確定する段階、受渡は代金と有価証券を引き渡して決済する段階で、取引の流れの中では別の段階です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">受渡とは、申込みを行う段階である。</span></p><p class=\"q-exp-choice-note\">受渡は、約定した取引を決済するための段階です。注文（申込み）を出す段階は、約定よりも前にあたります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">当日決済取引は、原則として約定日から数週間後に受渡する。</span></p><p class=\"q-exp-choice-note\">当日決済取引は、約定したその日のうちに受渡を行う取引です。数週間後に受渡するとしている点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">約定があれば、受渡は常に不要である。</span></p><p class=\"q-exp-choice-note\">約定しただけでは取引は完了せず、受渡によって代金と有価証券を引き渡す必要があります。受渡は省略できません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「約定＝成立」「受渡＝決済」。受渡時期の区分（普通取引・当日決済取引・発行日決済取引）もあわせて確認しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;約定;受渡;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1489/index.html"
@@ -20200,12 +20200,12 @@ const PRACTICE_QUESTIONS = {
         "受渡日と約定日は、常に完全に同一の日である。",
         "受渡日とは、代金と有価証券等の受渡を行う日である。",
         "受渡とは、申込みを行う段階である。",
-        "日計り取引は、原則として数週間後に受渡する。",
+        "当日決済取引は、原則として約定日から数週間後に受渡する。",
         "受渡があれば、約定は常に不要である。"
       ],
       "ans": 1,
-      "exp": "受渡日＝決済日。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡日は決済実行日です。約定日同一・受渡＝申込・日計り数週間後・約定不要、はいずれも誤りです。第1483問・第1482問・第1467問と合わせ、約定→受渡のタイムラインを白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「受渡日と約定日は、常に完全に同一の日である」について、『受渡日と約定日は、常に完全に同一の日である』という記述は誤りです。約定日は取引成立日、受渡日は決済日であり、第1463問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「受渡とは、申込みを行う段階である」について、『受渡とは、申込みを行う段階である』という記述は誤りです。受渡は代金と有価証券等の引渡しの段階であり、第1473問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「日計り取引は、原則として数週間後に受渡する」について、『日計り取引は、原則として数週間後に受渡する』という記述は誤りです。日計り取引は原則当日中に受渡します。第1467問と矛盾する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「受渡があれば、約定は常に不要である」について、『受渡があれば、約定は常に不要である』という記述は誤りです。通常は約定後に受渡が行われ、取引フローを逆転させる誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "受渡日＝受渡を行う日。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡日＝受渡を行う日。</strong><br>受渡日とは、約定した取引について、代金と有価証券の受渡（決済）を行う日のことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。普通取引の受渡日は、約定日から起算して3営業日目です。約定日と受渡日は通常は別の日で、その間に取引の照合や決済の準備が行われます。受渡は約定した取引を決済するものなので、前提として約定（売買の成立）が必要です。受渡があるから約定が不要になる、という関係ではありません。受渡日を正しく理解すると、権利付き最終日の計算にも役立ちます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">受渡日と約定日は、常に完全に同一の日である。</span></p><p class=\"q-exp-choice-note\">普通取引の受渡日は約定日から起算して3営業日目であり、約定日と受渡日は通常は別の日になります。誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">受渡とは、申込みを行う段階である。</span></p><p class=\"q-exp-choice-note\">受渡は、約定した取引について代金と有価証券を引き渡す決済の段階です。注文を出す段階のことではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">当日決済取引は、原則として約定日から数週間後に受渡する。</span></p><p class=\"q-exp-choice-note\">当日決済取引は、約定したその日のうちに受渡を行う取引です。数週間後に受渡するとしている点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">受渡があれば、約定は常に不要である。</span></p><p class=\"q-exp-choice-note\">受渡は約定した取引を決済するものなので、前提として売買の成立（約定）が必要です。約定は省略できません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡日は「約定日から起算して3営業日目」。約定と受渡は、どちらも欠かせない取引の段階です。</p></section>\n    </div>",
       "tags": "一種;五肢;受渡日;受渡;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1490/index.html"
@@ -20221,8 +20221,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "本人確認＝犯収法。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>本人確認は犯収法の手続です。適合性（第1356問）・重説（第1437問）とは別レイヤーです。（外務員必携·要項で根拠条文を確認してください。第1485問・第1466問・第1498問と合わせ、本人確認／適合性／重説を目的別に3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "取引時確認で顧客が誰かを確かめる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引時確認で顧客が誰かを確かめる。</strong><br>取引時確認（本人確認）とは、犯罪収益移転防止法にもとづき、証券会社などが口座開設などの際に、顧客の本人特定事項や取引の目的、職業などを確かめる手続きです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引時確認が必要になるのは、口座開設などの継続的な取引を始めるとき、200万円を超える現金の受払いをする取引をするとき、10万円を超える現金の送金をするときなどです。取引時確認は、顧客が誰なのかを明らかにしてマネー・ローンダリングやテロ資金供与を防ぐための手続きで、顧客に合った商品を勧めるための適合性の原則とは目的が異なります。顧客カードで把握する投資経験などの情報とは区別して理解しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>取引時確認が必要な主な場面「口座開設」「200万円超の現金の受払い」「10万円超の現金送金」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;取引時確認;本人確認;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1491/index.html"
@@ -20238,8 +20238,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "顧客利益保護＝基本理念。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客の利益保護はコンプラの基本理念です。自己責任原則・適合性と両立し、元本保証ではありません。第1487問・第1496問・第1493問と合わせ、顧客利益保護→適合性→重説の関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客の利益を不当に害さない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客の利益を不当に害さない。</strong><br>顧客の利益の保護とは、金融商品取引業者が、顧客の利益を不当に害することのないように業務を行うという、販売・勧誘のルール全体の土台となる考え方です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、業者に、顧客に対して誠実かつ公正に業務を行う義務（誠実公正義務）を課しています。適合性の原則、説明義務、利益相反管理体制の整備、最良執行義務などは、いずれもこの考え方を具体化したルールです。たとえば、手数料を稼ぐために必要のない売買を繰り返させること（過当取引）や、会社の利益のために顧客に不利な取引を勧めることは、顧客の利益を不当に害する行為として問題になります。顧客の立場に立った行動が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客の利益保護を具体化したルール「誠実公正義務」「適合性の原則」「説明義務」「利益相反管理」「最良執行義務」を挙げられるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;顧客の利益保護;コンプラ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1492/index.html"
@@ -20255,8 +20255,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "重説＝リスク説明。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>重要事項説明はリスク説明義務です。適合性（第1496問）・交付書面と区別します。第1437問・第1496問・第1492問と合わせ、適合性／重説／交付書面を1行ずつ声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "リスクなどの重要事項を説明する義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>リスクなどの重要事項を説明する義務。</strong><br>重要事項の説明とは、金融商品を販売する前に、元本欠損のおそれなどのリスクや取引の仕組みの重要な部分を、顧客が理解できるように説明する義務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。説明しなければならない重要事項には、価格変動や金利・為替の変動などで元本欠損が生じるおそれ、発行体の信用力の低下などで元本欠損が生じるおそれ、元本を上回る損失が生じるおそれ（デリバティブなど）、権利を行使できる期間の制限などがあります。説明は、書面を渡すだけでなく、顧客の知識や経験に合わせて行う必要があります。顧客が特定投資家である場合や、顧客が説明を不要と申し出た場合（一部の商品を除く）は、説明を省略できることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>重要事項の例「市場リスクによる元本欠損」「信用リスクによる元本欠損」「元本を上回る損失」「権利行使期間の制限」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;重要事項説明;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1493/index.html"
@@ -20272,8 +20272,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信託保全＝金銭保護。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信託保全は顧客金銭の保護制度です。分別管理とセットで整理します。第1365問・第1032問と合わせ、分別管理／信託保全／証拠金を対象資産別に3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客分別金は信託で守られる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客分別金は信託で守られる。</strong><br>信託保全とは、証券会社などが顧客から預かった金銭を信託銀行などに信託し、会社の財産から切り離して保全する仕組みで、会社が破綻しても顧客の金銭が返還されるようにするためのものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社は、顧客に返還すべき金銭の額（顧客分別金）を定期的に計算し、その額以上を信託銀行などに信託しておく必要があります（顧客分別金信託）。信託された財産は、証券会社の債権者が差し押さえることはできません。信託保全は、業者の破綻から顧客の資産を守る仕組みで、投資で生じた損失を補てんするものではありません。株価の下落などによる損失は、顧客が負担することになります。有価証券は分別保管されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信託保全（顧客分別金信託）は「業者の破綻から守る仕組み」。投資の損失を補てんするものではない点を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;信託保全;顧客資産;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1494/index.html"
@@ -20289,8 +20289,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "記録保存＝犯収法義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>記録保存は犯収法の義務です。取引時確認（第1491問）・疑わしい取引の届出とセットで整理します。第1498問・第1491問・第1500問と合わせ、犯収法の義務（確認→保存→届出）を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "記録保存で資金の流れを後から追える。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>記録保存で資金の流れを後から追える。</strong><br>記録保存とは、犯罪収益移転防止法にもとづき、証券会社などが、取引時確認の内容を記録した確認記録と、取引の内容を記録した取引記録を作成し、7年間保存することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。保存しておいた記録は、捜査機関から照会があった場合などに、資金の流れをさかのぼって確認するために使われます。記録がなければ、犯罪に使われた資金の流れを追跡することが難しくなります。確認記録は取引関係が終了した日などから、取引記録は取引の日から、それぞれ7年間の保存が必要です。記録の作成と保存は、取引時確認、疑わしい取引の届出と並ぶ、犯収法の3つの柱の一つです。記録は正確に作成しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>犯収法の3つの柱「取引時確認」「記録の作成・7年保存」「疑わしい取引の届出」。記録は資金の追跡に使われます。</p></section>\n    </div>",
       "tags": "一種;〇×;記録保存;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1495/index.html"
@@ -20306,8 +20306,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "適合性＝勧誘適否。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適合性は勧誘の適否を規律します。重要事項説明（第1493問）とは別レイヤーです。（外務員必携·要項で根拠条文を確認してください。第1356問・第1448問・第1493問と合わせ、適合性→重要事項説明→交付書面の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客に合わない勧誘をしない原則。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客に合わない勧誘をしない原則。</strong><br>適合性の原則とは、証券会社などが、顧客の知識・経験・財産の状況・取引の目的に照らして不適当と認められる勧誘を行ってはならないという原則です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。適合性の原則には、一定の顧客にはどれだけ説明してもその商品を勧めてはならないという考え方（狭義の適合性の原則）と、顧客の理解度に合わせて説明の方法や程度を変えるべきだという考え方（広義の適合性の原則）があります。適合性の原則を守るため、証券会社は顧客カードを作成して顧客の情報を把握し、変化があれば更新します。高齢の顧客への勧誘については、日本証券業協会の規則にもとづき、各社が社内規則を定めて慎重に対応しています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「狭義の適合性（勧めてはいけない）」と「広義の適合性（説明の仕方を合わせる）」の2つの意味を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;適合性の原則;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1496/index.html"
@@ -20323,8 +20323,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "届出＝犯収法義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>疑わしい取引の届出は犯収法の義務です。取引時確認（第1491問）・記録保存（第1495問）とセットで整理します。第1498問・第1495問・第1500問と合わせ、犯収法の義務（確認→保存→届出）を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "疑わしい取引の届出は特定事業者の義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>疑わしい取引の届出は特定事業者の義務。</strong><br>疑わしい取引の届出とは、犯罪収益移転防止法にもとづき、証券会社などの特定事業者が、マネー・ローンダリングやテロ資金供与の疑いがある取引を行政庁に届け出る制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。届出の対象は、実際に取引が成立した場合に限られず、顧客が取引を申し込んだものの、疑わしい点があって取引を断った場合なども含まれます。届出の判断は、外務員一人の判断に任せるのではなく、社内の責任者のもとで組織として行います。届出を行ったことを顧客に知らせると、犯罪者に証拠を隠す機会を与えてしまうため、届出に関する情報を顧客などに漏らすことは禁止されています。届出の判断に迷うときは上司に相談しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>疑わしい取引の届出は「成立しなかった取引も対象になりうる」「組織として判断する」「顧客に漏らさない」の3点を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;疑わしい取引の届出;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1497/index.html"
@@ -20343,8 +20343,8 @@ const PRACTICE_QUESTIONS = {
         "記録の保存が義務付けられる。"
       ],
       "ans": 2,
-      "exp": "犯収法＝証券会社も対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>犯収法は証券会社も含む特定事業者に適用されます。「銀行のみ」とは言えません。第1485問・第1491問・第1486問と合わせ、犯収法の5義務（確認・保存・届出等）を白紙から書いてください。（3）「犯罪収益移転防止法は、銀行にのみ適用され証券会社には適用されない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「マネーロンダリング・テロ資金供与対策を目的とする」について、マネーロンダリング・テロ資金供与対策を目的とする点は、犯収法の立法目的そのものです。第1485問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「取引時確認（本人確認）が義務付けられる」について、取引時確認（本人確認）が義務付けられる点も、第1491問と接続する正しい記述です。口座開設時等の実務論点として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「疑わしい取引の届出等が義務付けられる場合がある」について、疑わしい取引の届出等が義務付けられる場合がある点も、犯収法の義務体系として正しい記述です。マネロン対策の実効性確保として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「記録の保存が義務付けられる」について、記録の保存が義務付けられる点も、取引時確認とセットで学ぶ正しい記述です。本人確認記録の保存義務として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "犯収法は証券会社にも適用される。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>犯収法は証券会社にも適用される。</strong><br>犯罪収益移転防止法は、銀行だけでなく、証券会社、保険会社、資金移動業者、不動産業者など幅広い特定事業者に適用されます。証券会社には適用されないとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。証券会社は特定事業者として、取引時確認、確認記録・取引記録の作成と7年間の保存、疑わしい取引の届出の義務を負います。さらに、取引時確認などを適切に行うための社内の体制（研修、規程の作成、統括管理者の選任など）を整備するよう努めなければなりません。マネー・ローンダリングは証券口座を通じても行われうるため、証券会社にも銀行と同じように厳しい対策が求められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">マネーロンダリング・テロ資金供与対策を目的とする。</span></p><p class=\"q-exp-choice-note\">犯収法は、マネー・ローンダリングの防止とテロリズムに対する資金供与の防止を目的としています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">取引時確認（本人確認）が義務付けられる。</span></p><p class=\"q-exp-choice-note\">犯収法は、口座開設などの際に、顧客の本人特定事項などを確認する取引時確認を義務づけています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">疑わしい取引の届出等が義務付けられる場合がある。</span></p><p class=\"q-exp-choice-note\">犯収法は、犯罪による収益である疑いがある取引などについて、行政庁への届出を義務づけています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">記録の保存が義務付けられる。</span></p><p class=\"q-exp-choice-note\">犯収法は、確認記録と取引記録を作成し、それぞれ7年間保存することを特定事業者に義務づけています。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>犯収法の特定事業者は「銀行・証券会社・保険会社・資金移動業者・不動産業者など」幅広く、証券会社も3つの義務をすべて負います。</p></section>\n    </div>",
       "tags": "一種;五肢;犯罪収益移転防止法;マネロン;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1498/index.html"
@@ -20359,12 +20359,12 @@ const PRACTICE_QUESTIONS = {
         "犯罪収益移転防止法に基づく制度である。",
         "マネーロンダリング対策の一環である。",
         "疑わしい取引の届出は、銀行にのみ義務付けられ証券会社には義務がない。",
-        "取引時確認・記録保存と併せて学ぶ義務である。",
-        "当局等への届出を要する場合がある。"
+        "取引時確認や確認記録・取引記録の保存と並ぶ、特定事業者の義務の一つである。",
+        "取引で受け取った財産が犯罪収益である疑いがある場合などに、行政庁への届出が必要となる。"
       ],
       "ans": 2,
-      "exp": "届出＝証券会社も対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>届出義務は証券会社等の特定事業者にもあります。「銀行のみ」とは言えません。第1497問・第1498問・第1491問と合わせ、犯収法義務チェックリストを白紙から完成させてください。（3）「疑わしい取引の届出は、銀行にのみ義務付けられ証券会社には義務がない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「犯罪収益移転防止法に基づく制度である」について、犯罪収益移転防止法に基づく制度である点は、犯収法の義務体系そのものです。第1498問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「マネーロンダリング対策の一環である」について、マネーロンダリング対策の一環である点も、第1485問と接続する正しい記述です。AML対策の実効性確保として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「取引時確認・記録保存と併せて学ぶ義務である」について、取引時確認・記録保存と併せて学ぶ義務である点も、第1495問と整合する正しい記述です。犯収法の3義務として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「当局等への届出を要する場合がある」について、当局等への届出を要する場合がある点も、第1497問の定義どおりの正しい記述です。届出制度の趣旨として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "届出義務は証券会社にもある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>届出義務は証券会社にもある。</strong><br>疑わしい取引の届出は、犯罪収益移転防止法が定める特定事業者の義務で、証券会社にも課されています。銀行だけに義務があるとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。証券会社では、たとえば、顧客の職業や収入に比べて不自然に多額の取引、短期間に多額の入出金を繰り返す取引、他人の名義を使っている疑いのある取引などが、疑わしい取引として検討の対象になります。届出は所管の行政庁に対して行い、その情報は警察庁で分析されて、マネー・ローンダリングなどの捜査に活用されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">犯罪収益移転防止法に基づく制度である。</span></p><p class=\"q-exp-choice-note\">疑わしい取引の届出は、犯罪収益移転防止法にもとづいて特定事業者に課された義務の一つです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">マネーロンダリング対策の一環である。</span></p><p class=\"q-exp-choice-note\">疑わしい取引の届出は、犯罪による収益の移転を防ぐマネー・ローンダリング対策として行われます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">取引時確認や確認記録・取引記録の保存と並ぶ、特定事業者の義務の一つである。</span></p><p class=\"q-exp-choice-note\">疑わしい取引の届出は、取引時確認や確認記録・取引記録の作成と保存と並ぶ、特定事業者の義務です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">取引で受け取った財産が犯罪収益である疑いがある場合などに、行政庁への届出が必要となる。</span></p><p class=\"q-exp-choice-note\">取引で受け取った財産が犯罪による収益である疑いがある場合などには、行政庁への届出が必要になります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>証券会社で疑わしい取引の例「収入に比べ不自然に多額」「短期間に多額の入出金を繰り返す」「他人名義の疑い」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;疑わしい取引の届出;マネロン;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1499/index.html"
@@ -20383,8 +20383,8 @@ const PRACTICE_QUESTIONS = {
         "スワップ取引は、信用取引と常に完全に同一である。"
       ],
       "ans": 1,
-      "exp": "スワップ＝交換。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スワップは支払交換、先物は義務、信用は借入売買です。いずれも別類型です。第1477問・第1470問・第1332問と合わせ、先物／オプション／スワップ／信用を1行ずつ声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「スワップ取引と先物取引は、常に完全に同一の取引である」について、スワップは金利・通貨等の支払交換、先物は将来の売買義務であり、構造が異なります。「完全同一」とする記述は誤りです。第1470問と区別します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「スワップ取引は、常に売買の義務のみを生じさせ、権利は生じない」について、スワップは支払交換の契約であり、「義務のみ・権利なし」と単純化できません。オプション論点とも混同する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「スワップ取引は、有価証券の募集又は売出しである」について、募集・売出しは発行市場の行為であり、スワップはデリバティブ取引です。「スワップ＝募集」とする記述は、発行市場の論点と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「スワップ取引は、信用取引と常に完全に同一である」について、信用取引は借入を伴う売買、スワップはデリバの交換取引であり、別類型です。「常に同一」とする記述は、信用取引の論点と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "スワップ＝支払いを互いに交換する取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スワップ＝支払いを互いに交換する取引。</strong><br>スワップ取引は、当事者どうしがあらかじめ決めた条件にもとづき、金利や通貨などに連動する金銭の支払いを互いに行う（交換する）デリバティブ取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。金利スワップでは固定金利と変動金利の支払いを交換し、通貨スワップでは異なる通貨の元本や金利を交換します。それぞれ、金利や為替の変動リスクを抑える目的で利用されます。スワップ取引では、当事者の双方が相手に支払う義務と、相手から受け取る権利を持ちます。取引所で売買される先物取引とは異なり、主に当事者どうしが直接条件を決める店頭取引として行われます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">スワップ取引と先物取引は、常に完全に同一の取引である。</span></p><p class=\"q-exp-choice-note\">先物取引は将来の売買を約束する取引、スワップ取引は将来の金銭の支払いを交換する取引で、仕組みが異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">スワップ取引は、常に売買の義務のみを生じさせ、権利は生じない。</span></p><p class=\"q-exp-choice-note\">スワップ取引では、相手に支払う義務と同時に、相手から受け取る権利も生じます。権利が生じないとする点が誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">スワップ取引は、有価証券の募集又は売出しである。</span></p><p class=\"q-exp-choice-note\">スワップ取引はデリバティブ取引の一つで、新たに発行される有価証券の取得を勧誘する募集・売出しではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">スワップ取引は、信用取引と常に完全に同一である。</span></p><p class=\"q-exp-choice-note\">信用取引は資金や株式を借りて行う株式などの売買で、金銭の支払いを交換するスワップ取引とはまったく別物です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>スワップは「支払いの交換」「双方に義務と権利がある」「主に店頭取引」。金利スワップと通貨スワップの違いもあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;スワップ;デリバ;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1500/index.html"
