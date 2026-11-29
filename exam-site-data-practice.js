@@ -19684,8 +19684,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "CB＝転換権あり。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>転換社債は転換権付き社債です。普通社債・劣後社債（第1330問）と3類型で整理します。第1075問・第1330問・第1468問と合わせ、普通／劣後／転換社債表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "転換社債には株式への転換権がある。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>転換社債には株式への転換権がある。</strong><br>転換社債（CB）は、発行会社の株式に転換できる権利が付いた社債で、その権利がない普通社債とは異なる商品です。「転換権は一切存在しない」という点が誤りです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。転換社債の保有者は、あらかじめ決められた転換価額で、社債を発行会社の株式に転換できます。株価が転換価額を上回れば、転換して株式を売却したり、転換社債そのものを市場で売ったりすることで値上がり益を得られます。一方、普通社債は利息と元本の償還を受けるだけの社債で、株価の値上がりの恩恵は受けられません。転換権の価値がある分、転換社債の表面利率は普通社債より低く設定されるのが一般的です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>転換社債の価格は「株価が高いときは株式に近い動き」「株価が低いときは債券に近い動き」をすることも覚えておきましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;転換社債;社債;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1461/index.html"
@@ -19701,8 +19701,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "有報＝事業年度ごと。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有報は継続開示の定期報告書です。届出書（第1438問）・四半期報告（第1044問）と区別します。第1034問・第1050問・第1380問と合わせ、届出書／有報／四半期報告の提出頻度表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "有価証券報告書＝毎年の継続開示書類。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有価証券報告書＝毎年の継続開示書類。</strong><br>有価証券報告書は、上場会社などが事業年度ごとに、事業の内容や財務諸表などを記載して内閣総理大臣（財務局）に提出する継続開示書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。提出の期限は、原則として事業年度の終了後3か月以内で、EDINETで公開されます。財務諸表には公認会計士または監査法人の監査証明が必要です。上場会社のほか、有価証券届出書を提出した会社なども提出義務を負います。以前は四半期ごとに四半期報告書を提出する制度もありましたが、2024年4月から廃止され、上場会社は取引所の規則による四半期決算短信で開示し、半期ごとに半期報告書を提出する形になりました。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>継続開示書類「有価証券報告書（事業年度終了後3か月以内）」「半期報告書」「臨時報告書」と、四半期報告書の廃止（2024年4月）を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;有価証券報告書;継続開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1462/index.html"
@@ -19718,8 +19718,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "受渡日≠約定日。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡日は決済日、約定日は取引成立日です。一般売買では同日ではありません。第1465問・第1467問と合わせ、一般売買（T+3）／日計り（当日）を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡日は約定日の2営業日後。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡日は約定日の2営業日後。</strong><br>約定日は売買が成立した日、受渡日は代金と有価証券を受け渡す日です。上場株式の普通取引では、受渡日は約定日から起算して3営業日目（約定日の2営業日後）なので、通常は別の日になります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。たとえば月曜日に約定すると水曜日、木曜日に約定すると翌週の月曜日が受渡日になります。間に祝日があれば、その分だけ受渡日は後ろにずれます。2019年7月から、受渡日はそれまでの約定日から起算して4営業日目から3営業日目に短縮されました（T+2）。約定日と受渡日が同じになるのは、約定日に受渡を行う当日決済取引のような例外的な場合に限られます。受渡日の数え方は、権利付き最終日の計算にもそのまま使えます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡日は「約定日＋2営業日（T+2）」。2019年7月に4営業日目から3営業日目に短縮されたことも押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;受渡日;約定;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1463/index.html"
@@ -19729,14 +19729,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1464,
       "field": "fil",
-      "text": "金融商品とは、金融商品取引法において、有価証券・デリバティブ等を含む概念である。",
+      "text": "金融商品取引法は、有価証券の取引だけでなく、デリバティブ取引も規制の対象としている。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "金融商品＝広い概念。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融商品は金商法の広い概念です。有価証券（第1194問）・有価証券派生商品（第1203問）を包含します。第1194問・第1203問・第1399問と合わせ、金融商品→有価証券→派生商品の包含図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金商法は有価証券とデリバティブを規制。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金商法は有価証券とデリバティブを規制。</strong><br>金融商品取引法は、株式や債券などの有価証券の取引と、先物・オプション・スワップなどのデリバティブ取引の両方を、規制の対象としています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法は、投資性のある幅広い金融商品について、横断的に投資者保護のルールを定めることを目的として、2007年に証券取引法を改正・改称して作られました。それまで別々の法律で規制されていた金融先物取引なども取り込まれています。このほか、投資性の強い預金（特定預金）や保険（特定保険契約）などについても、銀行法や保険業法を通じて、金商法の販売・勧誘のルールが準用されています。規制の範囲を正しく理解しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金商法は「2007年に証券取引法を改正・改称」「有価証券とデリバティブの両方を規制」「投資性の強い預金・保険にも行為規制を準用」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;金融商品;基本;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1464/index.html"
@@ -19752,8 +19752,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "約定≠受渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立、受渡は決済実行です。段階が異なり、同一ではありません。第1463問・第1467問と合わせ、約定日（T）と受渡日（原則T+3）の関係を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定（成立）と受渡（決済）は別段階。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定（成立）と受渡（決済）は別段階。</strong><br>約定は売りと買いの注文が合致して取引の条件が決まる段階、受渡は代金と有価証券を引き渡して取引を完了させる段階で、同じ段階ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。約定した時点で、顧客は約定代金を支払う（または株式を引き渡す）義務を負いますが、実際にお金と株式が動くのは受渡日です。そのため、約定から受渡までの間に、証券会社は取引の内容を確認し、顧客に取引報告書を交付します。約定と受渡の役割の違いを理解しておくと、権利付き最終日や、売却代金をいつから使えるか（受渡日以降）といった、顧客からよく受ける質問にも正しく答えられます。顧客への説明にも役立てましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「約定＝義務が生まれる時点」「受渡＝お金と株式が実際に動く時点」。売却代金は原則として受渡日に受け取ります。</p></section>\n    </div>",
       "tags": "一種;〇×;約定;受渡;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1465/index.html"
@@ -19769,8 +19769,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "本人確認＝犯収法手続。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>本人確認は犯収法の手続です。取引時確認（第1154問）・記録保存（第1196問）とセットで整理します。第1154問・第1196問・第1408問と合わせ、本人確認→記録保存→届出の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "本人確認＝本人特定事項を書類で確認。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>本人確認＝本人特定事項を書類で確認。</strong><br>本人確認とは、犯罪収益移転防止法にもとづく取引時確認の一部として、口座開設などの際に、顧客の氏名・住居・生年月日などの本人特定事項を、本人確認書類によって確認することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。対面での確認では、運転免許証やマイナンバーカードなど、顔写真付きの書類であれば1種類の提示で確認できます。インターネットで口座を開設する場合は、本人確認書類の画像と、その場で撮影した本人の容貌の画像を送る方法などがとられます。なりすましの疑いがある取引や、過去の確認に偽りの疑いがある取引など、マネー・ローンダリングの危険性が高い取引では、通常より厳格な方法で確認を行う必要があります（厳格な取引時確認）。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>本人確認の方法「顔写真付き書類は1種類の提示で可」「オンラインは書類画像＋容貌の撮影」、危険性が高い取引は「厳格な取引時確認」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;本人確認;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1466/index.html"
@@ -19780,15 +19780,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1467,
       "field": "products",
-      "text": "日計り取引とは、当日中に売買を成立させ、原則として当日中に受渡する取引である。",
+      "text": "当日決済取引とは、売買が成立した日（約定日）に受渡を行う取引である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "日計り＝当日決済。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>日計り取引は当日決済です。一般の上場株式売買（T+3等）・受渡（第1463問）と区別します。第1463問・第1465問と合わせ、一般売買（T+3）／日計り（当日）を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;日計り取引;決済;standard",
+      "exp": "約定日に受渡＝当日決済取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定日に受渡＝当日決済取引。</strong><br>当日決済取引とは、売買が成立したその日（約定日）に、代金と有価証券の受渡を行う取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所の株式の売買は、受渡の時期によって、普通取引（約定日から起算して3営業日目に受渡）、当日決済取引（約定日に受渡）、発行日決済取引（新株の発行日などに受渡）に区分されます。通常の取引のほとんどは普通取引です。日計り取引という言葉は、同じ日のうちに同じ銘柄を買って売る（または売って買う）取引の手法を指し、受渡の時期の区分とは別の意味で使われます。用語の違いに注意しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡時期の区分は「普通取引・当日決済取引・発行日決済取引」の3つ。日計り取引は売買の手法の名前です。</p></section>\n    </div>",
+      "tags": "一種;〇×;当日決済取引;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1467/index.html"
     },
@@ -19806,8 +19806,8 @@ const PRACTICE_QUESTIONS = {
         "社債は、金融商品取引法上の有価証券に該当する。"
       ],
       "ans": 3,
-      "exp": "3類型≠同一。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>3類型は弁済順位・転換権等で異なります。「常に完全同一」とは言えません。第1075問・第1330問・第1461問と合わせ、社債3類型を弁済順位・転換権の2軸表にしてください。（4）「普通社債・劣後社債・転換社債は、常に完全に同一の商品である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「普通社債は、転換権等のない一般的な社債である」について、転換権等のない一般的な社債である点は、普通社債の定義そのものです。第1075問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「劣後社債は、破綻時等に他の債権より後に弁済される場合がある」について、破綻時等に他の債権より後に弁済される場合がある点も、劣後社債の定義どおりの正しい記述です。第1330問と接続する正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「転換社債は、一定条件で株式に転換できる社債である」について、一定条件で株式に転換できる社債である点も、転換社債の定義そのものです。第1461問と整合する正しい理解として、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「社債は、金融商品取引法上の有価証券に該当する」について、金融商品取引法上の有価証券に該当する点も、社債類型の基本として正しい記述です。有価証券の範囲として正しい理解として、一種試験でも正答肢として出題されます。</p></li></ul></section>\n    </div>",
+      "exp": "3つの社債はそれぞれ性格が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>3つの社債はそれぞれ性格が違う。</strong><br>普通社債は転換権などのない一般的な社債、劣後社債は破綻時などに支払いの順位が後になる社債、転換社債は株式に転換できる社債で、それぞれ性格が異なり同一の商品ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。普通社債は、決められた利息と元本の償還を受けるシンプルな社債です。劣後社債は、元本を回収できないリスクが高い分、利回りが高めです。転換社債は、株式への転換権がある分、利率は低めです。このように、社債は付いている権利や支払いの順位によって、リスクと利回りの関係が変わります。いずれも金商法上の有価証券（社債券）にあたります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">普通社債は、転換権等のない一般的な社債である。</span></p><p class=\"q-exp-choice-note\">普通社債は、株式への転換権や新株予約権などが付いていない、もっとも一般的な形の社債のことです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">劣後社債は、破綻時等に他の債権より後に弁済される場合がある。</span></p><p class=\"q-exp-choice-note\">劣後社債は、発行会社が破綻したときなどに、一般の債務より後に元本や利息が支払われる社債です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">転換社債は、一定条件で株式に転換できる社債である。</span></p><p class=\"q-exp-choice-note\">転換社債は、あらかじめ決められた転換価額で、発行会社の株式に転換することができる社債です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">社債は、金融商品取引法上の有価証券に該当する。</span></p><p class=\"q-exp-choice-note\">社債（社債券）は、金融商品取引法第2条で有価証券として列挙されている代表的なものです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>社債のリスクと利回り「劣後社債＝リスク高・利回り高め」「転換社債＝転換権あり・利率低め」と比べて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;普通社債;転換社債;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1468/index.html"
@@ -19826,8 +19826,8 @@ const PRACTICE_QUESTIONS = {
         "インサイダー取引は、金商法上の不公正取引の一類型である。"
       ],
       "ans": 2,
-      "exp": "未公開≠適時開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>未公開重要事実は状態、適時開示は公表制度です。「常に完全同一」とは言えません。第1377問・第1015問・第1441問と合わせ、未公開重要事実→適時開示→インサイダーの流れを矢印3段で書いてください。（3）「未公開重要事実と適時開示は、常に完全に同一の制度である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「未公開重要事実は、まだ公表されていない重要事実である」について、まだ公表されていない重要事実である点は、未公開重要事実の定義そのものです。第1377問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「インサイダー取引は、未公開重要事実を知りながら行う取引である」について、未公開重要事実を知りながら行う取引である点も、第1015問と接続する正しい記述です。インサイダー取引の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「適時開示により公表された事実は、原則未公開重要事実には該当しない」について、適時開示により公表された事実は原則未公開重要事実に該当しない点も、第1016問と整合する正しい記述です。公表前後の区別として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「インサイダー取引は、金商法上の不公正取引の一類型である」について、金商法上の不公正取引の一類型である点も、第1023問・第1030問と接続する正しい記述です。不公正取引類型として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "未公開重要事実と適時開示は別物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>未公開重要事実と適時開示は別物。</strong><br>未公開重要事実は、まだ公表されていない重要な事実という「情報」の概念、適時開示は、上場会社が重要な情報を公表するための「制度」で、同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。重要な事実は、適時開示によってTDnetで公表されると、未公開重要事実ではなくなります。つまり、適時開示は未公開重要事実を「公表された事実」に変える手続きの一つで、両者は関係しますが別のものです。インサイダー取引規制は、会社関係者などが公表前の重要事実を知って売買することを禁止するもので、金商法の不公正取引の規制の一つです。違反すると刑事罰や課徴金の対象となります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">未公開重要事実は、まだ公表されていない重要事実である。</span></p><p class=\"q-exp-choice-note\">未公開重要事実は、投資判断に著しい影響を与える重要事実のうち、まだ公表されていないものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">インサイダー取引は、未公開重要事実を知りながら行う取引である。</span></p><p class=\"q-exp-choice-note\">インサイダー取引は、会社関係者などが未公開重要事実を知りながら、公表前に株式などを売買することです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">適時開示により公表された事実は、原則未公開重要事実には該当しない。</span></p><p class=\"q-exp-choice-note\">重要事実が適時開示によりTDnetで公表されると、それはもはや未公開重要事実にはあたりません。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">インサイダー取引は、金商法上の不公正取引の一類型である。</span></p><p class=\"q-exp-choice-note\">インサイダー取引は、相場操縦や風説の流布などとならぶ、金融商品取引法上の不公正取引の一つです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「未公開重要事実＝情報」「適時開示＝公表の制度」。TDnetで公表されれば、インサイダー規制の対象外になります。</p></section>\n    </div>",
       "tags": "一種;五肢;未公開重要事実;インサイダー;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1469/index.html"
@@ -19846,8 +19846,8 @@ const PRACTICE_QUESTIONS = {
         "オプション取引は、先物取引と常に完全に同一である。"
       ],
       "ans": 1,
-      "exp": "先物＝義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先物は義務、オプションは権利です。三者同一・義務のみ等はいずれも誤りです。第1456問・第1453問・第1459問と合わせ、先物／オプション／スワップを1行ずつ声に出して説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「先物取引とオプション取引は、常に完全に同一の取引である」について、先物は売買義務、オプションは権利行使の選択権であり、取引構造が異なります。「完全同一」とする記述は誤りです。第1456問・第1453問と区別します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「オプション取引は、常に売買の義務のみを生じ、権利は生じない」について、オプション取引は権利を買う取引であり、義務のみを生じるわけではありません。「義務のみ」とする記述は、第1453問の論点と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「先物取引は、権利のみを表示する有価証券の売買である」について、先物取引はデリバティブ取引であり、権利のみを表示する有価証券の売買ではありません。「先物＝権利証券」とする記述は、金融先物論点とも矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「オプション取引は、先物取引と常に完全に同一である」について、先物とオプションは原資産・満期・証拠金等に共通点はあっても、義務か権利かが本質的に異なります。「常に同一」とする記述は誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "先物は双方が売買の義務を負う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先物は双方が売買の義務を負う。</strong><br>先物取引は、将来の決められた期日に、あらかじめ決めた価格で原資産を売買することを約束する取引で、買い手と売り手の双方が売買の義務を負います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。先物取引では、期日までに反対売買をして差額を決済するか、期日まで持ち続けて最終決済を行います。どちらにしても、相場が不利に動いた場合の損失を避けることはできません。オプション取引は、売買する「権利」を取引するもので、買い手は権利を行使するかどうかを選べます。義務を負うのは、権利を行使されたときに応じなければならないオプションの売り手です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">先物取引とオプション取引は、常に完全に同一の取引である。</span></p><p class=\"q-exp-choice-note\">先物取引は双方が売買の義務を負う取引、オプション取引は売買する権利を取引するもので、同一の取引ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">オプション取引は、常に売買の義務のみを生じ、権利は生じない。</span></p><p class=\"q-exp-choice-note\">オプションの買い手は売買する権利を持ち、行使するかどうかを選べます。義務だけが生じるとする点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">先物取引は、権利のみを表示する有価証券の売買である。</span></p><p class=\"q-exp-choice-note\">先物取引は将来の売買を約束する取引で、双方が義務を負います。権利だけを表示する有価証券の売買ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">オプション取引は、先物取引と常に完全に同一である。</span></p><p class=\"q-exp-choice-note\">オプション取引は権利の取引で、買い手は権利を放棄することもできるため、先物取引とは仕組みが異なります。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「先物＝双方が義務」「オプション＝買い手は権利・売り手は義務」と、当事者ごとに整理しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;先物取引;オプション取引;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1470/index.html"
@@ -19857,14 +19857,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1471,
       "field": "fil",
-      "text": "有価証券とは、経済価値の分配又は償還を目的とする権利を表示した証券である。",
+      "text": "金融商品取引法は、規制の対象となる有価証券の種類を、株券・社債券・投資信託の受益証券などとして列挙している。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "有価証券＝金商法の中心。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有価証券は金商法の中心概念です。届出書（第1438問）・有報（第1462問）の前提として整理します。第1438問・第1080問・第1390問と合わせ、有価証券→株式／社債／投信の包含関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金商法は有価証券の種類を列挙する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金商法は有価証券の種類を列挙する。</strong><br>金融商品取引法は、有価証券を抽象的な言葉で定義するのではなく、第2条で株券・社債券・国債証券・投資信託の受益証券などの種類を具体的に列挙する方法で定めています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。第2条第1項には、国債証券、地方債証券、社債券、株券、新株予約権証券、投資信託や投資法人の証券などが並んでいます。第2条第2項では、信託受益権やファンドの持分などを、券面がなくても有価証券とみなしています（みなし有価証券）。このように列挙する方法をとることで、どの商品が金商法の規制を受けるのかが明確になります。新しい商品が登場した場合は、法令の改正によって範囲が広げられてきました。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金商法の有価証券は「第2条第1項（券面のある有価証券など）」と「第2条第2項（みなし有価証券）」の列挙で決まります。</p></section>\n    </div>",
       "tags": "一種;〇×;有価証券;基本;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1471/index.html"
@@ -19874,15 +19874,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1472,
       "field": "products",
-      "text": "有価証券派生商品とは、有価証券の価格等を原資産とするデリバティブ商品である。",
+      "text": "有価証券関連デリバティブ取引とは、有価証券の価格や有価証券指数などを原資産とするデリバティブ取引である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "派生＝原資産が有価証券。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>有価証券派生商品は原資産が有価証券のデリバです。先物（第1456問）・オプション（第1453問）と接続します。第1343問・第1453問・第1464問と合わせ、有価証券→派生商品→先物／オプションの包含図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;有価証券派生商品;デリバ;standard",
+      "exp": "有価証券関連デリバティブ＝一種外務員の範囲。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>有価証券関連デリバティブ＝一種外務員の範囲。</strong><br>有価証券関連デリバティブ取引とは、有価証券の価格や株価指数などの有価証券指数を原資産とする先物・オプション・スワップなどの取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。代表的なものは、日経225先物・TOPIX先物などの株価指数先物、日経225オプション、長期国債先物、個別の株式を対象とする有価証券オプション（個別株オプション）です。これらはレバレッジが大きく、損失が証拠金を超えることもある取引のため、勧誘には特別なルールがあります。日本証券業協会の規則では、顧客と取引を始める前に、リスクを説明して確認書を受け入れることなどが求められています。二種外務員はこの取引を扱えません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>有価証券関連デリバティブの勧誘では「事前のリスク説明と確認書の受入れ」が必要。扱えるのは一種外務員だけです。</p></section>\n    </div>",
+      "tags": "一種;〇×;有価証券関連デリバティブ;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1472/index.html"
     },
@@ -19897,8 +19897,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受渡＝代金・証券の引渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受渡は決済の実行です。約定（第1465問）・バックオフィス（第1476問）の後段として整理します。第1375問・第1465問・第1476問と合わせ、委託→約定→受渡の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受渡で代金と証券を交換する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受渡で代金と証券を交換する。</strong><br>受渡とは、約定した取引について、売り手が有価証券を、買い手が代金を相手に引き渡し、売買を決済することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。受渡の際、取引所の売買では清算機関が売り手と買い手の間に入り、決済を保証しています。そのため、取引の相手が誰であっても、顧客は約束どおりに代金や株式を受け取ることができます。株式の受渡は振替口座の記録の書き換えで行われます。顧客が株式を売った場合、売却代金は受渡日に証券口座に入金され、その後に出金できるようになります。株式を買った場合、受渡日までに代金を入金しておく必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡日に「売った代金が入金される」「買った代金を支払う」。顧客の資金計画に関わる大切な日です。</p></section>\n    </div>",
       "tags": "一種;〇×;受渡;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1473/index.html"
@@ -19914,8 +19914,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "届出＝犯収法義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>疑わしい取引の届出は犯収法の義務です。本人確認（第1466問）・記録保存（第1475問）とセットで整理します。第1160問・第1475問・第1466問と合わせ、犯収法の義務（確認→保存→届出）を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "疑わしい取引は行政庁へ届け出る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>疑わしい取引は行政庁へ届け出る。</strong><br>疑わしい取引の届出とは、犯罪収益移転防止法にもとづき、取引で受け取った財産が犯罪による収益である疑いがある場合などに、証券会社などの特定事業者が行政庁に届け出る制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。届け出るかどうかは、取引時確認の結果や取引の態様、国が公表する犯罪収益移転危険度調査書の内容などを考慮して判断します。金融庁は、疑わしい取引の参考事例を公表しています。届け出られた情報は、警察庁の犯罪収益移転防止対策室（JAFIC）に集められて分析され、捜査などに活用されます。届出を行ったことや、行おうとしていることを顧客などに漏らしてはいけません。届出は義務であり、任意ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>届出の判断材料「取引時確認の結果」「取引の態様」「犯罪収益移転危険度調査書」と、届出情報の集約先「JAFIC」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;疑わしい取引の届出;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1474/index.html"
@@ -19931,8 +19931,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "記録保存＝犯収法義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>記録保存は犯収法の義務です。取引時確認（第1154問）・疑わしい取引の届出（第1474問）とセットで整理します。第1160問・第1154問・第1474問と合わせ、犯収法の義務（確認→保存→届出）を矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "確認記録・取引記録は7年保存。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>確認記録・取引記録は7年保存。</strong><br>記録保存とは、犯罪収益移転防止法にもとづき、取引時確認をした内容の確認記録と、取引の内容の取引記録を作成し、それぞれ7年間保存することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。確認記録には、本人特定事項、取引の目的、職業、確認に用いた書類の名称や番号などを記録し、取引関係が終了した日などから7年間保存します。取引記録は、取引が行われた日から7年間保存します。記録を残しておくことで、後になって捜査機関が資金の流れを調べる必要が生じたときに、誰がいつどのような取引をしたのかをたどることができます。記録を作成・保存しなかった場合は、行政上の処分の対象となります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>確認記録に記録する事項「本人特定事項」「取引の目的」「職業」「確認書類の名称・番号」と、保存期間7年を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;記録保存;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1475/index.html"
@@ -19948,8 +19948,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "バック＝事務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>バックオフィスは事務部門です。フロント（第1366問）・ミドルオフィスと区別します。第1366問・第1370問と合わせ、外務員の業務がフロントに位置づく理由を30秒で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "バックオフィス＝決済と記帳の部門。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>バックオフィス＝決済と記帳の部門。</strong><br>バックオフィスとは、証券会社で、取引の受渡・決済、記帳、顧客の口座や資産の管理などの事務を担う部門です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。バックオフィスは、取引の記録を正確に残し、受渡日に代金と有価証券を確実にやりとりし、顧客に交付する報告書を作成するなど、取引を最後まで正しく完了させる役割を担います。バックオフィスが営業部門から独立して事務を行うことで、営業担当者が勝手に取引の記録を書き換えたり、顧客の資産を流用したりすることを防いでいます。事務の正確さは、顧客の資産を守るうえで欠かせません。迅速さと正確さの両方が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>バックオフィスの役割は「取引を正しく完了させること」と「営業からの独立による不正防止」。顧客資産を守る土台です。</p></section>\n    </div>",
       "tags": "一種;〇×;バックオフィス;業務体制;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1476/index.html"
@@ -19965,8 +19965,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "スワップ＝支払交換。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スワップは金利・通貨等の交換取引です。先物（第1456問）・オプション（第1453問）と並ぶデリバ類型として整理します。第1056問・第1470問と合わせ、先物／オプション／スワップを原資産・構造で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "スワップ＝金銭の支払いを交換する取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スワップ＝金銭の支払いを交換する取引。</strong><br>スワップ取引とは、当事者どうしがあらかじめ決めた条件にもとづき、金利や為替など異なる指標に連動する金銭の支払いを、互いに交換する取引です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金利スワップでは、たとえばA社が固定金利を支払い、B社が変動金利を支払うことを約束します。通常、元本そのものはやりとりせず、元本をもとに計算した金利の部分だけを交換します（想定元本）。通貨スワップでは、異なる通貨の元本や金利を交換し、外貨建ての借入れなどの為替リスクを抑えることができます。スワップ取引は主に金融機関どうしの店頭取引で行われ、金商法では店頭デリバティブ取引として規制されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金利スワップは「想定元本にもとづき金利だけを交換（元本は交換しない）」。通貨スワップとの違いを押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;スワップ;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1477/index.html"
@@ -19982,11 +19982,11 @@ const PRACTICE_QUESTIONS = {
         "値洗いと併せてリスク管理に関与する。",
         "信用取引の保証金と、常に完全に同一の制度である。",
         "必要証拠金が算定される。",
-        "預託金制度と関連する。"
+        "証拠金は、一定の有価証券で代用できる場合がある。"
       ],
       "ans": 2,
-      "exp": "証拠金≠保証金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>証拠金（デリバ）と保証金（信用）は目的・制度が異なります。混同しないことが重要です。第1452問・第1413問・第1096問と合わせ、証拠金／保証金／預託金を目的別3行表にしてください。（3）「信用取引の保証金と、常に完全に同一の制度である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「取引の担保として預託される金銭等である」について、取引の担保として預託される金銭等である点は、証拠金の基本そのものです。第1452問と整合する正しい理解であり、デリバ取引の担保として試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「値洗いと併せてリスク管理に関与する」について、値洗いと併せてリスク管理に関与する点も、第1351問と整合する正しい記述です。日次精算とセットでデリバのリスク管理として正しい理解として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「必要証拠金が算定される」について、必要証拠金が算定される点も、デリバ取引の実務として正しい記述です。維持率・追証の論点と接続する正しい理解として、一種試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「預託金制度と関連する」について、預託金制度と関連する点も、第1096問の預託金論点と接続する正しい記述です。顧客資産保全・デリバ担保の文脈で正しい理解として、試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "証拠金と信用取引の保証金は別の制度。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証拠金と信用取引の保証金は別の制度。</strong><br>デリバティブ取引の証拠金は先物・オプション取引の担保、信用取引の委託保証金は資金や株式を借りて行う信用取引の担保で、対象となる取引も計算の方法も異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。信用取引の委託保証金は、約定代金の30％以上かつ30万円以上と決められています。一方、上場デリバティブ取引の証拠金は、清算機関が相場の変動のリスクをもとに算出する方法（VaR方式）で計算されます。どちらも取引の担保であり、現金のほか有価証券で代用できる場合がある点は共通していますが、同一の制度ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">取引の担保として預託される金銭等である。</span></p><p class=\"q-exp-choice-note\">デリバティブ取引の証拠金は、将来の損失の支払いを確実にするための担保として差し入れる金銭などです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">値洗いと併せてリスク管理に関与する。</span></p><p class=\"q-exp-choice-note\">毎日の値洗いで損益が計算され、証拠金が不足すれば追加の差入れが必要になるなど、リスク管理に関わります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">必要証拠金が算定される。</span></p><p class=\"q-exp-choice-note\">上場デリバティブ取引の必要な証拠金の額は、清算機関が相場の変動リスクをもとに算出します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">証拠金は、一定の有価証券で代用できる場合がある。</span></p><p class=\"q-exp-choice-note\">デリバティブ取引の証拠金は、現金のほか、国債や上場株式などの一定の有価証券で代用できる場合があります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「信用取引の委託保証金＝30％・30万円」「デリバティブの証拠金＝清算機関がリスクをもとに算出」と、計算方法の違いで区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;証拠金;保証金;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1478/index.html"
@@ -19999,14 +19999,14 @@ const PRACTICE_QUESTIONS = {
       "text": "顧客本位の業務運営に関する次の記述のうち、誤っているものはどれか。",
       "opts": [
         "顧客の最善の利益を最優先に考えて業務を行う考え方である。",
-        "日本証券業協会が求める業務運営の基本方針の一つである。",
+        "金融庁が策定した「顧客本位の業務運営に関する原則」にもとづく考え方である。",
         "投資結果について業者が元本を保証することを意味する。",
         "顧客の利益保護の理念と関連する。",
         "適合性の原則等と併存する考え方である。"
       ],
       "ans": 2,
-      "exp": "顧客本位≠元本保証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客本位は業務方針です。元本保証を意味するものではありません。第1386問・第1065問・第1133問と合わせ、顧客本位→顧客利益保護→適合性の流れを矢印3段で書いてください。（3）「投資結果について業者が元本を保証することを意味する」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「顧客の最善の利益を最優先に考えて業務を行う考え方である」について、顧客の最善の利益を最優先に考えて業務を行う考え方である点は、顧客本位の定義そのものです。第1386問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「日本証券業協会が求める業務運営の基本方針の一つである」について、日本証券業協会が求める業務運営の基本方針の一つである点も、第1054問と接続する正しい記述です。日証協の位置づけとして正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「顧客の利益保護の理念と関連する」について、顧客の利益保護の理念と関連する点も、第1065問と整合する正しい記述です。基本理念としての関係を正しく理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「適合性の原則等と併存する考え方である」について、適合性の原則等と併存する考え方である点も、第1133問と接続する正しい記述です。勧誘・販売規則の柱として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "顧客本位は元本保証を意味しない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客本位は元本保証を意味しない。</strong><br>顧客本位の業務運営は、顧客の最善の利益を考えて業務を行うという考え方で、投資の結果について業者が元本を保証することを意味するものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。顧客本位の業務運営で求められているのは、顧客にふさわしい商品の提案、手数料などのわかりやすい説明、利益相反の適切な管理など、業務の進め方の質を高めることです。運用の成果を約束するものではありません。そもそも金商法は、業者が顧客に損失の補てんや利益の保証を約束することを禁止しています。顧客本位であることを理由に、損失を補てんすることも許されません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">顧客の最善の利益を最優先に考えて業務を行う考え方である。</span></p><p class=\"q-exp-choice-note\">顧客本位の業務運営は、顧客の最善の利益を考えて、誠実かつ公正に業務を行うという考え方です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">金融庁が策定した「顧客本位の業務運営に関する原則」にもとづく考え方である。</span></p><p class=\"q-exp-choice-note\">顧客本位の業務運営に関する原則は、金融庁が2017年に策定し、金融事業者に採用を求めているものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">顧客の利益保護の理念と関連する。</span></p><p class=\"q-exp-choice-note\">顧客本位の業務運営は、顧客の利益を守り、金融事業者が顧客から信頼されることを目指す理念です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">適合性の原則等と併存する考え方である。</span></p><p class=\"q-exp-choice-note\">顧客本位の業務運営は、適合性の原則や説明義務などの法令上のルールとあわせて実践される考え方です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客本位の業務運営は「業務の進め方の質」を高めるもの。損失の補てんや利益の保証は、どんな理由でも禁止です。</p></section>\n    </div>",
       "tags": "一種;五肢;顧客本位の業務運営;コンプラ;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1479/index.html"
@@ -20025,8 +20025,8 @@ const PRACTICE_QUESTIONS = {
         "刑事罰・民事責任とは別の行政的制裁である。"
       ],
       "ans": 2,
-      "exp": "行政処分＝証券会社も対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>行政処分は証券会社等の金融商品取引業者にも適用されます。「銀行のみ」は誤りです。第1374問・第1401問と合わせ、犯収法違反→行政処分→刑事責任の関係を矢印3段で書いてください。（3）「行政処分は、銀行にのみ適用され証券会社には適用されない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「金融庁等が法令違反等に対し科す制裁措置である」について、金融庁等が法令違反等に対し科す制裁措置である点は、行政処分の定義そのものです。第1374問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「業務停止命令等が含まれる場合がある」について、業務停止命令等が含まれる場合がある点も、行政処分の典型類型として正しい記述です。監督制裁の実効性確保として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「登録取消し等の処分が含まれる場合がある」について、登録取消し等の処分が含まれる場合がある点も、行政処分の最重類型として正しい記述です。業者登録の取消は監督上の重大制裁として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「刑事罰・民事責任とは別の行政的制裁である」について、刑事罰・民事責任とは別の行政的制裁である点も、責任体系の整理として正しい記述です。三つの責任（刑事・民事・行政）を分ける正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "証券会社も行政処分の対象。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証券会社も行政処分の対象。</strong><br>行政処分は、銀行だけでなく、証券会社などの金融商品取引業者にも適用されます。金商法は、業者に違反があった場合に、金融庁などが処分を行えると定めています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。証券会社に対しては、業務改善命令、業務停止命令、登録の取消しなどの処分が行われることがあり、外務員個人に対しても、登録の取消しや職務の停止の処分があります。行政処分は、刑事罰や民事上の損害賠償責任とは別のものです。同じ違反について、会社が行政処分を受け、さらに役職員が刑事罰を受けることもあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">金融庁等が法令違反等に対し科す制裁措置である。</span></p><p class=\"q-exp-choice-note\">行政処分は、金融庁などが、業者の法令違反や不適切な業務運営に対して行う行政上の措置です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">業務停止命令等が含まれる場合がある。</span></p><p class=\"q-exp-choice-note\">金融商品取引業者に対する行政処分には、業務の全部または一部の停止を命じる業務停止命令が含まれます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">登録取消し等の処分が含まれる場合がある。</span></p><p class=\"q-exp-choice-note\">金融商品取引業者に対する行政処分には、業者としての登録そのものを取り消す登録の取消しが含まれます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">刑事罰・民事責任とは別の行政的制裁である。</span></p><p class=\"q-exp-choice-note\">行政処分は行政が行う措置であり、裁判所が科す刑事罰や、民事上の損害賠償責任とは別の制裁です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>処分の対象は「業者（業務改善・業務停止・登録取消し）」と「外務員（登録取消し・職務停止）」の両方です。</p></section>\n    </div>",
       "tags": "一種;五肢;行政処分;監督;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1480/index.html"
