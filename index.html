@@ -401,6 +401,17 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .mode-card-v2:hover{box-shadow:var(--sh2);border-color:var(--text2);transform:translateY(-1px);background:var(--bg3)}
 .mode-card-v2--preparing{opacity:.55;cursor:not-allowed;pointer-events:none}
 .mode-card-v2--preparing:hover{box-shadow:var(--sh);border-color:var(--border2);transform:none;background:#fff}
+/* 一種・二種タブ（問題を解くトップ） */
+.tier-tabs{display:flex;margin:0 0 12px;border:1.5px solid var(--border2);border-radius:var(--r2);overflow:hidden;background:#fff;box-shadow:var(--sh)}
+.tier-tab{flex:1;appearance:none;-webkit-appearance:none;border:0;background:#fff;padding:10px 8px;font:inherit;font-size:var(--fs-body);font-weight:700;color:var(--text2);cursor:pointer;min-height:52px;line-height:1.3;transition:background .15s,color .15s}
+.tier-tab+.tier-tab{border-left:1.5px solid var(--border2)}
+.tier-tab:hover{background:var(--bg3)}
+.tier-tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.tier-tab:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
+.tier-tab-sub{display:block;font-size:12px;font-weight:500;opacity:.85;margin-top:2px}
+.tier-panel{display:flex;flex-direction:column;gap:8px}
+.tier-panel[hidden]{display:none}
+.tier-panel-lead{font-size:var(--fs-sub);color:var(--text2);margin:0 0 2px;line-height:1.6}
 .mode-preparing-badge{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;color:var(--text3);background:var(--bg3);border:1px solid var(--border2);vertical-align:middle}
 .mode-num-v2{font-size:12px;font-family:var(--mono);color:var(--text3);flex-shrink:0;width:20px;text-align:center}
 .mode-body-v2{flex:1;min-width:0}
@@ -1564,11 +1575,11 @@ html.question-modes--no-past .past-chrome{display:none!important}
     </div>
 
     <!-- 一問一答 -->
-    <div class="page ichimon-chrome" id="page-ichimondou">
+    <div class="page" id="page-ichimondou">
       <nav class="breadcrumb" aria-label="パンくずリスト">
         <ol class="breadcrumb-list">
           <li class="breadcrumb-item"><a href="/" onclick="event.preventDefault();gotoPage('quiz-start')" title="トップ">トップ</a></li>
-          <li class="breadcrumb-item breadcrumb-current">一問一答</li>
+          <li class="breadcrumb-item breadcrumb-current" id="ichi-breadcrumb-label">一問一答</li>
         </ol>
       </nav>
       <div id="ichi-config" class="ichi-config">
@@ -1620,7 +1631,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
     </div>
 
     <!-- 一問一答スコア -->
-    <div class="page ichimon-chrome" id="page-ichimondou-score">
+    <div class="page" id="page-ichimondou-score">
       <nav class="breadcrumb" aria-label="パンくずリスト">
         <ol class="breadcrumb-list">
           <li class="breadcrumb-item"><a href="/" onclick="event.preventDefault();gotoPage('quiz-start')" title="トップ">トップ</a></li>
@@ -3248,7 +3259,8 @@ let ichiState = {
   fieldFilter: null,
   active: false,
   count: 10,
-  sessionResults: []
+  sessionResults: [],
+  tierId: null
 };
 
 function selectIchiField(el) {
@@ -3312,12 +3324,16 @@ function renderQuizStartOrigModes(){
   let numBase=1;
   const list=document.querySelector('.mode-list-v2');
   if(list){
-    numBase=Array.from(list.children).filter(function(el){
-      return el.id!=='orig-mode-cards' && el.offsetParent!==null;
-    }).length+1;
+    var before=[];
+    for(var el=list.firstElementChild; el && el.id!=='orig-mode-cards'; el=el.nextElementSibling) before.push(el);
+    numBase=before.filter(function(el){ return getComputedStyle(el).display!=='none'; }).length+1;
   }
   const cards=[];
   if(tiers.length>=2){
+    renderQuizStartTierTabs(wrap, tiers, numBase);
+    return;
+  }
+  if(false){
     tiers.forEach(function(t, idx){
       const preparing=!!t.preparing;
       const n=countPracticeForTier(t.id);
@@ -3355,6 +3371,105 @@ function renderQuizStartOrigModes(){
   }
   wrap.innerHTML=cards.join('');
 }
+/** 問題を解くトップ：一種・二種をタブで切り替え、各区分に「実践演習」「〇×一問一答」の入口カードを出す */
+var QUIZ_START_TIER_KEY='gm_quiz_start_tier';
+function getQuizStartTier(tiers){
+  var saved='';
+  try{ saved=localStorage.getItem(QUIZ_START_TIER_KEY)||''; }catch(e){}
+  var avail=tiers.filter(function(t){ return !t.preparing; });
+  var pick=avail.find(function(t){ return t.id===saved; });
+  return (pick||avail[0]||tiers[0]).id;
+}
+function sortTiersForTabs(tiers){
+  // 「一種 → 二種」の順に並べる（設定の並びが逆でも上位資格を左に）
+  return tiers.slice().sort(function(a,b){
+    var ra=/一種/.test(a.shortLabel||a.label||'')?0:1, rb=/一種/.test(b.shortLabel||b.label||'')?0:1;
+    return ra-rb;
+  });
+}
+function escTierAttr(s){ return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;'); }
+function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
+  var tiers=sortTiersForTabs(tiersRaw);
+  var current=getQuizStartTier(tiers);
+  var tabs=tiers.map(function(t){
+    var sel=t.id===current;
+    var label=t.shortLabel||t.label||t.id;
+    var n=countPracticeForTier(t.id);
+    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(t.id)+'"'
+      +' aria-selected="'+(sel?'true':'false')+'" aria-controls="tier-panel-'+escTierAttr(t.id)+'"'
+      +' tabindex="'+(sel?'0':'-1')+'"'+(t.preparing?' disabled':'')
+      +' onclick="selectQuizStartTier(\''+escTierAttr(t.id)+'\')" onkeydown="onTierTabKey(event)">'
+      +label+'外務員<span class="tier-tab-sub">'+(t.preparing?'準備中':formatQuizCountJa(n)+'問')+'</span></button>';
+  }).join('');
+  var panels=tiers.map(function(t){
+    var sel=t.id===current;
+    var id=escTierAttr(t.id);
+    var label=t.shortLabel||t.label||'';
+    var n=countPracticeForTier(t.id);
+    var m=countTierMarubatsu(t.id);
+    var preparing=!!t.preparing;
+    var practiceCard=preparing
+      ? '<div class="mode-card-v2 mode-card-v2--preparing"><div class="mode-num-v2">'+String(numBase).padStart(2,'0')+'</div><div class="mode-body-v2"><div class="mode-purpose-v2">準備中（近日公開予定）</div><div class="mode-title-v2">実践演習<span class="mode-preparing-badge">準備中</span></div></div><div class="mode-arrow-v2">›</div></div>'
+      : '<div class="mode-card-v2" role="button" tabindex="0" onclick="openOrigTier(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openOrigTier(\''+id+'\')}">'
+        +'<div class="mode-num-v2">'+String(numBase).padStart(2,'0')+'</div>'
+        +'<div class="mode-body-v2"><div class="mode-purpose-v2">本番形式（〇×＋五肢選択）で実力を測りたい（'+formatQuizCountJa(n)+'問）</div>'
+        +'<div class="mode-title-v2">実践演習（'+label+'）</div></div>'
+        +'<div class="mode-arrow-v2">›</div></div>';
+    var ichiCard=(preparing||m===0)
+      ? ''
+      : '<div class="mode-card-v2" role="button" tabindex="0" onclick="startTierIchimondou(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();startTierIchimondou(\''+id+'\')}">'
+        +'<div class="mode-num-v2">'+String(numBase+1).padStart(2,'0')+'</div>'
+        +'<div class="mode-body-v2"><div class="mode-purpose-v2">1問ずつ〇×で答えて、すぐ解説を読みたい（'+formatQuizCountJa(m)+'問）</div>'
+        +'<div class="mode-title-v2">〇×一問一答（'+label+'）</div></div>'
+        +'<div class="mode-arrow-v2">›</div></div>';
+    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
+      +practiceCard+ichiCard+'</div>';
+  }).join('');
+  wrap.innerHTML='<div class="tier-tabs" role="tablist" aria-label="試験の区分">'+tabs+'</div>'+panels;
+}
+function selectQuizStartTier(tierId){
+  try{ localStorage.setItem(QUIZ_START_TIER_KEY, tierId); }catch(e){}
+  document.querySelectorAll('#orig-mode-cards .tier-tab').forEach(function(b){
+    var on=b.id==='tier-tab-'+tierId;
+    b.setAttribute('aria-selected', on?'true':'false');
+    b.tabIndex=on?0:-1;
+  });
+  document.querySelectorAll('#orig-mode-cards .tier-panel').forEach(function(p){
+    p.hidden=p.id!=='tier-panel-'+tierId;
+  });
+}
+function onTierTabKey(ev){
+  if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight') return;
+  var tabs=Array.from(document.querySelectorAll('#orig-mode-cards .tier-tab:not([disabled])'));
+  var i=tabs.indexOf(ev.currentTarget);
+  if(i<0) return;
+  ev.preventDefault();
+  var next=tabs[(i+(ev.key==='ArrowRight'?1:tabs.length-1))%tabs.length];
+  next.focus();
+  selectQuizStartTier(next.id.replace(/^tier-tab-/,''));
+}
+function updateIchiTierLabels(){
+  var tier=ichiState.tierId?getPracticeTierById(ichiState.tierId):null;
+  var label=tier?('〇×一問一答（'+(tier.shortLabel||tier.label||'')+'）'):'一問一答';
+  var bc=document.getElementById('ichi-breadcrumb-label');
+  if(bc) bc.textContent=label;
+  if(typeof PAGE_TITLES!=='undefined'&&PAGE_TITLES){ PAGE_TITLES.ichimondou=label; PAGE_TITLES['ichimondou-score']=label+'・結果'; }
+}
+/** 区分（一種・二種）の実践演習〇×問題で一問一答を始める */
+function startTierIchimondou(tierId){
+  ichiState.tierId=tierId;
+  try{ localStorage.setItem(QUIZ_START_TIER_KEY, tierId); }catch(e){}
+  updateIchiTierLabels();
+  ichiState.active=false;
+  ichiState.sourcePool=[];
+  ichiState.questions=[];
+  ichiState.idx=0;
+  ichiState.score=0;
+  ichiState.attempts=0;
+  ichiState.answered=false;
+  gotoPage('ichimondou');
+  syncIchiPageVisibility();
+}
 window.updateQuizStartModeStats = updateQuizStartModeStats;
 
 /** 過去問（BASE_QUESTIONS / QUESTIONS）と実践演習を id で重複除去して合体（一問一答・ブックマーク等で共通利用） */
@@ -3390,7 +3505,37 @@ function isIchiConvertibleQuestion(q) {
   return true;
 }
 
+/** 区分（一種・二種）の実践演習〇×問題を、一問一答の出題データに変換 */
+function buildTierMarubatsuIchiPool(tierId, fieldFilter) {
+  const items = collectPracticeQuestionsFlat().filter(function (q) {
+    if (!q || q.qtype !== 'marubatsu') return false;
+    if (practiceQuestionTier(q) !== tierId) return false;
+    if (fieldFilter && q.field !== fieldFilter) return false;
+    const a = Number(q.ans);
+    return Array.isArray(q.opts) && q.opts.length === 2 && (a === 0 || a === 1);
+  }).map(function (q) {
+    return {
+      _fromIchimondouCsv: true,
+      id: q.id,
+      field: q.field,
+      statement: String(q.text || '').trim(),
+      correctAnswer: Number(q.ans) === 0,
+      exp: q.exp || '',
+      expHtml: q.expHtml || '',
+      publicPath: q.publicPath || '',
+      level: 1,
+    };
+  });
+  return shuffleArray(items);
+}
+function countTierMarubatsu(tierId) {
+  return collectPracticeQuestionsFlat().filter(function (q) {
+    return q && q.qtype === 'marubatsu' && practiceQuestionTier(q) === tierId;
+  }).length;
+}
+
 function buildIchiSourcePool(fieldFilter) {
+  if (ichiState.tierId) return buildTierMarubatsuIchiPool(ichiState.tierId, fieldFilter);
   if (typeof ICHIMONDOU_ROWS !== 'undefined' && Array.isArray(ICHIMONDOU_ROWS) && ICHIMONDOU_ROWS.length) {
     let rows = ICHIMONDOU_ROWS;
     if (fieldFilter) rows = rows.filter(function (r) { return r.field === fieldFilter; });
@@ -3562,6 +3707,7 @@ function ensureIchiQuestionAt(idx) {
         statement: base.statement,
         correctAnswer: base.correctAnswer,
         exp: base.exp,
+        expHtml: base.expHtml || '',
         publicPath: base.publicPath,
         level: base.level,
         ans: null,
@@ -3862,7 +4008,11 @@ function answerIchi(userAnswer) {
   badge.className = 'ichi-result-badge ' + (correct ? 'ok' : 'ng');
   badge.textContent = correct ? '✓ 正解' : '✗ 不正解';
   badge.textContent += '　（' + (q.correctAnswer ? '正解は○' : '正解は×') + '）';
-  exp.textContent = adaptExplanationForIchimondou(q.exp || '');
+  if (q.expHtml) {
+    exp.innerHTML = '<div class="exp-v2">' + q.expHtml + '</div>';
+  } else {
+    exp.textContent = adaptExplanationForIchimondou(q.exp || '');
+  }
   const resultBox = document.getElementById('ichi-result');
   resultBox.className = 'ichi-result show ' + (correct ? 'ok' : 'ng');
   document.getElementById('ichi-next-btn').className = 'ichi-next-btn show';
@@ -3932,7 +4082,7 @@ function shareIchiResultToX(){
 }
 
 function gotoPage(id, opts){
-  if(typeof ichimonModeEnabled==='function' && !ichimonModeEnabled() && (id==='ichimondou'||id==='ichimondou-score')){ id='quiz-start'; }
+  if(typeof ichimonModeEnabled==='function' && !ichimonModeEnabled() && !ichiState.tierId && (id==='ichimondou'||id==='ichimondou-score')){ id='quiz-start'; }
   if(typeof pastModeEnabled==='function' && !pastModeEnabled() && (id==='past-config'||(id==='quiz'&&quizState.mode==='past')||(id==='score'&&quizState.mode==='past'))){ id='orig'; }
   if(id==='ichimondou') syncIchiPageVisibility();
   if(id!=='quiz') showNextBtn(false, null);
@@ -4315,9 +4465,10 @@ function getPracticePreset(){
 }
 function practiceQuestionTier(q){
   if(!q) return '';
-  var tags=String(q.tags||'');
-  if(/二種/.test(tags)) return 'tier2';
-  if(/一種/.test(tags)) return 'tier1';
+  // タグは「一種;〇×;論点…」形式。論点名に「二種外務員」等が入ることがあるため、区分は完全一致のタグで判定する
+  var tagList=String(q.tags||'').split(/[;；,、\s]+/);
+  if(tagList.indexOf('一種')>=0) return 'tier1';
+  if(tagList.indexOf('二種')>=0) return 'tier2';
   var num=Number(q.num);
   if(Number.isFinite(num)&&num>0) return num>=1000?'tier1':'tier2';
   return '';
@@ -7596,10 +7747,11 @@ function injectQuizStartEnhancements(){
   // 弱点モードカード（ロック状態 or 解放状態）
   const weakCard=document.createElement('div');
   weakCard.id='weak-mode-inject';
+  const weakNum=nextModeCardNum(modeList);
   if(unlocked){
     weakCard.innerHTML=`
     <div class="mode-card-v2" onclick="openWeakMode()">
-      <div class="mode-num-v2">04</div>
+      <div class="mode-num-v2">${weakNum}</div>
       <div class="mode-body-v2">
         <div class="mode-purpose-v2">苦手な問題を集中的に克服したい</div>
         <div class="mode-title-v2">弱点集中対策</div>
@@ -7609,7 +7761,7 @@ function injectQuizStartEnhancements(){
   } else {
     weakCard.innerHTML=`
     <div class="mode-card-v2" style="opacity:.55;cursor:not-allowed;pointer-events:none;position:relative">
-      <div class="mode-num-v2" style="color:var(--text3)">04</div>
+      <div class="mode-num-v2" style="color:var(--text3)">${weakNum}</div>
       <div class="mode-body-v2">
         <div class="mode-purpose-v2" style="display:flex;align-items:center;gap:5px">
           <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="10" height="8" rx="2"/><path d="M5 7V5a3 3 0 016 0v2"/></svg>
@@ -7630,8 +7782,13 @@ function injectQuizStartEnhancements(){
   }
 }
 
+function isModeNumCounted(el){
+  if(el.closest('.tier-panel[hidden]')) return false;
+  var card=el.closest('.mode-card-v2')||el;
+  return getComputedStyle(card).display!=='none';
+}
 function nextModeCardNum(modeList){
-  return String(modeList.querySelectorAll('.mode-num-v2').length+1).padStart(2,'0');
+  return String(Array.from(modeList.querySelectorAll('.mode-num-v2')).filter(isModeNumCounted).length+1).padStart(2,'0');
 }
 
 function getCoursePromoConfig(){
