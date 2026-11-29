@@ -4894,6 +4894,11 @@ def build_choice_commentary(
 
 
 def build_explanation_html(page: dict, row: dict) -> str:
+    # 実践演習の解説 v2（data/practice_explanations_v2 で手書き済みの行）は専用レイアウト
+    from tools.practice_explanations_v2 import build_v2_explanation_html, is_v2_row
+
+    if is_v2_row(row):
+        return build_v2_explanation_html(row)
     base = norm(row.get("explanation")) or "（解説は未入力です。）"
     if page.get("is_invalidated") or page.get("correct") is None:
         return f'<div class="q-exp"><p>{text_to_html(base)}</p></div>'

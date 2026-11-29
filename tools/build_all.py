@@ -55,6 +55,7 @@ def main() -> int:
     run([py, "tools/validate_guide_exam_facts.py", "--skip-greenfield-pending"])
     run([py, "tools/validate_guide_law_facts.py", "--skip-greenfield-pending"])
     run([py, "tools/validate_question_explanations.py"])
+    run([py, "tools/practice_explanations_v2.py", "audit"])
     run([py, "tools/generate_brand_assets.py"])
     run([py, "tools/apply_site_config.py"])
     run([py, "tools/csv_to_exam_site_past_js.py"])
