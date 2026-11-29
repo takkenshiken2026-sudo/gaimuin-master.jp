@@ -412,6 +412,21 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .tier-panel{display:flex;flex-direction:column;gap:8px}
 .tier-panel[hidden]{display:none}
 .tier-panel-lead{font-size:var(--fs-sub);color:var(--text2);margin:0 0 2px;line-height:1.6}
+/* 区分カラー：一種＝青／二種＝緑（タブ・入口カード・演習設定で共通） */
+[data-tier="tier1"]{--tier:#1f4fa8;--tier-soft:#eef3fc;--tier-border:#b9cbee}
+[data-tier="tier2"]{--tier:#0f7a5c;--tier-soft:#ebf7f2;--tier-border:#a9dcc8}
+.tier-tab[data-tier]{color:var(--tier);box-shadow:inset 0 4px 0 var(--tier)}
+.tier-tab[data-tier]:hover{background:var(--tier-soft)}
+.tier-tab[data-tier][aria-selected="true"]{background:var(--tier);color:#fff;box-shadow:none}
+.tier-tab[data-tier]:focus-visible{outline-color:var(--tier)}
+.tier-panel[data-tier] .mode-card-v2:not(.mode-card-v2--preparing){border-color:var(--tier-border);border-left:5px solid var(--tier);background:var(--tier-soft)}
+.tier-panel[data-tier] .mode-card-v2:not(.mode-card-v2--preparing):hover{border-color:var(--tier);border-left-color:var(--tier);background:#fff}
+.tier-panel[data-tier] .mode-num-v2,.tier-panel[data-tier] .mode-arrow-v2{color:var(--tier)}
+.tier-badge{display:inline-block;margin-right:8px;padding:2px 9px;border-radius:999px;background:var(--tier,var(--ink));color:#fff;font-size:12px;font-weight:700;line-height:1.5;vertical-align:2px}
+.chip[data-tier]{color:var(--tier);border-color:var(--tier-border)}
+.chip[data-tier]:hover{background:var(--tier-soft);border-color:var(--tier)}
+.chip[data-tier].on{background:var(--tier);border-color:var(--tier);color:#fff}
+#orig-page-title[data-tier]{border-left:5px solid var(--tier);padding-left:10px}
 .mode-preparing-badge{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;color:var(--text3);background:var(--bg3);border:1px solid var(--border2);vertical-align:middle}
 .mode-num-v2{font-size:12px;font-family:var(--mono);color:var(--text3);flex-shrink:0;width:20px;text-align:center}
 .mode-body-v2{flex:1;min-width:0}
@@ -3395,7 +3410,7 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
     var sel=t.id===current;
     var label=t.shortLabel||t.label||t.id;
     var n=countPracticeForTier(t.id);
-    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(t.id)+'"'
+    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(t.id)+'" data-tier="'+escTierAttr(t.id)+'"'
       +' aria-selected="'+(sel?'true':'false')+'" aria-controls="tier-panel-'+escTierAttr(t.id)+'"'
       +' tabindex="'+(sel?'0':'-1')+'"'+(t.preparing?' disabled':'')
       +' onclick="selectQuizStartTier(\''+escTierAttr(t.id)+'\')" onkeydown="onTierTabKey(event)">'
@@ -3413,16 +3428,16 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
       : '<div class="mode-card-v2" role="button" tabindex="0" onclick="openOrigTier(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openOrigTier(\''+id+'\')}">'
         +'<div class="mode-num-v2">'+String(numBase).padStart(2,'0')+'</div>'
         +'<div class="mode-body-v2"><div class="mode-purpose-v2">本番形式（〇×＋五肢選択）で実力を測りたい（'+formatQuizCountJa(n)+'問）</div>'
-        +'<div class="mode-title-v2">実践演習（'+label+'）</div></div>'
+        +'<div class="mode-title-v2"><span class="tier-badge">'+label+'</span>実践演習</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
     var ichiCard=(preparing||m===0)
       ? ''
       : '<div class="mode-card-v2" role="button" tabindex="0" onclick="startTierIchimondou(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();startTierIchimondou(\''+id+'\')}">'
         +'<div class="mode-num-v2">'+String(numBase+1).padStart(2,'0')+'</div>'
         +'<div class="mode-body-v2"><div class="mode-purpose-v2">1問ずつ〇×で答えて、すぐ解説を読みたい（'+formatQuizCountJa(m)+'問）</div>'
-        +'<div class="mode-title-v2">〇×一問一答（'+label+'）</div></div>'
+        +'<div class="mode-title-v2"><span class="tier-badge">'+label+'</span>〇×一問一答</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
-    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
+    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" data-tier="'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
       +practiceCard+ichiCard+'</div>';
   }).join('');
   wrap.innerHTML='<div class="tier-tabs" role="tablist" aria-label="試験の区分">'+tabs+'</div>'+panels;
@@ -4528,7 +4543,7 @@ function buildOrigTierChips(){
     const cls='chip'+(on?' on':'')+(preparing?' chip--preparing':'');
     const click=preparing?'':' onclick="selOrigTier(\''+t.id+'\')"';
     const badge=preparing?'<span class="chip-preparing-label">準備中</span>':'';
-    return `<div class="${cls}" id="otier-${t.id}"${click} role="button"${preparing?' aria-disabled="true"':''}>${t.shortLabel||t.label}${badge}</div>`;
+    return `<div class="${cls}" id="otier-${t.id}" data-tier="${t.id}"${click} role="button"${preparing?' aria-disabled="true"':''}>${t.shortLabel||t.label}${badge}</div>`;
   }).join('');
 }
 function selOrigTier(tierId){
@@ -4549,7 +4564,10 @@ function openOrigTier(tierId){
 function updateOrigPageHeading(){
   const titleEl=document.getElementById('orig-page-title');
   const tierLabel=origTierLabel();
-  if(titleEl) titleEl.textContent=tierLabel?`実践演習（${tierLabel}）`:'実践演習';
+  if(titleEl){
+    titleEl.textContent=tierLabel?`実践演習（${tierLabel}）`:'実践演習';
+    if(tierLabel&&origState.tier) titleEl.setAttribute('data-tier', origState.tier); else titleEl.removeAttribute('data-tier');
+  }
   const titles=PAGE_TITLES;
   if(titles) titles.orig=tierLabel?`実践演習（${tierLabel}）`:'実践演習';
 }
