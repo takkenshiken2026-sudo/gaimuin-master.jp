@@ -19326,8 +19326,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "適時開示≠時価評価。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適時開示は上場会社の情報開示、時価評価は業者の保有証券評価です。混同しないこと。第1016問・第1442問と合わせ、適時開示／継続開示／有価証券届出書を発行者視点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "適時開示＝上場会社による重要情報の公表。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>適時開示＝上場会社による重要情報の公表。</strong><br>適時開示とは、上場会社が、投資判断に重要な影響を与える会社の情報を、取引所の規則にもとづいてタイムリーに公表することです。金融商品取引業者が保有する有価証券を時価で評価することではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。適時開示の対象には、新株の発行や合併などの決定事実、災害や訴訟などの発生事実、決算の内容や業績予想の修正などの決算情報があります。上場会社はこれらをTDnet（適時開示情報伝達システム）で速やかに公表し、取引所のウェブサイトなどで誰でも見ることができます。適時開示は取引所の規則による開示で、金商法にもとづく有価証券報告書などの法定開示とは別の制度です。投資家が同じタイミングで同じ情報を得られるようにし、公正な株価の形成を支えています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「適時開示＝取引所の規則・TDnetでタイムリーに」「法定開示＝金商法・有価証券報告書など」と区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;適時開示;開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1441/index.html"
@@ -19343,8 +19343,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "届出書＝発行開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>届出書は発行市場の開示書類です。目論見書（第1444問）・適時開示（第1441問）と区別します。第1014問・第1444問・第1449問と合わせ、届出書→目論見書→募集の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "募集・売出しには有価証券届出書。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>募集・売出しには有価証券届出書。</strong><br>有価証券届出書とは、一定の要件にあたる有価証券の募集や売出しを行う場合に、発行者が内閣総理大臣（財務局）に提出する開示書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。有価証券届出書には、発行する有価証券の内容や条件、会社の事業の状況、財務諸表などが記載され、EDINETで公衆の縦覧に供されます。原則として、届出書を提出しなければ募集・売出しの勧誘を行うことはできません。届出書は提出してから原則として15日を経過すると効力が生じ、効力が生じるまでは投資家に有価証券を取得させることができません。なお、発行価額の総額が1億円未満の募集・売出しなどは、届出が不要とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>有価証券届出書は「提出しないと勧誘できない」「原則15日後に効力発生」「効力発生前は取得させられない」「1億円未満は原則不要」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;有価証券届出書;開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1442/index.html"
@@ -19354,14 +19354,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1443,
       "field": "fil",
-      "text": "私募とは、特定の者に対して行う有価証券の募集若しくは売出しである。",
+      "text": "私募とは、新たに発行される有価証券の取得勧誘のうち、募集に該当しないものをいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "私募＝特定者向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>私募は特定投資家等への発行です。公募（第1102問）と対比して整理します。第1031問・第1038問・第1446問と合わせ、公募／私募を対象・手続で2列表してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "私募＝募集にあたらない取得勧誘。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>私募＝募集にあたらない取得勧誘。</strong><br>私募とは、新たに発行される有価証券の取得勧誘のうち、募集にあたらないものをいいます。勧誘の相手が49名以下の少人数である場合（少人数私募）や、適格機関投資家だけである場合（プロ私募）などが該当します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。私募では、勧誘の相手が限られているため、有価証券届出書の提出などの開示の手続きが原則として不要です。そのかわり、取得した有価証券を多くの一般投資家に転売できないよう、譲渡に制限が付けられます。なお、すでに発行された有価証券の売付け勧誘等で、売出しにあたらないものは「私売出し」と呼ばれます。私募は「募集の一種」ではなく、募集にあたらない勧誘であるという点に注意しましょう。私募の相手方の要件も確認しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>私募の代表例「少人数私募（49名以下）」「プロ私募（適格機関投資家のみ）」「特定投資家私募」。届出は原則不要で、転売制限が付きます。</p></section>\n    </div>",
       "tags": "一種;〇×;私募;発行;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1443/index.html"
@@ -19377,8 +19377,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "目論見書＝投資家交付。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>目論見書は投資家向け開示書類です。有価証券届出書（第1442問）の添付書類として整理します。第1017問・第1442問・第1449問と合わせ、届出書→目論見書→投資家交付の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "目論見書＝投資家に直接渡す説明書。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>目論見書＝投資家に直接渡す説明書。</strong><br>目論見書とは、有価証券の募集や売出しの際に、発行者や有価証券の内容を説明するために、投資家に直接交付する文書です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。有価証券届出書は財務局に提出されEDINETで公開される書類ですが、目論見書は投資家一人ひとりに渡される書類です。届出が必要な募集・売出しでは、有価証券を取得させる前か同時に、目論見書を交付しなければなりません。投資信託の場合、目論見書には、必ず交付する交付目論見書と、投資家から請求があったときに交付する請求目論見書があります。目論見書に虚偽の記載があり、投資家が損害を受けた場合には、発行者などが損害賠償の責任を負います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「有価証券届出書＝財務局に提出（間接開示）」「目論見書＝投資家に交付（直接開示）」、投資信託の「交付目論見書・請求目論見書」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;目論見書;開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1444/index.html"
@@ -19394,8 +19394,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "CO＝契約解除。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>COは契約解除制度です。訪問販売（第1097問）等とセットで整理します。第1066問・第1097問・第1100問と合わせ、COの対象・期間・手続を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "クーリング・オフ＝一定期間内なら解除できる。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>クーリング・オフ＝一定期間内なら解除できる。</strong><br>クーリング・オフとは、契約を結んだ後でも、一定の期間内であれば、理由を問わず無条件で契約を解除できる制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法では、投資顧問契約（投資助言の契約）について、契約締結時の書面を受け取った日から10日を経過するまでの間、書面によって契約を解除できるクーリング・オフが定められています。一方、株式や投資信託などの有価証券の売買は、価格が日々変動するため、クーリング・オフの対象になりません。顧客がクーリング・オフできると誤解しないよう、勧誘の際には注意が必要です。契約前に、対象となる契約かどうかを確認しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>金商法のクーリング・オフは「投資顧問契約」「書面受領日から10日」「書面で解除」。株式などの売買には適用されません。</p></section>\n    </div>",
       "tags": "一種;〇×;クーリング・オフ;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1445/index.html"
@@ -19411,8 +19411,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "特定投資家＝プロ区分。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定投資家はプロ向け区分です。一般投資家（第1447問）・私募（第1443問）と接続します。第1043問・第1447問・第1450問と合わせ、特定／一般投資家の2区分表を白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "特定投資家＝プロの投資家。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特定投資家＝プロの投資家。</strong><br>特定投資家とは、金融商品についての知識や経験、財産の状況などから、プロの投資家として扱われる投資家の区分で、適格機関投資家、国、日本銀行、上場会社などが含まれます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。特定投資家を相手とする取引では、契約締結前交付書面の交付や適合性の原則など、一般投資家を保護するための一部の行為規制が適用されません。特定投資家には、一般投資家に移ることができない者（適格機関投資家・国・日本銀行）と、申し出により一般投資家に移ることができる者（上場会社など）がいます。反対に、一定の要件を満たす個人や法人は、申し出により特定投資家として扱ってもらうこともできます。移行は書面で申し出ます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>特定投資家のうち「適格機関投資家・国・日本銀行」は一般投資家に移れません。上場会社などは移ることができます。</p></section>\n    </div>",
       "tags": "一種;〇×;特定投資家;投資家区分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1446/index.html"
@@ -19428,8 +19428,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一般＝特定以外。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一般投資家は個人投資家等の典型区分です。適合性（第1356問）の主な適用対象として整理します。第1067問・第1446問・第1450問と合わせ、一般投資家に厚く適用される規則を3つ挙げてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "一般投資家＝特定投資家以外の投資家。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一般投資家＝特定投資家以外の投資家。</strong><br>一般投資家とは、特定投資家（プロの投資家）以外の投資家のことで、個人投資家の多くがこれにあたります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。一般投資家との取引では、適合性の原則、契約締結前交付書面などの書面の交付、広告の規制、不招請勧誘の禁止など、投資家を保護するための行為規制がすべて適用されます。一般投資家のうち、一定の要件を満たす者（たとえば、純資産と投資性のある金融資産がそれぞれ3億円以上あり、取引の経験が1年以上ある個人など）は、申し出により特定投資家として扱われることを選べます。その場合、保護の規制の一部が適用されなくなる点を理解しておく必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>一般投資家には「すべての行為規制が適用」。要件を満たせば申し出により特定投資家に移ることができます。</p></section>\n    </div>",
       "tags": "一種;〇×;一般投資家;投資家区分;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1447/index.html"
@@ -19448,8 +19448,8 @@ const PRACTICE_QUESTIONS = {
         "重要事項説明は、元本非保証等のリスク説明に関与する。"
       ],
       "ans": 3,
-      "exp": "適合性≠重説。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>適合性は勧誘適否、重説はリスク説明であり、同一義務ではありません。第1356問・第1437問・第1445問と合わせ、適合性／重説／交付書面／COの4層表を完成させてください。（4）「適合性の原則と重要事項説明は、常に完全に同一の義務である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「適合性の原則は、不適当な勧誘を行わないための原則である」について、不適当な勧誘を行わないための原則である点は、適合性の原則の趣旨そのものです。第1356問と整合する正しい理解であり、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「重要事項説明は、金融商品のリスク等を説明する義務である」について、金融商品のリスク等を説明する義務である点も、第1437問の定義どおりの正しい記述です。重要事項説明の本質として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「適合性の原則と重要事項説明は、販売規則の重要な要素である」について、販売規則の重要な要素である点も、第1100問の勧誘規則論点と整合する正しい記述です。適合性・重説は販売規則の柱として、一種試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「重要事項説明は、元本非保証等のリスク説明に関与する」について、元本非保証等のリスク説明に関与する点も、重説の実務内容として正しい記述です。勧誘時の説明義務として正しい理解として、試験でも正答肢として出題されます。</p></li></ul></section>\n    </div>",
+      "exp": "適合性と説明義務は別の義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>適合性と説明義務は別の義務。</strong><br>適合性の原則は、顧客に合わない商品を勧誘してはならないというルール、重要事項の説明は、商品のリスクなどを顧客が理解できるように説明する義務で、目的も内容も異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。適合性の原則は「そもそもその顧客に勧めてよい商品か」を判断するルールで、説明をしても顧客に合わない商品であれば勧誘してはいけません（狭義の適合性の原則）。重要事項の説明は「勧めてよい商品について、正しく理解してもらう」ための義務です。両者は販売・勧誘のルールの柱であり、セットで守る必要がありますが、同一の義務ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">適合性の原則は、不適当な勧誘を行わないための原則である。</span></p><p class=\"q-exp-choice-note\">適合性の原則は、顧客の知識・経験・財産の状況・目的に照らして不適当な勧誘を行わないための原則です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">重要事項説明は、金融商品のリスク等を説明する義務である。</span></p><p class=\"q-exp-choice-note\">重要事項の説明は、元本欠損のおそれなど、金融商品のリスクや仕組みの重要な部分を説明する義務です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">適合性の原則と重要事項説明は、販売規則の重要な要素である。</span></p><p class=\"q-exp-choice-note\">適合性の原則と重要事項の説明は、どちらも金融商品の販売・勧誘のルールの重要な柱となっています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">重要事項説明は、元本非保証等のリスク説明に関与する。</span></p><p class=\"q-exp-choice-note\">重要事項の説明には、元本が保証されないことや、その原因となる価格変動などのリスクの説明が含まれます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「適合性＝勧めてよいかの判断」「説明義務＝理解してもらうための説明」。説明しても、顧客に合わない商品は勧誘できません。</p></section>\n    </div>",
       "tags": "一種;五肢;適合性の原則;重要事項説明;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1448/index.html"
@@ -19468,8 +19468,8 @@ const PRACTICE_QUESTIONS = {
         "目論見書と目論見書補完書面は、常に完全に同一である。"
       ],
       "ans": 1,
-      "exp": "目論見書＝投資家開示。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>目論見書は投資家交付の開示書類です。届出書同一・適時開示・デリバ契約、はいずれも誤りです。第1444問・第1442問・第1441問と合わせ、届出書／目論見書／適時開示を発行者視点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「目論見書と有価証券届出書は、常に完全に同一の書類である」について、目論見書は有価証券届出書の添付書類として位置づけられますが、「完全同一」とは言えません。「届出書＝目論見書」とする記述は、第1442問の論点と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「目論見書は、上場会社の適時開示書類である」について、適時開示は上場会社の重要事実開示であり、目論見書は発行時の投資家交付書類です。「目論見書＝適時開示」とする記述は、第1441問と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「目論見書は、常にデリバティブ取引の契約書である」について、目論見書は有価証券発行の開示書類であり、デリバティブ取引の契約書ではありません。「デリバ契約」とする記述は誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「目論見書と目論見書補完書面は、常に完全に同一である」について、目論見書補完書面は目論見書を補完する書類であり、「常に完全同一」とは言えません。発行時の開示体系として区別します。</p></li></ul></section>\n    </div>",
+      "exp": "目論見書は投資家に交付する書類。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>目論見書は投資家に交付する書類。</strong><br>目論見書は、有価証券の募集や売出しの際に、投資家に直接交付して有価証券や発行者の内容を説明する開示書類です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。目論見書には、有価証券届出書の内容のうち投資家が判断に必要な情報が記載されます。届出が必要な募集・売出しでは、あらかじめ、または同時に交付しなければなりません。有価証券届出書は財務局に提出する書類、適時開示は上場会社が取引所の規則により行う情報の公表であり、目論見書とはそれぞれ役割が異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">目論見書と有価証券届出書は、常に完全に同一の書類である。</span></p><p class=\"q-exp-choice-note\">有価証券届出書は財務局に提出して公開される書類、目論見書は投資家に直接交付する書類で、別の書類です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">目論見書は、上場会社の適時開示書類である。</span></p><p class=\"q-exp-choice-note\">適時開示は上場会社がTDnetで行う情報の公表で、募集・売出しの際に投資家に交付する目論見書とは別のものです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">目論見書は、常にデリバティブ取引の契約書である。</span></p><p class=\"q-exp-choice-note\">目論見書は有価証券や発行者の内容などを説明するための開示書類で、デリバティブ取引の契約書ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">目論見書と目論見書補完書面は、常に完全に同一である。</span></p><p class=\"q-exp-choice-note\">目論見書補完書面は、目論見書に記載された事項を補うための書面であり、目論見書そのものとは別の書面です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>開示書類の渡し先「有価証券届出書＝財務局（公衆縦覧）」「目論見書＝投資家に直接」を区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;目論見書;開示;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1449/index.html"
@@ -19488,8 +19488,8 @@ const PRACTICE_QUESTIONS = {
         "私募の対象に、特定投資家が関与する場合がある。"
       ],
       "ans": 2,
-      "exp": "特定≠一般。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>特定と一般は対になる別区分です。「常に完全同一」とは言えません。第1446問・第1447問・第1095問と合わせ、特定／一般／適格機関投資家の関係図を書いてください。（3）「特定投資家と一般投資家は、常に完全に同一の区分である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「特定投資家は、一定の要件を満たす投資家の区分である」について、一定の要件を満たす投資家の区分である点は、第1446問の定義そのものです。特定投資家の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「一般投資家は、特定投資家以外の投資家の区分である」について、特定投資家以外の投資家の区分である点も、第1447問の定義どおりの正しい記述です。一般投資家の本質として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「適合性の原則は、一般投資家にも適用される場合がある」について、一般投資家にも適用される場合がある点も、第1356問の適合性論点と整合する正しい記述です。販売規則の適用対象として正しい理解として、本問で誤りと求める肢ではありません。試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「私募の対象に、特定投資家が関与する場合がある」について、私募の対象に特定投資家が関与する場合がある点も、第1443問の私募論点と整合する正しい記述です。発行・勧誘の文脈で正しい理解として、試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "特定投資家と一般投資家は扱いが違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>特定投資家と一般投資家は扱いが違う。</strong><br>特定投資家はプロの投資家として一部の行為規制が適用されない区分、一般投資家はそれ以外の投資家ですべての保護の規制が適用される区分で、同一ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。投資家をプロとアマに分けるのは、知識や経験が十分なプロには手厚い保護が必要ない一方、アマには十分な保護が必要だからです。区分によって、書面の交付や適合性の原則などが適用されるかどうかが変わります。また、特定投資家だけを相手方とする勧誘（特定投資家私募）では、有価証券届出書の提出が不要になるなど、開示の規制も緩和されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">特定投資家は、一定の要件を満たす投資家の区分である。</span></p><p class=\"q-exp-choice-note\">特定投資家は、適格機関投資家・国・日本銀行・上場会社など、法令で定められたプロの投資家の区分です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">一般投資家は、特定投資家以外の投資家の区分である。</span></p><p class=\"q-exp-choice-note\">一般投資家は、特定投資家にあたらない投資家の区分で、個人投資家の多くがこれにあたります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">適合性の原則は、一般投資家にも適用される場合がある。</span></p><p class=\"q-exp-choice-note\">適合性の原則は、一般投資家との取引に適用され、顧客に合わない勧誘を行わないことを求めています。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">私募の対象に、特定投資家が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">特定投資家だけを相手方とする特定投資家私募のように、私募の相手方が特定投資家となる場合があります。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資家の区分で変わるもの「行為規制の適用（書面交付・適合性など）」「開示規制（特定投資家私募）」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;特定投資家;一般投資家;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1450/index.html"
@@ -19499,14 +19499,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1451,
       "field": "fil",
-      "text": "公開買付けとは、特定の者が発行会社の株式等の買付けを行うため、不特定多数の者に対し買付けの申込みを勧誘する行為である。",
+      "text": "公開買付けとは、不特定かつ多数の者に対し、公告により株券等の買付け等の申込み又は売付け等の申込みの勧誘を行い、取引所金融商品市場外で株券等の買付け等を行うことである。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "公開買付＝TOB。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公開買付けはTOBの基本定義です。第1275問・第1458問とセットでM&amp;A論点として整理します。第1013問・第1275問・第1458問と合わせ、公開買付→届出→買付申込の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "公開買付け＝公告して市場外で株を買い集める。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公開買付け＝公告して市場外で株を買い集める。</strong><br>公開買付け（TOB）とは、不特定かつ多数の者に対し、公告によって株券等の買付けの申込みや売付けの申込みの勧誘を行い、取引所の市場の外で株券等を買い付けることです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。公開買付けでは、買付けの価格、期間（20営業日以上60営業日以内）、予定する株数などを公告し、応募した株主から一律の条件で買い付けます。すべての株主に同じ条件で売る機会を与えることで、株主の公平を図っています。公開買付けを行う者は、開始の公告をした日に公開買付届出書を提出し、対象会社は意見表明報告書を提出します。上場会社の株式を市場外で買い付けて株券等所有割合が3分の1を超える場合などには、公開買付けによることが義務づけられています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>TOBの手続き「公開買付開始公告」「公開買付届出書（買付者）」「意見表明報告書（対象会社）」と、期間20〜60営業日を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;公開買付け;M&A;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1451/index.html"
@@ -19522,8 +19522,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "証拠金＝デリバ担保。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>証拠金はデリバの担保です。信用取引の保証金（第1413問）とは別制度として整理します。第1007問・第1351問・第1413問と合わせ、証拠金→値洗い→損益精算の流れを1行で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "証拠金＝デリバティブ取引の担保。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証拠金＝デリバティブ取引の担保。</strong><br>デリバティブ取引の証拠金とは、先物・オプション取引などを行う際に、将来の損失の支払いを確実にするため、担保として差し入れる金銭や有価証券です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場デリバティブ取引の必要な証拠金の額は、清算機関である日本証券クリアリング機構が、相場が大きく変動した場合に生じうる損失をもとに算出する方法（VaR方式）で計算されます。証拠金は現金のほか、国債や上場株式などの有価証券で代用することもできます。値洗いで損失が出て、差し入れている証拠金が必要な額を下回った場合は、追加で証拠金を差し入れなければならず、差し入れなければ建玉が処分されることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>上場デリバティブの証拠金は「日本証券クリアリング機構がVaR方式で算出」「有価証券で代用可」「不足すれば追加差入れ」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;証拠金;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1452/index.html"
@@ -19539,8 +19539,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "オプション≠義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>オプションは権利、先物は義務です。第1456問・第1459問と対になる混同論点です。第1005問・第1456問・第1459問と合わせ、先物（義務）／オプション（権利）表を声に出して復習してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "オプションは権利、義務を負うのは先物。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>オプションは権利、義務を負うのは先物。</strong><br>オプション取引は、原資産をあらかじめ決めた価格で買う、または売る「権利」を売買する取引です。オプションの買い手は権利を行使するかどうかを選べるため、売買の義務が常に生じるわけではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。オプションの買い手は、プレミアム（オプション料）を支払って権利を手に入れ、有利なときだけ権利を行使し、不利なときは権利を放棄できます。そのため、買い手の損失は支払ったプレミアムに限られます。一方、オプションの売り手は、プレミアムを受け取る代わりに、買い手が権利を行使したときには応じる義務を負い、損失が大きく膨らむこともあります。将来の決められた日に売買する義務を当事者双方が負うのは、先物取引です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「オプションの買い手＝権利（損失はプレミアムまで）」「オプションの売り手＝義務（損失は限定されない）」「先物＝双方が義務」と区別しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;オプション取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1453/index.html"
@@ -19556,8 +19556,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "Call＝買う権利。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>Call＝買う権利、Put＝売る権利です。第1027問・第1459問と対になります。正答は「正しい」です。コールオプションは、原資産を買う権利を表示するオプションです。プットオプション（売る権利）と対比し、デリバ市場の基本類型として一種試験でも頻出です。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "コール＝買う権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>コール＝買う権利。</strong><br>コール・オプションとは、原資産を、あらかじめ決めた価格（権利行使価格）で、決められた期日（または期間）に買うことができる権利です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。コール・オプションの買い手は、原資産の価格が権利行使価格を上回ると、権利を行使して安く買うことで利益を得られます。たとえば、権利行使価格30,000円の日経225コールを持っていて、日経平均が32,000円になれば、その差額が利益のもとになります。反対に、原資産の価格が権利行使価格を下回ったままであれば、権利を放棄し、損失は支払ったプレミアムだけで済みます。原資産を売る権利は、プット・オプションといいます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「コール＝買う権利（値上がりで利益）」「プット＝売る権利（値下がりで利益）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;コールオプション;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1454/index.html"
@@ -19567,14 +19567,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1455,
       "field": "products",
-      "text": "有価証券の引受とは、引受業者が有価証券の引き受けを行うことである。",
+      "text": "有価証券の引受とは、有価証券の募集又は売出しに際し、その全部又は一部を取得すること、又は売れ残りを取得することを約することをいう。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "引受＝引き受け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>引受は第一種業務の核心です。募集（第1334問）・売出し（第1335問）と発行市場の流れで整理します。第1003問・第1334問・第1335問と合わせ、募集→引受→売出し→投資家の矢印4段を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "引受＝売れ残りのリスクを負って取得する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>引受＝売れ残りのリスクを負って取得する。</strong><br>有価証券の引受とは、有価証券の募集や売出しに際して、証券会社がその全部または一部を発行者などから取得すること（買取引受）や、売れ残った分を取得することを約束すること（残額引受）をいいます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。引受を行う証券会社は、発行された有価証券を投資家に販売しますが、売れ残った場合には自ら保有することになるため、売れ残りのリスク（引受リスク）を負います。そのため、引受は第一種金融商品取引業として登録を受けた証券会社が行います。引受を行う証券会社のうち、発行者との条件の交渉や引受団の取りまとめを行う中心的な証券会社を主幹事証券会社といいます。売れ残りのリスクを負わずに販売だけを代行することは、募集・売出しの取扱いといい、引受とは区別されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「引受（買取引受・残額引受）＝売れ残りリスクを負う」「募集・売出しの取扱い＝リスクを負わない」と区別し、主幹事証券会社の役割も覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;引受;株式業務;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1455/index.html"
@@ -19590,8 +19590,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "先物＝売買義務。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>先物は義務、オプションは権利です。第1005問・第1453問と対になる基本対比です。先物＝売買義務。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "先物＝将来の売買を約束する取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>先物＝将来の売買を約束する取引。</strong><br>先物取引とは、将来の決められた期日に、あらかじめ決めた価格で原資産を売買することを約束する取引で、当事者の双方がその売買の義務を負います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。先物取引では、期日（限月の最終取引日）までに反対売買を行えば、買った価格と売った価格の差額だけをやりとりして決済できます（差金決済）。期日まで持ち続けた場合は、株価指数先物では最終決済価格（SQ）で決済されます。先物取引は、少ない証拠金で大きな取引ができるため、相場の動きによっては証拠金を上回る損失が出ることがあります。毎日の値洗いで損益が計算され、損失で証拠金が不足すれば追加の差入れが必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>先物の決済方法「反対売買による差金決済」「期日まで持てば最終決済（株価指数先物はSQで決済）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;先物取引;デリバ;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1456/index.html"
@@ -19607,8 +19607,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信用＝借入売買。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用取引は借入を伴う売買です。現物取引（第1460問）・保証金（第1413問）とセットで整理します。第1006問・第1460問と合わせ、現物／信用／デリバを取引構造で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用取引＝証券会社から資金や株を借りて売買。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用取引＝証券会社から資金や株を借りて売買。</strong><br>信用取引とは、顧客が委託保証金を担保として差し入れ、証券会社から資金や株式を借りて（信用を受けて）行う売買です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。買いたい株式の代金を借りて買う「買建て」と、持っていない株式を借りて売る「売建て」があり、手元の資金のおよそ3.3倍までの取引ができます。条件の決め方によって、制度信用取引と一般信用取引に分かれます。信用取引を始めるには、信用取引口座設定約諾書を差し入れて信用取引口座を開設する必要があります。証券会社は、顧客の知識や経験、資産の状況などから、信用取引を行う顧客として適当かどうかを審査します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用取引の始め方「信用取引口座設定約諾書の差入れ」「証券会社による審査」と、買建て・売建ての2種類を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;信用取引;株式;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1457/index.html"
@@ -19620,15 +19620,15 @@ const PRACTICE_QUESTIONS = {
       "field": "fil",
       "text": "公開買付けに関する次の記述のうち、誤っているものはどれか。",
       "opts": [
-        "特定の者が行う買付けの申込みの公開勧誘である。",
-        "届出書の提出が必要な場合がある。",
+        "公告により、不特定かつ多数の者に対して売付け等の申込みの勧誘などを行うものである。",
+        "公開買付けを行う者は、公開買付届出書を提出する必要がある。",
         "M&A等の場面で用いられることがある。",
         "公開買付けと有価証券の募集は、常に完全に同一の行為である。",
         "対象有価証券の買付けを目的とする。"
       ],
       "ans": 3,
-      "exp": "TOB≠募集。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>公開買付は二次市場等での買付勧誘、募集は引受人募集です。同一行為ではありません。第1451問・第1334問と合わせ、募集（発行）／公開買付（取得）を2列表で区別してください。（4）「公開買付けと有価証券の募集は、常に完全に同一の行為である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「特定の者が行う買付けの申込みの公開勧誘である」について、特定の者が行う買付けの申込みの公開勧誘である点は、第1451問の定義そのものです。公開買付けの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「届出書の提出が必要な場合がある」について、届出書の提出が必要な場合がある点も、公開買付届出書の手続として正しい記述です。監督上の手続として正しい理解として、一種試験でも正答肢として出題されます。正しい対策であり、本問が求める「誤っているもの」には該当しない。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「M&amp;A等の場面で用いられることがある」について、M&amp;A等の場面で用いられることがある点も、TOBの実務イメージとして正しい記述です。買収・株式取得の手段として正しい理解として、試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「対象有価証券の買付けを目的とする」について、対象有価証券の買付けを目的とする点も、公開買付けの趣旨として正しい記述です。発行市場の募集とは別の取得手段として、一種試験でも正答肢として出題されます。</p></li></ul></section>\n    </div>",
+      "exp": "公開買付けと募集は別の行為。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>公開買付けと募集は別の行為。</strong><br>公開買付けは、株券等を市場外で買い集めるために、株主に売付けの申込みを勧誘する行為、募集は新たに発行される有価証券の取得を投資家に勧誘する行為で、目的も方向も異なります。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（4）です。公開買付けでは「買う側」が株主に売るよう呼びかけ、募集では「発行する側」が投資家に買うよう呼びかけます。提出する書類も、公開買付けは公開買付届出書、募集は有価証券届出書と異なります。公開買付けは、企業の買収や経営陣による買収（MBO）、子会社の完全子会社化などの場面で使われます。どちらの手続きも、投資家に十分な情報を与えるための開示が求められます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">公告により、不特定かつ多数の者に対して売付け等の申込みの勧誘などを行うものである。</span></p><p class=\"q-exp-choice-note\">公開買付けは、公告によって不特定かつ多数の者に対し、株券等の売付けの申込みの勧誘などを行うものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">公開買付けを行う者は、公開買付届出書を提出する必要がある。</span></p><p class=\"q-exp-choice-note\">公開買付けを行う者は、公開買付開始公告を行った日に、公開買付届出書を提出しなければなりません。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">M&amp;A等の場面で用いられることがある。</span></p><p class=\"q-exp-choice-note\">公開買付けは、企業の買収（M&amp;A）や経営陣による買収（MBO）、完全子会社化などの場面で用いられます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">対象有価証券の買付けを目的とする。</span></p><p class=\"q-exp-choice-note\">公開買付けは、対象となる会社の株券等を、取引所の市場の外で買い付けることを目的として行われます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>呼びかける方向で区別「公開買付け＝買う側が株主に売るよう勧誘」「募集＝発行する側が投資家に買うよう勧誘」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;公開買付け;M&A;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1458/index.html"
@@ -19647,8 +19647,8 @@ const PRACTICE_QUESTIONS = {
         "ストックオプションとコールオプションは、常に完全に同一の制度である。"
       ],
       "ans": 1,
-      "exp": "Put＝売る権利。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>Put＝売る権利、Call＝買う権利。SO（第1327問）は別制度です。第1454問・第1018問・第1327問と合わせ、Call／Put／SO／先物の4列比較表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「コールオプションとプットオプションは、常に完全に同一の権利である」について、コールは買う権利、プットは売る権利であり、権利の方向が異なります。「完全同一」とする記述は誤りです。第1454問と対比して整理します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「コールオプションは、常に売買の義務のみを生じさせる」について、コールオプションは権利を買う取引であり、義務のみを生じさせるわけではありません。「義務のみ」とする記述は、第1453問の論点と整合しません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「オプション取引は、先物取引と常に完全に同一である」について、オプションは権利、先物は義務であり、取引構造が異なります。「常に同一」とする記述は、第1456問と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「ストックオプションとコールオプションは、常に完全に同一の制度である」について、ストックオプションは新株予約権の一類型であり、市場のコールオプションとは別制度です。「常に同一」とする記述は、第1327問の論点と整合しません。</p></li></ul></section>\n    </div>",
+      "exp": "プット＝売る権利。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>プット＝売る権利。</strong><br>プット・オプションとは、原資産を、あらかじめ決めた価格（権利行使価格）で売ることができる権利です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。プット・オプションの買い手は、原資産の価格が権利行使価格を下回ると、権利を行使して高く売ることで利益を得られます。保有株式の値下がりに備える保険のような使い方（プットの買いによるヘッジ）もできます。コール・オプションは原資産を買う権利で、プット・オプションとは反対です。オプションは権利の取引で、買い手は権利を放棄することもでき、当事者双方が売買の義務を負う先物取引とは異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">コールオプションとプットオプションは、常に完全に同一の権利である。</span></p><p class=\"q-exp-choice-note\">コール・オプションは原資産を買う権利、プット・オプションは原資産を売る権利で、内容が正反対の権利です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">コールオプションは、常に売買の義務のみを生じさせる。</span></p><p class=\"q-exp-choice-note\">コール・オプションは原資産を買う権利です。買い手は権利を行使するかどうかを選べ、義務だけが生じるわけではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">オプション取引は、先物取引と常に完全に同一である。</span></p><p class=\"q-exp-choice-note\">オプション取引は売買する権利の取引、先物取引は双方が将来売買する義務を負う取引で、同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">ストックオプションとコールオプションは、常に完全に同一の制度である。</span></p><p class=\"q-exp-choice-note\">ストックオプションは会社が役員や従業員に報酬として与える新株予約権で、市場で売買するコール・オプションとは別物です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>プットの買いは「値下がりで利益」「保有株の値下がりへの保険（ヘッジ）」として使えると覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;プットオプション;コールオプション;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1459/index.html"
@@ -19667,8 +19667,8 @@ const PRACTICE_QUESTIONS = {
         "維持率の管理が関与する場合がある。"
       ],
       "ans": 2,
-      "exp": "信用≠現物。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用は借入売買、現物は自己資金等での売買です。同一取引ではありません。第1457問・第1284問と合わせ、現物／制度信用／一般信用を3行表に完成させてください。（3）「信用取引と現物取引は、常に完全に同一の取引である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「借入（信用）を伴って行う売買取引である」について、借入（信用）を伴って行う売買取引である点は、第1457問の定義そのものです。信用取引の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「保証金の預託が関与する場合がある」について、保証金の預託が関与する場合がある点も、第1413問と接続する正しい記述です。信用取引の担保として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「制度信用取引と一般信用取引がある」について、制度信用取引と一般信用取引がある点も、第1284問・第1277問と接続する正しい記述です。貸株調達方法の違いとして、一種試験でも正答肢として扱われる正しい理解です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「維持率の管理が関与する場合がある」について、維持率の管理が関与する場合がある点も、第1411問の追証・強制決済論点と接続する正しい記述です。リスク管理として正しい理解として、試験でも正答肢として出題されます。</p></li></ul></section>\n    </div>",
+      "exp": "信用取引と現物取引は別の取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用取引と現物取引は別の取引。</strong><br>信用取引は証券会社から資金や株式を借りて行う売買、現物取引は自分の資金で株式を買ったり、持っている株式を売ったりする売買で、同一の取引ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。現物取引では、買える金額は手元の資金の範囲に限られ、損失も投資した金額までです。信用取引では、委託保証金の約3.3倍までの取引ができ、売建てもできる一方、損失が保証金を上回ることもあります。また、信用取引には返済期限（制度信用取引は最長6か月）があり、金利や貸株料などの費用もかかります。こうした違いを顧客に十分に説明したうえで取引を始めてもらう必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">借入（信用）を伴って行う売買取引である。</span></p><p class=\"q-exp-choice-note\">信用取引は、証券会社から資金や株式を借りる（信用を受ける）ことによって行う売買取引です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">保証金の預託が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">信用取引では、新規に建玉する際に、担保として委託保証金を証券会社に差し入れる必要があります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">制度信用取引と一般信用取引がある。</span></p><p class=\"q-exp-choice-note\">信用取引には、取引所が条件を決める制度信用取引と、顧客と証券会社が決める一般信用取引があります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">維持率の管理が関与する場合がある。</span></p><p class=\"q-exp-choice-note\">信用取引では、委託保証金の維持率が20％を下回らないように管理され、下回れば追証が必要です。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「現物＝自分の資金の範囲・損失は投資額まで」「信用＝約3.3倍まで・売建て可・期限と費用あり・損失は保証金を超えうる」と比べて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;信用取引;現物取引;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1460/index.html"
