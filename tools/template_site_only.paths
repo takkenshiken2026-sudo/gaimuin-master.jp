@@ -110,7 +110,7 @@ tools/seo_batch4_guides.py
 
 # --- 証外マスター（gaimuin-master）---
 # 実践演習の解説 v2（2026-11）で本番側を改修したファイル。
-# ※ 同期時に効くのはテンプレ（exam-site-shell）側の本ファイル。テンプレにも同じ行を追加すること。
+# ※ 同期時に効くのはテンプレ（exam-site-shell）側の sites/gaimuin-master/site-only.paths（登録済み・自動適用）。ここは控え。
 tools/q_explanation.py
 tools/csv_to_exam_site_past_js.py
 tools/build_all.py
