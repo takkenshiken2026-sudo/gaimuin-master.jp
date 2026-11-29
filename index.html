@@ -518,6 +518,20 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .exp-wrong   .exp-verdict{color:var(--red)}
 .exp-text{color:var(--text);margin-bottom:10px}
 .exp-time{font-size:14px;color:var(--text3);font-family:var(--mono)}
+/* 実践演習 v2 解説（expHtml）の表示 */
+.exp-v2{margin-bottom:10px}
+.exp-v2 .q-exp{white-space:normal;word-break:break-word}
+.exp-v2 .q-exp-lead{margin:0 0 14px;line-height:1.75;color:var(--text)}
+.exp-v2 .q-exp-section{margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+.exp-v2 .q-exp-h3{font-size:var(--fs-sub);font-weight:700;margin:0 0 8px;color:var(--ink)}
+.exp-v2 .q-exp-section p{margin:0 0 8px;line-height:1.75;color:var(--text2)}
+.exp-v2 .q-exp-section p:last-child{margin-bottom:0}
+.exp-v2 .q-exp-choice-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.exp-v2 .q-exp-choice-item{padding:10px 12px;border:1px solid var(--border);border-radius:var(--r);background:var(--bg2);line-height:1.7}
+.exp-v2 .q-exp-choice-head{margin:0 0 6px}
+.exp-v2 .q-exp-choice-num{font-weight:700;margin-right:4px;color:var(--ink)}
+.exp-v2 .q-exp-choice-text{color:var(--text);font-weight:600}
+.exp-v2 .q-exp-choice-note{margin:0;line-height:1.75;color:var(--ink)}
 /* ===== RICH EXPLANATION (実践演習) ===== */
 .rich-exp{display:flex;flex-direction:column;gap:10px;margin-bottom:8px}
 .rich-correct-opt{font-size:var(--fs-body);line-height:1.7;color:var(--text);padding:8px 12px;background:rgba(0,0,0,.04);border-radius:var(--r)}
@@ -4746,7 +4760,7 @@ function renderQScoreReplay(sr){
   const diagramHTML=q.diagram?buildDiagram(q.diagram):'';
   const kaisetsuHTML=(quizState.mode==='past'||!q.kaisetsu)?'':buildKaisetsu(q.kaisetsu,q);
   const isOrig=!!q.unit;
-  const expHTML=isOrig?buildRichExp(q.exp,q.opts,q.ans):`<div class="exp-text">${q.exp}</div>`;
+  const expHTML=q.expHtml?`<div class="exp-v2">${q.expHtml}</div>`:(isOrig?buildRichExp(q.exp,q.opts,q.ans):`<div class="exp-text">${q.exp}</div>`);
   const yearHistHTML=(quizState.mode!=='past'&&!isAnyOrigQuestion(q)&&q.year)?buildYearHistoryHTML(q):'';
   const feedbackLabel=correct
     ? `<div class="answer-feedback correct">正解</div>`
@@ -4836,7 +4850,7 @@ function pickOpt(i){
   const diagramHTML = q.diagram ? buildDiagram(q.diagram) : '';
   const kaisetsuHTML = (quizState.mode === 'past' || !q.kaisetsu) ? '' : buildKaisetsu(q.kaisetsu, q);
   const isOrig = !!q.unit;
-  const expHTML = isOrig ? buildRichExp(q.exp, q.opts, q.ans) : `<div class="exp-text">${q.exp}</div>`;
+  const expHTML = q.expHtml ? `<div class="exp-v2">${q.expHtml}</div>` : (isOrig ? buildRichExp(q.exp, q.opts, q.ans) : `<div class="exp-text">${q.exp}</div>`);
   const yearHistHTML = (quizState.mode !== 'past' && !isAnyOrigQuestion(q) && q.year) ? buildYearHistoryHTML(q) : '';
   // Answer feedback text
   const feedbackLabel = correct

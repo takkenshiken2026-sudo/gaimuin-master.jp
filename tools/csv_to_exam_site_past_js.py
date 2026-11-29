@@ -117,11 +117,13 @@ def practice_exp_fields(row: dict, line_no: int) -> tuple[str, str]:
     page = practice_page_dict(row, line_no)
     page_ext = {**page, "year": 0, "is_invalidated": False, "is_exempt": False}
     exp_html = build_explanation_html(page_ext, row)
-    exp_plain = (
-        norm(row.get("explanation_summary"))
-        or _o4_explanation_lead(norm(row.get("explanation")))
-        or "（解説は未入力です。）"
-    )
+    summary = norm(row.get("explanation_summary"))
+    lead = norm(row.get("explanation"))
+    if summary and lead and lead != summary:
+        # ○×一問一答など、プレーンテキストしか出せない画面でも要点が伝わるよう「要約＋一言説明」にする
+        exp_plain = summary + lead
+    else:
+        exp_plain = summary or _o4_explanation_lead(lead) or "（解説は未入力です。）"
     return exp_plain, exp_html
 
 
