@@ -9,7 +9,7 @@
 | 試験名 | 証券外務員（一種・二種） |
 | 公開 URL | https://gaimuin-master.jp（**取得・DNS 設定前** — CNAME / GitHub Pages カスタムドメインは取得後に有効化） |
 | GitHub Pages（暫定） | https://takkenshiken2026-sudo.github.io/gaimuin-master/ |
-| Git | https://github.com/takkenshiken2026-sudo/gaimuin-master |
+| Git | https://github.com/takkenshiken2026-sudo/gaimuin-master.jp |
 | ローカル | `/Users/otedaiki/Projects/gaimuin-master` |
 
 ## デプロイ
@@ -94,4 +94,4 @@ python3 tools/sync_from_template.py --target ~/Projects/gaimuin-master --build
 
 `index.html`（学習アプリで `expHtml` を表示する改修）は site-only のため上書きされない。
 
-**同期の前に必ず:** テンプレ側の `tools/template_site_only.paths` に、本リポジトリの同ファイル末尾「証外マスター」節と同じ行を追加する（または上記4ファイルの改修をテンプレへ取り込む）。追加できない場合は、同期後に `git diff` で上記4ファイルを元に戻すこと。
+**対策済み（2026-11）:** テンプレの `sites/gaimuin-master/site-only.paths` に上記4ファイルと `tools/practice_explanations_v2.py`・`data/practice_explanations_v2/` を登録した。`sync_from_template.py` は target の `siteId` から自動でこのリストを読み込み、上書きしない（`--dry-run` で確認可）。`--no-site-auto` や `--site-only` を指定すると保護が外れるので指定しないこと。
