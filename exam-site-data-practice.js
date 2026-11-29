@@ -18968,8 +18968,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "一任＝判断は運用者。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約は判断を運用者に一任します。投資助言業（第1416問）・投資運用業（第1422問）と区別します。第1416問・第1418問・第1428問と合わせ、助言業／一任契約／運用業の判断帰属を1列で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資一任では業者が売買を判断。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資一任では業者が売買を判断。</strong><br>投資一任契約では、顧客が投資の判断と売買に必要な権限を業者（運用者）に任せるため、どの銘柄をいつ売買するかの最終的な判断は運用者が行います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資一任契約を結ぶ前に、顧客と業者は投資の目的や運用の方針、資産の配分の目安などを取り決めます。その後の個々の売買は、取り決めた方針の範囲内で運用者が判断し、顧客には定期的に運用報告書で結果が報告されます。投資一任契約にもとづく運用は投資運用業にあたり、業者は顧客のために忠実に運用する義務を負います。顧客の資産を使って業者自身や他の顧客の利益を図るような取引は禁止されています。運用の結果は顧客に帰属します。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資一任契約の流れ「方針の取決め→運用者が売買を判断→運用報告書で報告」と、業者の忠実義務を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資一任契約;業態;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1421/index.html"
@@ -18985,8 +18985,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "運用業＝投信運用。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資運用業は投信運用の業態です。投資一任契約（第1421問）・投資助言業（第1416問）と区別します。第1252問・第1421問・第1428問と合わせ、投信運用／一任契約／助言業を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "投資信託の運用指図は投資運用業。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>投資信託の運用指図は投資運用業。</strong><br>投資運用業は、他人の資産を運用する金融商品取引業で、投資信託の財産の運用の指図を行うことは、その代表的な業務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資信託委託会社（運用会社）は、投資運用業の登録を受け、信託財産でどの有価証券を売買するかを決めて、受託者である信託銀行に指図します。運用を外部の専門家に任せる場合も、その相手は投資運用業の登録を受けた業者である必要があります。投資運用業を行うには、資本金や純財産額などについて、投資助言・代理業より厳しい登録の要件が求められます。顧客の資産を実際に動かす業務であるため、より重い責任があるからです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資運用業は「他人の資産を実際に運用する業」。投資助言・代理業より登録の要件が厳しいことも覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資運用業;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1422/index.html"
@@ -19002,8 +19002,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "逆指値＝トリガー後発動。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆指値は2段構造の注文です。成行（第1420問）・指値（第1257問）と接続して整理します。第1420問・第1257問と合わせ、指値・成行・逆指値を「いつ・どの価格で発注されるか」の3段フローにしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "逆指値＝価格に達したら注文が出る。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆指値＝価格に達したら注文が出る。</strong><br>逆指値注文とは、株価があらかじめ決めた価格（トリガー価格）に達したときに、成行注文や指値注文が発注される条件付きの注文です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。逆指値の売り注文は「株価がこの価格以下になったら売る」という注文で、値下がりしたときの損失を一定の範囲に抑える損切りに使われます。逆指値の買い注文は「この価格以上になったら買う」という注文で、上昇の勢いに乗りたい場合に使われます。トリガー価格に達するまでは注文は発注されません。達した後に成行で発注する設定では、相場が急変すると、トリガー価格よりかなり不利な価格で約定することがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>逆指値の使い道「売り＝損切り（下がったら売る）」「買い＝上昇への追随（上がったら買う）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;逆指値注文;注文;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1423/index.html"
@@ -19019,8 +19019,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "貸株＝証券の貸出。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>貸株は信用売りの前提です。空売り（第1306問）・信用取引（第1132問）・建玉（第1414問）と接続します。第1306問・第1132問・第1429問と合わせ、貸株→空売り→建玉→買戻しの流れを矢印4段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "売建てのために株を貸すのが貸株。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>売建てのために株を貸すのが貸株。</strong><br>貸株とは、信用取引で売建てをする顧客に対して、証券会社などが売るための株式を貸し出すことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。顧客は借りた株式を市場で売り、後で同じ銘柄を買い戻して返します。株式を借りている間は、貸株料（品借料）を支払います。制度信用取引では、証券会社は証券金融会社から株式を借りて顧客に貸すことができます。なお、証券会社によっては、顧客が保有している株式を証券会社に貸して貸借料を受け取るサービスも「貸株」と呼ばれています。この場合、貸している間は株主の権利が証券会社などに移るため、配当や株主優待の扱いに注意が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>貸株は「売建てのために株を借りる（貸株料を払う）」。顧客が株を貸すサービスでは株主の権利が一時的に移る点にも注意しましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;貸株;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1424/index.html"
@@ -19030,14 +19030,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1425,
       "field": "products",
-      "text": "逆日歩とは、信用売り等において、貸株料がマイナスとなり、売り建て者が貸株者に支払う料率である。",
+      "text": "逆日歩（品貸料）とは、制度信用取引で貸し出す株式が不足した場合に発生し、売り方が支払う費用である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "逆日歩＝貸株料マイナス。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆日歩は株不足時の信用売りコストです。貸株（第1424問）・空売り（第1306問）と接続します。第1424問・第1306問・第1429問と合わせ、日歩／逆日歩を「誰が誰に支払うか」で2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "逆日歩＝株不足で売り方が払う費用。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆日歩＝株不足で売り方が払う費用。</strong><br>逆日歩（品貸料）とは、制度信用取引で売建てが多くなり、証券金融会社が貸し出す株式が足りなくなったときに発生する費用で、売り方が支払います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券金融会社は、不足した株式を機関投資家などから入札で調達し、そのときの費用を逆日歩として売り方に負担させます。支払われた逆日歩は、買建てをしている顧客が受け取ります。逆日歩は、売建ての株数が買建ての株数を大きく上回る銘柄で発生しやすく、株不足の程度に応じて1日ごとに金額が決まります。権利確定日の前後などには高額になることもあるため、売建てをする顧客には事前に説明しておく必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>逆日歩は「株不足のときに発生」「売り方が払い、買い方が受け取る」「1日ごとに金額が決まる」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;逆日歩;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1425/index.html"
@@ -19053,8 +19053,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "保護基金＝破綻時補償。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資者保護基金は顧客資産の補償制度です。分別管理（第1032問）・信託保全（第1365問）と接続します。第1032問・第1365問・第1403問と合わせ、分別管理→信託保全→保護基金の3層を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "証券会社破綻時の補償は1,000万円まで。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>証券会社破綻時の補償は1,000万円まで。</strong><br>投資者保護基金は、証券会社が破綻し、顧客から預かった有価証券や金銭を返還できない場合に、顧客1人あたり1,000万円を上限として補償する制度です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。日本では、証券会社は日本投資者保護基金への加入が義務づけられています。分別管理が正しく行われていれば、証券会社が破綻しても顧客の資産は返還されますが、不正や事務の誤りで返還できない場合に備えるのが投資者保護基金です。補償の対象は、顧客から預かった有価証券や金銭など（顧客資産）です。株価の下落や債券の発行体の破綻による損失は投資のリスクであり、補償されません。銀行で購入した投資信託は、銀行が投資者保護基金に加入していないため対象外ですが、投資信託そのものは信託財産として保全されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資者保護基金は「証券会社に加入義務」「1人1,000万円まで」「預かり資産の返還不能が対象（値下がりは対象外）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資者保護基金;顧客保護;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1426/index.html"
@@ -19070,8 +19070,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "一任≠助言（判断帰属）。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約は判断を運用者に一任します。最終判断が顧客にあるのは投資助言業（第1416問）です。第1421問・第1416問・第1418問と合わせ、助言業と一任契約の判断帰属を声に出して比較してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "一任なら判断するのは業者。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>一任なら判断するのは業者。</strong><br>投資一任契約では、投資の判断を業者に任せるため、最終的な売買の判断は業者が行います。顧客が判断するとしている点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。顧客が行うのは、契約の前に投資の目的やリスクの許容度を伝え、運用の方針を業者と取り決めることです。その方針の範囲内で、個々の売買を判断するのは業者です。顧客が個々の売買を自分で判断するのは、業者から助言を受ける投資助言の場合や、自分で注文を出す通常の委託取引の場合です。ラップ口座のように一任するサービスと、自分で判断する取引の違いを、顧客にわかりやすく説明できるようにしましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客の役割は「方針を決めること」、業者の役割は「方針の範囲で売買を判断すること」。これが投資一任契約です。</p></section>\n    </div>",
       "tags": "一種;〇×;投資一任契約;投資助言業;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1427/index.html"
@@ -19090,8 +19090,8 @@ const PRACTICE_QUESTIONS = {
         "投資助言業において、最終的な売買判断は顧客が行う。"
       ],
       "ans": 2,
-      "exp": "一任≠助言（判断帰属）。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>一任契約は運用者に一任、助言業は顧客が判断します。「最終判断の帰属が同一」とは言えません。第1421問・第1422問・第1416問と合わせ、助言業／一任契約／運用業の判断帰属表を白紙から完成させてください。（3）「投資一任契約と投資助言業は、最終判断の帰属が同一である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「投資一任契約では、投資判断を運用者に一任する」について、投資一任契約では投資判断を運用者に一任する点は、第1421問の定義そのものです。一任契約の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「投資運用業は、投資信託の運用を業として行う」について、投資運用業は投資信託の運用を業として行う点も、第1422問と整合する正しい記述です。投信運用の業態として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも金融商品取引業に関連する」について、いずれも金融商品取引業に関連する点も、第1391問と接続する正しい記述です。投資一任契約・投資運用業・投資助言業はいずれも登録を要する金融商品取引業の類型に関わる制度であり、業態体系として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資助言業において、最終的な売買判断は顧客が行う」について、投資助言業において最終的な売買判断は顧客が行う点も、第1416問の定義そのものです。助言業の判断帰属として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "最終判断は一任＝業者、助言＝顧客。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>最終判断は一任＝業者、助言＝顧客。</strong><br>投資一任契約では業者が、投資助言では顧客が最終的な売買の判断を行います。両者で最終判断の帰属が同一とする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。投資一任契約は、顧客が投資判断と売買の権限を業者に任せる契約で、これにもとづく運用は投資運用業にあたります。投資助言は、業者が助言をするだけで、売買するかどうかは顧客が決めます。投資運用業には、投資一任契約による運用のほか、投資信託の財産の運用の指図なども含まれます。どの業務も金融商品取引業として登録が必要です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">投資一任契約では、投資判断を運用者に一任する。</span></p><p class=\"q-exp-choice-note\">投資一任契約では、顧客は投資判断と売買の権限を業者に任せ、業者が方針の範囲内で運用します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">投資運用業は、投資信託の運用を業として行う。</span></p><p class=\"q-exp-choice-note\">投資運用業には、投資信託の財産について運用の指図を行うことが含まれ、運用会社がこれを担います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも金融商品取引業に関連する。</span></p><p class=\"q-exp-choice-note\">投資一任契約による運用は投資運用業、投資助言は投資助言・代理業で、いずれも金融商品取引業にあたります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資助言業において、最終的な売買判断は顧客が行う。</span></p><p class=\"q-exp-choice-note\">投資助言では、業者は助言を行うにとどまり、売買するかどうかの最終的な判断は顧客が行います。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「投資一任（業者が判断）＝投資運用業」「投資助言（顧客が判断）＝投資助言・代理業」と、業の種類まで対応させて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;投資一任契約;投資運用業;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1428/index.html"
@@ -19104,14 +19104,14 @@ const PRACTICE_QUESTIONS = {
       "text": "貸株・逆日歩に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "貸株は、現物取引の株主にのみ行われる手続である。",
-        "逆日歩は、信用売り等で貸株料がマイナスとなり、売り建て者が支払う料率である。",
+        "逆日歩は、制度信用取引で貸し出す株式が不足した場合に発生し、売り方が支払う費用である。",
         "貸株と空売りは、常に完全に同一の概念である。",
-        "逆日歩は、買い建て者が常に受け取る料率である。",
+        "逆日歩は、売り建て者が受け取る料率である。",
         "貸株があれば、信用取引の建玉は常に不要である。"
       ],
       "ans": 1,
-      "exp": "逆日歩＝売り建て者支払い。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>逆日歩は貸株料マイナス時の売り建て者支払いです。現物のみ・貸株＝空売り・買い建て受取・建玉不要、は誤りです。第1424問・第1425問・第1306問と合わせ、貸株→空売り→逆日歩の関係図を書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「貸株は、現物取引の株主にのみ行われる手続である」について、『貸株は、現物取引の株主にのみ行われる手続である』という記述は誤りです。貸株は信用取引等における証券の貸出であり、第1424問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「貸株と空売りは、常に完全に同一の概念である」について、『貸株と空売りは、常に完全に同一の概念である』という記述は誤りです。貸株は証券の貸出、空売りは売却取引であり、関連はあっても同一概念ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「逆日歩は、買い建て者が常に受け取る料率である」について、『逆日歩は、買い建て者が常に受け取る料率である』という記述は誤りです。逆日歩は売り建て者が支払う料率であり、第1425問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「貸株があれば、信用取引の建玉は常に不要である」について、『貸株があれば、信用取引の建玉は常に不要である』という記述は誤りです。貸株は建玉形成の前提であり、建玉を代替するものではありません。</p></li></ul></section>\n    </div>",
+      "exp": "逆日歩を支払うのは売り方。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>逆日歩を支払うのは売り方。</strong><br>制度信用取引で貸し出す株式が不足したときに発生する逆日歩（品貸料）は、売り方が負担し、買い方が受け取る費用です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。売建てが増えて株式が足りなくなると、証券金融会社は機関投資家などから株式を調達し、その費用を逆日歩として売り方に負担させます。貸株は売建てのために株式を貸し出すこと、空売りは借りた株式を売ることで、同じ意味ではありません。逆日歩が発生すると、売り方は貸株料に加えて逆日歩も負担することになります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">貸株は、現物取引の株主にのみ行われる手続である。</span></p><p class=\"q-exp-choice-note\">貸株は信用取引で売建てをする顧客のために株式を貸すことで、現物取引の株主だけに行われる手続きではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">貸株と空売りは、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">貸株は売建てのために株式を貸し出すこと、空売りは借りた株式を市場で売ることで、同じ意味ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">逆日歩は、売り建て者が受け取る料率である。</span></p><p class=\"q-exp-choice-note\">逆日歩は売り方が支払う費用で、買い方はそれを受け取る側にあたります。売り建て者が受け取るとする点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">貸株があれば、信用取引の建玉は常に不要である。</span></p><p class=\"q-exp-choice-note\">貸株を受けて株式を売ることで売建玉が生まれます。貸株があることで建玉が不要になるという関係ではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>逆日歩は「売り方の負担・買い方の受取り」。売り方の費用は「貸株料＋（株不足のとき）逆日歩」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;貸株;逆日歩;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1429/index.html"
@@ -19130,8 +19130,8 @@ const PRACTICE_QUESTIONS = {
         "指値注文は、価格を指定せず最良気配で約定する。"
       ],
       "ans": 1,
-      "exp": "成行＝最良気配。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>成行は価格不指定・最良気配です。逆指値即時指値・指値成行同一・逆指値事前成行・指値最良気配、は誤りです。第1423問・第1420問と合わせ、指値・成行・逆指値の3類型比較表を完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「逆指値注文は、最初から指値価格で即時約定する注文である」について、『逆指値注文は、最初から指値価格で即時約定する注文である』という記述は誤りです。逆指値はトリガー到達後に成行・指値へ切り替わる2段構造であり、第1423問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「指値注文と成行注文は、常に完全に同一の注文である」について、『指値注文と成行注文は、常に完全に同一の注文である』という記述は誤りです。指値は指定価格条件付き、成行は最良気配であり、第1420問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「逆指値注文は、トリガー価格に達する前から成行注文と同一である」について、『逆指値注文は、トリガー価格に達する前から成行注文と同一である』という記述は誤りです。トリガー到達前は発動しておらず、成行注文と同一ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「指値注文は、価格を指定せず最良気配で約定する」について、『指値注文は、価格を指定せず最良気配で約定する』という記述は誤りです。価格を指定せず最良気配で約定するのは成行注文であり、指値注文の定義と矛盾します。</p></li></ul></section>\n    </div>",
+      "exp": "成行は最良気配で約定する。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>成行は最良気配で約定する。</strong><br>成行注文は、価格を指定せずに出す注文で、そのとき最も有利な価格で出ている相手の注文（最良気配）と約定します。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。成行の買い注文は最も安い売り注文と、成行の売り注文は最も高い買い注文と約定します。価格を指定しないぶん約定しやすく、取引所では指値注文より優先されます。逆指値注文は、株価がトリガー価格に達したときに初めて成行や指値の注文が発注される条件付きの注文です。指値注文は価格を指定する注文で、成行注文とは性質が異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">逆指値注文は、最初から指値価格で即時約定する注文である。</span></p><p class=\"q-exp-choice-note\">逆指値注文は、株価がトリガー価格に達したときに初めて発注される注文で、最初からすぐに約定する注文ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">指値注文と成行注文は、常に完全に同一の注文である。</span></p><p class=\"q-exp-choice-note\">指値注文は価格を指定する注文、成行注文は価格を指定しない注文で、注文の出し方も約定のしかたも異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">逆指値注文は、トリガー価格に達する前から成行注文と同一である。</span></p><p class=\"q-exp-choice-note\">逆指値注文は、トリガー価格に達するまでは発注されない注文です。達する前から成行注文と同じとする点が誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">指値注文は、価格を指定せず最良気配で約定する。</span></p><p class=\"q-exp-choice-note\">指値注文は価格を指定する注文です。価格を指定せずに最良気配で約定するのは成行注文で、説明が入れ替わっています。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>注文の3種類を一言で「成行＝価格指定なし」「指値＝価格を指定」「逆指値＝条件に達したら発注」と説明できるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;逆指値注文;成行注文;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1430/index.html"
@@ -19147,8 +19147,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "信用リスク＝相手方リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用リスクは相手方のデフォルトリスクです。市場リスク（第1373問）・流動性リスク（第1432問）と区別します。第1373問・第1432問・第1438問と合わせ、市場／信用／流動性リスクを定義1行ずつ白紙から書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "信用リスク＝相手の信用力の低下による損失。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用リスク＝相手の信用力の低下による損失。</strong><br>信用リスクとは、取引の相手や債券の発行体の財務状況が悪化して、約束どおりに支払いを受けられなくなったり、信用力の低下で資産の価値が下がったりして損失を被るリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。社債を保有している場合、発行会社が破綻すれば利息や元本の支払いが受けられなくなるおそれがあります（デフォルト）。破綻しなくても、格付が下がれば社債の価格が下がり、売却すると損失が出ることがあります。信用リスクの高い債券ほど、投資家はその分高い利回りを求めるため、利回りが高くなります。国債と同じ期間の社債の利回りの差（信用スプレッド）は、その社債の信用リスクの大きさを表す目安になります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>信用リスクが高い債券ほど「利回りが高い」。国債との利回りの差を「信用スプレッド」といいます。</p></section>\n    </div>",
       "tags": "一種;〇×;信用リスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1431/index.html"
@@ -19164,8 +19164,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "流動性＝売買困難リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>流動性リスクは売買実行リスクです。市場リスク（第1373問）・信用リスク（第1431問）と別類型です。第1373問・第1431問・第1371問と合わせ、リスク4類型（市場・信用・流動性・オペ）を表形式で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "流動性リスク＝売りたいときに売れない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>流動性リスク＝売りたいときに売れない。</strong><br>流動性リスクとは、取引量が少ない、市場が混乱しているなどの理由で、売りたいとき・買いたいときに希望する価格で取引できず、損失を被るおそれのことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば、出来高の少ない小型株を大量に売ろうとすると、買い手が見つからず、大きく値下げしないと売れないことがあります。金融危機のような場面では、ふだんは売買の多い債券でも、一時的に売りにくくなることがあります。外国の株式や債券、満期まで換金できない商品、解約に制限のあるファンドなども、流動性リスクに注意が必要です。顧客に商品を勧めるときは、いつ、どのような方法で換金できるかもあわせて説明することが大切です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>流動性リスクに注意が必要な商品「出来高の少ない株式」「換金に制限のある商品」「解約に制限のあるファンド」を挙げられるようにしましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;流動性リスク;リスク管理;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1432/index.html"
@@ -19175,14 +19175,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1433,
       "field": "products",
-      "text": "スタンダード市場は、東証の中堅企業向けの市場区分の一つである。",
+      "text": "スタンダード市場は、東京証券取引所の市場区分の一つで、一定の時価総額と流動性、基本的なガバナンス水準を備えた企業向けの市場である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "スタンダード＝中堅向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スタンダードは中堅向け市場です。プライム（第1379問）・グロース（第1397問）と上場基準が異なります。第1379問・第1397問・第1439問と合わせ、プライム／スタンダード／グロースを対象企業の観点で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "スタンダード＝基本的なガバナンスを備えた企業向け。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スタンダード＝基本的なガバナンスを備えた企業向け。</strong><br>スタンダード市場は、東京証券取引所の3つの市場区分の一つで、一定の時価総額と流動性を持ち、上場会社としての基本的なガバナンス水準を備えた企業向けの市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。スタンダード市場の上場維持の基準には、流通株式時価総額10億円以上、流通株式比率25％以上などがあります。プライム市場より基準が緩やかで、グロース市場より厳しい位置づけです。スタンダード市場の上場会社には、コーポレートガバナンス・コードのすべての原則への対応（実施するか、実施しない理由を説明するか）が求められます。持続的な成長と中長期的な企業価値の向上に取り組む企業が対象とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>東証3市場の流通株式比率の基準「プライム35％・スタンダード25％・グロース25％」と、流通株式時価総額の基準をあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;スタンダード市場;市場;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1433/index.html"
@@ -19198,8 +19198,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "受益証券＝投信受益権。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>受益証券は投信の受益権表示です。株式（第1272問）・信託財産（第1254問）と区別します。第1254問・第1302問と合わせ、受益証券型投信／ETF／株式を3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "受益証券＝契約型投資信託の権利を表す証券。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>受益証券＝契約型投資信託の権利を表す証券。</strong><br>受益証券とは、契約型の投資信託で、投資家が持つ受益権（分配金や償還金を受け取る権利など）を表示する有価証券です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。受益権は、信託財産を口数で均等に分けたもので、投資家は保有する口数に応じて分配金や償還金を受け取ります。また、解約を請求して換金する権利も持っています。投資信託の受益証券は、現在は振替制度によりペーパーレス化されており、証券会社や銀行の口座で管理されています。会社型の投資法人（J-REITなど）の場合は受益証券ではなく投資証券となり、投資家は受益者ではなく投資主と呼ばれます。受益証券は金商法上の有価証券です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「契約型＝受益証券・受益者」「会社型（投資法人）＝投資証券・投資主」と、呼び名をセットで覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;受益証券;投資信託;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1434/index.html"
@@ -19215,8 +19215,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "元本欠損＝元本割れリスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>元本欠損リスクは元本非保証の具体化です。自己責任原則（第1042問）・信託保全（第1365問）と区別します。第1042問・第1365問・第1440問と合わせ、元本欠損／信託保全／運用損を3行表に区別してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "元本欠損リスク＝元本を割り込むおそれ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>元本欠損リスク＝元本を割り込むおそれ。</strong><br>元本欠損リスクとは、投資した商品の価格の下落などによって、最終的に受け取る金額が投資した元本を下回るおそれがあることです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。株式、投資信託、債券（途中で売却する場合や発行体が破綻した場合）、外貨建て商品（為替の変動）などには、元本欠損のリスクがあります。預金のように元本が保証された商品とは、この点が大きく異なります。金融サービス提供法や金商法は、元本欠損が生じるおそれがあることと、その原因となる指標（株価・金利・為替など）を、顧客に説明することを求めています。業者が元本を保証して勧誘することは禁止されています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>元本欠損のおそれは「説明しなければならない重要事項」。原因となる指標（株価・金利・為替など）もあわせて説明します。</p></section>\n    </div>",
       "tags": "一種;〇×;元本欠損リスク;投資判断;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1435/index.html"
@@ -19232,8 +19232,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "締結前交付＝契約前。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>締結前交付は契約前、締結時交付は契約時です。第1071問・第1393問と区別します。（外務員必携·要項で根拠条文を確認してください。第1071問・第1393問・第1398問と合わせ、説明／前書面／時書面を「いつ・何を」で3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "契約締結前交付書面＝契約の前に交付。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>契約締結前交付書面＝契約の前に交付。</strong><br>契約締結前交付書面とは、金融商品取引契約を結ぶ前に、手数料などの費用やリスクなど、顧客が判断するために必要な事項を記載して交付する書面です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。書面には、業者の名称、手数料などの費用、元本欠損が生じるおそれとその理由、元本を上回る損失が生じるおそれ（デリバティブなど）などが記載されます。特に重要な事項は、枠で囲んだり大きな文字を使ったりして、目立つように記載することが求められています。書面を渡すだけでなく、顧客の知識や経験に応じて、内容を理解してもらえるように説明する必要があります。上場株式の取引のように、すでに同じ種類の取引について書面を交付している場合など、一定の場合には交付を省略できます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>契約締結前交付書面は「契約の前」「費用・リスクを記載」「特に重要な事項は目立つように」「説明もあわせて行う」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;契約締結前交付書面;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1436/index.html"
@@ -19249,8 +19249,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "重説＝リスク説明。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>重要事項説明はリスク説明義務です。適合性（第1356問）・交付書面（第1436問）と区別します。第1356問・第1435問・第1436問と合わせ、適合性→重説→交付書面の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "重要事項はわかるように説明する義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>重要事項はわかるように説明する義務。</strong><br>重要事項の説明とは、金融商品を販売する際に、元本欠損のおそれなどのリスクや取引の仕組みの重要な部分を、顧客の知識や経験に応じて理解できるように説明する義務です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金融サービス提供法は、金融商品販売業者に、元本欠損が生じるおそれ、その原因となる指標、権利を行使できる期間の制限などの重要事項を説明することを義務づけています。説明は、顧客の知識・経験・財産の状況・契約の目的に照らして、理解されるために必要な方法と程度で行う必要があります（実質的説明義務）。重要事項の説明を怠った場合、業者は顧客に生じた損害を賠償する責任を負い、元本欠損額が損害額と推定されます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>重要事項の説明は「金融サービス提供法の義務」「顧客に合わせて理解できるように（実質的説明義務）」「怠れば損害賠償（元本欠損額を損害と推定）」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;重要事項説明;勧誘;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1437/index.html"
@@ -19269,8 +19269,8 @@ const PRACTICE_QUESTIONS = {
         "オペレーショナルリスクは、業務プロセス等の不備により損失を被るリスクである。"
       ],
       "ans": 2,
-      "exp": "信用≠市場。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>信用リスクは相手方、市場リスクは価格変動です。「常に完全同一」とは言えません。第1373問・第1431問・第1432問と合わせ、リスク4類型の発生要因を1行ずつ書いてください。（3）「信用リスクと市場リスクは、常に完全に同一のリスクである」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「信用リスクは、取引先等の信用力の低下により損失を被るリスクである」について、取引先等の信用力の低下により損失を被る点は、第1431問の定義そのものです。信用リスクの本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「市場リスクは、金利・株価・為替等の変動により損失を被るリスクである」について、金利・株価・為替等の変動により損失を被る点も、第1373問と接続する正しい記述です。市場リスクの定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「流動性リスクは、想定した価格・タイミングで売買できず損失を被るリスクである」について、想定した価格・タイミングで売買できず損失を被る点も、第1432問と整合する正しい記述です。流動性リスクの典型像として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「オペレーショナルリスクは、業務プロセス等の不備により損失を被るリスクである」について、業務プロセス等の不備により損失を被る点も、第1371問と接続する正しい記述です。オペレーショナルリスクの定義として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "信用リスクと市場リスクは原因が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>信用リスクと市場リスクは原因が違う。</strong><br>信用リスクは取引の相手や発行体の信用力の低下による損失、市場リスクは金利・株価・為替などの相場の変動による損失で、損失の原因が異なる別のリスクです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。たとえば同じ社債でも、市場全体の金利が上がって価格が下がるのは市場リスク、発行会社の業績が悪化して格付が下がり価格が下がるのは信用リスクです。金融機関は、市場リスク・信用リスク・流動性リスク・オペレーショナルリスクを分けて管理し、それぞれに合った方法でリスクを測定・制限しています。顧客に説明するときも、損失の原因を具体例で示すとわかりやすくなります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">信用リスクは、取引先等の信用力の低下により損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">信用リスクは、取引の相手や債券の発行体の信用力が低下したり、支払いが滞ったりして損失を被るリスクです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">市場リスクは、金利・株価・為替等の変動により損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">市場リスクは、金利・株価・為替などの市場の相場が変動することで、保有資産の価値が下がるリスクです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">流動性リスクは、想定した価格・タイミングで売買できず損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">流動性リスクは、取引量の少なさや市場の混乱で、希望する価格やタイミングで売買できないリスクです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">オペレーショナルリスクは、業務プロセス等の不備により損失を被るリスクである。</span></p><p class=\"q-exp-choice-note\">オペレーショナルリスクは、事務の誤りやシステム障害など、業務の過程の不備によって損失を被るリスクです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>同じ社債の値下がりでも「金利の上昇＝市場リスク」「格下げ＝信用リスク」と、原因で区別しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;信用リスク;市場リスク;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1438/index.html"
@@ -19283,14 +19283,14 @@ const PRACTICE_QUESTIONS = {
       "text": "スタンダード市場に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "プライム市場と常に完全に同一の市場区分である。",
-        "東証の中堅企業向けの市場区分の一つである。",
+        "東京証券取引所の3つの市場区分の一つで、一定の時価総額と流動性を備えた企業向けの市場である。",
         "グロース市場と常に完全に同一の市場区分である。",
         "上場していない企業のみが対象となる市場である。",
         "投資結果について業者が元本を保証する市場である。"
       ],
       "ans": 1,
-      "exp": "スタンダード＝中堅向け。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>スタンダードは中堅向け市場です。プライム同一・グロース同一・非上場・元本保証、はいずれも誤りです。第1433問・第1379問・第1397問と合わせ、東証3市場の対象企業イメージを1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「プライム市場と常に完全に同一の市場区分である」について、プライム市場は大型・成熟企業向け、スタンダード市場は中堅企業向けであり、上場基準・対象が異なります。第1379問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「グロース市場と常に完全に同一の市場区分である」について、グロース市場は成長企業向け、スタンダード市場は中堅企業向けであり、別の市場区分です。第1397問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「上場していない企業のみが対象となる市場である」について、スタンダード市場は上場企業の株式等が取引される市場区分であり、非上場企業のみが対象という記述は誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「投資結果について業者が元本を保証する市場である」について、市場区分は取引の場・上場基準を示すものであり、投資結果の元本保証を意味するものではありません。商品リスクと混同する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "スタンダードは東証の市場区分の一つ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>スタンダードは東証の市場区分の一つ。</strong><br>スタンダード市場は、東京証券取引所の3つの市場区分の一つで、一定の時価総額と流動性を持ち、基本的なガバナンス水準を備えた企業向けの市場です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。スタンダード市場は、プライム市場（最も基準が厳しい）とグロース市場（高い成長可能性を持つ企業向け）の間に位置づけられる市場で、上場維持の基準として流通株式時価総額10億円以上などが求められます。いずれの市場も上場企業の株式が売買される市場で、業者が元本を保証することはありません。市場区分は、企業の申請と審査によって選ばれます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">プライム市場と常に完全に同一の市場区分である。</span></p><p class=\"q-exp-choice-note\">プライム市場は最も上場基準が厳しい市場で、スタンダード市場とは基準もガバナンスの要求も異なる別の市場区分です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">グロース市場と常に完全に同一の市場区分である。</span></p><p class=\"q-exp-choice-note\">グロース市場は高い成長可能性を持つ企業向けの市場で、スタンダード市場とは対象も基準も異なる別の市場区分です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">上場していない企業のみが対象となる市場である。</span></p><p class=\"q-exp-choice-note\">スタンダード市場は上場した企業の株式が売買される市場で、上場していない企業のみが対象となる市場ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">投資結果について業者が元本を保証する市場である。</span></p><p class=\"q-exp-choice-note\">スタンダード市場は株式を売買する取引所の市場で、業者が元本を保証する市場ではありません。損失保証は禁止されています。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>東証3市場の位置づけ「プライム（最も厳しい）＞スタンダード（基本的なガバナンス）＞グロース（高い成長可能性）」を整理しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;スタンダード市場;市場;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1439/index.html"
@@ -19309,8 +19309,8 @@ const PRACTICE_QUESTIONS = {
         "元本欠損リスクは、分別管理により常に完全に排除される。"
       ],
       "ans": 0,
-      "exp": "元本欠損＝運用リスク。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>元本欠損は運用リスクです。信託保全・分別管理・NISA非課税は元本欠損を排除しません。第1435問・第1042問・第1365問と合わせ、元本欠損／信託保全／分別管理を目的別に3行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「信託保全により、元本欠損リスクは常に完全に排除される」について、信託保全は顧客預かり金銭の保護制度であり、ファンドの値動きによる運用損失を補填するものではありません。「常に完全排除」とする記述は、第1365問と混同する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「元本欠損リスクと自己責任原則は、常に完全に同一の概念である」について、自己責任原則は投資判断の帰属を示す理念、元本欠損リスクは商品リスクの具体化であり、同一概念ではありません。第1042問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「NISAの非課税により、元本欠損リスクは発生しない」について、NISAは税制上の非課税措置であり、値動きリスクそのものを消す制度ではありません。第1314問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「元本欠損リスクは、分別管理により常に完全に排除される」について、分別管理は顧客資産の混同防止の制度であり、運用結果による元本欠損を排除するものではありません。第1032問と区別する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "元本欠損リスクは制度では消えない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>元本欠損リスクは制度では消えない。</strong><br>元本欠損リスクとは、投資の結果、受け取る金額が元本を下回るおそれのことで、信託保全や分別管理、NISAなどの制度によってなくなるものではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（1）です。信託保全や分別管理は、証券会社が破綻したときに顧客の資産を守る仕組みで、株価の下落などによる損失を防ぐものではありません。NISAは利益が非課税になる制度で、値下がりによる損失はそのまま生じます。元本欠損のリスクがある商品に投資するかどうかは、リスクの説明を受けたうえで、顧客自身が判断して責任を負います（自己責任の原則）。自己責任の原則は、業者が十分な説明を行うことが前提となる考え方です。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">信託保全により、元本欠損リスクは常に完全に排除される。</span></p><p class=\"q-exp-choice-note\">信託保全は業者の破綻時に顧客の金銭を守る仕組みで、株価の下落などによる元本欠損を防ぐものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">元本欠損リスクと自己責任原則は、常に完全に同一の概念である。</span></p><p class=\"q-exp-choice-note\">元本欠損リスクは商品が持つリスク、自己責任原則はリスクを理解して自分で判断するという考え方で、別の概念です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">NISAの非課税により、元本欠損リスクは発生しない。</span></p><p class=\"q-exp-choice-note\">NISAは利益が非課税になる制度にすぎず、値下がりすれば元本欠損は生じます。損失を防ぐ制度ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">元本欠損リスクは、分別管理により常に完全に排除される。</span></p><p class=\"q-exp-choice-note\">分別管理は業者の破綻時に顧客の資産を返還するための仕組みで、相場の変動による元本欠損を防ぐものではありません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>分別管理・信託保全・投資者保護基金は「業者の破綻から守る」仕組み。相場の変動による損失は、どの制度でも防げません。</p></section>\n    </div>",
       "tags": "一種;五肢;元本欠損リスク;投資判断;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1440/index.html"
