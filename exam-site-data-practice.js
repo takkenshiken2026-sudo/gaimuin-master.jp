@@ -18610,8 +18610,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "金融庁＝監督当局。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>金融庁は監督当局です。行政処分（第1374問）・業務停止命令（第1381問）の主体として整理します。第1374問・第1381問・第1382問と合わせ、金融庁→行政処分の因果を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "金融庁＝金融商品取引業者の監督官庁。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>金融庁＝金融商品取引業者の監督官庁。</strong><br>金融庁は、金融商品取引業者や銀行、保険会社などの金融機関を監督する国の行政機関で、登録、検査・監督、行政処分などの権限を持っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。金商法では、金融商品取引業者の登録や処分の権限は内閣総理大臣にあると定められていますが、実際にはその多くが金融庁長官に委任されています。さらに、地域の業者の監督などは、財務局長などに委任されています。金融庁は、監督の方針を示す「金融商品取引業者等向けの総合的な監督指針」を公表しており、業者はこれに沿った体制を整える必要があります。また、業者は事業報告書などを提出し、金融庁の監督を受けます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>権限の流れ「内閣総理大臣→金融庁長官→財務局長など」と、金融庁が公表する「監督指針」を押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;金融庁;監督;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1401/index.html"
@@ -18621,15 +18621,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1402,
       "field": "products",
-      "text": "日計り取引とは、当日中に売買を成立させ、原則として当日中に受渡する取引である。",
+      "text": "当日決済取引とは、売買が成立した日（約定日）に受渡を行う取引である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "日計り＝当日決済。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>日計り取引は当日決済です。一般の上場株式売買（T+3等）・受渡（第1354問）と区別します。第1353問・第1354問と合わせ、一般売買（T+3）／日計り（当日）を2行表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;日計り取引;決済;standard",
+      "exp": "約定日に受渡するのは当日決済取引。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定日に受渡するのは当日決済取引。</strong><br>当日決済取引とは、売買が成立した日（約定日）に、代金と有価証券の受渡を行う取引の方法です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。取引所での株式の売買は、受渡の時期によって、約定日から起算して3営業日目に受渡する普通取引、約定日に受渡する当日決済取引、新たに発行される株式の発行日に受渡する発行日決済取引に分けられます。当日決済取引は、売り手と買い手の双方が当日の決済を希望する場合などに使われます。なお、日計り取引は、同じ日のうちに同じ銘柄を売買して、その日のうちにポジションを解消する取引の手法のことで、受渡の時期による区分ではありません。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>受渡時期の3区分「普通取引（3営業日目）」「当日決済取引（約定日）」「発行日決済取引（発行日）」を正確に覚えましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;当日決済取引;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1402/index.html"
     },
@@ -18644,8 +18644,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "顧客勘定＝資産記録。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>顧客勘定は顧客資産の管理単位です。分別管理（第1032問）・信託保全（第1365問）と接続します。第1032問・第1365問と合わせ、顧客勘定→分別管理→信託保全の関係を1行ずつ説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "顧客勘定で顧客ごとの資産を管理。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>顧客勘定で顧客ごとの資産を管理。</strong><br>顧客勘定とは、証券会社が顧客一人ひとりについて、預かっている金銭や有価証券、取引の状況を記録・管理するための勘定です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。証券会社は、顧客勘定の記録をもとに、顧客に取引残高報告書を交付し、預かり資産の残高や取引の明細を定期的に知らせます。顧客は報告書と自分の取引の記憶を照らし合わせ、身に覚えのない取引がないかを確認できます。顧客勘定によって顧客ごとの資産がはっきりしているため、証券会社の財産と分けて管理する分別管理が可能になり、会社が破綻した場合でも、顧客の資産を顧客に返還することができます。記録は正確に保たれます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>顧客勘定の記録は「取引残高報告書」の作成と「分別管理」の土台。身に覚えのない取引の発見にも役立ちます。</p></section>\n    </div>",
       "tags": "一種;〇×;顧客勘定;顧客資産;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1403/index.html"
@@ -18661,8 +18661,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "重要事項＝開示対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>重要事項は開示の前提概念です。未公開重要事実（第1377問）・適時開示（第1016問）と接続します。第1377問・第1016問・第1409問と合わせ、重要事項→未公開重要事実→適時開示の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "重要事項＝投資判断を左右する事実。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>重要事項＝投資判断を左右する事実。</strong><br>重要事項（重要な事実）とは、会社の経営や財務、事業の状況などに関する事実のうち、投資者が株式などを売買するかどうかの判断に重要な影響を与えるものです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場会社は、取引所の規則により、こうした重要な事実が生じたり決定したりしたときに、TDnetを通じて速やかに開示する適時開示を求められています。投資家が同じ情報にもとづいて公平に投資判断できるようにするためです。金商法のインサイダー取引規制では、規制の対象となる重要事実が、決定事実（新株の発行・合併など）、発生事実（災害による損害など）、決算情報（業績予想の大幅な修正など）、その他の重要な事実（バスケット条項）に分けて定められています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>インサイダー規制の重要事実の4分類「決定事実」「発生事実」「決算情報」「バスケット条項」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;重要事項;適時開示;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1404/index.html"
@@ -18678,8 +18678,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "テロ対策＝犯収法目的。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>テロ資金供与対策は犯収法の目的です。マネロン対策（第1363問）と併せAMLの根幹として整理します。第1160問・第1363問・第1389問と合わせ、犯収法の目的（マネロン・テロ）を声に出して復唱してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "犯収法はテロ資金の供与も防ぐ。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>犯収法はテロ資金の供与も防ぐ。</strong><br>犯罪収益移転防止法は、犯罪による収益の移転（マネー・ローンダリング）の防止とあわせて、テロリズムに対する資金供与の防止を目的としています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。テロ組織への資金は、犯罪で得たお金だけでなく、正当な資金が少額ずつ集められて送られることもあります。そのため、金融機関は取引の相手が国際的な制裁の対象者ではないかを確認し、不審な送金などに注意を払う必要があります。国際的には、FATF（金融活動作業部会）がマネー・ローンダリング対策とテロ資金供与対策の基準を定め、各国の取組みを審査しています。日本の犯収法も、この国際的な基準に対応するよう改正が重ねられています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>犯収法の目的は「マネー・ローンダリング防止」と「テロ資金供与防止」。国際基準を定めるのはFATFです。</p></section>\n    </div>",
       "tags": "一種;〇×;テロ資金供与対策;マネロン;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1405/index.html"
@@ -18695,8 +18695,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "追証＝追加保証金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>追証は信用取引のリスク管理です。証拠金（第1007問）・信用取引（第1132問）と接続します。第1132問・第1007問と合わせ、信用取引→保証金→追証の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "維持率20％割れで追証。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>維持率20％割れで追証。</strong><br>追証（追加保証金）とは、信用取引で建玉に評価損が出るなどして、委託保証金の維持率が約定代金の20％を下回った場合に、差し入れなければならない追加の保証金です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。たとえば約定代金100万円の買建玉に30万円の保証金を入れている場合、評価損が10万円を超えると、実質的な保証金が20万円（20％）を下回り、追証が必要になります。追証は、決められた期限までに、維持率が20％に回復するまで現金や代用有価証券を差し入れなければなりません。差し入れない場合、証券会社は顧客の建玉を処分できます。また、代用有価証券の価格が下がった場合も、保証金の評価額が減るため、追証が発生することがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>追証の発生原因「建玉の評価損」「代用有価証券の値下がり」。差し入れなければ建玉は処分されます。</p></section>\n    </div>",
       "tags": "一種;〇×;追証;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1406/index.html"
@@ -18712,8 +18712,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 1,
-      "exp": "約定≠受渡。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立、受渡は決済実行です。段階が異なり、同一ではありません。第1353問・第1354問と合わせ、約定日（T）と受渡日（原則T+3）の関係を1行で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "約定と受渡は別の段階。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定と受渡は別の段階。</strong><br>約定は売買が成立して取引の条件が確定する段階、受渡は代金と有価証券を引き渡して取引を完了させる段階で、同じ段階ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。普通取引では、約定日から起算して3営業日目に受渡を行うため、約定から受渡までに2営業日の間があります。たとえば金曜日に約定すると、受渡は翌週の火曜日です。約定した時点で売買契約は成立していますが、代金と有価証券のやりとりが終わるのは受渡のときです。そのため、配当などの権利を得るには、受渡が権利確定日までに終わるように買い付ける必要があります。約定日と受渡日の違いを、曜日を使った例で確認しておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「約定＝契約の成立」「受渡＝決済の完了」。権利付き最終日の考え方は、この時間差から生まれます。</p></section>\n    </div>",
       "tags": "一種;〇×;約定;受渡;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1407/index.html"
@@ -18728,12 +18728,12 @@ const PRACTICE_QUESTIONS = {
         "本人確認は、犯罪収益移転防止法に基づく手続である。",
         "取引時確認は、口座開設時等に行われる。",
         "本人確認は、銀行にのみ義務付けられ証券会社には義務がない。",
-        "記録保存と併せて学ぶ義務である。",
+        "確認記録・取引記録の作成と保存と並ぶ、特定事業者の義務の一つである。",
         "マネーロンダリング対策の一環である。"
       ],
       "ans": 2,
-      "exp": "本人確認＝証券会社も対象。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>本人確認は証券会社等の特定事業者にも義務があります。「銀行のみ」は誤りです。第1223問・第1364問・第1160問と合わせ、犯収法手続チェックリストを白紙から完成させてください。（3）「本人確認は、銀行にのみ義務付けられ証券会社には義務がない」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「本人確認は、犯罪収益移転防止法に基づく手続である」について、犯罪収益移転防止法に基づく手続である点は、本人確認の法的根拠そのものです。第1223問と整合する正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「取引時確認は、口座開設時等に行われる」について、取引時確認は口座開設時等に行われる点も、第1364問と接続する正しい記述です。実務上の確認タイミングとして正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「記録保存と併せて学ぶ義務である」について、記録保存と併せて学ぶ義務である点も、第1384問と整合する正しい記述です。犯収法の義務体系として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「マネーロンダリング対策の一環である」について、マネーロンダリング対策の一環である点も、第1363問と接続する正しい記述です。AML対策の位置づけとして正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "取引時確認は証券会社の義務。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>取引時確認は証券会社の義務。</strong><br>本人確認を含む取引時確認は、犯罪収益移転防止法により、銀行だけでなく証券会社などの特定事業者にも義務づけられています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。証券会社は、口座開設や一定の取引の際に、顧客の本人特定事項、取引の目的、職業などを確認し、確認記録を作成して7年間保存しなければなりません。インターネットでの口座開設でも、本人確認書類の画像と本人の容貌の撮影などの方法で確認を行います。取引時確認は、架空の名義や他人の名義を使った取引を防ぎ、マネー・ローンダリングを防止するための入口となる手続きです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">本人確認は、犯罪収益移転防止法に基づく手続である。</span></p><p class=\"q-exp-choice-note\">本人確認（取引時確認）は、犯罪収益移転防止法にもとづいて特定事業者が行わなければならない手続きです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">取引時確認は、口座開設時等に行われる。</span></p><p class=\"q-exp-choice-note\">取引時確認は、口座開設や一定額を超える現金の取引など、法令で決められた取引の際に行われます。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">確認記録・取引記録の作成と保存と並ぶ、特定事業者の義務の一つである。</span></p><p class=\"q-exp-choice-note\">取引時確認は、確認記録・取引記録を作成して保存する義務と並ぶ、特定事業者の義務の一つです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">マネーロンダリング対策の一環である。</span></p><p class=\"q-exp-choice-note\">取引時確認は、架空名義や他人名義での取引を防ぎ、マネー・ローンダリングを防止するための手続きです。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>取引時確認は「証券会社にも義務」「確認記録を7年保存」「オンラインでも本人確認書類と容貌の撮影などで確認」と覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;本人確認;取引時確認;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1408/index.html"
@@ -18752,8 +18752,8 @@ const PRACTICE_QUESTIONS = {
         "未公開重要事実を知りながら行う取引は、インサイダー取引に該当し得る。"
       ],
       "ans": 2,
-      "exp": "重要≠未公開重要。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>重要事項は概念、未公開重要事実は未公表の重要事項です。「常に完全同一」とは言えません。第1404問・第1377問・第1180問と合わせ、重要事項→未公開重要事項→適時開示の包含関係図を書いてください。（3）「重要事項と未公開重要事実は、常に完全に同一の概念である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「重要事項は、投資判断に重要な影響を与える事実である」について、投資判断に重要な影響を与える事実である点は、第1404問の定義そのものです。重要事項の本質として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「未公開重要事実は、まだ公表されていない重要事実である」について、まだ公表されていない重要事実である点も、第1377問と接続する正しい記述です。未公開重要事実の定義として正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「適時開示により公表された事実は、原則未公開重要事実には該当しない」について、適時開示により公表された事実は原則未公開重要事実に該当しない点も、第1016問・第1380問と整合する正しい記述です。公表前後の区別として正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「未公開重要事実を知りながら行う取引は、インサイダー取引に該当し得る」について、未公開重要事実を知りながら行う取引はインサイダー取引に該当し得る点も、第1015問と接続する正しい記述です。不公正取引類型として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "未公開重要事実は重要事実の一部。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>未公開重要事実は重要事実の一部。</strong><br>重要事項（重要な事実）は投資判断に重要な影響を与える事実の全体で、未公開重要事実はそのうちまだ公表されていないものです。範囲が異なるため、同一の概念ではありません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。重要な事実は、公表されるまでは未公開重要事実として、インサイダー取引規制の対象になります。TDnetへの掲載などで公表されれば、もはや未公開ではなくなり、誰でもその情報にもとづいて売買できます。つまり、同じ事実でも公表の前後で扱いが変わります。インサイダー取引規制は、会社関係者などが公表前の情報を利用して、一般の投資家より有利に売買することを防ぐためのものです。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">重要事項は、投資判断に重要な影響を与える事実である。</span></p><p class=\"q-exp-choice-note\">重要事項（重要な事実）は、会社に関する事実のうち、投資者の投資判断に重要な影響を与えるものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">未公開重要事実は、まだ公表されていない重要事実である。</span></p><p class=\"q-exp-choice-note\">未公開重要事実は、重要な事実のうち、TDnetへの掲載などによってまだ公表されていないものです。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">適時開示により公表された事実は、原則未公開重要事実には該当しない。</span></p><p class=\"q-exp-choice-note\">重要な事実が適時開示などで公表された後は、その事実は未公開重要事実にはあたらなくなります。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">未公開重要事実を知りながら行う取引は、インサイダー取引に該当し得る。</span></p><p class=\"q-exp-choice-note\">会社関係者などが未公開重要事実を知りながら公表前に売買すると、インサイダー取引にあたりえます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>同じ事実でも「公表前＝未公開重要事実（規制の対象）」「公表後＝規制の対象外」と、公表の前後で扱いが変わります。</p></section>\n    </div>",
       "tags": "一種;五肢;重要事項;未公開重要事実;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1409/index.html"
@@ -18768,12 +18768,12 @@ const PRACTICE_QUESTIONS = {
         "約定と受渡は、常に完全に同一の段階である。",
         "約定とは、売買等の申込みが成立し、売買代金・数量等が確定することである。",
         "受渡とは、申込みを行う段階である。",
-        "日計り取引は、原則として数週間後に受渡する。",
+        "当日決済取引は、原則として約定日から数週間後に受渡する。",
         "約定があれば、受渡は常に不要である。"
       ],
       "ans": 1,
-      "exp": "約定＝条件確定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>約定は取引成立の段階です。約定受渡同一・受渡＝申込・日計り数週間後・受渡不要、はいずれも誤りです。第1353問・第1354問・第1402問と合わせ、一般売買と日計り取引の決済タイミングを比較表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「約定と受渡は、常に完全に同一の段階である」について、『約定と受渡は、常に完全に同一の段階である』という記述は誤りです。約定は取引成立、受渡は決済実行であり別段階です。第1407問と整合する区別として、本問で正しいものとして選ぶ肢（2）ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「受渡とは、申込みを行う段階である」について、『受渡とは、申込みを行う段階である』という記述は誤りです。受渡は代金と有価証券等の引渡しの段階であり、第1354問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「日計り取引は、原則として数週間後に受渡する」について、『日計り取引は、原則として数週間後に受渡する』という記述は誤りです。日計り取引は原則当日中に受渡します。第1402問の定義と矛盾する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「約定があれば、受渡は常に不要である」について、『約定があれば、受渡は常に不要である』という記述は誤りです。約定後に受渡が行われるのが通常の取引フローであり、決済段階を省略する誤りです。</p></li></ul></section>\n    </div>",
+      "exp": "約定＝売買成立・条件確定。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>約定＝売買成立・条件確定。</strong><br>約定とは、売り注文と買い注文が合致して売買が成立し、銘柄・数量・価格などの取引の条件が確定することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。約定は売買契約が成立した時点を指し、その後、受渡日に代金と有価証券を引き渡す受渡が行われて取引が完了します。普通取引では、受渡日は約定日から起算して3営業日目です。約定と受渡は取引の流れの中で別の段階であり、約定したからといって受渡が不要になるわけではありません。受渡を約定日に行う当日決済取引という方法もあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">約定と受渡は、常に完全に同一の段階である。</span></p><p class=\"q-exp-choice-note\">約定は条件が確定する段階、受渡は代金と有価証券を引き渡して決済する段階で、取引の流れの中で別の段階です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">受渡とは、申込みを行う段階である。</span></p><p class=\"q-exp-choice-note\">受渡は、約定した取引を決済するための段階です。注文（申込み）を出す段階は、約定よりも前の段階にあたります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">当日決済取引は、原則として約定日から数週間後に受渡する。</span></p><p class=\"q-exp-choice-note\">当日決済取引は、約定したその日のうちに受渡を行う取引です。数週間後に受渡するとしている点が誤っています。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">約定があれば、受渡は常に不要である。</span></p><p class=\"q-exp-choice-note\">約定しただけでは取引は完了せず、受渡によって代金と有価証券を引き渡す必要があります。受渡は省略できません。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>取引の流れ「注文→約定→受渡」と、受渡時期による区分「普通取引・当日決済取引・発行日決済取引」をあわせて覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;約定;受渡;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1410/index.html"
@@ -18783,14 +18783,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1411,
       "field": "products",
-      "text": "保証金維持率とは、信用取引において、保証金の額が建玉の評価額に対してどの程度維持されているかを示す比率である。",
+      "text": "保証金維持率とは、信用取引において、委託保証金（評価損などを差し引いた額）が建玉の約定代金に対してどの程度維持されているかを示す比率である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "維持率＝保証金の充足度。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>保証金維持率は信用取引のリスク指標です。追証（第1406問）・強制決済（第1412問）と接続して整理します。第1406問・第1412問・第1419問と合わせ、維持率低下→追証→強制決済の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "維持率は約定代金を基準に計算。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>維持率は約定代金を基準に計算。</strong><br>保証金維持率とは、信用取引で差し入れている委託保証金から建玉の評価損などを差し引いた額が、建玉の約定代金に対して何％にあたるかを示す比率です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。計算式は「（委託保証金−建玉の評価損など）÷建玉の約定代金×100」です。建玉に評価益が出ても、取引所の規則上、その評価益を保証金に加えて新たな建玉に使うことには制限があります。維持率が20％を下回ると追証が必要になります。代用有価証券で保証金を差し入れている場合は、その有価証券の時価に掛目（たとえば上場株式は80％）をかけた額で評価されるため、株価の下落は建玉と代用有価証券の両方から維持率を下げることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>維持率＝（保証金−評価損など）÷約定代金。代用有価証券は「時価×掛目」で評価される点も押さえましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;保証金維持率;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1411/index.html"
@@ -18806,8 +18806,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "強制決済＝ロスカット。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>強制決済（ロスカット）は証券会社が一方的に行います。追証（第1406問）・保証金維持率（第1411問）と接続します。第1406問・第1411問・第1419問と合わせ、追証未対応→強制決済→損失確定の順序を口頭で説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "追証がなければ建玉は処分される。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>追証がなければ建玉は処分される。</strong><br>強制決済とは、信用取引で顧客が期限までに追証を差し入れない場合などに、証券会社が約款にもとづき、顧客の計算で建玉を反対売買などにより処分することです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。強制決済は、損失がさらに膨らんで顧客が支払えなくなることを防ぐための仕組みです。顧客の意思に関係なく、そのときの市場価格で決済されるため、顧客が希望しない価格で損失が確定することがあります。強制決済で確定した損失が保証金を上回った場合、顧客は不足する金額を証券会社に支払わなければなりません。信用取引を始める前には、信用取引口座設定約諾書を差し入れ、こうしたルールに同意する必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>強制決済の損失は顧客の負担で、保証金を超えれば不足分を支払う義務があります。信用取引口座設定約諾書の差入れも覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;強制決済;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1412/index.html"
@@ -18817,15 +18817,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1413,
       "field": "products",
-      "text": "委託証拠金とは、信用取引の新規建玉時に、顧客が証券会社に差し入れる最低保証金である。",
+      "text": "委託保証金とは、信用取引で新規に建玉する際に、顧客が証券会社に差し入れる保証金である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "委託証拠金＝新規時保証金。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>委託証拠金は新規建玉時の保証金です。追証（第1406問）・先物の証拠金（第1007問）と区別します。第1406問・第1007問・第1414問と合わせ、委託証拠金→建玉→追証の3段階を時系列で並べてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;委託証拠金;信用取引;standard",
+      "exp": "委託保証金＝30％以上かつ30万円以上。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>委託保証金＝30％以上かつ30万円以上。</strong><br>委託保証金とは、信用取引で新規に建玉する際に、顧客が担保として証券会社に差し入れる保証金で、約定代金の30％以上、かつ最低30万円以上が必要です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。委託保証金は、現金のほか、株式や債券、投資信託などの有価証券で代用することができます。代用有価証券は、時価に一定の掛目をかけた額で評価されます。委託保証金率が30％なので、手元の資金のおよそ3.3倍までの取引ができます。ただし、相場が不利に動いて維持率が20％を下回ると追証が必要になるため、余裕を持った資金で取引することが大切です。代用有価証券の掛目は、上場株式であれば一般に時価の80％とされています。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>委託保証金「約定代金の30％以上」「最低30万円」「有価証券で代用できる（時価×掛目）」を覚えましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;委託保証金;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1413/index.html"
     },
@@ -18834,14 +18834,14 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1414,
       "field": "products",
-      "text": "建玉とは、信用取引において、借りた有価証券等を使って保有している未決済の売買ポジションである。",
+      "text": "建玉とは、信用取引や先物取引などにおいて、まだ決済されていない未決済の契約（ポジション）である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 0,
-      "exp": "建玉＝未決済ポジション。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>建玉は信用取引の未決済ポジションです。信用取引（第1132問）・委託証拠金（第1413問）と接続します。第1132問・第1413問・第1411問と合わせ、保証金→借株→建玉→返済の流れを4語で口頭説明してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "建玉＝未決済のポジション。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>建玉＝未決済のポジション。</strong><br>建玉とは、信用取引や先物・オプション取引で、新規に売買したまま、まだ反対売買などによって決済していない契約（ポジション）のことです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。信用取引では、資金を借りて買った状態を買建玉、株式を借りて売った状態を売建玉といいます。先物取引でも、新規に買った（売った）まま決済していない分が建玉にあたります。建玉は、反対売買（買建玉なら売る、売建玉なら買い戻す）や、信用取引では現引き・現渡しによって決済されます。決済するまでは損益が確定せず、相場の変動に応じて評価損益が日々変わります。建玉の残高は、取引残高報告書などで確認できます。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>建玉の決済方法「反対売買」「現引き（買建玉）」「現渡し（売建玉）」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;建玉;信用取引;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1414/index.html"
@@ -18857,8 +18857,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "保管振替機構＝決済インフラ。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>証券保管振替機構は決済インフラです。受渡（第1354問）・受渡日（第1355問）と接続して整理します。第1354問・第1355問と合わせ、約定→受渡→保管振替の流れを矢印3段で書いてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "ほふり＝株式などの振替を行う機関。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>ほふり＝株式などの振替を行う機関。</strong><br>証券保管振替機構（ほふり）は、株式や社債、投資信託などについて、口座の記録を書き換えることで権利を移転させる振替業務を行う機関です。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。上場株式は、2009年1月の株券の電子化により株券が廃止され、ほふりを頂点とする振替制度で管理されています。株主の権利は、ほふりと証券会社などの口座の記録によって決まります。ほふりは、株主の情報を会社に通知する総株主通知も行い、会社はそれにもとづいて株主名簿を作ります。振替制度によって、株券の紛失や盗難の心配がなくなり、受渡も迅速・確実になりました。国債の振替は日本銀行が行います。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>株券の電子化は「2009年1月」。ほふりは「振替」と「総株主通知」を担うと覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;証券保管振替機構;決済;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1415/index.html"
@@ -18874,8 +18874,8 @@ const PRACTICE_QUESTIONS = {
         "誤っている"
       ],
       "ans": 0,
-      "exp": "助言業＝判断は顧客。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>投資助言業は助言のみで、最終判断は顧客です。投資一任契約（第1418問）・金融商品取引業者（第1391問）と区別します。第1391問・第1418問と合わせ、助言業・一任業・運用業の判断帰属を1列で整理してください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「誤っている」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
+      "exp": "助言を受けても判断するのは顧客。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>助言を受けても判断するのは顧客。</strong><br>投資助言業務では、業者は有価証券の価値や投資判断について助言を行いますが、助言をもとに実際に売買するかどうかの最終的な判断は顧客が行います。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「正しい」です。投資助言業務は、投資顧問契約にもとづいて行われ、金商法上は投資助言・代理業として登録が必要です。業者は顧客のために忠実に助言を行う義務を負い、助言の相手方以外の利益を図るために助言を歪めることは禁止されています。投資助言業者は、原則として顧客から金銭や有価証券を預かることも、顧客にお金を貸すことも禁止されています。判断を業者に任せる投資一任契約とは、最終判断をする人が異なります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>投資助言業者の禁止事項「顧客からの金銭・有価証券の預託の受入れ」「顧客への金銭の貸付け」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;〇×;投資助言業;業態;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1416/index.html"
@@ -18885,15 +18885,15 @@ const PRACTICE_QUESTIONS = {
       "year": "orig",
       "num": 1417,
       "field": "products",
-      "text": "委託証拠金と追証（追加保証金）は、常に完全に同一の手続である。",
+      "text": "委託保証金と追証（追加保証金）は、常に完全に同一の手続である。",
       "opts": [
         "正しい",
         "誤っている"
       ],
       "ans": 1,
-      "exp": "委託証拠金≠追証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>委託証拠金は新規建玉時、追証は保有中の追加差入れです。段階が異なり、同一ではありません。第1413問・第1406問・第1411問と合わせ、委託証拠金／追証／強制決済を時系列表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「正しい」について、設問の求め方と照らすと正答になりません。設問文の「正しいもの／誤っているもの／最も適切でないもの」を先に確認してから、各肢を読み直してください。</p></li></ul></section>\n    </div>",
-      "tags": "一種;〇×;委託証拠金;追証;standard",
+      "exp": "委託保証金と追証は時期が違う。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>委託保証金と追証は時期が違う。</strong><br>委託保証金は信用取引を始めるときに差し入れる担保、追証は取引中に維持率が20％を下回ったときに追加で差し入れる担保で、別の手続きです。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は「誤っている」です。委託保証金は、新規に建玉するときに必ず必要で、約定代金の30％以上かつ30万円以上を差し入れます。追証は、その後の相場の動きによって評価損が膨らんだ場合などにだけ発生します。相場が有利に動けば追証は一度も発生しないこともあり、反対に不利な動きが続けば何度も発生することもあります。差し入れる時期と理由が違うため、常に完全に同一の手続きとはいえません。顧客にはこの違いを事前に説明しましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「委託保証金＝建てるとき必ず（30％・30万円）」「追証＝取引中に条件を満たしたときだけ（維持率20％割れ）」と区別しましょう。</p></section>\n    </div>",
+      "tags": "一種;〇×;委託保証金;追証;standard",
       "qtype": "marubatsu",
       "publicPath": "q/practice/p1417/index.html"
     },
@@ -18911,8 +18911,8 @@ const PRACTICE_QUESTIONS = {
         "適合性の原則等による確認が求められる場合がある。"
       ],
       "ans": 2,
-      "exp": "助言≠一任（判断帰属）。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>助言業は判断は顧客、一任契約は運用者に一任です。「最終判断の帰属が同一」とは言えません。第1416問・第1391問と合わせ、助言業／一任契約／運用業を「誰が判断するか」で3行表にしてください。（3）「投資助言業と投資一任契約は、最終判断の帰属が同一である」は、他肢と比べて最も適切でない記述である。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「投資助言業において、最終的な売買判断は顧客が行う」について、投資助言業において最終的な売買判断は顧客が行う点は、第1416問の定義そのものです。助言業の判断帰属として正しい理解であり、本問で誤りと求める肢ではありません。試験でも正答肢として扱われます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「投資一任契約では、投資判断を運用者に一任する」について、投資一任契約では投資判断を運用者に一任する点も、一任契約の本質として正しい記述です。助言業（1）とは判断帰属が異なる正しい理解として、一種試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「いずれも金融商品取引業に関連する制度である」について、いずれも金融商品取引業に関連する制度である点も、第1391問と接続する正しい記述です。業態・契約の位置づけとして正しい理解として、試験でも正答肢として出題されます。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「適合性の原則等による確認が求められる場合がある」について、適合性の原則等による確認が求められる場合がある点も、第1356問と接続する正しい記述です。顧客保護の観点として正しい理解として、一種試験でも正答肢として扱われます。</p></li></ul></section>\n    </div>",
+      "exp": "助言と一任で最終判断の主体は逆。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>助言と一任で最終判断の主体は逆。</strong><br>投資助言業務では最終的な判断を顧客が行い、投資一任契約では判断を業者に任せます。最終判断の帰属が同一だとする点が誤っています。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（3）です。投資助言では、業者の役割は助言にとどまり、顧客が自分の判断で売買します。投資一任契約では、顧客は運用の方針を業者と取り決めたうえで、銘柄の選択や売買のタイミングの判断を業者に任せます。投資助言業務は投資助言・代理業、投資一任契約にもとづく運用は投資運用業として、どちらも金融商品取引業の登録が必要です。いずれの場合も、顧客の状況に合った助言や運用を行う必要があります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">投資助言業において、最終的な売買判断は顧客が行う。</span></p><p class=\"q-exp-choice-note\">投資助言業務では、業者は助言を行うにとどまり、実際に売買するかどうかの最終的な判断は顧客が行います。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">投資一任契約では、投資判断を運用者に一任する。</span></p><p class=\"q-exp-choice-note\">投資一任契約では、顧客は投資判断と売買に必要な権限を業者に任せ、業者が顧客に代わって運用します。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">いずれも金融商品取引業に関連する制度である。</span></p><p class=\"q-exp-choice-note\">投資助言業務は投資助言・代理業、投資一任契約による運用は投資運用業で、いずれも金融商品取引業です。正しい記述です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">適合性の原則等による確認が求められる場合がある。</span></p><p class=\"q-exp-choice-note\">助言や一任運用でも、顧客の知識・経験・財産の状況などに照らして適切であることが求められます。正しい記述です。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「投資助言＝顧客が判断（投資助言・代理業）」「投資一任＝業者が判断（投資運用業）」の対応を確実にしましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;投資助言業;投資一任契約;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1418/index.html"
@@ -18925,14 +18925,14 @@ const PRACTICE_QUESTIONS = {
       "text": "保証金維持率・追証・強制決済に関する次の記述のうち、正しいものはどれか。",
       "opts": [
         "保証金維持率が基準を下回ると、追証が求められる場合がある。",
-        "追証は、信用取引の新規建玉時に差し入れる委託証拠金と同一である。",
+        "追証は、信用取引の新規建玉時に差し入れる委託保証金と同一である。",
         "強制決済は、顧客の任意による注文と同一である。",
         "保証金維持率は、現物取引の株主にのみ適用される。",
         "追証への対応があれば、強制決済は常に発生しない。"
       ],
       "ans": 0,
-      "exp": "維持率低下→追証。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>維持率低下で追証が求められます。追証＝委託証拠金・強制決済＝任意注文・現物のみ・追証で必ず回避、は誤りです。第1411問・第1412問・第1406問と合わせ、信用取引リスクのフロー図を白紙から完成させてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span></p><p class=\"q-exp-choice-note\">「追証は、信用取引の新規建玉時に差し入れる委託証拠金と同一である」について、『追証は、信用取引の新規建玉時に差し入れる委託証拠金と同一である』という記述は誤りです。委託証拠金は新規時、追証は保有中の追加差入れであり、第1417問と区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「強制決済は、顧客の任意による注文と同一である」について、『強制決済は、顧客の任意による注文と同一である』という記述は誤りです。強制決済は証券会社が一方的に行う手続であり、第1412問の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「保証金維持率は、現物取引の株主にのみ適用される」について、『保証金維持率は、現物取引の株主にのみ適用される』という記述は誤りです。保証金維持率は信用取引の建玉管理に関する指標であり、現物取引とは別です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「追証への対応があれば、強制決済は常に発生しない」について、『追証への対応があれば、強制決済は常に発生しない』という記述は誤りです。追証対応後も相場変動等で再度維持率が低下し得るため、常に発生しないとは言えません。</p></li></ul></section>\n    </div>",
+      "exp": "維持率が基準を下回ると追証。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>維持率が基準を下回ると追証。</strong><br>信用取引では、委託保証金の維持率が約定代金の20％を下回ると、追証（追加保証金）の差入れを求められます。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（1）です。追証は、建玉の評価損や代用有価証券の値下がりによって保証金の実質的な価値が減り、維持率が20％を下回った場合に発生します。顧客は期限までに追証を差し入れるか、建玉の一部を決済して維持率を回復させる必要があります。期限までに対応しなければ、証券会社は建玉を処分（強制決済）することができます。追証を入れても、その後さらに相場が不利に動けば、再び追証が必要になることがあります。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（2）</span><span class=\"q-exp-choice-text\">追証は、信用取引の新規建玉時に差し入れる委託保証金と同一である。</span></p><p class=\"q-exp-choice-note\">委託保証金は新規に建玉するときに差し入れる担保、追証は維持率が20％を下回ったときに追加する担保で、別のものです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">強制決済は、顧客の任意による注文と同一である。</span></p><p class=\"q-exp-choice-note\">強制決済は、顧客の注文によらず、証券会社が約款にもとづいて建玉を処分するもので、顧客の任意の注文ではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">保証金維持率は、現物取引の株主にのみ適用される。</span></p><p class=\"q-exp-choice-note\">保証金維持率は信用取引の建玉についての基準で、現物取引で株式を保有する株主に適用されるものではありません。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">追証への対応があれば、強制決済は常に発生しない。</span></p><p class=\"q-exp-choice-note\">追証を差し入れても、さらに相場が下がれば再び追証が必要になり、返済期限を過ぎれば処分されることもあります。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>追証への対応方法「追加の保証金を差し入れる」「建玉の一部を決済して維持率を回復する」を覚えましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;保証金維持率;追証;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1419/index.html"
@@ -18951,8 +18951,8 @@ const PRACTICE_QUESTIONS = {
         "成行注文は、約定しない場合が常にある。"
       ],
       "ans": 1,
-      "exp": "指値＝条件付き約定。",
-      "expHtml": "<div class=\"q-exp\">\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3>\n    <p>指値は価格条件付きで、条件未達なら不成立となり得ます。成行同一・成行＝指定価格・指値＝最良気配・成行＝常に不成立、は誤りです。第1257問・第1353問と合わせ、成行・指値を「価格指定／約定の確実性」の2列比較表にしてください。</p>\n    </section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span></p><p class=\"q-exp-choice-note\">「成行注文と指値注文は、常に完全に同一の注文である」について、『成行注文と指値注文は、常に完全に同一の注文である』という記述は誤りです。成行は価格不指定・最良気配、指値は指定価格条件付きであり、注文類型として区別する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span></p><p class=\"q-exp-choice-note\">「成行注文は、必ず指定価格でのみ約定する」について、『成行注文は、必ず指定価格でのみ約定する』という記述は誤りです。成行注文は価格を指定せず最良気配で約定する注文であり、指定価格のみという記述は指値注文の特徴と混同する誤りです。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span></p><p class=\"q-exp-choice-note\">「指値注文は、価格を指定せず最良気配で約定する」について、『指値注文は、価格を指定せず最良気配で約定する』という記述は誤りです。価格を指定せず最良気配で約定するのは成行注文であり、指値注文の定義と矛盾します。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span></p><p class=\"q-exp-choice-note\">「成行注文は、約定しない場合が常にある」について、『成行注文は、約定しない場合が常にある』という記述は誤りです。成行注文は最良気配で約定しやすい一方、流動性が極端に低い場合等を除き「常に不成立」とは言えません。</p></li></ul></section>\n    </div>",
+      "exp": "指値は条件が合わなければ約定しない。",
+      "expHtml": "<div class=\"q-exp q-exp-v2\">\n    <p class=\"q-exp-lead\"><strong>指値は条件が合わなければ約定しない。</strong><br>指値注文は、買いなら上限、売りなら下限の価格を指定する注文で、その条件に合う相手の注文がなければ約定しません。</p>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-correct-h\"><h3 id=\"q-exp-correct-h\" class=\"q-exp-h3\">正解の理由</h3><p>正答は（2）です。たとえば「800円で売る」という指値注文は、800円以上の買い注文が出てこなければ約定しません。指定した価格より不利な価格で約定することはないため、価格の面では安心できますが、約定するかどうかは確実ではありません。成行注文は価格を指定しない注文で、そのときの最良気配と約定するため約定しやすく、指値注文より優先して約定します。2つの注文の特徴を、顧客の目的に合わせて説明できるようにしておきましょう。</p></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-wrong-h\"><h3 id=\"q-exp-wrong-h\" class=\"q-exp-h3\">他の選択肢</h3><ul class=\"q-exp-choice-list\"><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（1）</span><span class=\"q-exp-choice-text\">成行注文と指値注文は、常に完全に同一の注文である。</span></p><p class=\"q-exp-choice-note\">成行注文は価格を指定しない注文、指値注文は価格を指定する注文で、注文の出し方も約定のしかたも異なります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（3）</span><span class=\"q-exp-choice-text\">成行注文は、必ず指定価格でのみ約定する。</span></p><p class=\"q-exp-choice-note\">成行注文は価格を指定しない注文なので、指定価格というものがありません。指定価格で約定するのは指値注文です。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（4）</span><span class=\"q-exp-choice-text\">指値注文は、価格を指定せず最良気配で約定する。</span></p><p class=\"q-exp-choice-note\">指値注文は価格を指定する注文です。価格を指定せずに最良気配で約定するのは、成行注文のほうの特徴になります。</p></li><li class=\"q-exp-choice-item\"><p class=\"q-exp-choice-head\"><span class=\"q-exp-choice-num\">（5）</span><span class=\"q-exp-choice-text\">成行注文は、約定しない場合が常にある。</span></p><p class=\"q-exp-choice-note\">成行注文は価格を指定しないため約定しやすく、相手の注文があれば通常は約定します。常に約定しないとする点が誤りです。</p></li></ul></section>\n    <section class=\"q-exp-section\" aria-labelledby=\"q-exp-point-h\"><h3 id=\"q-exp-point-h\" class=\"q-exp-h3\">覚え方・ひっかけ注意</h3><p>「指値＝不利な価格では約定しないが、約定は不確実」「成行＝約定しやすいが、価格は不確実」と対比しましょう。</p></section>\n    </div>",
       "tags": "一種;五肢;成行注文;指値注文;standard",
       "qtype": "choice",
       "publicPath": "q/practice/p1420/index.html"
