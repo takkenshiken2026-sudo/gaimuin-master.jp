@@ -412,8 +412,24 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .tier-panel{display:flex;flex-direction:column;gap:8px}
 .tier-panel[hidden]{display:none}
 .tier-panel-lead{font-size:var(--fs-sub);color:var(--text2);margin:0 0 2px;line-height:1.6}
+/* 区分カラー：一種＝青／二種＝緑（タブ・入口カード・演習設定で共通） */
+[data-tier="tier1"]{--tier:#1f4fa8;--tier-soft:#eef3fc;--tier-border:#b9cbee}
+[data-tier="tier2"]{--tier:#0f7a5c;--tier-soft:#ebf7f2;--tier-border:#a9dcc8}
+.tier-tab[data-tier]{color:var(--tier)}
+.tier-tab[data-tier]:hover{background:var(--tier-soft)}
+.tier-tab[data-tier][aria-selected="true"]{background:var(--tier);color:#fff}
+.tier-tab[data-tier]:focus-visible{outline-color:var(--tier)}
+.tier-panel[data-tier] .mode-card-v2:not(.mode-card-v2--preparing){border-color:var(--tier-border);background:var(--tier-soft)}
+.tier-panel[data-tier] .mode-card-v2:not(.mode-card-v2--preparing):hover{border-color:var(--tier);background:#fff}
+.chip[data-tier]{color:var(--tier);border-color:var(--tier-border)}
+.chip[data-tier]:hover{background:var(--tier-soft);border-color:var(--tier)}
+.chip[data-tier].on{background:var(--tier);border-color:var(--tier);color:#fff}
 .mode-preparing-badge{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;color:var(--text3);background:var(--bg3);border:1px solid var(--border2);vertical-align:middle}
 .mode-num-v2{font-size:12px;font-family:var(--mono);color:var(--text3);flex-shrink:0;width:20px;text-align:center}
+/* 入口カードのモノクロアイコン（番号の代わり） */
+.mode-num-v2.mode-icon-v2{width:24px;height:24px;color:var(--text);display:flex;align-items:center;justify-content:center}
+.mode-icon-v2 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mode-card-v2--preparing .mode-icon-v2,.mode-icon-v2--muted{color:var(--text3)}
 .mode-body-v2{flex:1;min-width:0}
 .mode-purpose-v2{font-size:12px;color:var(--text2);font-weight:500;margin-bottom:3px}
 .mode-title-v2{font-size:16px;font-weight:700;color:var(--text);line-height:1.3}
@@ -581,7 +597,8 @@ details.rich-detail summary{display:none}
 .mission-popup-overlay.open{display:flex}
 .mission-popup{background:var(--bg2);border-radius:20px;padding:28px 24px 24px;max-width:400px;width:100%;text-align:center;box-shadow:0 24px 64px rgba(0,0,0,.35);animation:popup-in .38s cubic-bezier(.34,1.56,.64,1) both;max-height:90vh;overflow-y:auto}
 @keyframes popup-in{from{transform:scale(.7) translateY(24px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
-.mission-popup-emoji{font-size:48px;margin-bottom:8px;display:block;animation:bounce-in .5s .2s cubic-bezier(.34,1.56,.64,1) both}
+.mission-popup-emoji svg{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mission-popup-emoji{font-size:48px;margin-bottom:8px;display:block;color:var(--text);animation:bounce-in .5s .2s cubic-bezier(.34,1.56,.64,1) both}
 @keyframes bounce-in{from{transform:scale(0) rotate(-15deg)}to{transform:scale(1) rotate(0deg)}}
 .mission-popup-title{font-size:var(--fs-title);font-weight:800;color:var(--text);margin-bottom:4px;letter-spacing:-.02em}
 .mission-popup-sub{font-size:14px;color:var(--text2);margin-bottom:18px;line-height:1.6}
@@ -958,6 +975,8 @@ details.rich-detail summary{display:none}
   .mode-card-featured{grid-column:1 / -1}
   .mode-card-v2{padding:11px 13px;gap:10px;min-height:72px}
   .mode-num-v2{width:18px;font-size:11px}
+  .mode-num-v2.mode-icon-v2{width:22px;height:22px}
+  .mode-icon-v2 svg{width:20px;height:20px}
   .mode-purpose-v2,.mode-title-v2{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;text-overflow:ellipsis}
   .mode-purpose-v2{font-size:11px;margin-bottom:2px;line-height:1.4}
   .mode-title-v2{font-size:15px;line-height:1.35}
@@ -1423,7 +1442,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
   <nav class="topnav">
     <div class="topnav-inner">
       <a class="topnav-logo" href="/" onclick="event.preventDefault();gotoPage('quiz-start')" aria-label="証外マスター、証券外務員（一種・二種）対策のトップへ">
-        <div class="topnav-logo-mark logo-mark--narrow" aria-hidden="true"><span class="logo-mark-line">証外マスター</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
+        <div class="topnav-logo-mark" aria-hidden="true"><span class="logo-mark-line">証外</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
         <span class="topnav-logo-stack">
           <span class="topnav-logo-text">証外マスター</span>
           <span class="topnav-logo-sub">証券外務員（一種・二種）</span>
@@ -1553,7 +1572,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
 
       <div class="mode-list-v2">
         <div class="mode-card-v2 ichimon-chrome" onclick="startIchimondou()">
-          <div class="mode-num-v2">01</div>
+          <div class="mode-num-v2 mode-icon-v2" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 12h8"/></svg></div>
           <div class="mode-body-v2">
             <div class="mode-purpose-v2">隙間時間に知識を定着させたい</div>
             <div class="mode-title-v2">一問一答</div>
@@ -1561,7 +1580,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
           <div class="mode-arrow-v2">›</div>
         </div>
         <div class="mode-card-v2 past-chrome" onclick="gotoPage('past-config')">
-          <div class="mode-num-v2">02</div>
+          <div class="mode-num-v2 mode-icon-v2" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></div>
           <div class="mode-body-v2">
             <div class="mode-purpose-v2" id="mode-past-purpose" aria-live="polite">本番の出題傾向を押さえたい</div>
             <div class="mode-title-v2">過去問</div>
@@ -1908,7 +1927,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
       <div class="site-footer-scroll">
         <div class="site-footer-inner">
           <a class="site-footer-brand" href="index.html" title="証外マスター（証券外務員（一種・二種）対策）トップへ">
-            <div class="topnav-logo-mark logo-mark--narrow" aria-hidden="true"><span class="logo-mark-line">証外マスター</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
+            <div class="topnav-logo-mark" aria-hidden="true"><span class="logo-mark-line">証外</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
           </a>
           <span class="site-footer-sep" aria-hidden="true"></span>
           <nav class="site-footer-tier-nav" aria-label="試験種別"><ul class="site-footer-tier-list"><li><a class="site-footer-tier-link" href="q/practice/tier2/index.html">二種</a></li><li><a class="site-footer-tier-link" href="q/practice/tier1/index.html">一種</a></li></ul></nav>
@@ -2516,7 +2535,7 @@ function renderDailyStatus(){
   const calloutHTML = window._missionSpotlightPending
     ? `<div class="mission-callout"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v7"/><path d="M5 6l3 3 3-3"/><path d="M3 13h10"/></svg><span>今日のミッションはこれです。まず1つ、解いてみよう！</span></div>`
     : '';
-  wrap.innerHTML=`<div class="mission-card${spotlight}" id="today-mission-card">${calloutHTML}<div class="mode-card-header"><div class="mode-icon-wrap"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="#444" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M8 3l5 5-5 5"/></svg></div><div class="mode-card-title">今日のミッション</div></div>${mHTML}${missionShareHTML}</div>`;
+  wrap.innerHTML=`<div class="mission-card${spotlight}" id="today-mission-card">${calloutHTML}<div class="mode-card-header"><div class="mode-icon-v2" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg></div><div class="mode-card-title">今日のミッション</div></div>${mHTML}${missionShareHTML}</div>`;
   if(window._missionSpotlightPending){
     window._missionSpotlightPending=false;
     setTimeout(()=>{
@@ -3317,6 +3336,18 @@ function countPracticeForTier(tierId){
   if(!tierId) return collectPracticeQuestionsFlat().length;
   return collectPracticeQuestionsFlat().filter(function(q){ return matchesOrigTier(q, tierId); }).length;
 }
+/** 入口カード用のモノクロ線アイコン（番号表示の代わり。.mode-num-v2 は枚数カウントにも使うので残す） */
+var MODE_ICONS={
+  practice:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 10.5l1.5 1.5 3-3"/><path d="M8.5 16h7"/>',
+  ox:'<circle cx="7.5" cy="12" r="4"/><path d="M14 8l6 8M20 8l-6 8"/>',
+  ichimon:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 12h8"/>',
+  past:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+  target:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/>',
+  external:'<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/>'
+};
+function modeIconHtml(name, muted){
+  return '<div class="mode-num-v2 mode-icon-v2'+(muted?' mode-icon-v2--muted':'')+'" aria-hidden="true"><svg viewBox="0 0 24 24">'+(MODE_ICONS[name]||'')+'</svg></div>';
+}
 function renderQuizStartOrigModes(){
   const wrap=document.getElementById('orig-mode-cards');
   if(!wrap) return;
@@ -3348,7 +3379,7 @@ function renderQuizStartOrigModes(){
       const preparingBadge=preparing?'<span class="mode-preparing-badge">準備中</span>':'';
       cards.push(
         '<div class="'+cardClass+'"'+click+'>'
-        +'<div class="mode-num-v2">'+String(numBase+idx).padStart(2,'0')+'</div>'
+        +modeIconHtml('practice', preparing)
         +'<div class="mode-body-v2"><div class="mode-purpose-v2">'+purpose+'</div>'
         +'<div class="mode-title-v2">実践演習（'+label+'）'+preparingBadge+'</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>'
@@ -3363,7 +3394,7 @@ function renderQuizStartOrigModes(){
       : '本格的に実力をつけたい';
     cards.push(
       '<div class="mode-card-v2" onclick="gotoPage(\'orig\')">'
-      +'<div class="mode-num-v2">03</div>'
+      +modeIconHtml('practice')
       +'<div class="mode-body-v2"><div class="mode-purpose-v2">'+purpose+'</div>'
       +'<div class="mode-title-v2">実践演習</div></div>'
       +'<div class="mode-arrow-v2">›</div></div>'
@@ -3395,7 +3426,7 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
     var sel=t.id===current;
     var label=t.shortLabel||t.label||t.id;
     var n=countPracticeForTier(t.id);
-    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(t.id)+'"'
+    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(t.id)+'" data-tier="'+escTierAttr(t.id)+'"'
       +' aria-selected="'+(sel?'true':'false')+'" aria-controls="tier-panel-'+escTierAttr(t.id)+'"'
       +' tabindex="'+(sel?'0':'-1')+'"'+(t.preparing?' disabled':'')
       +' onclick="selectQuizStartTier(\''+escTierAttr(t.id)+'\')" onkeydown="onTierTabKey(event)">'
@@ -3409,20 +3440,20 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
     var m=countTierMarubatsu(t.id);
     var preparing=!!t.preparing;
     var practiceCard=preparing
-      ? '<div class="mode-card-v2 mode-card-v2--preparing"><div class="mode-num-v2">'+String(numBase).padStart(2,'0')+'</div><div class="mode-body-v2"><div class="mode-purpose-v2">準備中（近日公開予定）</div><div class="mode-title-v2">実践演習<span class="mode-preparing-badge">準備中</span></div></div><div class="mode-arrow-v2">›</div></div>'
+      ? '<div class="mode-card-v2 mode-card-v2--preparing">'+modeIconHtml('practice', true)+'<div class="mode-body-v2"><div class="mode-purpose-v2">準備中（近日公開予定）</div><div class="mode-title-v2">実践演習<span class="mode-preparing-badge">準備中</span></div></div><div class="mode-arrow-v2">›</div></div>'
       : '<div class="mode-card-v2" role="button" tabindex="0" onclick="openOrigTier(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openOrigTier(\''+id+'\')}">'
-        +'<div class="mode-num-v2">'+String(numBase).padStart(2,'0')+'</div>'
+        +modeIconHtml('practice')
         +'<div class="mode-body-v2"><div class="mode-purpose-v2">本番形式（〇×＋五肢選択）で実力を測りたい（'+formatQuizCountJa(n)+'問）</div>'
         +'<div class="mode-title-v2">実践演習（'+label+'）</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
     var ichiCard=(preparing||m===0)
       ? ''
       : '<div class="mode-card-v2" role="button" tabindex="0" onclick="startTierIchimondou(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();startTierIchimondou(\''+id+'\')}">'
-        +'<div class="mode-num-v2">'+String(numBase+1).padStart(2,'0')+'</div>'
+        +modeIconHtml('ox')
         +'<div class="mode-body-v2"><div class="mode-purpose-v2">1問ずつ〇×で答えて、すぐ解説を読みたい（'+formatQuizCountJa(m)+'問）</div>'
         +'<div class="mode-title-v2">〇×一問一答（'+label+'）</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
-    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
+    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" data-tier="'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
       +practiceCard+ichiCard+'</div>';
   }).join('');
   wrap.innerHTML='<div class="tier-tabs" role="tablist" aria-label="試験の区分">'+tabs+'</div>'+panels;
@@ -4528,7 +4559,7 @@ function buildOrigTierChips(){
     const cls='chip'+(on?' on':'')+(preparing?' chip--preparing':'');
     const click=preparing?'':' onclick="selOrigTier(\''+t.id+'\')"';
     const badge=preparing?'<span class="chip-preparing-label">準備中</span>':'';
-    return `<div class="${cls}" id="otier-${t.id}"${click} role="button"${preparing?' aria-disabled="true"':''}>${t.shortLabel||t.label}${badge}</div>`;
+    return `<div class="${cls}" id="otier-${t.id}" data-tier="${t.id}"${click} role="button"${preparing?' aria-disabled="true"':''}>${t.shortLabel||t.label}${badge}</div>`;
   }).join('');
 }
 function selOrigTier(tierId){
@@ -4549,7 +4580,10 @@ function openOrigTier(tierId){
 function updateOrigPageHeading(){
   const titleEl=document.getElementById('orig-page-title');
   const tierLabel=origTierLabel();
-  if(titleEl) titleEl.textContent=tierLabel?`実践演習（${tierLabel}）`:'実践演習';
+  if(titleEl){
+    titleEl.textContent=tierLabel?`実践演習（${tierLabel}）`:'実践演習';
+    if(tierLabel&&origState.tier) titleEl.setAttribute('data-tier', origState.tier); else titleEl.removeAttribute('data-tier');
+  }
   const titles=PAGE_TITLES;
   if(titles) titles.orig=tierLabel?`実践演習（${tierLabel}）`:'実践演習';
 }
@@ -5241,32 +5275,6 @@ function drawMissionCert(){
   drawBorder(12, 3, '#c8960c');
   drawBorder(20, 1, '#e8c840');
 
-  // コーナー装飾
-  const corners = [[30,30],[W-30,30],[30,H-30],[W-30,H-30]];
-  corners.forEach(([cx,cy]) => {
-    ctx.save();
-    ctx.translate(cx,cy);
-    for(let i=0;i<4;i++){
-      ctx.rotate(Math.PI/2*i);
-      ctx.strokeStyle='#c8960c'; ctx.lineWidth=2;
-      ctx.beginPath(); ctx.moveTo(0,0); ctx.lineTo(20,0); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(0,0); ctx.lineTo(0,20); ctx.stroke();
-    }
-    ctx.restore();
-  });
-
-  // 上部の星装飾
-  const drawStar = (x,y,r,color) => {
-    ctx.save(); ctx.translate(x,y); ctx.fillStyle=color;
-    ctx.beginPath();
-    for(let i=0;i<5;i++){
-      ctx.lineTo(Math.cos((i*4*Math.PI/5)-Math.PI/2)*r, Math.sin((i*4*Math.PI/5)-Math.PI/2)*r);
-    }
-    ctx.closePath(); ctx.fill(); ctx.restore();
-  };
-  [W/2-140,W/2-70,W/2,W/2+70,W/2+140].forEach((x,i) => {
-    drawStar(x, 55, i===2?10:7, i===2?'#f0d060':'#c8960c');
-  });
 
   // 「達成証明書」タイトル帯
   ctx.fillStyle = 'rgba(200,150,12,0.15)';
@@ -5281,9 +5289,12 @@ function drawMissionCert(){
   ctx.fillText('達　成　証　明　書', W/2, 105);
   ctx.letterSpacing = '0';
 
-  // トロフィー絵文字
-  ctx.font = '52px serif';
-  ctx.fillText('🏆', W/2, 175);
+  // トロフィー（線画）
+  ctx.save();
+  ctx.translate(W/2 - 24, 128); ctx.scale(2, 2);
+  ctx.strokeStyle = '#e8d080'; ctx.lineWidth = 1.6; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.stroke(new Path2D('M8 4h8v5a4 4 0 01-8 0z M8 6H5v1a3 3 0 003 3 M16 6h3v1a3 3 0 01-3 3 M12 13v4 M9 20h6 M10 17h4'));
+  ctx.restore();
 
   // メインテキスト
   ctx.fillStyle = '#ffffff';
@@ -7002,7 +7013,7 @@ loadDB();
 <!-- MISSION COMPLETE POPUP -->
 <div class="mission-popup-overlay" id="mission-popup-overlay" onclick="closeMissionPopup(event)">
   <div class="mission-popup">
-    <span class="mission-popup-emoji">🏆</span>
+    <span class="mission-popup-emoji" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 6H5v1a3 3 0 003 3M16 6h3v1a3 3 0 01-3 3"/><path d="M12 13v4M9 20h6M10 17h4"/></svg></span>
     <div class="mission-popup-title">今日のミッション全完了！</div>
     <div class="mission-popup-sub">3つのミッションをすべてクリアしました。<br>今日の努力は必ず本番に返ってきます。</div>
     <div class="mission-cert-canvas-wrap">
@@ -7751,7 +7762,7 @@ function injectQuizStartEnhancements(){
   if(unlocked){
     weakCard.innerHTML=`
     <div class="mode-card-v2" onclick="openWeakMode()">
-      <div class="mode-num-v2">${weakNum}</div>
+      ${modeIconHtml('target')}
       <div class="mode-body-v2">
         <div class="mode-purpose-v2">苦手な問題を集中的に克服したい</div>
         <div class="mode-title-v2">弱点集中対策</div>
@@ -7761,7 +7772,7 @@ function injectQuizStartEnhancements(){
   } else {
     weakCard.innerHTML=`
     <div class="mode-card-v2" style="opacity:.55;cursor:not-allowed;pointer-events:none;position:relative">
-      <div class="mode-num-v2" style="color:var(--text3)">${weakNum}</div>
+      ${modeIconHtml('target', true)}
       <div class="mode-body-v2">
         <div class="mode-purpose-v2" style="display:flex;align-items:center;gap:5px">
           <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="10" height="8" rx="2"/><path d="M5 7V5a3 3 0 016 0v2"/></svg>
@@ -7815,7 +7826,7 @@ function injectCoursePromoCard(modeList){
   const label=`${c.modeTitle}（${c.tagLabel}）`;
   wrapper.innerHTML=`
     <a class="mode-card-v2 mode-card-v2--course" href="${escapeAttr(c.url)}" target="_blank" rel="nofollow sponsored noopener noreferrer" aria-label="${escapeAttr(label)}">
-      <div class="mode-num-v2">${num}</div>
+      ${modeIconHtml('external')}
       <div class="mode-body-v2">
         <div class="mode-purpose-v2 mode-purpose-v2--course">${escapeAttr(c.modePurpose)} <span class="mode-course-tag">${escapeAttr(c.tagLabel)}</span>${priceTag}</div>
         <div class="mode-title-v2">${escapeAttr(c.modeTitle)}</div>
@@ -7857,7 +7868,7 @@ function injectPaidMockExamCard(modeList){
   const label=`${m.modeTitle}（有料・note・${m.priceLabel}）`;
   wrapper.innerHTML=`
     <a class="mode-card-v2 mode-card-v2--paid" href="${escapeAttr(m.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeAttr(label)}">
-      <div class="mode-num-v2 mode-num-v2--paid">05</div>
+      ${modeIconHtml('external', true)}
       <div class="mode-body-v2">
         <div class="mode-purpose-v2 mode-purpose-v2--paid">${escapeAttr(m.modePurpose)} <span class="mode-paid-tag">有料 ${escapeAttr(m.priceLabel)}</span></div>
         <div class="mode-title-v2">${escapeAttr(m.modeTitle)}</div>
