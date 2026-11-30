@@ -65,6 +65,9 @@
     "navWidth": "1080px",
     "contentWidth": "1080px"
   },
+  "learningNavExtras": [
+    { "id": "tnav-kakomon", "label": "過去問", "href": "q/kakomon/index.html", "after": "tnav-orig", "icon": "calendar", "pageCurrent": "kakomon" }
+  ],
   "navigation": {
     "header": [
       {

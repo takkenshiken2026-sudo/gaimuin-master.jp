@@ -1,0 +1,54 @@
+/* 過去問形式（q/kakomon/）専用。tools/kakomon.py が生成するページで読み込む */
+:root{--kk-tier:var(--accent,#1a3d7c);--kk-tier-soft:#f2f4f8;--kk-tier-border:rgba(0,0,0,.14)}
+[data-tier="tier1"]{--kk-tier:#1f4fa8;--kk-tier-soft:#eef3fc;--kk-tier-border:#b9cbee}
+[data-tier="tier2"]{--kk-tier:#0f7a5c;--kk-tier-soft:#ebf7f2;--kk-tier-border:#a9dcc8}
+html[data-tier] .topnav-logo-mark,html[data-tier] .site-footer-logo-mark{background:var(--kk-tier)}
+
+.kk-main .q-h1{margin-bottom:10px}
+.kk-lead{font-size:15px;line-height:1.85;margin:0 0 12px;color:var(--text)}
+.kk-note{font-size:12.5px;line-height:1.75;color:var(--text2);background:var(--bg2);border-radius:8px;padding:10px 12px;margin:0 0 16px}
+.kk-muted{font-size:13px;color:var(--text2);line-height:1.7}
+
+.kk-cta{margin:14px 0 18px}
+.kk-cta-btn{display:block;text-align:center;padding:13px 16px;border-radius:10px;background:var(--kk-tier);color:#fff;font-weight:700;text-decoration:none;line-height:1.5}
+.kk-cta-btn:hover{opacity:.88;color:#fff}
+
+.kk-spec{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6}
+.kk-spec th,.kk-spec td{border:1px solid var(--table-border,rgba(0,0,0,.2));padding:8px 10px;text-align:left;vertical-align:top}
+.kk-spec tbody th{background:var(--bg2);font-weight:600;white-space:nowrap;width:9em}
+.kk-spec thead th{background:var(--bg2);font-weight:600;white-space:nowrap}
+.kk-table-wrap{overflow-x:auto}
+.kk-spec--wide tbody th{width:auto}
+
+.kk-qlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+.kk-qlist li{border-bottom:1px solid var(--border)}
+.kk-qlist a{display:grid;grid-template-columns:3.6em 1fr;column-gap:8px;row-gap:2px;padding:10px 4px;text-decoration:none;color:var(--text)}
+.kk-qlist a:hover{background:var(--kk-tier-soft)}
+.kk-qno{grid-row:1 / span 2;font-weight:700;color:var(--kk-tier);font-size:14px;padding-top:1px}
+.kk-qcat{font-size:12px;color:var(--text2)}
+.kk-qtext{font-size:14px;line-height:1.6}
+
+.kk-sets{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.kk-set-link{display:block;padding:14px 16px;border:1.5px solid var(--kk-tier-border);background:var(--kk-tier-soft);border-radius:10px;text-decoration:none;color:var(--text)}
+.kk-set-link:hover{border-color:var(--kk-tier);background:#fff}
+.kk-set-title{display:block;font-size:16px;font-weight:700;color:var(--kk-tier)}
+.kk-set-sub{display:block;font-size:13px;color:var(--text2);margin-top:2px}
+.kk-tier-h{color:var(--kk-tier)}
+
+.kk-links{margin:0;padding-left:1.2em;line-height:1.9}
+.kk-steps{margin:0;padding-left:1.4em;line-height:1.85}
+.kk-steps li{margin-bottom:6px}
+
+.kk-answer{margin:6px 0 14px;border:1.5px solid var(--kk-tier-border);border-radius:10px;padding:0 14px}
+.kk-answer>summary{cursor:pointer;padding:12px 0;font-weight:700;color:var(--kk-tier);list-style-position:inside}
+.kk-answer[open]>summary{border-bottom:1px solid var(--border);margin-bottom:6px}
+
+.kk-qnav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:8px 0;font-size:14px}
+.kk-qnav a{text-decoration:none;font-weight:600}
+.kk-nav-next{text-align:right}
+.kk-nav-list{text-align:center;font-size:13px}
+
+.kk-faq{border-bottom:1px solid var(--border);padding:10px 0}
+.kk-faq>summary{cursor:pointer;font-weight:600;line-height:1.6}
+.kk-faq>p{margin:8px 0 0;line-height:1.8;font-size:14px;color:var(--text)}
+.kk-spec--wide{min-width:540px}

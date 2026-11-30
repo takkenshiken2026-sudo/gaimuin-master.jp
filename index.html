@@ -435,6 +435,32 @@ html[data-tier] .ichi-btn:not(.correct-hl):not(.wrong-hl){border-color:var(--tie
 html[data-tier] .ichi-btn:hover:not(:disabled){background:var(--tier-soft)}
 html[data-tier] .count-btn.on,html[data-tier] .chip.on:not([data-tier]){background:var(--tier-soft);border-color:var(--tier);color:var(--tier)}
 html[data-tier="tier1"] .site-footer-tier-link[href*="tier1"],html[data-tier="tier2"] .site-footer-tier-link[href*="tier2"]{background:var(--tier);border-color:var(--tier);color:#fff}
+/* 過去問形式 */
+.kakomon-spec{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px;background:#fff}
+.kakomon-spec th,.kakomon-spec td{border:1px solid var(--border2);padding:8px 10px;text-align:left;line-height:1.55}
+.kakomon-spec th{background:var(--bg3);font-weight:600;white-space:nowrap;width:8.5em}
+.kakomon-mode{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border:1.5px solid var(--border2);border-radius:var(--r2);background:#fff;cursor:pointer;margin:0 0 6px;line-height:1.55}
+.kakomon-mode input{margin-top:4px;width:18px;height:18px;flex-shrink:0;accent-color:var(--tier,var(--ink))}
+.kakomon-mode-title{font-weight:700;font-size:14px}
+.kakomon-mode-desc{font-size:12px;color:var(--text2)}
+.kakomon-note{font-size:12px;color:var(--text2);line-height:1.7;margin:10px 0 0}
+.kakomon-note a{color:inherit}
+.kakomon-last{font-size:13px;color:var(--text2);margin:0 0 10px}
+.quiz-prog-time.is-over{color:var(--red);font-weight:700}
+.kakomon-recorded{font-size:13px;color:var(--text2);background:var(--bg3);border-radius:var(--r);padding:10px 12px;margin-bottom:12px;line-height:1.6}
+.opt.picked{border-color:var(--ink);background:var(--bg3)}
+html[data-tier] .opt.picked:not(.correct):not(.wrong){border-color:var(--tier);background:var(--tier-soft);box-shadow:0 0 0 1px var(--tier) inset}
+.kakomon-result{border:1.5px solid var(--border2);border-radius:var(--r2);background:#fff;padding:16px 18px;text-align:left}
+.kakomon-result-label{font-size:12px;color:var(--text2);margin-bottom:4px}
+.kakomon-result-score{font-size:15px;margin-bottom:4px}
+.kakomon-result-score strong{font-size:34px;line-height:1.1;margin-right:2px;color:var(--tier,var(--ink))}
+.kakomon-result-verdict{display:inline-block;font-size:14px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.kakomon-result-verdict.pass{background:var(--grn-s);color:var(--green)}
+.kakomon-result-verdict.fail{background:var(--red-s);color:var(--red)}
+.kakomon-result table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+.kakomon-result th,.kakomon-result td{border-top:1px solid var(--border);padding:7px 4px;text-align:left}
+.kakomon-result td.num{text-align:right;white-space:nowrap}
+.kakomon-result-sub{font-size:12px;color:var(--text2);margin-top:8px;line-height:1.6}
 .tier-banner{display:flex;align-items:baseline;gap:2px;margin:0 0 12px;padding:9px 14px;border-radius:var(--r2);background:var(--tier);color:#fff;line-height:1.4}
 .tier-banner[hidden]{display:none}
 .tier-banner-label{font-size:16px;font-weight:700;letter-spacing:.02em}
@@ -1473,6 +1499,9 @@ html.question-modes--no-past .past-chrome{display:none!important}
         <a class="topnav-link" id="tnav-orig" href="/#orig" onclick="event.preventDefault();gotoPage('orig')">
           <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 1"/></svg>実践演習
         </a>
+        <a class="topnav-link" id="tnav-kakomon" href="q/kakomon/index.html">
+          <svg viewBox="0 0 16 16"><rect x="2.5" y="3" width="11" height="11" rx="1.5"/><path d="M2.5 6.5h11M5.5 1.5v3M10.5 1.5v3"/></svg>過去問
+        </a>
         <a class="topnav-link" id="tnav-dash" href="/#dash" onclick="event.preventDefault();gotoPage('dash')">
           <svg viewBox="0 0 16 16"><path d="M2 13L5 8l3 2 3-5 3 2"/></svg>記録・分析
         </a>
@@ -1543,6 +1572,9 @@ html.question-modes--no-past .past-chrome{display:none!important}
       </a>
       <a class="mobile-nav-item" id="mnav-orig" href="/#orig" onclick="event.preventDefault();gotoPage('orig');closeMobileDrawer()">
         <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 1"/></svg>実践演習
+      </a>
+      <a class="mobile-nav-item" id="mnav-kakomon" href="q/kakomon/index.html" onclick="closeMobileDrawer()">
+        <svg viewBox="0 0 16 16"><rect x="2.5" y="3" width="11" height="11" rx="1.5"/><path d="M2.5 6.5h11M5.5 1.5v3M10.5 1.5v3"/></svg>過去問
       </a>
       <a class="mobile-nav-item" id="mnav-dash" href="/#dash" onclick="event.preventDefault();gotoPage('dash');closeMobileDrawer()">
         <svg viewBox="0 0 16 16"><path d="M2 13L5 8l3 2 3-5 3 2"/></svg>記録・分析
@@ -1727,6 +1759,20 @@ html.question-modes--no-past .past-chrome{display:none!important}
     </div>
     <!-- floating next button (shared across quiz pages) -->
     <button class="btn-next-float" id="btn-next-float" onclick="handleNextFloat()">次へ → Enter</button>
+
+    <!-- 過去問形式（本試験と同じ問題数・配点で通して解く） -->
+    <div class="page" id="page-kakomon">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol class="breadcrumb-list">
+          <li class="breadcrumb-item"><a href="/" onclick="event.preventDefault();gotoPage('quiz-start')" title="トップ">トップ</a></li>
+          <li class="breadcrumb-item breadcrumb-current" id="kakomon-breadcrumb-label">過去問形式</li>
+        </ol>
+      </nav>
+      <div class="tier-banner" data-tier-banner="の過去問形式" hidden></div>
+      <h2 class="page-title" id="kakomon-page-title">過去問形式</h2>
+      <div class="page-sub">本試験と同じ問題数・配点で1回分を通して解き、得点と合否を確かめます。</div>
+      <div id="kakomon-body"></div>
+    </div>
 
     <!-- SCORE -->
     <div class="page" id="page-score">
@@ -2020,6 +2066,7 @@ function applyCsvImportedQuestions() {
 <script src="exam-site-data-practice.js"></script>
 <script src="exam-site-data-past.js"></script>
 <script src="exam-site-data-ichimondou.js"></script>
+<script src="q/kakomon/kakomon-data.js"></script>
 <script>
 
 // ===== GAMIFICATION ENGINE =====
@@ -3474,7 +3521,7 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
         +'<div class="mode-title-v2">〇×一問一答（'+label+'）</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
     return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" data-tier="'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
-      +practiceCard+ichiCard+'</div>';
+      +practiceCard+(preparing?'':kakomonCardsHtml(t.id))+ichiCard+'</div>';
   }).join('');
   wrap.innerHTML='<div class="tier-tabs" role="tablist" aria-label="試験の区分">'+tabs+'</div>'+panels;
 }
@@ -4147,7 +4194,8 @@ function activeTierForPage(id){
   if(id==='quiz-start') return getQuizStartTier(sortTiersForTabs(getPracticeTiers()));
   if(id==='orig') return origState.tier||'';
   if(id==='quiz'||id==='score'){
-    var q=quizState.queue&&quizState.queue[quizState.idx];
+    var qs=quizState.queue||[];
+    var q=qs.length?qs[Math.min(quizState.idx, qs.length-1)]:null;
     var sr=quizState.scoreReplayMode&&quizState.sessionResults?quizState.sessionResults[quizState.idx]:null;
     if(sr&&sr.q) q=sr.q;
     var t=tierIdFromTags(q);
@@ -4155,6 +4203,7 @@ function activeTierForPage(id){
     return t;
   }
   if(id==='ichimondou'||id==='ichimondou-score') return ichiState.tierId||'';
+  if(id==='kakomon'){ var ks=currentKakomonSet(); return ks?ks.tier:''; }
   return '';
 }
 function syncActiveTier(id){
@@ -4170,11 +4219,207 @@ function syncActiveTier(id){
     el.innerHTML='<span class="tier-banner-label">'+escTierAttr(label)+'</span><span class="tier-banner-sub">'+escTierAttr(el.getAttribute('data-tier-banner')||'')+'</span>';
   });
 }
+/* ===== 過去問形式（q/kakomon/kakomon-data.js の KAKOMON_SETS） ===== */
+var KAKOMON_STATE_KEY='gm_kakomon_state';
+var kakomonState={setId:null, showEach:false};
+(function(){ try{ var o=JSON.parse(localStorage.getItem(KAKOMON_STATE_KEY)||'{}'); if(o&&typeof o==='object'){ if(o.setId) kakomonState.setId=o.setId; kakomonState.showEach=!!o.showEach; } }catch(e){} })();
+function saveKakomonState(){ try{ localStorage.setItem(KAKOMON_STATE_KEY, JSON.stringify(kakomonState)); }catch(e){} }
+function getKakomonSets(){ return (typeof KAKOMON_SETS!=='undefined'&&Array.isArray(KAKOMON_SETS))?KAKOMON_SETS:[]; }
+function getKakomonSetById(id){ return getKakomonSets().find(function(s){ return s.id===id; })||null; }
+function getKakomonSetsForTier(tierId){ return getKakomonSets().filter(function(s){ return s.tier===tierId; }); }
+function kakomonQuestionsFlat(){ var out=[]; getKakomonSets().forEach(function(s){ (s.questions||[]).forEach(function(q){ out.push(q); }); }); return out; }
+function kakomonTierLabel(s){ var t=getPracticeTierById(s.tier); return t?(t.shortLabel||t.label||''):''; }
+function kakomonSourceLabel(q){ var s=getKakomonSetById(q.kakomonSet); return s?('過去問形式 第'+s.round+'回 問'+q.num):'過去問形式'; }
+function getKakomonLastResult(setId){ var u=getUserData(); return (u&&u.kakomonResults&&u.kakomonResults[setId])||null; }
+if(typeof PAGE_SEO!=='undefined'&&PAGE_SEO&&!PAGE_SEO.kakomon){
+  PAGE_SEO.kakomon=_pageSeo('過去問形式', '{exam}の過去問形式の問題。本試験と同じ問題数・配点で1回分を通して解き、得点と合否を確認できます。', '/#kakomon', '#kakomon');
+}
+if(typeof PAGE_TITLES!=='undefined'&&PAGE_TITLES) PAGE_TITLES.kakomon='過去問形式';
+function kakomonCardsHtml(tierId){
+  return getKakomonSetsForTier(tierId).map(function(s){
+    var e=s.exam, n=e.marubatsu+e.choice;
+    var last=getKakomonLastResult(s.id);
+    var lastTxt=last?('（前回 '+last.score+'点・'+(last.pass?'合格ライン到達':'合格ライン未達')+'）'):'';
+    var id=escTierAttr(s.id);
+    return '<div class="mode-card-v2" role="button" tabindex="0" onclick="openKakomonSet(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openKakomonSet(\''+id+'\')}">'
+      +modeIconHtml('past')
+      +'<div class="mode-body-v2"><div class="mode-purpose-v2">本番と同じ'+n+'問・'+e.total+'点満点で合否を確かめたい'+lastTxt+'</div>'
+      +'<div class="mode-title-v2">過去問形式 第'+s.round+'回（'+escTierAttr(kakomonTierLabel(s))+'）</div></div>'
+      +'<div class="mode-arrow-v2">›</div></div>';
+  }).join('');
+}
+function openKakomonSet(setId){
+  var s=getKakomonSetById(setId);
+  if(!s) return;
+  kakomonState.setId=setId;
+  saveKakomonState();
+  try{ localStorage.setItem(QUIZ_START_TIER_KEY, s.tier); }catch(e){}
+  gotoPage('kakomon');
+}
+function currentKakomonSet(){
+  var s=getKakomonSetById(kakomonState.setId);
+  if(s) return s;
+  var sets=getKakomonSets();
+  if(!sets.length) return null;
+  var tier='';
+  try{ tier=localStorage.getItem(QUIZ_START_TIER_KEY)||''; }catch(e){}
+  s=sets.find(function(x){ return x.tier===tier; })||sets[0];
+  kakomonState.setId=s.id;
+  return s;
+}
+function formatKakomonMinutes(min){ var h=Math.floor(min/60), m=min%60; return (h?h+'時間':'')+(m?m+'分':''); }
+function renderKakomonPage(){
+  var body=document.getElementById('kakomon-body');
+  if(!body) return;
+  var s=currentKakomonSet();
+  var title=document.getElementById('kakomon-page-title');
+  var bc=document.getElementById('kakomon-breadcrumb-label');
+  if(!s){
+    if(title) title.textContent='過去問形式';
+    body.innerHTML='<p class="kakomon-note">過去問形式の問題は準備中です。</p>';
+    return;
+  }
+  var label='過去問形式 第'+s.round+'回（'+kakomonTierLabel(s)+'）';
+  if(title) title.textContent=label;
+  if(bc) bc.textContent=label;
+  PAGE_TITLES.kakomon=label;
+  var e=s.exam, n=e.marubatsu+e.choice;
+  var siblings=getKakomonSetsForTier(s.tier);
+  var chips=siblings.length>1
+    ? '<h2 class="section-label">回を選ぶ</h2><div class="field-chips">'+siblings.map(function(o){
+        return '<div class="chip'+(o.id===s.id?' on':'')+'" role="button" onclick="openKakomonSet(\''+escTierAttr(o.id)+'\')">第'+o.round+'回</div>';
+      }).join('')+'</div>'
+    : '';
+  var last=getKakomonLastResult(s.id);
+  var lastHtml=last
+    ? '<p class="kakomon-last">前回の結果：'+last.score+'点 / '+last.total+'点（'+(last.pass?'合格ライン到達':'合格ラインまであと'+Math.max(0,e.pass-last.score)+'点')+'）</p>'
+    : '';
+  var publicHref=s.publicPath?escTierAttr(s.publicPath):'';
+  body.innerHTML=chips
+    +'<table class="kakomon-spec"><tbody>'
+    +'<tr><th scope="row">問題数</th><td>'+n+'問（〇×方式'+e.marubatsu+'問・五肢選択方式'+e.choice+'問）</td></tr>'
+    +'<tr><th scope="row">配点</th><td>〇×方式 各'+e.pt_m+'点・五肢選択方式 各'+e.pt_c+'点（'+e.total+'点満点）</td></tr>'
+    +'<tr><th scope="row">合格ライン</th><td>'+e.pass+'点以上（満点の7割）</td></tr>'
+    +'<tr><th scope="row">時間の目安</th><td>'+formatKakomonMinutes(e.minutes)+'（本試験と同じ）</td></tr>'
+    +'</tbody></table>'
+    +lastHtml
+    +'<h2 class="section-label">解き方</h2>'
+    +'<label class="kakomon-mode"><input type="radio" name="kakomon-mode" value="exam"'+(kakomonState.showEach?'':' checked')+' onchange="setKakomonShowEach(false)"><span><span class="kakomon-mode-title">本番モード</span><br><span class="kakomon-mode-desc">解答中は正誤を表示せず、最後にまとめて採点します。</span></span></label>'
+    +'<label class="kakomon-mode"><input type="radio" name="kakomon-mode" value="practice"'+(kakomonState.showEach?' checked':'')+' onchange="setKakomonShowEach(true)"><span><span class="kakomon-mode-title">練習モード</span><br><span class="kakomon-mode-desc">1問ごとに正誤と解説を表示します。</span></span></label>'
+    +'<button type="button" class="btn-primary config-start-btn" onclick="beginKakomonQuiz()">第'+s.round+'回をはじめる</button>'
+    +'<p class="kakomon-note">本試験の問題は公開されていないため、本試験と同じ問題数・出題形式・配点で、出題傾向にそって独自に作成した問題です。'
+    +(publicHref?'<a data-kk-public-link>問題と解説を一覧で見る</a>':'')+'</p>';
+  var pl=body.querySelector('[data-kk-public-link]');
+  if(pl) pl.setAttribute('href', s.publicPath);
+}
+function setKakomonShowEach(v){ kakomonState.showEach=!!v; saveKakomonState(); }
+var _kakomonClock=null;
+function stopKakomonClock(){
+  if(_kakomonClock){ clearInterval(_kakomonClock); _kakomonClock=null; }
+  var el=document.getElementById('qp-time');
+  if(el){ el.style.display='none'; el.textContent=''; el.classList.remove('is-over'); }
+}
+function formatKakomonClock(sec){
+  sec=Math.max(0,Math.floor(sec));
+  var h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), ss=sec%60;
+  return h+':'+String(m).padStart(2,'0')+':'+String(ss).padStart(2,'0');
+}
+function tickKakomonClock(){
+  var el=document.getElementById('qp-time');
+  var s=getKakomonSetById(quizState.kakomonSetId);
+  if(!el||!s||quizState.mode!=='kakomon'){ stopKakomonClock(); return; }
+  var limit=s.exam.minutes*60, used=(Date.now()-quizState.kakomonStartedAt)/1000;
+  el.style.display='';
+  if(used<=limit){ el.textContent='残り '+formatKakomonClock(limit-used); el.classList.remove('is-over'); }
+  else { el.textContent='時間超過 '+formatKakomonClock(used-limit); el.classList.add('is-over'); }
+}
+function beginKakomonQuiz(){
+  var s=currentKakomonSet();
+  if(!s||!s.questions||!s.questions.length){ alert('過去問形式の問題データが見つかりません。'); return; }
+  syncMissionPopupBaseline();
+  showNextBtn(false, null);
+  quizState.queue=s.questions.slice();
+  quizState.idx=0; quizState.sessionResults=[]; quizState.scoreReplayMode=false; quizState.fromReview=false;
+  quizState.mode='kakomon';
+  quizState.kakomonSetId=s.id;
+  quizState.kakomonShowEach=!!kakomonState.showEach;
+  quizState.kakomonStartedAt=Date.now();
+  gotoPage('quiz'); renderQ();
+  stopKakomonClock();
+  tickKakomonClock();
+  _kakomonClock=setInterval(tickKakomonClock, 1000);
+}
+/** 本番モード：正誤を出さずに解答だけ記録して次へ */
+function kakomonRecordOnly(i){
+  document.querySelectorAll('.opt').forEach(function(el,j){
+    el.classList.add('disabled');
+    if(j===i) el.classList.add('picked');
+  });
+  var last=quizState.idx>=quizState.queue.length-1;
+  document.getElementById('q-result').innerHTML='<div class="kakomon-recorded">解答を記録しました。正誤と解説は、最後まで解いたあとの結果画面で確認できます。</div>';
+  showNextBtn(true, null, last?'採点する →':'次へ →');
+}
+function computeKakomonScore(set, res){
+  var e=set.exam;
+  var byId={}; res.forEach(function(r){ if(r&&r.q) byId[String(r.q.id)]=r; });
+  var out={score:0, total:e.total, pass:false, answered:res.length, count:set.questions.length,
+    m:{ok:0,n:0}, c:{ok:0,n:0}, fields:{}};
+  set.questions.forEach(function(q){
+    var r=byId[String(q.id)];
+    var isM=q.qtype==='marubatsu';
+    var bucket=isM?out.m:out.c;
+    bucket.n++;
+    var f=out.fields[q.field]||(out.fields[q.field]={ok:0,n:0});
+    f.n++;
+    if(r&&r.correct){ bucket.ok++; f.ok++; out.score+=isM?e.pt_m:e.pt_c; }
+  });
+  out.pass=out.score>=e.pass;
+  return out;
+}
+function renderKakomonScore(res){
+  var s=getKakomonSetById(quizState.kakomonSetId);
+  var msgEl=document.getElementById('score-session-msg');
+  if(!s||!msgEl) return;
+  stopKakomonClock();
+  var e=s.exam, r=computeKakomonScore(s,res);
+  var complete=r.answered>=r.count;
+  var u=getUserData();
+  if(u){
+    u.kakomonResults=u.kakomonResults||{};
+    u.kakomonResults[s.id]={date:Date.now(), score:r.score, total:r.total, pass:r.pass, answered:r.answered, complete:complete};
+    saveUser(u);
+  }
+  var verdict=r.pass
+    ? '<span class="kakomon-result-verdict pass">合格ライン（'+e.pass+'点）到達</span>'
+    : '<span class="kakomon-result-verdict fail">合格ライン（'+e.pass+'点）まであと'+(e.pass-r.score)+'点</span>';
+  var fieldRows=Object.keys(r.fields).map(function(fid){
+    var f=r.fields[fid], name=(FIELDS.find(function(x){ return x.id===fid; })||{name:fid}).name;
+    return '<tr><td>'+name+'</td><td class="num">'+f.ok+' / '+f.n+'問</td></tr>';
+  }).join('');
+  var used=quizState.kakomonStartedAt?Math.round((Date.now()-quizState.kakomonStartedAt)/1000):0;
+  msgEl.innerHTML='<div class="kakomon-result">'
+    +'<div class="kakomon-result-label">過去問形式 第'+s.round+'回（'+kakomonTierLabel(s)+'）の結果</div>'
+    +'<div class="kakomon-result-score"><strong>'+r.score+'</strong>点 / '+e.total+'点</div>'
+    +verdict
+    +'<table><tbody>'
+    +'<tr><td>〇×方式（各'+e.pt_m+'点）</td><td class="num">'+r.m.ok+' / '+r.m.n+'問正解・'+(r.m.ok*e.pt_m)+'点</td></tr>'
+    +'<tr><td>五肢選択方式（各'+e.pt_c+'点）</td><td class="num">'+r.c.ok+' / '+r.c.n+'問正解・'+(r.c.ok*e.pt_c)+'点</td></tr>'
+    +fieldRows
+    +'</tbody></table>'
+    +'<div class="kakomon-result-sub">'
+    +(complete?'':'途中で終了したため、未解答の'+(r.count-r.answered)+'問は0点として計算しています。<br>')
+    +'かかった時間：'+formatKakomonClock(used)+'（目安 '+formatKakomonMinutes(e.minutes)+'）<br>'
+    +'下の「問題別結果」から、1問ずつ正誤と解説を確認できます。</div>'
+    +'</div>';
+  var acc=document.getElementById('score-q-accordion');
+  if(acc) acc.open=true;
+}
 function gotoPage(id, opts){
   if(typeof ichimonModeEnabled==='function' && !ichimonModeEnabled() && !ichiState.tierId && (id==='ichimondou'||id==='ichimondou-score')){ id='quiz-start'; }
   if(typeof pastModeEnabled==='function' && !pastModeEnabled() && (id==='past-config'||(id==='quiz'&&quizState.mode==='past')||(id==='score'&&quizState.mode==='past'))){ id='orig'; }
   if(id==='ichimondou') syncIchiPageVisibility();
   if(id!=='quiz') showNextBtn(false, null);
+  if(id!=='quiz' && typeof stopKakomonClock==='function') stopKakomonClock();
   document.body.classList.toggle('is-solving', id==='quiz' || (id==='ichimondou' && ichiState.active));
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
   document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
@@ -4215,6 +4460,7 @@ function gotoPage(id, opts){
   if(id==='dash')        { renderDash(); renderDashLevel(); setTimeout(()=>renderAnalytics(),50); }
   if(id==='review')      renderReview();
   if(id==='orig')        renderOrigPage();
+  if(id==='kakomon')     { renderKakomonPage(); syncActiveTier(); }
   if(id==='quiz-start')  { renderDailyStatus(); updateQuizStartModeStats(); }
   if(id==='past-config') buildYearGrid();
   try {
@@ -4256,6 +4502,11 @@ function _resolveInitialPage() {
     '#ichimondou':'ichimondou','#dash':'dash',
     '#review':'review','#account':'dash'
   };
+  const kkHash = hash.match(/^#kakomon(?:-(tier[12]-r\d{2}))?$/);
+  if (kkHash) {
+    if (kkHash[1] && typeof getKakomonSetById === 'function' && getKakomonSetById(kkHash[1])) { kakomonState.setId = kkHash[1]; saveKakomonState(); }
+    return 'kakomon';
+  }
   const page = pathMap[path] || hashMap[hash] || 'quiz-start';
   if(page==='orig' && hash==='#orig-tier1' && !isPracticeTierPreparing(getPracticeTierById('tier1'))) origState.tier='tier1';
   else if(page==='orig' && hash==='#orig-tier2') origState.tier='tier2';
@@ -4782,7 +5033,7 @@ let timer=null;
 function allPracticeQuestions(){
   const out = Array.isArray(QUESTIONS) ? QUESTIONS.slice() : [];
   const seen = new Set(out.filter(q => q && q.id != null).map(q => String(q.id)));
-  collectPracticeQuestionsFlat().forEach(q => {
+  collectPracticeQuestionsFlat().concat(typeof kakomonQuestionsFlat==='function'?kakomonQuestionsFlat():[]).forEach(q => {
     if (!q || q.id == null) return;
     const sid = String(q.id);
     if (seen.has(sid)) return;
@@ -4799,6 +5050,10 @@ function findQuestionById(qid){
   for(const lv of [1,2,3]){
     const q=(PRACTICE_QUESTIONS[lv]||[]).find(qq=>String(qq.id)===s);
     if(q)return q;
+  }
+  if(typeof kakomonQuestionsFlat==='function'){
+    const k=kakomonQuestionsFlat().find(qq=>String(qq.id)===s);
+    if(k)return k;
   }
   return null;
 }
@@ -4986,8 +5241,8 @@ function renderQScoreReplay(sr){
   document.getElementById('qp-label').textContent=`${idx+1} / ${total}`;
   document.getElementById('qp-fill').style.width=Math.round(idx/total*100)+'%';
   const f=FIELDS.find(f=>f.id===q.field)||{name:'—'};
-  const sourceLabel=(q.year!=null&&q.year!=='')?formatPastYearLabel(q.year):'実践演習';
-  const showStars=!['past','orig'].includes(quizState.mode);
+  const sourceLabel=q.kakomonSet?kakomonSourceLabel(q):((q.year!=null&&q.year!=='')?formatPastYearLabel(q.year):'実践演習');
+  const showStars=!['past','orig','kakomon'].includes(quizState.mode);
   const starsHTML=showStars?`
     <span class="q-meta-item diff-wrap">${diffStarsHTML(getDifficultyEvidence(q))}</span>
     <span class="q-meta-item freq-item">${freqStarsHTML(getFrequencyEvidence(q))}</span>`:'';
@@ -5054,8 +5309,8 @@ function renderQ(){ window.scrollTo({top:0,behavior:"instant"});
   document.getElementById('qp-label').textContent=`${idx+1} / ${total}`;
   document.getElementById('qp-fill').style.width=Math.round(idx/total*100)+'%';
   const f=FIELDS.find(f=>f.id===q.field)||{name:'—'};
-  const sourceLabel=(q.year!=null&&q.year!=='')?formatPastYearLabel(q.year):'実践演習';
-  const showStars=!['past','orig'].includes(quizState.mode);
+  const sourceLabel=q.kakomonSet?kakomonSourceLabel(q):((q.year!=null&&q.year!=='')?formatPastYearLabel(q.year):'実践演習');
+  const showStars=!['past','orig','kakomon'].includes(quizState.mode);
   const starsHTML=showStars?`
 	    <span class="q-meta-item diff-wrap">${diffStarsHTML(getDifficultyEvidence(q))}</span>
 	    <span class="q-meta-item freq-item">${freqStarsHTML(getFrequencyEvidence(q))}</span>`:'';
@@ -5097,6 +5352,12 @@ function pickOpt(i){
   scheduleStudyDiaryNudgeCheck();
   saveAnswerToSupabase(q,i,correct,elapsed);
   updateOptsKeyHint(false);
+  if(quizState.mode==='kakomon' && !quizState.kakomonShowEach){
+    kakomonRecordOnly(i);
+    checkMissionAllComplete();
+    renderBookmarkNote(q, 'bookmark-note-wrap');
+    return;
+  }
   document.querySelectorAll('.opt').forEach((el,j)=>{
     el.classList.add('disabled');
     if(j===q.ans)el.classList.add('correct');
@@ -6306,6 +6567,7 @@ function continueSession(){
   syncMissionPopupBaseline();
   showNextBtn(false, null);
   if(quizState.mode==='orig') beginOrigQuiz();
+  else if(quizState.mode==='kakomon') gotoPage('kakomon');
   else beginQuiz();
 }
 function continueIchiSession(){
@@ -6401,6 +6663,7 @@ function showScore(){
     <div class="score-ring-label"><div class="score-ring-pct" style="color:${color}">${pct}%</div><div class="score-ring-sub">正答率</div></div></div>`;
   const det=document.getElementById('score-details');
   if(det){ det.innerHTML=''; }
+  if(quizState.mode==='kakomon') renderKakomonScore(res);
   renderScoreGoal();
   updateScoreRetryButtons();
   // Show newly earned badges
