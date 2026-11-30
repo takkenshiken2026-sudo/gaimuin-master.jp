@@ -31,8 +31,7 @@
         "counts": [
           { "n": 10, "label": "10問" },
           { "n": 20, "label": "20問" },
-          { "n": 50, "label": "50問" },
-          { "n": 70, "label": "70問（本番）" }
+          { "n": 50, "label": "50問" }
         ],
         "defaultCount": 20,
         "practiceFormats": ["marubatsu", "choice"]
@@ -46,8 +45,7 @@
         "counts": [
           { "n": 10, "label": "10問" },
           { "n": 20, "label": "20問" },
-          { "n": 50, "label": "50問" },
-          { "n": 100, "label": "100問（本番）" }
+          { "n": 50, "label": "50問" }
         ],
         "defaultCount": 10,
         "practiceFormats": ["marubatsu", "choice"]

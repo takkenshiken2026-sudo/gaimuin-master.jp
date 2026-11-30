@@ -173,10 +173,6 @@ window.SITE_CONFIG = {
           {
             "n": 50,
             "label": "50問"
-          },
-          {
-            "n": 70,
-            "label": "70問（本番）"
           }
         ],
         "defaultCount": 20,
@@ -203,10 +199,6 @@ window.SITE_CONFIG = {
           {
             "n": 50,
             "label": "50問"
-          },
-          {
-            "n": 100,
-            "label": "100問（本番）"
           }
         ],
         "defaultCount": 10,
@@ -234,10 +226,6 @@ window.SITE_CONFIG = {
         {
           "n": 50,
           "label": "50問"
-        },
-        {
-          "n": 70,
-          "label": "70問（本番）"
         }
       ],
       "defaultCount": 20,
