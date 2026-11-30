@@ -62,6 +62,9 @@ def main() -> int:
     run([py, "tools/csv_to_exam_site_ichimondou_js.py"])
     run([py, "tools/build_past_question_pages.py"])
     run([py, "tools/build_practice_ichimon_pages.py"])
+    # サイト固有: 過去問形式（data/kakomon/ がある場合のみ。q/kakomon/ を生成）
+    if (ROOT / "tools" / "kakomon.py").is_file() and (ROOT / "data" / "kakomon").is_dir():
+        run([py, "tools/kakomon.py"])
     run([py, "tools/build_article_pages.py"])
     run([py, "tools/build_guide_retire_redirects.py"])
     maybe_run_exam_schedule_page(py)

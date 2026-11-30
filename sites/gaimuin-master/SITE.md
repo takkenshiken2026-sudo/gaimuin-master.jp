@@ -64,6 +64,7 @@ python3 tools/sync_from_template.py --target ~/Projects/gaimuin-master --build
 | 実践演習（二種） | 70問（本番相当）→拡充620 | **620問デプロイ済み**（Phase3 batch50〜62）／[作問手順](practice-tier2-workflow.md) |
 | 実践演習の解説（一種・二種 1,120問） | 全問を丁寧な解説に | **v2 で全1,120問書き直し・一次情報でファクトチェック済み**（2026-11）／正本 `data/practice_explanations_v2/` |
 | 過去問 | 年度別 | 非表示（hidePast） |
+| 過去問形式（本試験と同じ問題数・配点のオリジナル問題） | 一種・二種 各数回 | **二種 第1回（70問）公開**（2026-11）／一種は準備中 |
 | アフィリエイト | ~10 本 | **3本 published**（textbooks / problem-books / mock-exam）／残7 slug は未着手 |
 
 ## 試験形式（公式・2025-06 確認）
@@ -95,3 +96,19 @@ python3 tools/sync_from_template.py --target ~/Projects/gaimuin-master --build
 `index.html`（学習アプリで `expHtml` を表示する改修）は site-only のため上書きされない。
 
 **対策済み（2026-11）:** テンプレの `sites/gaimuin-master/site-only.paths` に上記4ファイルと `tools/practice_explanations_v2.py`・`data/practice_explanations_v2/` を登録した。`sync_from_template.py` は target の `siteId` から自動でこのリストを読み込み、上書きしない（`--dry-run` で確認可）。`--no-site-auto` や `--site-only` を指定すると保護が外れるので指定しないこと。
+
+## 過去問形式（q/kakomon/）
+
+「過去問」キーワードの SEO と、本番形式の通し演習のためのサイト固有機能。試験問題は日本証券業協会から公開されていないため、**本試験と同じ問題数・形式・配点で作ったオリジナル問題**であることを全ページに明記する。
+
+| 項目 | 内容 |
+|------|------|
+| 正本 | `data/kakomon/{tier}-r{NN}-*.json`（例 `tier2-r01-a.json`。1回分を複数ファイルに分けてよい） |
+| 生成 | `python3 tools/kakomon.py`（`build_all.py` から自動実行。`check` で検証のみ） |
+| 出力 | `q/kakomon/index.html`（まとめ）・`q/kakomon/{tier}/r{NN}/`（回の一覧）・`.../q{NNN}/`（1問ずつ）・`q/kakomon/kakomon-data.js`（アプリ用） |
+| アプリ | トップの一種・二種タブに「過去問形式 第N回」カード → `#kakomon-{tier}-r{NN}`。本番モード（最後に採点）／練習モード（1問ごとに解説） |
+| 配点 | 〇×方式 各2点・五肢選択方式 各10点（二種300点・合格210点、一種440点・合格308点） |
+| 検証 | 問数・形式の数が本試験と一致、正答と解説の書き出しの一致、解説の文字数、実践演習との酷似チェック |
+| ヘッダー | `site-config.json` の `learningNavExtras` で「過去問」→ `q/kakomon/index.html` |
+
+回を追加するときは、JSON を1ファイル追加して `python3 tools/build_all.py` を実行するだけでよい（一覧・まとめページ・アプリのカードは自動で増える）。

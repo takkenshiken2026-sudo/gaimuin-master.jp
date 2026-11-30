@@ -1,0 +1,6 @@
+# sites/gaimuin-master/site-only.paths — テンプレ同期で上書き・削除しないサイト固有ファイル
+# 過去問形式（tools/kakomon.py が data/kakomon/*.json から q/kakomon/ を生成）
+tools/kakomon.py
+site-kakomon.css
+# tools/build_all.py に「tools/kakomon.py があれば実行」の数行を追加している。
+# テンプレ同期で build_all.py が上書きされた場合は、build_practice_ichimon_pages.py の直後に戻すこと。
