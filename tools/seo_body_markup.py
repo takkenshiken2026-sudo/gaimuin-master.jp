@@ -53,7 +53,7 @@ def _comma_list_items(chunk: str) -> list[str]:
 
 
 _EXAMPLE_PROSE_RE = re.compile(
-    r"例えば|たとえば|具体例として|好比|イメージとして|想像すると"
+    r"例えば|たとえば|具体例として|一例として|例として|好比|イメージとして|想像すると"
 )
 
 
@@ -320,12 +320,18 @@ def seo_section_body_html(
     transform: Callable[[str], str] | None = None,
     term_hrefs: dict[str, str] | None = None,
     linked_terms: set[str] | None = None,
+    auto_lists: bool = True,
 ) -> str:
-    """セクション本文 HTML。`- ` 行・`;` 区切り・`###` 小見出し・パイプ表に対応。"""
+    """セクション本文 HTML。`- ` 行・`;` 区切り・`###` 小見出し・パイプ表に対応。
+
+    auto_lists=False のときは、読点区切りの文を自動で箇条書きへ分解しない
+    （試験ガイドは文章の流れを優先し、箇条書きは CSV に `- ` 行で明示する）。
+    """
     body = (transform(text) if transform else text).strip()
     if not body:
         return ""
-    body = inject_enumeration_lists(body)
+    if auto_lists:
+        body = inject_enumeration_lists(body)
     blocks = [b.strip() for b in re.split(r"\n{2,}", body) if b.strip()] or [body]
     return "".join(
         _render_block(block, term_hrefs=term_hrefs, linked_terms=linked_terms) for block in blocks

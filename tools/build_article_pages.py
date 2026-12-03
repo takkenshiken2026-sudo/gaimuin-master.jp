@@ -28,6 +28,7 @@ from tools.html_footer import (  # noqa: E402
 from tools.guide_index_picks_ui import build_guide_index_picks_html  # noqa: E402
 from tools.seo_utils import content_date_from_row, json_ld_date_modified, meta_updated_html  # noqa: E402
 from tools.site_config import (  # noqa: E402
+    CONFIG,
     brand_name,
     clean_origin,
     exam_name,
@@ -269,6 +270,7 @@ def list_or_paragraph(
         transform=body_text_transform(affiliate_brief, article=article),
         term_hrefs=term_hrefs,
         linked_terms=linked_terms,
+        auto_lists=False,
     )
 
 
@@ -887,7 +889,6 @@ def build_article_html(
         related = merge_related_boxes(article_links, hub_box)
     quality_panel = quality_panel_html(article)
     author = apply_vars(article.get("author_name", ""))
-    reviewer = apply_vars(article.get("reviewer_name", ""))
     sources = parse_source_links(article.get("primary_sources", ""))
     official = primary_external_link()
     slug = norm(article.get("slug"))
@@ -930,25 +931,43 @@ def build_article_html(
         f'<a href="{html.escape(official["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(official["label"])}</a>'
         "などの公式情報を必ず確認してください。"
         f"{venue_links_html}"
-        "本人に割り当てられた試験会場は受験票の表記が正本です。</p></blockquote></section>"
+        "受験する会場と開始時刻は、予約完了時に届く確認メールの記載で確認してください。</p></blockquote></section>"
     )
     info_table = article_info_table(article)
     crumb_items = [("トップ", "index.html"), ("試験ガイド", "articles/index.html"), (title, None)]
+    site_root_url = public_url("")
+    index_url = public_url("articles/index.html")
+    og_image_url = public_url("assets/brand/og-image.png")
+    publisher = {
+        "@type": "Organization",
+        "@id": site_root_url + "#organization",
+        "name": brand_name(),
+        "url": site_root_url,
+        "logo": {"@type": "ImageObject", "url": public_url("assets/brand/apple-touch-icon.png")},
+    }
+    about_terms: list[str] = []
+    for term in [genre, *display_tags]:
+        if term and term not in about_terms:
+            about_terms.append(term)
     article_schema = {
         "@type": "Article",
         "@id": canonical + "#article",
         "headline": title,
         "description": desc,
-        "mainEntityOfPage": canonical,
+        "mainEntityOfPage": {"@id": canonical + "#webpage"},
         "inLanguage": "ja-JP",
-        "about": [genre, *display_tags],
-        "isPartOf": public_url("articles/index.html"),
+        "image": og_image_url,
+        "about": about_terms,
+        "articleSection": genre,
+        "isPartOf": {"@id": index_url + "#collection"},
+        "publisher": {"@id": site_root_url + "#organization"},
         **json_ld_date_modified(updated),
     }
     if author:
-        article_schema["author"] = {"@type": "Person", "name": author}
-    if reviewer:
-        article_schema["reviewedBy"] = {"@type": "Person", "name": reviewer}
+        author_type = "Organization" if ("編集部" in author or "チーム" in author) else "Person"
+        article_schema["author"] = {"@type": author_type, "name": author, "url": public_url("about.html")}
+    else:
+        article_schema["author"] = {"@id": site_root_url + "#organization"}
     if sources:
         article_schema["citation"] = [source["url"] or source["label"] for source in sources]
 
@@ -956,12 +975,25 @@ def build_article_html(
         "@context": "https://schema.org",
         "@graph": [
             article_schema,
-            {"@type": "WebPage", "@id": canonical + "#webpage", "url": canonical, "name": title, "description": desc, "inLanguage": "ja-JP"},
+            {
+                "@type": "WebPage",
+                "@id": canonical + "#webpage",
+                "url": canonical,
+                "name": title,
+                "description": desc,
+                "inLanguage": "ja-JP",
+                "isPartOf": {"@type": "WebSite", "@id": site_root_url + "#website", "name": brand_name(), "url": site_root_url},
+                "breadcrumb": {"@id": canonical + "#breadcrumb"},
+                "primaryImageOfPage": {"@type": "ImageObject", "url": og_image_url},
+                **json_ld_date_modified(updated),
+            },
+            publisher,
             {
                 "@type": "BreadcrumbList",
+                "@id": canonical + "#breadcrumb",
                 "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "トップ", "item": public_url("index.html")},
-                    {"@type": "ListItem", "position": 2, "name": "試験ガイド", "item": public_url("articles/index.html")},
+                    {"@type": "ListItem", "position": 1, "name": "トップ", "item": site_root_url},
+                    {"@type": "ListItem", "position": 2, "name": "試験ガイド", "item": index_url},
                     {"@type": "ListItem", "position": 3, "name": title, "item": canonical},
                 ],
             },
@@ -998,10 +1030,15 @@ def build_article_html(
 {ROBOTS_INDEX_FOLLOW}
 <link rel="canonical" href="{html.escape(canonical)}">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="{html.escape(brand_name())}">
+<meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{html.escape(canonical)}">
+{f'<meta property="article:modified_time" content="{html.escape(updated)}">' if updated else ""}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(title)}">
+<meta name="twitter:description" content="{html.escape(desc)}">
 <script type="application/ld+json">
 {json.dumps(json_ld, ensure_ascii=False, indent=2)}
 </script>
@@ -1124,14 +1161,49 @@ def build_index_html(articles: list[dict[str, str]]) -> str:
 })();
 </script>"""
     canonical = public_url("articles/index.html")
-    title = f"試験ガイド｜{brand_name()}（{exam_name()}）"
-    desc = f"{exam_name()}の受験フェーズ別ガイド（制度・学習計画・演習・直前・再受験）一覧です。用語の定義は用語解説（知識ハブ）をご覧ください。"
+    site_root_url = public_url("")
+    seo_copy = CONFIG.get("seoCopy") if isinstance(CONFIG.get("seoCopy"), dict) else {}
+    index_title = str(seo_copy.get("guideIndexTitle") or f"試験ガイド一覧（{exam_name()}）")
+    title = f"{index_title}｜{brand_name()}"
+    desc = str(
+        seo_copy.get("guideIndexDescription")
+        or f"{exam_name()}の受験フェーズ別ガイド（制度・学習計画・演習・直前・再受験）一覧です。用語の定義は用語解説（知識ハブ）をご覧ください。"
+    )
+    index_heading = str(seo_copy.get("guideIndexHeading") or "試験ガイド")
     item_list = [
-        {"@type": "ListItem", "position": i, "name": apply_vars(a["title"]), "item": public_url(f"articles/{a['slug']}/")}
+        {"@type": "ListItem", "position": i, "name": apply_vars(a["title"]), "url": public_url(f"articles/{a['slug']}/")}
         for i, a in enumerate(articles, start=1)
     ]
     ld_json = json.dumps(
-        {"@context": "https://schema.org", "@type": "ItemList", "name": f"{exam_name()} 試験ガイド", "numberOfItems": len(articles), "itemListElement": item_list},
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "CollectionPage",
+                    "@id": canonical + "#collection",
+                    "url": canonical,
+                    "name": f"{exam_name()} 試験ガイド一覧",
+                    "description": desc,
+                    "inLanguage": "ja-JP",
+                    "isPartOf": {"@type": "WebSite", "@id": site_root_url + "#website", "name": brand_name(), "url": site_root_url},
+                    "breadcrumb": {"@id": canonical + "#breadcrumb"},
+                    "mainEntity": {
+                        "@type": "ItemList",
+                        "name": f"{exam_name()} 試験ガイド",
+                        "numberOfItems": len(articles),
+                        "itemListElement": item_list,
+                    },
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "@id": canonical + "#breadcrumb",
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": 1, "name": "トップ", "item": site_root_url},
+                        {"@type": "ListItem", "position": 2, "name": "試験ガイド", "item": canonical},
+                    ],
+                },
+            ],
+        },
         ensure_ascii=False,
         indent=2,
     )
@@ -1146,6 +1218,8 @@ def build_index_html(articles: list[dict[str, str]]) -> str:
 {ROBOTS_INDEX_FOLLOW}
 <link rel="canonical" href="{html.escape(canonical)}">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="{html.escape(brand_name())}">
+<meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{html.escape(canonical)}">
@@ -1162,7 +1236,7 @@ def build_index_html(articles: list[dict[str, str]]) -> str:
 {site_page_header(rel_path, current="articles")}
 <main class="site-page-main">
   {breadcrumb_html(rel_path, [("トップ", "index.html"), ("試験ガイド", None)])}
-  <h1>試験ガイド</h1>
+  <h1>{html.escape(index_heading)}</h1>
   <p class="site-page-lead">{html.escape(exam_name())}の制度理解から学習計画・演習・直前対策まで、受験フェーズ別の<strong>進め方</strong>をまとめています。用語の意味・比較・数値は<a href="../terms/index.html">用語解説（知識ハブ）</a>、問題演習は<a href="../q/index.html">過去問一覧</a>からどうぞ。</p>
   {build_guide_index_picks_html(rel_path)}
   <section class="article-index-panel" aria-labelledby="article-index-heading">
