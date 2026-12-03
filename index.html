@@ -415,7 +415,7 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 /* 区分カラー：一種＝青／二種＝緑（タブ・入口カード・演習設定で共通） */
 [data-tier="tier1"]{--tier:#1f4fa8;--tier-soft:#eef3fc;--tier-border:#b9cbee}
 [data-tier="tier2"]{--tier:#0f7a5c;--tier-soft:#ebf7f2;--tier-border:#a9dcc8}
-.tier-tab[data-tier]{color:var(--tier)}
+.tier-tab[data-tier]{color:var(--text)}
 .tier-tab[data-tier]:hover{background:var(--tier-soft)}
 .tier-tab[data-tier][aria-selected="true"]{background:var(--tier);color:#fff}
 .tier-tab[data-tier]:focus-visible{outline-color:var(--tier)}
@@ -1091,7 +1091,11 @@ details.rich-detail summary{display:none}
   .ichi-btn{padding:16px 0;font-size:24px}
   .ichi-result{padding:13px 14px;margin-bottom:12px;max-height:none;overflow:visible}
   .ichi-result-exp{line-height:1.8;max-height:none;overflow:visible}
-  .ichi-next-btn.show{width:100%;min-height:44px;padding:13px 16px;border-radius:var(--r);box-shadow:none;margin-bottom:8px}
+  /* 次へ：実践演習（.btn-next-float）と同じ右下の固定位置に浮かせる */
+  .ichi-next-btn.show{position:fixed;left:auto;right:14px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:45;width:auto;min-width:112px;min-height:0;margin:0;padding:13px 18px;border-radius:999px;font-size:16px;line-height:1.55;box-shadow:0 4px 14px rgba(0,0,0,.2);animation:float-in .25s cubic-bezier(.34,1.56,.64,1) both}
+  .ichi-next-btn .next-key-hint{display:none}
+  html[data-tier] .ichi-next-btn.show{background:var(--tier);color:#fff}
+  #page-ichimondou:has(.ichi-next-btn.show){padding-bottom:calc(152px + env(safe-area-inset-bottom))}
   /* score */
   .score-btns{flex-direction:column}
   .score-btns .btn-primary,.score-btns .btn-ghost{width:100%;text-align:center}
