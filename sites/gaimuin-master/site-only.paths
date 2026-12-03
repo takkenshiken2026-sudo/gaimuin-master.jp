@@ -9,3 +9,5 @@ tools/exam_subjects.py
 # tools/build_all.py に「tools/exam_subjects.py があれば validate を実行」の数行を、validate_csv.py の直後に追加している。
 # テンプレ同期で build_all.py が上書きされた場合は、同じ位置に戻すこと。
 # 注意: tools/import_orig_questions_to_practice_csv.py は exam_subject 列を消す（消えると validate がエラーで止まる）。
+# 区分の判定（1問が複数の区分に属せる。特別会員二種対応 段階2）。テンプレ同期マニフェスト外だが、テンプレ版で上書きしないこと
+tools/practice_tier.py

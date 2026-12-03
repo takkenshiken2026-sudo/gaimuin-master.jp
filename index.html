@@ -3624,7 +3624,7 @@ function isIchiConvertibleQuestion(q) {
 function buildTierMarubatsuIchiPool(tierId, fieldFilter) {
   const items = collectPracticeQuestionsFlat().filter(function (q) {
     if (!q || q.qtype !== 'marubatsu') return false;
-    if (practiceQuestionTier(q) !== tierId) return false;
+    if (!questionInPracticeTier(q, tierId)) return false;
     if (fieldFilter && q.field !== fieldFilter) return false;
     const a = Number(q.ans);
     return Array.isArray(q.opts) && q.opts.length === 2 && (a === 0 || a === 1);
@@ -3645,7 +3645,7 @@ function buildTierMarubatsuIchiPool(tierId, fieldFilter) {
 }
 function countTierMarubatsu(tierId) {
   return collectPracticeQuestionsFlat().filter(function (q) {
-    return q && q.qtype === 'marubatsu' && practiceQuestionTier(q) === tierId;
+    return q && q.qtype === 'marubatsu' && questionInPracticeTier(q, tierId);
   }).length;
 }
 
@@ -4198,12 +4198,11 @@ function shareIchiResultToX(){
 
 /** いま学習している区分（一種・二種）をページ全体に反映（ロゴ・ボタン色・区分の帯） */
 var _currentPageId='quiz-start';
-function tierIdFromTags(q){
-  if(!q) return '';
-  var tagList=String(q.tags||'').split(/[;；,、\s]+/);
-  if(tagList.indexOf('一種')>=0) return 'tier1';
-  if(tagList.indexOf('二種')>=0) return 'tier2';
-  return '';
+function tierIdFromTags(q){ return tierIdsFromTags(q)[0]||''; }
+/** 問題の区分の表示：実践演習で区分を選んで解いているときは、その区分を優先（共有している問題で別区分と表示しない） */
+function displayTierIdForQuestion(q){
+  if(quizState.mode==='orig' && origState.tier && questionInPracticeTier(q, origState.tier)) return origState.tier;
+  return tierIdFromTags(q)||(quizState.mode==='orig'?(origState.tier||''):'');
 }
 function activeTierForPage(id){
   if(typeof getPracticeTiers!=='function' || getPracticeTiers().length<2) return '';
@@ -4214,9 +4213,7 @@ function activeTierForPage(id){
     var q=qs.length?qs[Math.min(quizState.idx, qs.length-1)]:null;
     var sr=quizState.scoreReplayMode&&quizState.sessionResults?quizState.sessionResults[quizState.idx]:null;
     if(sr&&sr.q) q=sr.q;
-    var t=tierIdFromTags(q);
-    if(!t && quizState.mode==='orig') t=origState.tier||'';
-    return t;
+    return displayTierIdForQuestion(q);
   }
   if(id==='ichimondou'||id==='ichimondou-score') return ichiState.tierId||'';
   if(id==='kakomon'){ var ks=currentKakomonSet(); return ks?ks.tier:''; }
@@ -4820,22 +4817,43 @@ function getPracticePreset(){
   var qm=(window.SITE_CONFIG&&window.SITE_CONFIG.questionModes)||{};
   return qm.practicePreset||null;
 }
-function practiceQuestionTier(q){
-  if(!q) return '';
-  // タグは「一種;〇×;論点…」形式。論点名に「二種外務員」等が入ることがあるため、区分は完全一致のタグで判定する
+function practiceTierTag(t){ return String((t&&(t.tag||t.shortLabel))||'').trim(); }
+/**
+ * タグから、問題が属する区分の一覧を返す（番号による判定はしない）。
+ * 1問が複数の区分に属することがある（例：二種と特別会員二種で共有する問題）。
+ * 先頭が本来の区分：secondary でない区分を優先し、同順位は「一種 → 二種 → その他（設定の並び順）」。
+ * タグは「一種;〇×;論点…」形式。論点名に「二種外務員」等が入ることがあるため、区分は完全一致のタグで判定する。
+ */
+function tierIdsFromTags(q){
+  if(!q) return [];
   var tagList=String(q.tags||'').split(/[;；,、\s]+/);
-  if(tagList.indexOf('一種')>=0) return 'tier1';
-  if(tagList.indexOf('二種')>=0) return 'tier2';
-  var num=Number(q.num);
-  if(Number.isFinite(num)&&num>0) return num>=1000?'tier1':'tier2';
-  return '';
+  var matched=getPracticeTiers().filter(function(t){
+    var tg=practiceTierTag(t);
+    return tg && tagList.indexOf(tg)>=0;
+  });
+  var rank=function(t){ return (t.secondary?10:0)+(/一種/.test(practiceTierTag(t))?0:1); };
+  return matched.map(function(t,i){ return {id:t.id, r:rank(t), i:i}; })
+    .sort(function(a,b){ return (a.r-b.r)||(a.i-b.i); })
+    .map(function(x){ return x.id; });
 }
+/** 区分の一覧（タグで決まらない古いデータは番号で判定：1〜999＝二種、1000〜1999＝一種） */
+function practiceQuestionTiers(q){
+  if(!q) return [];
+  var ids=tierIdsFromTags(q);
+  if(ids.length) return ids;
+  var num=Number(q.num);
+  if(Number.isFinite(num)&&num>0&&num<2000) return [num>=1000?'tier1':'tier2'];
+  return [];
+}
+/** 問題の本来の区分（1つ） */
+function practiceQuestionTier(q){ return practiceQuestionTiers(q)[0]||''; }
+/** 問題がその区分に属するか（共有している問題も含む） */
+function questionInPracticeTier(q, tierId){ return !!tierId && practiceQuestionTiers(q).indexOf(tierId)>=0; }
 function matchesOrigTier(q, tierId){
   if(!hasPracticeTiers()) return true;
   var tid=tierId||origState.tier;
   if(!tid) return true;
-  var qt=practiceQuestionTier(q);
-  return qt===tid;
+  return questionInPracticeTier(q, tid);
 }
 function isPracticeFormatEnabled(fmt){
   var tier=getActivePracticeTier();
@@ -5312,7 +5330,7 @@ window.openScoreQuestion=openScoreQuestion;
 
 function qMetaTierHtml(q){
   if(getPracticeTiers().length<2) return '';
-  var id=tierIdFromTags(q)||(quizState.mode==='orig'?(origState.tier||''):'');
+  var id=displayTierIdForQuestion(q);
   var t=id?getPracticeTierById(id):null;
   return t?'<span class="q-meta-item q-meta-tier" data-tier="'+escTierAttr(id)+'">'+escTierAttr(t.shortLabel||t.label||'')+'</span>':'';
 }
