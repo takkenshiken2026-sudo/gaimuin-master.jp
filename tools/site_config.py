@@ -586,24 +586,42 @@ def course_promo() -> dict[str, str] | None:
     return out
 
 
-def paid_mock_exam() -> dict[str, str] | None:
+def paid_mock_exam() -> dict | None:
     raw = CONFIG.get("paidMockExam")
     if not isinstance(raw, dict):
         return None
     url = str(raw.get("url") or "").strip()
     if not url:
         return None
-    out: dict[str, str] = {"url": url}
-    for key in (
+    keys = (
         "modeTitle",
         "modePurpose",
         "priceLabel",
         "scoreMeta",
         "scoreLead",
-    ):
+        "footnote",
+    )
+    out: dict = {"url": url}
+    for key in keys:
         val = raw.get(key)
         if val is not None and str(val).strip():
             out[key] = str(val).strip()
+    # 区分（一種・二種など）ごとに別商品がある場合の上書き設定
+    tiers_raw = raw.get("tiers")
+    if isinstance(tiers_raw, dict):
+        tiers: dict[str, dict[str, str]] = {}
+        for tier_id, t in tiers_raw.items():
+            if not isinstance(t, dict):
+                continue
+            item = {
+                k: str(t[k]).strip()
+                for k in ("url",) + keys
+                if t.get(k) is not None and str(t.get(k)).strip()
+            }
+            if item.get("url"):
+                tiers[str(tier_id)] = item
+        if tiers:
+            out["tiers"] = tiers
     return out
 
 

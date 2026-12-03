@@ -360,5 +360,28 @@
       "url": "https://elaws.e-gov.go.jp/document?lawid=405AC0000000025",
       "description": "第2条（有価証券の定義）など条文原文を確認できます。"
     }
-  ]
+  ],
+  "paidMockExam": {
+    "url": "https://note.com/shikaku_master/n/n233b2b2e8fc5",
+    "modeTitle": "直前対策模試（PDF・3回分）",
+    "modePurpose": "本番と同じ形式で実力を確かめたい",
+    "priceLabel": "¥980",
+    "scoreMeta": "PDF・3回",
+    "scoreLead": "本番形式の模擬試験",
+    "footnote": "※ note で販売する有料コンテンツ（¥980）です。サイト内の無料演習とは別商品です。",
+    "tiers": {
+      "tier2": {
+        "url": "https://note.com/shikaku_master/n/n233b2b2e8fc5",
+        "modeTitle": "二種 直前対策模試（PDF・3回分）",
+        "scoreMeta": "70問×3回",
+        "scoreLead": "本番と同じ70問・120分の模擬試験"
+      },
+      "tier1": {
+        "url": "https://note.com/shikaku_master/n/n5ac7682b4230",
+        "modeTitle": "一種 直前対策模試（PDF・3回分）",
+        "scoreMeta": "100問×3回",
+        "scoreLead": "本番と同じ100問・160分の模擬試験"
+      }
+    }
+  }
 }

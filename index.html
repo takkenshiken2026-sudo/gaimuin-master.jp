@@ -481,7 +481,7 @@ html[data-tier] .opt.picked:not(.correct):not(.wrong){border-color:var(--tier);b
 .mode-num-v2--paid{color:var(--text3);font-weight:400}
 .mode-purpose-v2--paid{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .mode-purpose-v2--course{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.mode-paid-tag{font-size:10px;font-weight:700;background:var(--paid-mock-accent);color:var(--paid-mock-accent-text);padding:1px 7px;border-radius:999px;letter-spacing:.04em;line-height:1.5;flex-shrink:0}
+.mode-paid-tag{font-size:10px;font-weight:700;background:var(--paid-mock-accent);color:var(--paid-mock-accent-text);padding:1px 7px;border-radius:999px;letter-spacing:.04em;line-height:1.5;flex-shrink:0;white-space:nowrap}
 .mode-card-v2--course{text-decoration:none;color:inherit;border-color:var(--border2);background:#fff}
 .mode-card-v2--course:hover{border-color:var(--text2);background:var(--bg3);box-shadow:var(--sh2);transform:translateY(-1px)}
 .mode-course-tag{font-size:10px;font-weight:700;background:var(--accent);color:var(--accent-text);padding:1px 7px;border-radius:999px;letter-spacing:.04em;line-height:1.5;flex-shrink:0}
@@ -757,6 +757,18 @@ details.rich-detail summary{display:none}
 .score-paid-mock-strip-title{display:block;font-size:var(--fs-body);font-weight:700;color:var(--text);margin-bottom:2px;line-height:1.35}
 .score-paid-mock-strip-meta{font-size:var(--fs-caption);color:var(--text2)}
 .score-paid-mock-strip-cta{font-size:var(--fs-sub);font-weight:700;color:var(--paid-mock-accent);flex-shrink:0;white-space:nowrap}
+.score-paid-mock-footnote{font-size:11px;color:var(--text3);margin:8px 0 0;line-height:1.55}
+@media(max-width:700px){
+  .score-paid-mock-wrap{margin-top:16px;padding-top:12px}
+  .score-paid-mock-lead{font-size:var(--fs-caption);margin-bottom:8px;line-height:1.6}
+  .score-paid-mock-strip{flex-wrap:nowrap;gap:10px;padding:10px 12px;box-shadow:none}
+  .score-paid-mock-strip:hover{transform:none}
+  .score-paid-mock-strip-body{min-width:0}
+  .score-paid-mock-strip-title{font-size:var(--fs-sub)}
+  .score-paid-mock-strip-tag{padding:2px 6px}
+  .score-paid-mock-footnote{margin-top:6px}
+  .paid-mock-footnote{padding-left:0;margin-top:4px}
+}
 
 /* ===== DASHBOARD ===== */
 .stat-row{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:18px}
@@ -3536,6 +3548,7 @@ function selectQuizStartTier(tierId){
     p.hidden=p.id!=='tier-panel-'+tierId;
   });
   syncActiveTier();
+  if(typeof refreshPaidMockExamCard==='function') refreshPaidMockExamCard();
 }
 function onTierTabKey(ev){
   if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight') return;
@@ -8180,9 +8193,12 @@ function injectCoursePromoCard(modeList){
   modeList.appendChild(wrapper);
 }
 
-function getPaidMockExamConfig(){
-  const cfg=(window.SITE_CONFIG&&window.SITE_CONFIG.paidMockExam)||{};
-  if(!cfg.url) return {url:''};
+function getPaidMockExamConfig(tierId){
+  const base=(window.SITE_CONFIG&&window.SITE_CONFIG.paidMockExam)||{};
+  if(!base.url) return {url:''};
+  // 区分（一種・二種など）ごとに別商品がある場合は、その区分の設定で上書きする
+  const t=(tierId&&base.tiers&&base.tiers[tierId])||{};
+  const cfg=Object.assign({}, base, t);
   return {
     url: String(cfg.url).trim(),
     modeTitle: String(cfg.modeTitle||'予想模試').trim(),
@@ -8190,11 +8206,19 @@ function getPaidMockExamConfig(){
     priceLabel: String(cfg.priceLabel||'¥590').trim(),
     scoreMeta: String(cfg.scoreMeta||'PDF').trim(),
     scoreLead: String(cfg.scoreLead||'本番形式の予想模試').trim(),
+    footnote: String(cfg.footnote||'').trim(),
   };
 }
 
-function injectPaidMockExamCard(modeList){
-  const m=getPaidMockExamConfig();
+/** 「問題を解く」で選択中の区分（タブ）。区分のないサイトでは空文字 */
+function currentPaidMockTierId(){
+  const tab=document.querySelector('#orig-mode-cards .tier-tab[aria-selected="true"]');
+  if(tab) return tab.getAttribute('data-tier')||'';
+  try{ return localStorage.getItem(QUIZ_START_TIER_KEY)||''; }catch(e){ return ''; }
+}
+
+function injectPaidMockExamCard(modeList, tierId){
+  const m=getPaidMockExamConfig(tierId!=null?tierId:currentPaidMockTierId());
   if(!m.url) return;
   const wrapper=document.createElement('div');
   wrapper.id='paid-mock-inject';
@@ -8207,8 +8231,19 @@ function injectPaidMockExamCard(modeList){
         <div class="mode-title-v2">${escapeAttr(m.modeTitle)}</div>
       </div>
       <div class="mode-arrow-v2 mode-arrow-v2--ext" aria-hidden="true">↗</div>
-    </a>`;
+    </a>
+    ${m.footnote?`<p class="mode-course-footnote paid-mock-footnote">${escapeAttr(m.footnote)}</p>`:''}`;
   modeList.appendChild(wrapper);
+}
+
+/** 区分タブを切り替えたとき、05番カードをその区分の商品に差し替える（位置は保つ） */
+function refreshPaidMockExamCard(){
+  const old=document.getElementById('paid-mock-inject');
+  if(!old||!old.parentNode) return;
+  const tmp=document.createElement('div');
+  injectPaidMockExamCard(tmp);
+  const next=tmp.firstElementChild;
+  if(next) old.parentNode.replaceChild(next, old); else old.remove();
 }
 
 function scorePaidMockLeadHtml(m, variant){
@@ -8223,7 +8258,9 @@ function renderScorePaidMockPromo(opts){
   const wrapId=opts.wrapId||'score-paid-mock-wrap';
   const wrap=document.getElementById(wrapId);
   if(!wrap) return;
-  const m=getPaidMockExamConfig();
+  const tierId=opts.tierId!=null?opts.tierId
+    :(typeof activeTierForPage==='function'?activeTierForPage(opts.variant==='ichi'?'ichimondou-score':'score'):'');
+  const m=getPaidMockExamConfig(tierId);
   if(!m.url){
     wrap.hidden=true;
     wrap.innerHTML='';
@@ -8241,7 +8278,8 @@ function renderScorePaidMockPromo(opts){
         <span class="score-paid-mock-strip-meta">${escapeAttr(m.scoreMeta)} · ${escapeAttr(m.priceLabel)} · note</span>
       </span>
       <span class="score-paid-mock-strip-cta">詳細 ↗</span>
-    </a>`;
+    </a>
+    ${m.footnote?`<p class="score-paid-mock-footnote">${escapeAttr(m.footnote)}</p>`:''}`;
 }
 window.renderScorePaidMockPromo=renderScorePaidMockPromo;
 
