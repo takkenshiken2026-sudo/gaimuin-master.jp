@@ -13,3 +13,6 @@ tools/exam_subjects.py
 tools/practice_tier.py
 # 特別会員二種の出題範囲の定義（tools/exam_subjects.py が読む安全装置。範囲が未確定のうちはタグ付け・区分の追加をビルドで止める）
 data/tokubetsu_scope.json
+# 特別会員二種向けの新しい問題・解説の下書き（非公開。ビルドには読み込まれない）と、その検証ツール
+data/tokubetsu_draft/questions.json
+tools/tokubetsu_draft.py
