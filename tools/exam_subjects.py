@@ -18,6 +18,8 @@
   python3 tools/exam_subjects.py decide <まとまり> <yes|no|unknown>
       確認の答え（ある／ない／わからない）を入れると、まとまりの問題の判断をまとめて書き換える。
       例: python3 tools/exam_subjects.py decide shinyo no
+      範囲を確認しないまま運営者の判断で決めるときは include（出す）／exclude（出さない）を入れる
+      （記録には「範囲は未確認」と残る）。
 
 特別会員二種の安全装置（validate で常に確認。範囲の定義は data/tokubetsu_scope.json）:
   - 範囲が未確定（status が confirmed でない）うちは、問題に「特別会員二種」タグを付けられない。
@@ -437,6 +439,8 @@ def apply(review_path: Path, path: Path = PRACTICE_CSV) -> int:
 
 
 ANSWERS = {"yes": ("ifYes", "ある"), "no": ("ifNo", "ない"), "unknown": ("ifUnknown", "わからない")}
+# 範囲を確認しないまま、運営者の判断で決める場合（記録には「範囲は未確認」と残す）
+OWNER_ANSWERS = {"include": "ok", "exclude": "exclude"}
 
 
 def show_groups(scope_path: Path = SCOPE_JSON) -> int:
@@ -453,7 +457,10 @@ def show_groups(scope_path: Path = SCOPE_JSON) -> int:
             f"   答えごとの判断: ある→{DECISIONS[g['ifYes']]}／ない→{DECISIONS[g['ifNo']]}"
             f"／わからない→{DECISIONS[g['ifUnknown']]}（{g.get('unknownReason', '')}）"
         )
-        print(f"   入れ方: python3 tools/exam_subjects.py decide {gid} yes|no|unknown")
+        notes = sorted({str((reviewed.get(q) or {}).get("note") or "") for q in qs})
+        if len(notes) == 1 and notes[0]:
+            print(f"   記録: {notes[0]}")
+        print(f"   入れ方: python3 tools/exam_subjects.py decide {gid} yes|no|unknown（運営者の判断なら include|exclude）")
     return 0
 
 
@@ -461,15 +468,18 @@ def decide(gid: str, answer: str, scope_path: Path = SCOPE_JSON, practice_path: 
     """確認の答えを入れて、まとまりの問題の判断をまとめて書き換える。"""
     import datetime
 
-    if answer not in ANSWERS:
-        raise SystemExit(f"答えは {' / '.join(ANSWERS)} のどれかにしてください")
+    if answer not in ANSWERS and answer not in OWNER_ANSWERS:
+        raise SystemExit(f"答えは {' / '.join([*ANSWERS, *OWNER_ANSWERS])} のどれかにしてください")
     raw = scope_path.read_text(encoding="utf-8")
     scope = json.loads(raw)
     g = (scope.get("reviewGroups") or {}).get(gid)
     if not g:
         raise SystemExit(f"まとまり「{gid}」がありません（{' / '.join(scope.get('reviewGroups') or {})}）")
-    key, ja = ANSWERS[answer]
-    decision = g[key]
+    if answer in OWNER_ANSWERS:
+        decision, ja = OWNER_ANSWERS[answer], ""
+    else:
+        key, ja = ANSWERS[answer]
+        decision = g[key]
     _, rows = read_practice(practice_path)
     by = {str(r.get("question_no") or "").strip(): r for r in rows}
     reviewed = scope.setdefault("reviewed", {})
@@ -480,9 +490,12 @@ def decide(gid: str, answer: str, scope_path: Path = SCOPE_JSON, practice_path: 
             "先に1問ずつ確認し直してください"
         )
     day = date or datetime.date.today().isoformat()
-    why = f"「{g['check']}」の答えが「{ja}」"
-    if answer == "unknown":
-        why += f"。{g.get('unknownReason', '')}"
+    if answer in OWNER_ANSWERS:
+        why = f"運営者の判断（「{g['check']}」は未確認）"
+    else:
+        why = f"「{g['check']}」の答えが「{ja}」"
+        if answer == "unknown":
+            why += f"。{g.get('unknownReason', '')}"
     for q in g["questions"]:
         rec = reviewed.get(str(q)) or {"hash": text_hash(by[str(q)])}
         rec.update(decision=decision, date=day, note=f"{why}のため、{DECISIONS[decision]}（{g['label']}）")
