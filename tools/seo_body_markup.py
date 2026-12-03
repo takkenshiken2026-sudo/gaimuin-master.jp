@@ -282,6 +282,12 @@ def _render_block(
 
     lines = block.split("\n")
     non_empty = [ln for ln in lines if ln.strip()]
+    if len(non_empty) >= 2 and all(re.match(r"\d+\.\s", ln.lstrip()) for ln in non_empty):
+        items = [re.sub(r"^\d+\.\s+", "", ln.lstrip()).strip() for ln in non_empty]
+        from tools.inline_markup import render_inline_markup
+
+        return "<ol>" + "".join(f"<li>{render_inline_markup(item)}</li>" for item in items) + "</ol>"
+
     if non_empty and all(ln.lstrip().startswith("- ") for ln in non_empty):
         items = [ln.lstrip()[2:].strip() for ln in non_empty]
         from tools.inline_markup import render_inline_markup
