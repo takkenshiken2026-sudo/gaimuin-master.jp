@@ -19,7 +19,8 @@
     site-config.json に特別会員二種の区分を足すこともできない。
   - タグを付けた問題は、範囲外の科目・区分で正解が変わる問題（excludedQuestions）であってはならない。
   - 外務員の区分や試験範囲に触れている問題・要確認の問題（reviewQuestions）は、
-    人が確認した記録（reviewed: 問題文と解説のハッシュ＋メモ）が無いとタグを付けられない。
+    人が確認した記録（reviewed: 問題文と解説のハッシュ・判断・メモ）で判断が ok でないとタグを付けられない。
+    判断（decision）は ok（特別会員でも出せる）／exclude（出さない）／scope（範囲の確定後に決める）。
     確認後に文章を直した場合はハッシュが変わるので、もう一度確認が必要になる。
 
 注意:
@@ -46,6 +47,13 @@ SCOPE_JSON = ROOT / "data" / "tokubetsu_scope.json"
 SITE_CONFIG_JSON = ROOT / "site-config.json"
 SUBJECT_REVIEW_CSV = ROOT / "docs" / "audit" / "tokubetsu-subject-review.csv"
 CANDIDATES_CSV = ROOT / "docs" / "audit" / "tokubetsu-tier2s-candidates.csv"
+
+# 人が確認した結果（data/tokubetsu_scope.json の reviewed の decision）
+DECISIONS: dict[str, str] = {
+    "ok": "特別会員でも出せる",
+    "exclude": "特別会員には出さない",
+    "scope": "範囲の確定後に決める",
+}
 
 # 確認の対象にする文章の列（問題文・選択肢・解説）
 TEXT_FIELDS: tuple[str, ...] = (
@@ -190,6 +198,8 @@ def validate_scope(
     for qno, rec in (scope.get("reviewed") or {}).items():
         if not isinstance(rec, dict) or not str(rec.get("hash") or "").strip() or not str(rec.get("note") or "").strip():
             errors.append(f"{srel}: reviewed の問{qno} には hash と note（確認結果）が必要です")
+        elif rec.get("decision") not in DECISIONS:
+            errors.append(f"{srel}: reviewed の問{qno} の decision は {' / '.join(DECISIONS)} のどれかにしてください")
 
     # 学習アプリの区分の設定
     for i, t in enumerate(tiers):
@@ -235,6 +245,8 @@ def validate_scope(
                     f"{rel} 問{qno}: 確認した後に問題文か解説が変わっています。もう一度確認して"
                     f" reviewed の hash を {text_hash(r)} にしてください"
                 )
+            elif rec.get("decision") != "ok":
+                errors.append(f"{rel} 問{qno}: 確認の結果は「{DECISIONS.get(rec.get('decision'), '?')}」です（{rec.get('note')}）")
     return errors
 
 
@@ -319,13 +331,25 @@ def propose(out_path: Path = CANDIDATES_CSV) -> int:
             if confidence.get(qno) == "L":
                 reasons.append("科目の判定の確信度が低い")
             rec = reviewed.get(qno)
-            if reasons and not (isinstance(rec, dict) and rec.get("hash") == text_hash(r)):
+            fresh = isinstance(rec, dict) and rec.get("hash") == text_hash(r)
+            if isinstance(rec, dict) and not fresh:
+                proposal = "要確認"
+                notes.append("確認した後に問題文か解説が変わった")
+                notes.extend(reasons)
+            elif fresh and rec.get("decision") == "exclude":
+                proposal = "対象外"
+                notes.append(f"確認済み（出さない）: {rec.get('note')}")
+            elif fresh and rec.get("decision") == "scope":
+                proposal = "範囲待ち"
+                notes.append(f"確認済み（範囲の確定後に決める）: {rec.get('note')}")
+            elif fresh:
+                proposal = "候補"
+                notes.append(f"確認済み: {rec.get('note')}")
+            elif reasons:
                 proposal = "要確認"
                 notes.extend(reasons)
             else:
                 proposal = "候補"
-                if isinstance(rec, dict):
-                    notes.append(f"確認済み: {rec.get('note')}")
         hits = tier_text_hits(r)
         out_rows.append({
             "question_no": qno,
@@ -347,7 +371,7 @@ def propose(out_path: Path = CANDIDATES_CSV) -> int:
     c = Counter(x["proposal"] for x in out_rows)
     print(
         f"{out_path.relative_to(ROOT)}: {len(out_rows)} 問"
-        f"（候補 {c.get('候補', 0)}／要確認 {c.get('要確認', 0)}／対象外 {c.get('対象外', 0)}）"
+        f"（候補 {c.get('候補', 0)}／範囲待ち {c.get('範囲待ち', 0)}／要確認 {c.get('要確認', 0)}／対象外 {c.get('対象外', 0)}）"
         f" ※範囲は {scope.get('status')}"
     )
     return 0
