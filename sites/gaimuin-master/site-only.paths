@@ -4,3 +4,8 @@ tools/kakomon.py
 site-kakomon.css
 # tools/build_all.py に「tools/kakomon.py があれば実行」の数行を追加している。
 # テンプレ同期で build_all.py が上書きされた場合は、build_practice_ichimon_pages.py の直後に戻すこと。
+# 実践演習の公式出題科目（exam_subject 列）の検証・反映（特別会員二種対応 段階1。docs/tokubetsu-kaiin-plan.md）
+tools/exam_subjects.py
+# tools/build_all.py に「tools/exam_subjects.py があれば validate を実行」の数行を、validate_csv.py の直後に追加している。
+# テンプレ同期で build_all.py が上書きされた場合は、同じ位置に戻すこと。
+# 注意: tools/import_orig_questions_to_practice_csv.py は exam_subject 列を消す（消えると validate がエラーで止まる）。

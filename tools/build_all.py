@@ -52,6 +52,9 @@ def main() -> int:
     ensure_python_deps()
     py = sys.executable
     run([py, "tools/validate_csv.py"])
+    # サイト固有: 実践演習の公式出題科目（exam_subject 列）の検証
+    if (ROOT / "tools" / "exam_subjects.py").is_file():
+        run([py, "tools/exam_subjects.py", "validate"])
     run([py, "tools/validate_guide_exam_facts.py", "--skip-greenfield-pending"])
     run([py, "tools/validate_guide_law_facts.py", "--skip-greenfield-pending"])
     run([py, "tools/validate_question_explanations.py"])
