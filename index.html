@@ -3548,7 +3548,7 @@ function selectQuizStartTier(tierId){
     p.hidden=p.id!=='tier-panel-'+tierId;
   });
   syncActiveTier();
-  if(typeof refreshPaidMockExamCard==='function') refreshPaidMockExamCard();
+  if(typeof window.refreshPaidMockExamCard==='function') window.refreshPaidMockExamCard();
 }
 function onTierTabKey(ev){
   if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight') return;
@@ -8245,6 +8245,8 @@ function refreshPaidMockExamCard(){
   const next=tmp.firstElementChild;
   if(next) old.parentNode.replaceChild(next, old); else old.remove();
 }
+// タブ切替（selectQuizStartTier：別の script ブロック）から呼べるよう公開する
+window.refreshPaidMockExamCard=refreshPaidMockExamCard;
 
 function scorePaidMockLeadHtml(m, variant){
   if(variant==='ichi'){
