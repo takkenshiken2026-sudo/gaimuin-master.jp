@@ -13,6 +13,11 @@
   python3 tools/exam_subjects.py propose
       特別会員二種タグを付ける候補の下書き一覧（docs/audit/tokubetsu-tier2s-candidates.csv）を作る。
       問題データは変更しない。
+  python3 tools/exam_subjects.py groups
+      範囲の確定後に決める問題のまとまり（reviewGroups）と、確認すること・今の判断を表示する。
+  python3 tools/exam_subjects.py decide <まとまり> <yes|no|unknown>
+      確認の答え（ある／ない／わからない）を入れると、まとまりの問題の判断をまとめて書き換える。
+      例: python3 tools/exam_subjects.py decide shinyo no
 
 特別会員二種の安全装置（validate で常に確認。範囲の定義は data/tokubetsu_scope.json）:
   - 範囲が未確定（status が confirmed でない）うちは、問題に「特別会員二種」タグを付けられない。
@@ -22,6 +27,7 @@
     人が確認した記録（reviewed: 問題文と解説のハッシュ・判断・メモ）で判断が ok でないとタグを付けられない。
     判断（decision）は ok（特別会員でも出せる）／exclude（出さない）／scope（範囲の確定後に決める）。
     確認後に文章を直した場合はハッシュが変わるので、もう一度確認が必要になる。
+  - 範囲を確定（confirmed）にするときは、判断が scope（範囲の確定後に決める）の問題が残っていてはならない。
 
 注意:
   - tools/import_orig_questions_to_practice_csv.py は決まった列だけを書き出すため、
@@ -200,6 +206,28 @@ def validate_scope(
             errors.append(f"{srel}: reviewed の問{qno} には hash と note（確認結果）が必要です")
         elif rec.get("decision") not in DECISIONS:
             errors.append(f"{srel}: reviewed の問{qno} の decision は {' / '.join(DECISIONS)} のどれかにしてください")
+
+    reviewed_all = scope.get("reviewed") or {}
+    for gid, g in (scope.get("reviewGroups") or {}).items():
+        for k in ("ifYes", "ifNo", "ifUnknown"):
+            if g.get(k) not in DECISIONS or g.get(k) == "scope":
+                errors.append(f"{srel}: reviewGroups の {gid} の {k} は ok か exclude にしてください")
+        decs = set()
+        for qno in g.get("questions") or []:
+            rec = reviewed_all.get(str(qno))
+            if not isinstance(rec, dict):
+                errors.append(f"{srel}: reviewGroups の {gid} の問{qno} に reviewed の記録がありません")
+            else:
+                decs.add(rec.get("decision"))
+        if len(decs) > 1:
+            errors.append(f"{srel}: reviewGroups の {gid} の問題の判断がそろっていません（{'・'.join(sorted(map(str, decs)))}）")
+    if confirmed:
+        pending = sorted((q for q, rec in reviewed_all.items() if isinstance(rec, dict) and rec.get("decision") == "scope"), key=int)
+        if pending:
+            errors.append(
+                f"{srel}: 範囲を確定にするなら、判断が「範囲の確定後に決める」の問題を先に決めてください"
+                f"（{len(pending)} 問。python3 tools/exam_subjects.py groups で確認）"
+            )
 
     # 学習アプリの区分の設定
     for i, t in enumerate(tiers):
@@ -408,6 +436,62 @@ def apply(review_path: Path, path: Path = PRACTICE_CSV) -> int:
     return 0
 
 
+ANSWERS = {"yes": ("ifYes", "ある"), "no": ("ifNo", "ない"), "unknown": ("ifUnknown", "わからない")}
+
+
+def show_groups(scope_path: Path = SCOPE_JSON) -> int:
+    scope = load_scope(scope_path) or {}
+    reviewed = scope.get("reviewed") or {}
+    for gid, g in (scope.get("reviewGroups") or {}).items():
+        qs = [str(q) for q in g.get("questions") or []]
+        decs = {str((reviewed.get(q) or {}).get("decision")) for q in qs}
+        now = "・".join(DECISIONS.get(d, d) for d in sorted(decs))
+        print(f"■ {gid}：{g.get('label')}（{len(qs)} 問）")
+        print(f"   確認すること: {g.get('check')}")
+        print(f"   今の判断: {now}")
+        print(
+            f"   答えごとの判断: ある→{DECISIONS[g['ifYes']]}／ない→{DECISIONS[g['ifNo']]}"
+            f"／わからない→{DECISIONS[g['ifUnknown']]}（{g.get('unknownReason', '')}）"
+        )
+        print(f"   入れ方: python3 tools/exam_subjects.py decide {gid} yes|no|unknown")
+    return 0
+
+
+def decide(gid: str, answer: str, scope_path: Path = SCOPE_JSON, practice_path: Path = PRACTICE_CSV, date: str | None = None) -> int:
+    """確認の答えを入れて、まとまりの問題の判断をまとめて書き換える。"""
+    import datetime
+
+    if answer not in ANSWERS:
+        raise SystemExit(f"答えは {' / '.join(ANSWERS)} のどれかにしてください")
+    raw = scope_path.read_text(encoding="utf-8")
+    scope = json.loads(raw)
+    g = (scope.get("reviewGroups") or {}).get(gid)
+    if not g:
+        raise SystemExit(f"まとまり「{gid}」がありません（{' / '.join(scope.get('reviewGroups') or {})}）")
+    key, ja = ANSWERS[answer]
+    decision = g[key]
+    _, rows = read_practice(practice_path)
+    by = {str(r.get("question_no") or "").strip(): r for r in rows}
+    reviewed = scope.setdefault("reviewed", {})
+    stale = [q for q in g["questions"] if q in reviewed and reviewed[q].get("hash") != text_hash(by[str(q)])]
+    if stale:
+        raise SystemExit(
+            f"確認した後に問題文か解説が変わった問題があります（問{'・'.join(stale)}）。"
+            "先に1問ずつ確認し直してください"
+        )
+    day = date or datetime.date.today().isoformat()
+    why = f"「{g['check']}」の答えが「{ja}」"
+    if answer == "unknown":
+        why += f"。{g.get('unknownReason', '')}"
+    for q in g["questions"]:
+        rec = reviewed.get(str(q)) or {"hash": text_hash(by[str(q)])}
+        rec.update(decision=decision, date=day, note=f"{why}のため、{DECISIONS[decision]}（{g['label']}）")
+        reviewed[str(q)] = rec
+    scope_path.write_text(json.dumps(scope, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{g['label']}（{len(g['questions'])} 問）の判断を「{DECISIONS[decision]}」にしました")
+    return 0
+
+
 def main(argv: list[str]) -> int:
     if len(argv) >= 2 and argv[1] == "validate":
         errors = validate()
@@ -423,6 +507,17 @@ def main(argv: list[str]) -> int:
         return 0
     if len(argv) >= 2 and argv[1] == "propose":
         return propose()
+    if len(argv) >= 2 and argv[1] == "groups":
+        return show_groups()
+    if len(argv) >= 4 and argv[1] == "decide":
+        rc = decide(argv[2], argv[3])
+        if rc == 0:
+            errors = validate()
+            for e in errors:
+                print("ERROR:", e, file=sys.stderr)
+            propose()
+            return 1 if errors else 0
+        return rc
     if len(argv) >= 3 and argv[1] == "apply":
         return apply(Path(argv[2]).resolve())
     print(__doc__)
