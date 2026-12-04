@@ -13,6 +13,9 @@
   python3 tools/exam_subjects.py propose
       特別会員二種タグを付ける候補の下書き一覧（docs/audit/tokubetsu-tier2s-candidates.csv）を作る。
       問題データは変更しない。
+  python3 tools/exam_subjects.py coverage
+      範囲の章立て（tokubetsu_scope.json の syllabus）の章ごとに、特別会員に出せる問題の数
+      （二種と共通の候補＋特別会員だけの新しい問題の下書き）を表示し、足りない章を示す。
   python3 tools/exam_subjects.py groups
       範囲の確定後に決める問題のまとまり（reviewGroups）と、確認すること・今の判断を表示する。
   python3 tools/exam_subjects.py decide <まとまり> <yes|no|unknown>
@@ -30,6 +33,9 @@
     判断（decision）は ok（特別会員でも出せる）／exclude（出さない）／scope（範囲の確定後に決める）。
     確認後に文章を直した場合はハッシュが変わるので、もう一度確認が必要になる。
   - 範囲を確定（confirmed）にするときは、判断が scope（範囲の確定後に決める）の問題が残っていてはならない。
+  - 範囲の網羅（syllabus）: 範囲を確定にするときは、章立ても確定（syllabus.status が confirmed）にし、
+    範囲に入るか未確認の科目（notInSyllabus）を残さず、すべての章に minQuestions 問以上の問題が
+    なければならない。タグを付けた問題の科目は、どれかの章に当たらなければならない。
 
 注意:
   - tools/import_orig_questions_to_practice_csv.py は決まった列だけを書き出すため、
@@ -231,6 +237,8 @@ def validate_scope(
                 f"（{len(pending)} 問。python3 tools/exam_subjects.py groups で確認）"
             )
 
+    errors.extend(_validate_syllabus(rows, scope, confirmed, tier_tag, rel))
+
     # 学習アプリの区分の設定
     for i, t in enumerate(tiers):
         if str(t.get("tag") or "").strip() != tier_tag:
@@ -280,6 +288,78 @@ def validate_scope(
     return errors
 
 
+def _syllabus_subjects(scope: dict) -> dict[str, int]:
+    """章立ての科目 → 章番号。"""
+    out: dict[str, int] = {}
+    for ch in ((scope.get("syllabus") or {}).get("chapters") or []):
+        for subj in ch.get("subjects") or []:
+            out[str(subj)] = int(ch.get("no") or 0)
+    return out
+
+
+def _validate_syllabus(rows: list[dict[str, str]], scope: dict, confirmed: bool, tier_tag: str, rel: object) -> list[str]:
+    """範囲の網羅（章立て）の検査。"""
+    syl = scope.get("syllabus")
+    srel = "data/tokubetsu_scope.json"
+    if syl is None:
+        return [f"{srel}: 範囲を確定にするには、網羅を確かめる章立て（syllabus）が必要です"] if confirmed else []
+    errors: list[str] = []
+    syl_status = str(syl.get("status") or "")
+    if syl_status not in ("provisional", "confirmed"):
+        errors.append(f"{srel}: syllabus.status は provisional か confirmed にしてください（今: {syl_status!r}）")
+    chapters = syl.get("chapters") or []
+    if not chapters:
+        errors.append(f"{srel}: syllabus.chapters（章の一覧）が空です")
+    excluded = scope.get("excludedSubjects") or {}
+    additional = set(scope.get("additionalSubjects") or [])
+    seen: dict[str, int] = {}
+    for ch in chapters:
+        no = ch.get("no")
+        if not str(ch.get("title") or "").strip() or not ch.get("subjects"):
+            errors.append(f"{srel}: syllabus の第{no}章には title と subjects が必要です")
+        for subj in ch.get("subjects") or []:
+            if subj in seen:
+                errors.append(f"{srel}: 科目「{subj}」が第{seen[subj]}章と第{no}章の両方にあります")
+            seen[subj] = no
+            if subj in excluded:
+                errors.append(f"{srel}: 第{no}章の科目「{subj}」は excludedSubjects（範囲外）にもあります")
+            if confirmed and subj not in SUBJECTS_TIER2 and subj not in additional:
+                errors.append(f"{srel}: 第{no}章の科目「{subj}」は公式の科目名でも additionalSubjects でもありません")
+    for subj in syl.get("notInSyllabus") or {}:
+        if subj in seen or subj in excluded:
+            errors.append(f"{srel}: notInSyllabus の「{subj}」は章立てか excludedSubjects にもあります")
+    if not confirmed:
+        return errors
+
+    # 範囲を確定にするとき: 章立ても確定し、すべての章に問題があること
+    if syl_status != "confirmed":
+        errors.append(f"{srel}: 範囲を確定にするなら、章立て（syllabus.status）も confirmed にしてください（目次で確認したもの）")
+    if syl.get("notInSyllabus"):
+        errors.append(
+            f"{srel}: 範囲に入るか未確認の科目（notInSyllabus: {'・'.join(syl['notInSyllabus'])}）が残っています。"
+            "章立てか excludedSubjects に移してください"
+        )
+    tagged = [r for r in rows if tier_tag in _tags(r)]
+    for r in tagged:
+        subj = str(r.get(COLUMN) or "").strip()
+        if subj and subj not in seen and subj not in excluded:
+            errors.append(f"{rel} 問{r.get('question_no')}: 科目「{subj}」は章立て（syllabus）のどの章にも当たりません")
+    min_q = int(syl.get("minQuestions") or 1)
+    counts = {int(ch.get("no") or 0): 0 for ch in chapters}
+    for r in tagged:
+        no = seen.get(str(r.get(COLUMN) or "").strip())
+        if no is not None:
+            counts[no] = counts.get(no, 0) + 1
+    for ch in chapters:
+        n = counts.get(int(ch.get("no") or 0), 0)
+        if n < min_q:
+            errors.append(
+                f"{srel}: 第{ch.get('no')}章「{ch.get('title')}」の問題が {n} 問しかありません"
+                f"（{min_q} 問以上必要。範囲を網羅できていません）"
+            )
+    return errors
+
+
 def read_practice(path: Path = PRACTICE_CSV) -> tuple[list[str], list[dict[str, str]]]:
     text = path.read_text(encoding="utf-8-sig")
     reader = csv.DictReader(io.StringIO(text, newline=""))
@@ -326,12 +406,8 @@ def validate(
     return errors
 
 
-def propose(out_path: Path = CANDIDATES_CSV) -> int:
-    """特別会員二種タグを付ける候補の下書き一覧を作る（問題データは変更しない）。"""
-    scope = load_scope()
-    if scope is None:
-        raise SystemExit("data/tokubetsu_scope.json がありません")
-    _, rows = read_practice()
+def candidate_rows(scope: dict, rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    """二種の問題を、特別会員二種の候補／範囲待ち／要確認／対象外に分ける。"""
     confidence: dict[str, str] = {}
     if SUBJECT_REVIEW_CSV.is_file():
         for r in csv.DictReader(io.StringIO(SUBJECT_REVIEW_CSV.read_text(encoding="utf-8-sig"), newline="")):
@@ -340,6 +416,7 @@ def propose(out_path: Path = CANDIDATES_CSV) -> int:
     excluded_subjects = scope.get("excludedSubjects") or {}
     excluded_q = scope.get("excludedQuestions") or {}
     reviewed = scope.get("reviewed") or {}
+    not_in_syllabus = (scope.get("syllabus") or {}).get("notInSyllabus") or {}
     out_rows: list[dict[str, str]] = []
     for r in rows:
         tags = _tags(r)
@@ -356,6 +433,9 @@ def propose(out_path: Path = CANDIDATES_CSV) -> int:
         elif qno in excluded_q:
             proposal = "対象外"
             notes.append(str(excluded_q[qno]))
+        elif subj in not_in_syllabus:
+            proposal = "範囲待ち"
+            notes.append(f"科目が範囲に入るか未確認: {not_in_syllabus[subj]}")
         else:
             reasons = review_reasons(r, scope)
             if confidence.get(qno) == "L":
@@ -391,6 +471,16 @@ def propose(out_path: Path = CANDIDATES_CSV) -> int:
             "tier_text": " ／ ".join(hits[:3]) + (f" ほか{len(hits) - 3}件" if len(hits) > 3 else ""),
             "stem": str(r.get("stem") or "").replace("\n", " ")[:80],
         })
+    return out_rows
+
+
+def propose(out_path: Path = CANDIDATES_CSV) -> int:
+    """特別会員二種タグを付ける候補の下書き一覧を作る（問題データは変更しない）。"""
+    scope = load_scope()
+    if scope is None:
+        raise SystemExit("data/tokubetsu_scope.json がありません")
+    _, rows = read_practice()
+    out_rows = candidate_rows(scope, rows)
     out = io.StringIO(newline="")
     w = csv.DictWriter(out, fieldnames=list(out_rows[0].keys()) if out_rows else ["question_no"], lineterminator="\n")
     w.writeheader()
@@ -404,6 +494,48 @@ def propose(out_path: Path = CANDIDATES_CSV) -> int:
         f"（候補 {c.get('候補', 0)}／範囲待ち {c.get('範囲待ち', 0)}／要確認 {c.get('要確認', 0)}／対象外 {c.get('対象外', 0)}）"
         f" ※範囲は {scope.get('status')}"
     )
+    return 0
+
+
+DRAFT_JSON = ROOT / "data" / "tokubetsu_draft" / "questions.json"
+
+
+def coverage(scope_path: Path = SCOPE_JSON, draft_path: Path = DRAFT_JSON) -> int:
+    """章立ての章ごとに、特別会員に出せる問題の数を表示する。"""
+    from collections import Counter
+
+    scope = load_scope(scope_path)
+    if scope is None or not scope.get("syllabus"):
+        raise SystemExit("data/tokubetsu_scope.json に syllabus（章立て）がありません")
+    syl = scope["syllabus"]
+    _, rows = read_practice()
+    cands = candidate_rows(scope, rows)
+    shared = Counter(c["exam_subject"] for c in cands if c["proposal"] == "候補")
+    waiting = Counter(c["exam_subject"] for c in cands if c["proposal"] == "範囲待ち")
+    drafts: Counter = Counter()
+    if draft_path.is_file():
+        for item in json.loads(draft_path.read_text(encoding="utf-8")).get("items") or []:
+            drafts[str((item.get("row") or {}).get("exam_subject") or "")] += 1
+    min_q = int(syl.get("minQuestions") or 1)
+    label = {"provisional": "仮（目次で未確認）", "confirmed": "確定"}.get(str(syl.get("status")), str(syl.get("status")))
+    print(f"章立て: {label}")
+    print(f"出典: {syl.get('source')}")
+    print(f"目安: 1章 {min_q} 問以上\n")
+    print(f"{'章':<4}{'共通':>5}{'新規':>5}{'合計':>5}  状態  章の名前")
+    short = 0
+    for ch in syl.get("chapters") or []:
+        subs = ch.get("subjects") or []
+        a = sum(shared[s] for s in subs)
+        b = sum(drafts[s] for s in subs)
+        ok = a + b >= min_q
+        short += not ok
+        print(f"{ch.get('no'):<4}{a:>5}{b:>5}{a + b:>5}  {'OK ' if ok else '不足'}  {ch.get('title')}")
+    for subj, why in (syl.get("notInSyllabus") or {}).items():
+        print(f"{'?':<4}{waiting[subj]:>5}{'':>5}{'':>5}  未定  {subj}（{why}）")
+    print("\n共通＝二種と共通の候補（候補一覧で「候補」のもの）、新規＝特別会員だけの新しい問題の下書き（非公開）")
+    print(f"不足の章: {short}")
+    if syl.get("status") != "confirmed":
+        print("※章立ては仮です。目次（章・節・項）で確認するまで、網羅できているとは言えません")
     return 0
 
 
@@ -520,6 +652,8 @@ def main(argv: list[str]) -> int:
         return 0
     if len(argv) >= 2 and argv[1] == "propose":
         return propose()
+    if len(argv) >= 2 and argv[1] == "coverage":
+        return coverage()
     if len(argv) >= 2 and argv[1] == "groups":
         return show_groups()
     if len(argv) >= 4 and argv[1] == "decide":

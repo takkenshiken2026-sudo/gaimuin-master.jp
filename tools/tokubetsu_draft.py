@@ -65,6 +65,9 @@ def check(path: Path = DRAFT_JSON) -> tuple[list[str], list[str]]:
     base_tag = str(scope.get("baseTag") or "二種")
     subjects = set(SUBJECTS_TIER2) | set(doc.get("draftSubjects") or []) | set(scope.get("additionalSubjects") or [])
     excluded_subjects = set((scope.get("excludedSubjects") or {}).keys())
+    syllabus_subjects = {
+        str(s) for ch in ((scope.get("syllabus") or {}).get("chapters") or []) for s in (ch.get("subjects") or [])
+    }
 
     errors: list[str] = []
     warns: list[str] = []
@@ -97,6 +100,8 @@ def check(path: Path = DRAFT_JSON) -> tuple[list[str], list[str]]:
             errors.append(f"{where}: 科目「{subj}」は公式の出題科目名でも draftSubjects でもありません")
         if subj in excluded_subjects:
             warns.append(f"{where}: 科目「{subj}」は data/tokubetsu_scope.json で範囲外（未確定）とされています")
+        elif syllabus_subjects and subj not in syllabus_subjects:
+            warns.append(f"{where}: 科目「{subj}」は範囲の章立て（syllabus）のどの章にも当たりません")
         if not str(r.get("stem") or "").strip():
             errors.append(f"{where}: 問題文が空です")
         correct = str(r.get("correct") or "")
