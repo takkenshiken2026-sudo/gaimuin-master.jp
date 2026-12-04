@@ -403,6 +403,36 @@ def validate(
         if subj not in allowed_subjects(row, scope):
             errors.append(f"{rel} 問{qno}（{i}行目）: {COLUMN}「{subj}」は公式の出題科目名ではありません")
     errors.extend(validate_scope(rows, scope, _practice_tiers_from_config(config_path), rel))
+    if scope and path == PRACTICE_CSV:
+        errors.extend(_validate_fix_tags(rows, str(scope.get("tierTag") or ""), rel))
+    return errors
+
+
+def _validate_fix_tags(rows: list[dict[str, str]], tier_tag: str, rel: object) -> list[str]:
+    """解説の正本（practice_explanations_v2）の fix.tags と、問題データの特別会員タグがそろっているか。
+
+    fix.tags がある問題は、practice_explanations_v2.py apply を実行すると tags がその値に戻るため、
+    片方だけにタグを足すと、次の apply で特別会員タグが消えたり増えたりする。
+    """
+    if not tier_tag:
+        return []
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from tools.practice_explanations_v2 import load_entries
+
+    errors: list[str] = []
+    by_no = {str(r.get("question_no") or "").strip(): r for r in rows}
+    for no, ent in load_entries().items():
+        fix_tags = (ent.get("fix") or {}).get("tags")
+        row = by_no.get(no)
+        if fix_tags is None or row is None:
+            continue
+        in_fix = tier_tag in {t.strip() for t in str(fix_tags).split(";")}
+        if in_fix != (tier_tag in _tags(row)):
+            errors.append(
+                f"{rel} 問{no}: 「{tier_tag}」タグが、解説の正本の fix.tags（{ent.get('_file', '')}）とそろっていません。"
+                "両方を同じにしてください（apply を実行するとタグが fix.tags の値に戻ります）"
+            )
     return errors
 
 
@@ -509,8 +539,11 @@ def coverage(scope_path: Path = SCOPE_JSON, draft_path: Path = DRAFT_JSON) -> in
         raise SystemExit("data/tokubetsu_scope.json に syllabus（章立て）がありません")
     syl = scope["syllabus"]
     _, rows = read_practice()
+    tier_tag = str(scope.get("tierTag") or "")
     cands = candidate_rows(scope, rows)
-    shared = Counter(c["exam_subject"] for c in cands if c["proposal"] == "候補")
+    tagged_nos = {str(r.get("question_no") or "").strip() for r in rows if tier_tag in _tags(r)}
+    published = Counter(str(r.get(COLUMN) or "").strip() for r in rows if tier_tag in _tags(r))
+    shared = Counter(c["exam_subject"] for c in cands if c["proposal"] == "候補" and c["question_no"] not in tagged_nos)
     waiting = Counter(c["exam_subject"] for c in cands if c["proposal"] == "範囲待ち")
     drafts: Counter = Counter()
     if draft_path.is_file():
@@ -521,18 +554,20 @@ def coverage(scope_path: Path = SCOPE_JSON, draft_path: Path = DRAFT_JSON) -> in
     print(f"章立て: {label}")
     print(f"出典: {syl.get('source')}")
     print(f"目安: 1章 {min_q} 問以上\n")
-    print(f"{'章':<4}{'共通':>5}{'新規':>5}{'合計':>5}  状態  章の名前")
+    print(f"{'章':<4}{'公開':>5}{'候補':>5}{'下書':>5}{'合計':>5}  状態  章の名前")
     short = 0
     for ch in syl.get("chapters") or []:
         subs = ch.get("subjects") or []
+        pub = sum(published[s] for s in subs)
         a = sum(shared[s] for s in subs)
         b = sum(drafts[s] for s in subs)
-        ok = a + b >= min_q
+        ok = pub + a + b >= min_q
         short += not ok
-        print(f"{ch.get('no'):<4}{a:>5}{b:>5}{a + b:>5}  {'OK ' if ok else '不足'}  {ch.get('title')}")
+        print(f"{ch.get('no'):<4}{pub:>5}{a:>5}{b:>5}{pub + a + b:>5}  {'OK ' if ok else '不足'}  {ch.get('title')}")
     for subj, why in (syl.get("notInSyllabus") or {}).items():
-        print(f"{'?':<4}{waiting[subj]:>5}{'':>5}{'':>5}  未定  {subj}（{why}）")
-    print("\n共通＝二種と共通の候補（候補一覧で「候補」のもの）、新規＝特別会員だけの新しい問題の下書き（非公開）")
+        print(f"{'?':<4}{'':>5}{waiting[subj]:>5}{'':>5}{'':>5}  未定  {subj}（{why}）")
+    print(f"\n公開＝「{tier_tag}」タグが付いた問題（合計 {sum(published.values())} 問）、"
+          "候補＝タグがまだ無い二種の候補、下書＝特別会員だけの新しい問題の下書き（非公開）")
     print(f"不足の章: {short}")
     if syl.get("status") != "confirmed":
         print("※章立ては仮です。目次（章・節・項）で確認するまで、網羅できているとは言えません")
