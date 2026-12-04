@@ -3,6 +3,8 @@
 """過去問形式（本試験と同じ問題数・配点で解くオリジナル問題）のビルド。
 
 正本: data/kakomon/{tier}-r{NN}-*.json（1回分を複数ファイルに分けてよい。問番号順に結合する）
+      {tier} は TIER_EXAM にある区分 ID（tier2・tier1 など）。新しい区分（例: 特別会員二種 tier2s）は、
+      本試験の形式が公式に確定してから TIER_EXAM に1件足す（docs/tokubetsu-kaiin-plan.md の Phase 6）。
 
 出力:
   - q/kakomon/kakomon-data.js … SPA（index.html）用 KAKOMON_SETS
@@ -88,20 +90,24 @@ CSS_VER = "20261130"
 BASE = clean_origin()
 
 # 本試験の形式（日本証券業協会「外務員資格試験」・sites/gaimuin-master/SITE.md）
+#   num: 問題 ID の計算に使う区分の番号（区分ごとに重複しない 1〜9。一度公開したら変えない）
+#   secondary: True の区分は、回が1つもないあいだ、まとめページに枠も形式の表も出さない
 TIER_EXAM: dict[str, dict] = {
     "tier2": {
+        "num": 2,
         "label": "二種", "full": "二種外務員", "exam_label": "証券外務員二種",
         "marubatsu": 50, "choice": 20, "pt_m": 2, "pt_c": 10,
         "total": 300, "pass": 210, "minutes": 120, "time_label": "2時間",
     },
     "tier1": {
+        "num": 1,
         "label": "一種", "full": "一種外務員", "exam_label": "証券外務員一種",
         "marubatsu": 70, "choice": 30, "pt_m": 2, "pt_c": 10,
         "total": 440, "pass": 308, "minutes": 160, "time_label": "2時間40分",
     },
 }
-TIER_ORDER = ["tier2", "tier1"]
-TIER_NUM = {"tier1": 1, "tier2": 2}
+TIER_ORDER = list(TIER_EXAM)
+TIER_NUM = {tier: int(exam["num"]) for tier, exam in TIER_EXAM.items()}
 KAKOMON_ID_BASE = 700_000
 
 # 過去問の使い方を扱う既存ガイド（相互リンク）
@@ -132,10 +138,15 @@ def set_id(tier: str, rnd: int) -> str:
 def load_sets() -> list[dict]:
     groups: dict[tuple[str, int], list[dict]] = {}
     for path in sorted(DATA_DIR.glob("*.json")):
-        m = re.match(r"^(tier[12])-r(\d{2})(?:-[a-z0-9]+)?\.json$", path.name)
+        m = re.match(r"^(tier[0-9a-z]+)-r(\d{2})(?:-[a-z0-9]+)?\.json$", path.name)
         if not m:
             raise KakomonError(f"{path.name}: ファイル名は tier2-r01-a.json の形式にしてください")
         tier, rnd = m.group(1), int(m.group(2))
+        if tier not in TIER_EXAM:
+            raise KakomonError(
+                f"{path.name}: 区分「{tier}」の本試験の形式（問題数・配点・合格点・時間）が"
+                " tools/kakomon.py の TIER_EXAM にありません"
+            )
         items = json.loads(path.read_text(encoding="utf-8"))
         groups.setdefault((tier, rnd), []).extend(items)
     sets: list[dict] = []
@@ -205,8 +216,23 @@ def question_issues(q: dict, exam: dict) -> list[str]:
     return errs
 
 
+def kakomon_question_id(s: dict, no: int) -> int:
+    return KAKOMON_ID_BASE + TIER_NUM[s["tier"]] * 10_000 + s["round"] * 100 + int(no)
+
+
 def validate(sets: list[dict]) -> list[str]:
     errs: list[str] = []
+    nums = list(TIER_NUM.values())
+    if len(set(nums)) != len(nums) or not all(1 <= n <= 9 for n in nums):
+        errs.append("TIER_EXAM の num は区分ごとに重複しない 1〜9 にしてください")
+    seen_ids: dict[int, str] = {}
+    for s in sets:
+        for q in s["items"]:
+            qid = kakomon_question_id(s, q["no"])
+            where = f"{s['id']} 問{q['no']}"
+            if qid in seen_ids:
+                errs.append(f"{where}: 問題 ID {qid} が {seen_ids[qid]} と重複しています")
+            seen_ids[qid] = where
     for s in sets:
         exam = TIER_EXAM[s["tier"]]
         nos = [int(q["no"]) for q in s["items"]]
@@ -296,7 +322,7 @@ def to_spa_obj(q: dict, s: dict) -> dict:
     ans = parse_correct(row["correct"], max_choice=len(opts))
     summary, lead = norm(q["summary"]), norm(q["explanation"])
     return {
-        "id": KAKOMON_ID_BASE + TIER_NUM[s["tier"]] * 10_000 + s["round"] * 100 + int(q["no"]),
+        "id": kakomon_question_id(s, q["no"]),
         "year": "orig",
         "num": int(q["no"]),
         "field": CATEGORY_TO_FIELD[q["category"]],
@@ -617,8 +643,11 @@ def build_hub_page(sets: list[dict]) -> str:
         "証券外務員（一種・二種）の過去問対策に。本試験と同じ問題数・配点でつくった過去問形式の問題を、"
         "1回分まるごと無料で解けます。全問に正答と解説付きで、アプリなら採点と合否判定もできます。"
     )
+    hub_tiers = [
+        t for t in TIER_ORDER if not TIER_EXAM[t].get("secondary") or any(s["tier"] == t for s in sets)
+    ]
     tier_blocks = []
-    for tier in TIER_ORDER:
+    for tier in hub_tiers:
         exam = TIER_EXAM[tier]
         tsets = [s for s in sets if s["tier"] == tier]
         if tsets:
@@ -641,7 +670,7 @@ def build_hub_page(sets: list[dict]) -> str:
         f"<tr><th scope=\"row\">{esc(TIER_EXAM[t]['full'])}</th>"
         f"<td>{TIER_EXAM[t]['marubatsu'] + TIER_EXAM[t]['choice']}問（〇×{TIER_EXAM[t]['marubatsu']}・五肢{TIER_EXAM[t]['choice']}）</td>"
         f"<td>{TIER_EXAM[t]['total']}点</td><td>{TIER_EXAM[t]['pass']}点以上</td><td>{TIER_EXAM[t]['time_label']}</td></tr>"
-        for t in TIER_ORDER
+        for t in hub_tiers
     )
     faq_html = "".join(
         f'<details class="kk-faq"><summary>{esc(qq)}</summary><p>{esc(aa)}</p></details>' for qq, aa in HUB_FAQ

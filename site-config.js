@@ -206,6 +206,35 @@ window.SITE_CONFIG = {
           "marubatsu",
           "choice"
         ]
+      },
+      {
+        "id": "tier2s",
+        "label": "特別会員二種外務員",
+        "shortLabel": "特別会員二種",
+        "tabLabel": "特別会員二種",
+        "tag": "特別会員二種",
+        "secondary": true,
+        "notice": "銀行・保険会社など（特別会員）の社員が会社経由で受ける試験です。証券会社の方・一般の方は二種を選んでください。",
+        "subtitle": "特別会員二種外務員向け（二種と共通の問題＋CP等短期有価証券業務・その他の金融商品取引業務）。出題順は毎回ランダムです。",
+        "counts": [
+          {
+            "n": 10,
+            "label": "10問"
+          },
+          {
+            "n": 20,
+            "label": "20問"
+          },
+          {
+            "n": 26,
+            "label": "26問"
+          }
+        ],
+        "defaultCount": 10,
+        "practiceFormats": [
+          "marubatsu",
+          "choice"
+        ]
       }
     ],
     "practicePreset": {

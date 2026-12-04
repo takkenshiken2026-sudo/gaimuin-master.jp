@@ -2,6 +2,7 @@
 :root{--kk-tier:var(--accent,#1a3d7c);--kk-tier-soft:#f2f4f8;--kk-tier-border:rgba(0,0,0,.14)}
 [data-tier="tier1"]{--kk-tier:#1f4fa8;--kk-tier-soft:#eef3fc;--kk-tier-border:#b9cbee}
 [data-tier="tier2"]{--kk-tier:#0f7a5c;--kk-tier-soft:#ebf7f2;--kk-tier-border:#a9dcc8}
+[data-tier="tier2s"]{--kk-tier:#6a3d9a;--kk-tier-soft:#f4effa;--kk-tier-border:#cfbde6}
 html[data-tier] .topnav-logo-mark,html[data-tier] .site-footer-logo-mark{background:var(--kk-tier)}
 
 .kk-main .q-h1{margin-bottom:10px}

@@ -4,3 +4,15 @@ tools/kakomon.py
 site-kakomon.css
 # tools/build_all.py に「tools/kakomon.py があれば実行」の数行を追加している。
 # テンプレ同期で build_all.py が上書きされた場合は、build_practice_ichimon_pages.py の直後に戻すこと。
+# 実践演習の公式出題科目（exam_subject 列）の検証・反映（特別会員二種対応 段階1。docs/tokubetsu-kaiin-plan.md）
+tools/exam_subjects.py
+# tools/build_all.py に「tools/exam_subjects.py があれば validate を実行」の数行を、validate_csv.py の直後に追加している。
+# テンプレ同期で build_all.py が上書きされた場合は、同じ位置に戻すこと。
+# 注意: tools/import_orig_questions_to_practice_csv.py は exam_subject 列を消す（消えると validate がエラーで止まる）。
+# 区分の判定（1問が複数の区分に属せる。特別会員二種対応 段階2）。テンプレ同期マニフェスト外だが、テンプレ版で上書きしないこと
+tools/practice_tier.py
+# 特別会員二種の出題範囲の定義（tools/exam_subjects.py が読む安全装置。範囲が未確定のうちはタグ付け・区分の追加をビルドで止める）
+data/tokubetsu_scope.json
+# 特別会員二種向けの新しい問題・解説の下書き（非公開。ビルドには読み込まれない）と、その検証ツール
+data/tokubetsu_draft/questions.json
+tools/tokubetsu_draft.py

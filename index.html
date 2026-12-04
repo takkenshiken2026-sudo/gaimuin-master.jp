@@ -412,9 +412,10 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .tier-panel{display:flex;flex-direction:column;gap:8px}
 .tier-panel[hidden]{display:none}
 .tier-panel-lead{font-size:var(--fs-sub);color:var(--text2);margin:0 0 2px;line-height:1.6}
-/* 区分カラー：一種＝青／二種＝緑（タブ・入口カード・演習設定で共通） */
+/* 区分カラー：一種＝青／二種＝緑／特別会員二種＝紫（タブ・入口カード・演習設定で共通） */
 [data-tier="tier1"]{--tier:#1f4fa8;--tier-soft:#eef3fc;--tier-border:#b9cbee}
 [data-tier="tier2"]{--tier:#0f7a5c;--tier-soft:#ebf7f2;--tier-border:#a9dcc8}
+[data-tier="tier2s"]{--tier:#6a3d9a;--tier-soft:#f4effa;--tier-border:#cfbde6}
 .tier-tab[data-tier]{color:var(--text)}
 .tier-tab[data-tier]:hover{background:var(--tier-soft)}
 .tier-tab[data-tier][aria-selected="true"]{background:var(--tier);color:#fff}
@@ -2011,7 +2012,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
             <div class="topnav-logo-mark" aria-hidden="true"><span class="logo-mark-line">証外</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
           </a>
           <span class="site-footer-sep" aria-hidden="true"></span>
-          <nav class="site-footer-tier-nav" aria-label="試験種別"><ul class="site-footer-tier-list"><li><a class="site-footer-tier-link" href="q/practice/tier2/index.html">二種</a></li><li><a class="site-footer-tier-link" href="q/practice/tier1/index.html">一種</a></li></ul></nav>
+          <nav class="site-footer-tier-nav" aria-label="試験種別"><ul class="site-footer-tier-list"><li><a class="site-footer-tier-link" href="q/practice/tier2/index.html">二種</a></li><li><a class="site-footer-tier-link" href="q/practice/tier1/index.html">一種</a></li><li><a class="site-footer-tier-link" href="q/practice/tier2s/index.html">特別会員二種</a></li></ul></nav>
 
           <span class="site-footer-sep" aria-hidden="true"></span>
           <nav class="site-footer-legal" aria-label="サイト情報・ポリシー">
@@ -3494,11 +3495,9 @@ function getQuizStartTier(tiers){
   return (pick||avail[0]||tiers[0]).id;
 }
 function sortTiersForTabs(tiers){
-  // 「一種 → 二種」の順に並べる（設定の並びが逆でも上位資格を左に）
-  return tiers.slice().sort(function(a,b){
-    var ra=/一種/.test(a.shortLabel||a.label||'')?0:1, rb=/一種/.test(b.shortLabel||b.label||'')?0:1;
-    return ra-rb;
-  });
+  // 「一種 → 二種 → 特別会員など（secondary）」の順に並べる（設定の並びが逆でも上位資格を左に）
+  var rank=function(t){ return (t.secondary?2:0)+(/一種/.test(t.shortLabel||t.label||'')?0:1); };
+  return tiers.slice().sort(function(a,b){ return rank(a)-rank(b); });
 }
 function escTierAttr(s){ return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;'); }
 function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
@@ -3512,7 +3511,7 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
       +' aria-selected="'+(sel?'true':'false')+'" aria-controls="tier-panel-'+escTierAttr(t.id)+'"'
       +' tabindex="'+(sel?'0':'-1')+'"'+(t.preparing?' disabled':'')
       +' onclick="selectQuizStartTier(\''+escTierAttr(t.id)+'\')" onkeydown="onTierTabKey(event)">'
-      +label+'外務員<span class="tier-tab-sub">'+(t.preparing?'準備中':formatQuizCountJa(n)+'問')+'</span></button>';
+      +escTierAttr(t.tabLabel||(label+'外務員'))+'<span class="tier-tab-sub">'+(t.preparing?'準備中':formatQuizCountJa(n)+'問')+'</span></button>';
   }).join('');
   var panels=tiers.map(function(t){
     var sel=t.id===current;
@@ -3535,8 +3534,9 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
         +'<div class="mode-body-v2"><div class="mode-purpose-v2">1問ずつ〇×で答えて、すぐ解説を読みたい（'+formatQuizCountJa(m)+'問）</div>'
         +'<div class="mode-title-v2">〇×一問一答（'+label+'）</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
+    var notice=t.notice?'<p class="tier-panel-lead">'+escTierAttr(t.notice)+'</p>':'';
     return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" data-tier="'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
-      +practiceCard+(preparing?'':kakomonCardsHtml(t.id))+ichiCard+'</div>';
+      +notice+practiceCard+(preparing?'':kakomonCardsHtml(t.id))+ichiCard+'</div>';
   }).join('');
   wrap.innerHTML='<div class="tier-tabs" role="tablist" aria-label="試験の区分">'+tabs+'</div>'+panels;
 }
@@ -3624,7 +3624,7 @@ function isIchiConvertibleQuestion(q) {
 function buildTierMarubatsuIchiPool(tierId, fieldFilter) {
   const items = collectPracticeQuestionsFlat().filter(function (q) {
     if (!q || q.qtype !== 'marubatsu') return false;
-    if (practiceQuestionTier(q) !== tierId) return false;
+    if (!questionInPracticeTier(q, tierId)) return false;
     if (fieldFilter && q.field !== fieldFilter) return false;
     const a = Number(q.ans);
     return Array.isArray(q.opts) && q.opts.length === 2 && (a === 0 || a === 1);
@@ -3645,7 +3645,7 @@ function buildTierMarubatsuIchiPool(tierId, fieldFilter) {
 }
 function countTierMarubatsu(tierId) {
   return collectPracticeQuestionsFlat().filter(function (q) {
-    return q && q.qtype === 'marubatsu' && practiceQuestionTier(q) === tierId;
+    return q && q.qtype === 'marubatsu' && questionInPracticeTier(q, tierId);
   }).length;
 }
 
@@ -4198,12 +4198,11 @@ function shareIchiResultToX(){
 
 /** いま学習している区分（一種・二種）をページ全体に反映（ロゴ・ボタン色・区分の帯） */
 var _currentPageId='quiz-start';
-function tierIdFromTags(q){
-  if(!q) return '';
-  var tagList=String(q.tags||'').split(/[;；,、\s]+/);
-  if(tagList.indexOf('一種')>=0) return 'tier1';
-  if(tagList.indexOf('二種')>=0) return 'tier2';
-  return '';
+function tierIdFromTags(q){ return tierIdsFromTags(q)[0]||''; }
+/** 問題の区分の表示：実践演習で区分を選んで解いているときは、その区分を優先（共有している問題で別区分と表示しない） */
+function displayTierIdForQuestion(q){
+  if(quizState.mode==='orig' && origState.tier && questionInPracticeTier(q, origState.tier)) return origState.tier;
+  return tierIdFromTags(q)||(quizState.mode==='orig'?(origState.tier||''):'');
 }
 function activeTierForPage(id){
   if(typeof getPracticeTiers!=='function' || getPracticeTiers().length<2) return '';
@@ -4214,9 +4213,7 @@ function activeTierForPage(id){
     var q=qs.length?qs[Math.min(quizState.idx, qs.length-1)]:null;
     var sr=quizState.scoreReplayMode&&quizState.sessionResults?quizState.sessionResults[quizState.idx]:null;
     if(sr&&sr.q) q=sr.q;
-    var t=tierIdFromTags(q);
-    if(!t && quizState.mode==='orig') t=origState.tier||'';
-    return t;
+    return displayTierIdForQuestion(q);
   }
   if(id==='ichimondou'||id==='ichimondou-score') return ichiState.tierId||'';
   if(id==='kakomon'){ var ks=currentKakomonSet(); return ks?ks.tier:''; }
@@ -4514,18 +4511,21 @@ function _resolveInitialPage() {
     '/account/':     'dash'
   };
   const hashMap = {
-    '#past':'past-config','#orig':'orig','#orig-tier2':'orig','#orig-tier1':'orig',
+    '#past':'past-config','#orig':'orig',
     '#ichimondou':'ichimondou','#dash':'dash',
     '#review':'review','#account':'dash'
   };
-  const kkHash = hash.match(/^#kakomon(?:-(tier[12]-r\d{2}))?$/);
+  const kkHash = hash.match(/^#kakomon(?:-(tier[0-9a-z]+-r\d{2}))?$/);
   if (kkHash) {
     if (kkHash[1] && typeof getKakomonSetById === 'function' && getKakomonSetById(kkHash[1])) { kakomonState.setId = kkHash[1]; saveKakomonState(); }
     return 'kakomon';
   }
-  const page = pathMap[path] || hashMap[hash] || 'quiz-start';
-  if(page==='orig' && hash==='#orig-tier1' && !isPracticeTierPreparing(getPracticeTierById('tier1'))) origState.tier='tier1';
-  else if(page==='orig' && hash==='#orig-tier2') origState.tier='tier2';
+  let page = pathMap[path] || hashMap[hash] || 'quiz-start';
+  const origTierHash = hash.match(/^#orig-(tier[0-9a-z]+)$/);
+  if(origTierHash){
+    const ht=getPracticeTierById(origTierHash[1]);
+    if(ht){ page='orig'; if(!isPracticeTierPreparing(ht)) origState.tier=ht.id; }
+  }
   return page;
 }
 
@@ -4820,22 +4820,43 @@ function getPracticePreset(){
   var qm=(window.SITE_CONFIG&&window.SITE_CONFIG.questionModes)||{};
   return qm.practicePreset||null;
 }
-function practiceQuestionTier(q){
-  if(!q) return '';
-  // タグは「一種;〇×;論点…」形式。論点名に「二種外務員」等が入ることがあるため、区分は完全一致のタグで判定する
+function practiceTierTag(t){ return String((t&&(t.tag||t.shortLabel))||'').trim(); }
+/**
+ * タグから、問題が属する区分の一覧を返す（番号による判定はしない）。
+ * 1問が複数の区分に属することがある（例：二種と特別会員二種で共有する問題）。
+ * 先頭が本来の区分：secondary でない区分を優先し、同順位は「一種 → 二種 → その他（設定の並び順）」。
+ * タグは「一種;〇×;論点…」形式。論点名に「二種外務員」等が入ることがあるため、区分は完全一致のタグで判定する。
+ */
+function tierIdsFromTags(q){
+  if(!q) return [];
   var tagList=String(q.tags||'').split(/[;；,、\s]+/);
-  if(tagList.indexOf('一種')>=0) return 'tier1';
-  if(tagList.indexOf('二種')>=0) return 'tier2';
-  var num=Number(q.num);
-  if(Number.isFinite(num)&&num>0) return num>=1000?'tier1':'tier2';
-  return '';
+  var matched=getPracticeTiers().filter(function(t){
+    var tg=practiceTierTag(t);
+    return tg && tagList.indexOf(tg)>=0;
+  });
+  var rank=function(t){ return (t.secondary?10:0)+(/一種/.test(practiceTierTag(t))?0:1); };
+  return matched.map(function(t,i){ return {id:t.id, r:rank(t), i:i}; })
+    .sort(function(a,b){ return (a.r-b.r)||(a.i-b.i); })
+    .map(function(x){ return x.id; });
 }
+/** 区分の一覧（タグで決まらない古いデータは番号で判定：1〜999＝二種、1000〜1999＝一種） */
+function practiceQuestionTiers(q){
+  if(!q) return [];
+  var ids=tierIdsFromTags(q);
+  if(ids.length) return ids;
+  var num=Number(q.num);
+  if(Number.isFinite(num)&&num>0&&num<2000) return [num>=1000?'tier1':'tier2'];
+  return [];
+}
+/** 問題の本来の区分（1つ） */
+function practiceQuestionTier(q){ return practiceQuestionTiers(q)[0]||''; }
+/** 問題がその区分に属するか（共有している問題も含む） */
+function questionInPracticeTier(q, tierId){ return !!tierId && practiceQuestionTiers(q).indexOf(tierId)>=0; }
 function matchesOrigTier(q, tierId){
   if(!hasPracticeTiers()) return true;
   var tid=tierId||origState.tier;
   if(!tid) return true;
-  var qt=practiceQuestionTier(q);
-  return qt===tid;
+  return questionInPracticeTier(q, tid);
 }
 function isPracticeFormatEnabled(fmt){
   var tier=getActivePracticeTier();
@@ -5312,7 +5333,7 @@ window.openScoreQuestion=openScoreQuestion;
 
 function qMetaTierHtml(q){
   if(getPracticeTiers().length<2) return '';
-  var id=tierIdFromTags(q)||(quizState.mode==='orig'?(origState.tier||''):'');
+  var id=displayTierIdForQuestion(q);
   var t=id?getPracticeTierById(id):null;
   return t?'<span class="q-meta-item q-meta-tier" data-tier="'+escTierAttr(id)+'">'+escTierAttr(t.shortLabel||t.label||'')+'</span>':'';
 }
@@ -8199,7 +8220,9 @@ function injectCoursePromoCard(modeList){
 function getPaidMockExamConfig(tierId){
   const base=(window.SITE_CONFIG&&window.SITE_CONFIG.paidMockExam)||{};
   if(!base.url) return {url:''};
-  // 区分（一種・二種など）ごとに別商品がある場合は、その区分の設定で上書きする
+  // 区分（一種・二種など）ごとに別商品がある場合は、その区分の設定で上書きする。
+  // 区分ごとの設定があるのに、その区分の設定が無い場合（例：特別会員二種）は、別区分の商品を案内しないよう出さない
+  if(tierId&&base.tiers&&!base.tiers[tierId]) return {url:''};
   const t=(tierId&&base.tiers&&base.tiers[tierId])||{};
   const cfg=Object.assign({}, base, t);
   return {

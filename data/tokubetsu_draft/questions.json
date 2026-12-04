@@ -1,0 +1,13 @@
+{
+ "_説明": [
+  "特別会員二種向けの新しい問題と解説の下書き（非公開。ビルドには読み込まれない）。",
+  "計画書: docs/tokubetsu-kaiin-plan.md の Phase 5。検証: python3 tools/tokubetsu_draft.py check",
+  "row は data/practice_questions.csv の列、v2 は data/practice_explanations_v2 の解説の形式。sources は根拠の条文。",
+  "公開するときは、範囲の確定（data/tokubetsu_scope.json）に合わせて内容を見直してから、問題データと解説の正本に移す。",
+  "科目名「CP等短期有価証券業務」「その他の金融商品取引業務」は、複数のテキスト・講座で確認して決め、data/tokubetsu_scope.json の additionalSubjects に登録した（2026-12-04）。「その他の金融商品取引業務」（問2021〜2030）の中身は、章名と金融商品取引法第2条・第33条第2項、講座・受験対策サイトの説明（特定社債券等・CARDs など）から決めた。節・項の目次は未確認。",
+  "2026-12-04：問2001〜2030 を公開した（data/practice_questions.csv と data/practice_explanations_v2/2001-2030.json に移した）。新しい下書きはここに足す。",
+  "2026-12-04：問2031〜2040（銀行など登録金融機関だけに関係するルール：預金等との誤認防止・店舗貸し・融資を条件とした勧誘や優越的地位の不当利用の禁止）を公開した。"
+ ],
+ "draftSubjects": [],
+ "items": []
+}
