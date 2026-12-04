@@ -4,12 +4,9 @@
   "計画書: docs/tokubetsu-kaiin-plan.md の Phase 5。検証: python3 tools/tokubetsu_draft.py check",
   "row は data/practice_questions.csv の列、v2 は data/practice_explanations_v2 の解説の形式。sources は根拠の条文。",
   "公開するときは、範囲の確定（data/tokubetsu_scope.json）に合わせて内容を見直してから、問題データと解説の正本に移す。",
-  "科目「その他の金融商品取引業務」（問2021〜2030）の中身は、テキストの章名と金融商品取引法第2条・第33条第2項から推定したもの（目次の節・項は未確認）。目次がわかったら、項目に合わせて見直す。"
+  "科目名「CP等短期有価証券業務」「その他の金融商品取引業務」は、複数のテキスト・講座で確認して決め、data/tokubetsu_scope.json の additionalSubjects に登録した（2026-12-04）。「その他の金融商品取引業務」（問2021〜2030）の中身は、章名と金融商品取引法第2条・第33条第2項、講座・受験対策サイトの説明（特定社債券等・CARDs など）から決めた。節・項の目次は未確認。"
  ],
- "draftSubjects": [
-  "CP等短期有価証券業務",
-  "その他の金融商品取引業務"
- ],
+ "draftSubjects": [],
  "items": [
   {
    "no": "2001",
