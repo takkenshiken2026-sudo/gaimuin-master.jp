@@ -64,7 +64,8 @@
         "subtitle": "特別会員二種外務員向け（二種と共通の問題＋CP等短期有価証券業務・その他の金融商品取引業務）。出題順は毎回ランダムです。",
         "counts": [
           { "n": 10, "label": "10問" },
-          { "n": 20, "label": "20問" }
+          { "n": 20, "label": "20問" },
+          { "n": 26, "label": "26問" }
         ],
         "defaultCount": 10,
         "practiceFormats": ["marubatsu", "choice"]

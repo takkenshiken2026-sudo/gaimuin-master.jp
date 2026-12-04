@@ -224,6 +224,10 @@ window.SITE_CONFIG = {
           {
             "n": 20,
             "label": "20問"
+          },
+          {
+            "n": 26,
+            "label": "26問"
           }
         ],
         "defaultCount": 10,
