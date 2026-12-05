@@ -412,10 +412,11 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .tier-panel{display:flex;flex-direction:column;gap:8px}
 .tier-panel[hidden]{display:none}
 .tier-panel-lead{font-size:var(--fs-sub);color:var(--text2);margin:0 0 2px;line-height:1.6}
-/* 区分カラー：一種＝青／二種＝緑／特別会員二種＝紫（タブ・入口カード・演習設定で共通） */
+/* 区分カラー：一種＝青／二種＝緑／特別会員二種＝紫／特別会員一種＝茶（タブ・入口カード・演習設定で共通） */
 [data-tier="tier1"]{--tier:#1f4fa8;--tier-soft:#eef3fc;--tier-border:#b9cbee}
 [data-tier="tier2"]{--tier:#0f7a5c;--tier-soft:#ebf7f2;--tier-border:#a9dcc8}
 [data-tier="tier2s"]{--tier:#6a3d9a;--tier-soft:#f4effa;--tier-border:#cfbde6}
+[data-tier="tier1s"]{--tier:#8a4b0f;--tier-soft:#fbf3ea;--tier-border:#e6cfb5}
 .tier-tab[data-tier]{color:var(--text)}
 .tier-tab[data-tier]:hover{background:var(--tier-soft)}
 .tier-tab[data-tier][aria-selected="true"]{background:var(--tier);color:#fff}
@@ -435,7 +436,7 @@ html[data-tier] .opt:not(.correct):not(.wrong) .opt-num,html[data-tier] .opt-mar
 html[data-tier] .ichi-btn:not(.correct-hl):not(.wrong-hl){border-color:var(--tier-border);color:var(--tier)}
 html[data-tier] .ichi-btn:hover:not(:disabled){background:var(--tier-soft)}
 html[data-tier] .count-btn.on,html[data-tier] .chip.on:not([data-tier]){background:var(--tier-soft);border-color:var(--tier);color:var(--tier)}
-html[data-tier="tier1"] .site-footer-tier-link[href$="/tier1/index.html"],html[data-tier="tier2"] .site-footer-tier-link[href$="/tier2/index.html"],html[data-tier="tier2s"] .site-footer-tier-link[href$="/tier2s/index.html"]{background:var(--tier);border-color:var(--tier);color:#fff}
+html[data-tier="tier1"] .site-footer-tier-link[href$="/tier1/index.html"],html[data-tier="tier2"] .site-footer-tier-link[href$="/tier2/index.html"],html[data-tier="tier2s"] .site-footer-tier-link[href$="/tier2s/index.html"],html[data-tier="tier1s"] .site-footer-tier-link[href$="/tier1s/index.html"]{background:var(--tier);border-color:var(--tier);color:#fff}
 /* 過去問形式 */
 .kakomon-spec{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 14px;background:#fff}
 .kakomon-spec th,.kakomon-spec td{border:1px solid var(--border2);padding:8px 10px;text-align:left;line-height:1.55}
@@ -2012,7 +2013,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
             <div class="topnav-logo-mark" aria-hidden="true"><span class="logo-mark-line">証外</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
           </a>
           <span class="site-footer-sep" aria-hidden="true"></span>
-          <nav class="site-footer-tier-nav" aria-label="試験種別"><ul class="site-footer-tier-list"><li class="site-footer-tier-group" style="display:inline-flex;align-items:stretch;border:1px solid var(--border2);border-radius:999px;overflow:hidden;background:#fff"><a class="site-footer-tier-link" href="q/practice/tier2/index.html" style="border:0;border-radius:0">二種</a><a class="site-footer-tier-link" href="q/practice/tier2s/index.html" style="border:0;border-left:1px solid var(--border2);border-radius:0">特別会員</a></li><li><a class="site-footer-tier-link" href="q/practice/tier1/index.html">一種</a></li></ul></nav>
+          <nav class="site-footer-tier-nav" aria-label="試験種別"><ul class="site-footer-tier-list"><li class="site-footer-tier-group" style="display:inline-flex;align-items:stretch;border:1px solid var(--border2);border-radius:999px;overflow:hidden;background:#fff"><a class="site-footer-tier-link" href="q/practice/tier2/index.html" style="border:0;border-radius:0">二種</a><a class="site-footer-tier-link" href="q/practice/tier2s/index.html" style="border:0;border-left:1px solid var(--border2);border-radius:0">特別会員</a></li><li class="site-footer-tier-group" style="display:inline-flex;align-items:stretch;border:1px solid var(--border2);border-radius:999px;overflow:hidden;background:#fff"><a class="site-footer-tier-link" href="q/practice/tier1/index.html" style="border:0;border-radius:0">一種</a><a class="site-footer-tier-link" href="q/practice/tier1s/index.html" style="border:0;border-left:1px solid var(--border2);border-radius:0">特別会員</a></li></ul></nav>
 
           <span class="site-footer-sep" aria-hidden="true"></span>
           <nav class="site-footer-legal" aria-label="サイト情報・ポリシー">

@@ -238,6 +238,38 @@ window.SITE_CONFIG = {
           "marubatsu",
           "choice"
         ]
+      },
+      {
+        "id": "tier1s",
+        "label": "特別会員一種外務員",
+        "shortLabel": "特別会員一種",
+        "tabLabel": "特別会員一種",
+        "tag": "特別会員一種",
+        "secondary": true,
+        "parent": "tier1",
+        "variantLabel": "銀行・保険会社など",
+        "variantShort": "特別会員",
+        "notice": "銀行・保険会社など（特別会員）の社員が会社経由で受ける試験です。一種と出題範囲が一部違います（株式業務・株式会社法概論などは出ず、CP等短期有価証券業務などが加わります）。デリバティブ取引も出題されます。証券会社の方・一般の方は一種を選んでください。",
+        "subtitle": "特別会員一種外務員向け（特別会員二種の範囲＋デリバティブ取引・選択権付債券売買・デリバティブの勧誘ルールなど）。出題順は毎回ランダムです。",
+        "counts": [
+          {
+            "n": 10,
+            "label": "10問"
+          },
+          {
+            "n": 20,
+            "label": "20問"
+          },
+          {
+            "n": 45,
+            "label": "45問"
+          }
+        ],
+        "defaultCount": 10,
+        "practiceFormats": [
+          "marubatsu",
+          "choice"
+        ]
       }
     ],
     "practicePreset": {

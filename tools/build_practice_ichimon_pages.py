@@ -862,13 +862,15 @@ def build_practice_hub_index(
         v_short = str(kid.get("variantShort") or "").strip()
         who = f"{v_label}（{v_short}）" if v_label and v_short else (v_label or v_short)
         kid_href = "/" + tier_index_rel_path(kid_id).lstrip("/")
+        parent_tier = next((t for t in tiers if str(t.get("id") or "") == str(kid.get("parent") or "")), {})
+        parent_label = str(parent_tier.get("shortLabel") or parent_tier.get("tag") or "").strip() or "親の区分"
         return (
             '<div class="q-practice-tier-card-variant" style="margin:16px 0 0;padding:14px 0 0;'
             'border-top:1px solid var(--border)">'
             f'<p class="q-practice-tier-card-lead" style="margin:0 0 4px;font-weight:700;color:var(--text)">'
             f"{html.escape(who or kid_label)}の方</p>"
             f'<p class="q-practice-tier-card-lead">{html.escape(kid_label)}の問題 {tier_counts.get(kid_id, 0)}問。'
-            "会社経由で受ける試験で、二種と出題範囲が一部違います。</p>"
+            f"会社経由で受ける試験で、{html.escape(parent_label)}と出題範囲が一部違います。</p>"
             f'<p class="q-practice-tier-card-action">'
             f'<a class="site-btn" href="{html.escape(kid_href)}">{html.escape(kid_label)}の一覧を見る</a>'
             f"</p></div>"
