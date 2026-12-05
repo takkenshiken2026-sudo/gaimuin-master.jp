@@ -405,7 +405,32 @@ def validate(
     errors.extend(validate_scope(rows, scope, _practice_tiers_from_config(config_path), rel))
     if scope and path == PRACTICE_CSV:
         errors.extend(_validate_fix_tags(rows, str(scope.get("tierTag") or ""), rel))
+    if config_path == SITE_CONFIG_JSON:
+        errors.extend(_validate_tier_grouping(_practice_tiers_from_config(config_path)))
     return errors
+
+
+def _validate_tier_grouping(tiers: list[dict]) -> list[str]:
+    """parent を持つ区分（特別会員二種 → 二種）が、フッターの区分リンクで親とまとまっているか。
+
+    フッターは tools/html_footer.py（テンプレ同期で上書きされるファイル）が作る。
+    同期で古い版に戻ると、特別会員二種が独立したリンクに戻ってしまうので、ビルドで止める。
+    """
+    ids = {str(t.get("id") or "") for t in tiers}
+    if not any(str(t.get("parent") or "") in ids for t in tiers if t.get("parent")):
+        return []
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from tools.html_footer import q_practice_tier_footer_nav_html
+
+    nav = q_practice_tier_footer_nav_html(Path("index.html"), current_tier_id=None)
+    if "site-footer-tier-group" not in nav:
+        return [
+            "tools/html_footer.py: フッターの区分リンクで、特別会員二種が二種とまとまっていません"
+            "（テンプレ同期で html_footer.py が古い版に戻った可能性があります。"
+            "q_practice_tier_footer_nav_html の parent 対応を入れ直してください）"
+        ]
+    return []
 
 
 def _validate_fix_tags(rows: list[dict[str, str]], tier_tag: str, rel: object) -> list[str]:
