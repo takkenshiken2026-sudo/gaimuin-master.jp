@@ -1071,6 +1071,15 @@ def build_mode_index(
         current=current,
         practice_tier_id=tier_tab_id if mode == "practice" and tier_tab_id else None,
     )
+    from tools.q_page_seo import practice_tier_guide_html
+
+    tier_guide = (
+        practice_tier_guide_html(practice_tier, lambda t: rel_href(rel_path, t))
+        if mode == "practice"
+        else ""
+    )
+    if tier_guide:
+        tier_guide += "\n  "
     list_aria = f"{group_label}別{h1}"
     css_href = rel_css(rel_path)
     theme_href = rel_theme_css(rel_path)
@@ -1099,7 +1108,7 @@ def build_mode_index(
   {breadcrumb}
   <h1>{html.escape(h1)}</h1>
   <p class="site-page-lead">{html.escape(lead)}</p>
-  {study_modes_note}
+  {tier_guide}{study_modes_note}
   {q_hub_links_html(rel_path, current=current)}
   <section class="past-index-panel" aria-labelledby="mode-index-heading">
     <div class="past-index-head">

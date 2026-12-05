@@ -2,6 +2,7 @@ window.SITE_CONFIG = {
   "brandName": "証外マスター",
   "brandMark": "証外",
   "examName": "証券外務員（一種・二種）",
+  "examNameSeo": "証券外務員（一種・二種・特別会員）",
   "siteOrigin": "https://gaimuin-master.jp",
   "contactUrl": "https://forms.gle/XazAUQxqgngAdnwb7",
   "ga4MeasurementId": "G-D4NX9VHDNT",
@@ -148,6 +149,11 @@ window.SITE_CONFIG = {
     }
   ],
   "questionModes": {
+    "tierTabsHelp": {
+      "text": "銀行・信用金庫・保険会社などで、会社から「特別会員」の試験を指示された方は、特別会員のタブを選んでください。",
+      "linkLabel": "特別会員の試験とは",
+      "href": "articles/tokubetsu-kaiin-overview/index.html"
+    },
     "hideIchimon": true,
     "hidePast": true,
     "practiceFormats": [
@@ -213,6 +219,11 @@ window.SITE_CONFIG = {
         "shortLabel": "特別会員二種",
         "tabLabel": "特別会員二種",
         "tag": "特別会員二種",
+        "guideSlug": "tokubetsu-kaiin-2shu",
+        "seoTitle": "特別会員二種外務員の練習問題・模擬問題（解説付き・無料）｜実践演習一覧",
+        "seoH1": "特別会員二種外務員 練習問題（実践演習）",
+        "seoDescription": "特別会員二種外務員資格試験の練習問題{count}問を無料で公開。銀行・保険会社など向けの範囲（株式業務は出ず、CP等短期有価証券業務などが加わる）に合わせ、〇×・五肢選択の全問に解説付き。26問の通し演習もできます。",
+        "seoLead": "銀行・保険会社など（特別会員）の社員が会社経由で受ける、特別会員二種外務員資格試験の練習問題です。一般の二種とは範囲が違い、株式業務などは出ず、CP等短期有価証券業務などが加わります。分野ごとに問題を探し、解説ページで正誤と理由を確認できます。",
         "secondary": true,
         "parent": "tier2",
         "variantLabel": "銀行・保険会社など",
@@ -245,6 +256,11 @@ window.SITE_CONFIG = {
         "shortLabel": "特別会員一種",
         "tabLabel": "特別会員一種",
         "tag": "特別会員一種",
+        "guideSlug": "tokubetsu-kaiin-1shu",
+        "seoTitle": "特別会員一種外務員の練習問題・模擬問題（デリバティブ対策・解説付き・無料）｜実践演習一覧",
+        "seoH1": "特別会員一種外務員 練習問題（実践演習）",
+        "seoDescription": "特別会員一種外務員資格試験の練習問題{count}問を無料で公開。特別会員二種の範囲に、先物・オプション・スワップなどのデリバティブ取引や選択権付債券売買を加えた範囲に対応。計算問題を含む全問に解説付き。45問の通し演習もできます。",
+        "seoLead": "銀行・保険会社など（特別会員）の社員が会社経由で受ける、特別会員一種外務員資格試験の練習問題です。特別会員二種の範囲に、デリバティブ取引や選択権付債券売買などが加わります。分野ごとに問題を探し、解説ページで正誤と理由を確認できます。",
         "secondary": true,
         "parent": "tier1",
         "variantLabel": "銀行・保険会社など",

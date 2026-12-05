@@ -17,6 +17,8 @@
     （特別会員二種の範囲は特別会員一種にすべて含まれるため。新しく作った特別会員二種の問題の付け忘れを防ぐ）。
   - 一種の問題に「特別会員一種」タグを付けられるのは fromTier1 に挙げたものだけ。
     二種の問題は「特別会員二種」経由でしか付けられない（範囲外の株式業務などが入るのを防ぐ）。
+  - 特別会員一種用に作った新しい問題（2101番以降）を一種にも出すときは sharedWithTier1 に挙げる。
+    挙げた問題は「一種」と「特別会員一種」の両方のタグを持つこと（どちらかの付け忘れを防ぐ）。
   - 科目（exam_subject）は必須で、特別会員二種の範囲外の科目（株式業務など）は付けられない。
   - 章立て（特別会員二種の10章＋このファイルの章）のどの章にも minQuestions 問以上あること。
   - 論点（topics）ごとに minQuestions 問以上あり、特別会員一種で増える問題（2101番以降と fromTier1）は
@@ -93,6 +95,19 @@ def validate_tier1s(rows: list[dict], scope1: dict | None, scope2: dict | None, 
     by_no = {_qno(r): r for r in rows}
     excluded_inh = scope1.get("excludedInherited") or {}
     from_t1 = scope1.get("fromTier1") or {}
+    shared = scope1.get("sharedWithTier1") or {}
+    for qno in shared:
+        r = by_no.get(str(qno))
+        if r is None:
+            errors.append(f"{SREL}: sharedWithTier1 の問{qno} がありません")
+            continue
+        if not (str(qno).isdigit() and int(qno) >= NEW_FROM):
+            errors.append(f"{SREL}: sharedWithTier1 に挙げられるのは {NEW_FROM} 番以降の新しい問題だけです（問{qno}）")
+        if str(qno) in from_t1:
+            errors.append(f"{SREL}: 問{qno} が fromTier1 と sharedWithTier1 の両方にあります")
+        for t in ("一種", tag):
+            if t not in _tags(r):
+                errors.append(f"{rel} 問{qno}: sharedWithTier1 に挙げた問題に「{t}」タグがありません")
     for qno in excluded_inh:
         r = by_no.get(str(qno))
         if r is None or inherit not in _tags(r):
@@ -127,7 +142,7 @@ def validate_tier1s(rows: list[dict], scope1: dict | None, scope2: dict | None, 
         qno = _qno(r)
         tags = _tags(r)
         subj = str(r.get(COLUMN) or "").strip()
-        if "一種" in tags and qno not in from_t1:
+        if "一種" in tags and qno not in from_t1 and qno not in shared:
             errors.append(f"{rel} 問{qno}: 一種の問題に「{tag}」タグを付けるなら {SREL} の fromTier1 に挙げてください")
         if "二種" in tags and inherit not in tags:
             errors.append(f"{rel} 問{qno}: 二種の問題は「{inherit}」タグ経由でしか「{tag}」に出せません")

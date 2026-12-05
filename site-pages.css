@@ -1166,6 +1166,30 @@ a.q-hub-tab-label:hover {
 .q-index-page .q-study-modes-note {
   margin-bottom: 12px;
 }
+/* 区分の一覧ページ：試験の説明記事・アプリへの案内（特別会員など） */
+.q-tier-guide {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.q-tier-guide a {
+  flex: 1 1 220px;
+  display: block;
+  padding: 11px 14px;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--bg2);
+  border: 1.5px solid var(--border2, var(--border));
+  border-radius: var(--r);
+}
+.q-tier-guide a:hover {
+  background: var(--bg3, var(--bg2));
+}
 .q-badges {
   display: flex;
   flex-wrap: wrap;
@@ -5467,6 +5491,9 @@ html.question-modes--no-past .past-chrome {
   .q-index-page .site-page-lead,
   .q-index-page .q-study-modes-note {
     display: none;
+  }
+  .q-index-page .q-tier-guide {
+    margin: 0 12px 8px;
   }
   .q-index-page .past-index-head {
     display: none;
