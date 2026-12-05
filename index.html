@@ -411,14 +411,6 @@ h2.section-label .tip-icon{width:13px;height:13px;font-size:9px}
 .tier-tab-sub{display:block;font-size:12px;font-weight:500;opacity:.85;margin-top:2px}
 .tier-panel{display:flex;flex-direction:column;gap:8px}
 .tier-panel[hidden]{display:none}
-.tier-variant{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 2px}
-.tier-variant-label{grid-column:1/-1;font-size:12px;font-weight:700;color:var(--text2)}
-.tier-variant-btn{appearance:none;-webkit-appearance:none;border:1.5px solid var(--border2);background:#fff;border-radius:var(--r);padding:8px 10px;font:inherit;font-size:13px;font-weight:700;line-height:1.35;color:var(--text);cursor:pointer;min-height:44px}
-.tier-variant-btn[data-tier]{border-color:var(--tier-border);color:var(--tier)}
-.tier-variant-btn[data-tier]:not([aria-checked="true"]):hover{background:var(--tier-soft)}
-.tier-variant-btn[aria-checked="true"]{background:var(--tier);border-color:var(--tier);color:#fff}
-.tier-variant-sub{display:block;font-size:11px;font-weight:500;opacity:.85;margin-top:2px}
-.tier-variant-btn:focus-visible{outline:2px solid var(--tier,var(--ink));outline-offset:2px}
 .tier-panel-lead{font-size:var(--fs-sub);color:var(--text2);margin:0 0 2px;line-height:1.6}
 /* 区分カラー：一種＝青／二種＝緑／特別会員二種＝紫（タブ・入口カード・演習設定で共通） */
 [data-tier="tier1"]{--tier:#1f4fa8;--tier-soft:#eef3fc;--tier-border:#b9cbee}
@@ -3509,34 +3501,18 @@ function sortTiersForTabs(tiers){
   return tiers.slice().sort(function(a,b){ return rank(a)-rank(b); });
 }
 function escTierAttr(s){ return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;'); }
-/**
- * タブのまとまり：parent を持つ区分（例：特別会員二種 → 二種）は独立したタブにせず、
- * 親のタブの中の「受け方」の切り替えで選ぶ。
- */
-function tierTabGroupId(t, tiers){
-  var p=t&&t.parent;
-  return (p && tiers.some(function(x){ return x.id===p; })) ? p : (t?t.id:'');
-}
-function tierVariantsOf(groupId, tiers){
-  return tiers.filter(function(t){ return tierTabGroupId(t, tiers)===groupId; });
-}
-var QUIZ_START_VARIANT_KEY='gm_quiz_start_variant_';
 function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
   var tiers=sortTiersForTabs(tiersRaw);
   var current=getQuizStartTier(tiers);
-  var curT=tiers.find(function(t){ return t.id===current; })||tiers[0];
-  var curGroup=tierTabGroupId(curT, tiers);
-  var groups=tiers.filter(function(t){ return tierTabGroupId(t, tiers)===t.id; });
-  var tabs=groups.map(function(g){
-    var sel=g.id===curGroup;
-    var shown=sel?curT:g; // 選択中のタブは、選んでいる受け方の問題数・色で表示
-    var label=g.shortLabel||g.label||g.id;
-    var n=countPracticeForTier(shown.id);
-    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(g.id)+'" data-tier="'+escTierAttr(shown.id)+'" data-group="'+escTierAttr(g.id)+'"'
-      +' aria-selected="'+(sel?'true':'false')+'" aria-controls="tier-panel-'+escTierAttr(shown.id)+'"'
-      +' tabindex="'+(sel?'0':'-1')+'"'+(g.preparing?' disabled':'')
-      +' onclick="selectQuizStartTab(\''+escTierAttr(g.id)+'\')" onkeydown="onTierTabKey(event)">'
-      +escTierAttr(g.tabLabel||(label+'外務員'))+'<span class="tier-tab-sub">'+(shown.preparing?'準備中':formatQuizCountJa(n)+'問')+'</span></button>';
+  var tabs=tiers.map(function(t){
+    var sel=t.id===current;
+    var label=t.shortLabel||t.label||t.id;
+    var n=countPracticeForTier(t.id);
+    return '<button type="button" class="tier-tab" role="tab" id="tier-tab-'+escTierAttr(t.id)+'" data-tier="'+escTierAttr(t.id)+'"'
+      +' aria-selected="'+(sel?'true':'false')+'" aria-controls="tier-panel-'+escTierAttr(t.id)+'"'
+      +' tabindex="'+(sel?'0':'-1')+'"'+(t.preparing?' disabled':'')
+      +' onclick="selectQuizStartTier(\''+escTierAttr(t.id)+'\')" onkeydown="onTierTabKey(event)">'
+      +escTierAttr(t.tabLabel||(label+'外務員'))+'<span class="tier-tab-sub">'+(t.preparing?'準備中':formatQuizCountJa(n)+'問')+'</span></button>';
   }).join('');
   var panels=tiers.map(function(t){
     var sel=t.id===current;
@@ -3545,17 +3521,6 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
     var n=countPracticeForTier(t.id);
     var m=countTierMarubatsu(t.id);
     var preparing=!!t.preparing;
-    var grp=tierTabGroupId(t, tiers);
-    var variants=tierVariantsOf(grp, tiers).filter(function(v){ return !v.preparing; });
-    var variantSwitch=variants.length>=2
-      ? '<div class="tier-variant" role="radiogroup" aria-label="受け方"><span class="tier-variant-label">受け方を選ぶ</span>'
-        +variants.map(function(v){
-          var on=v.id===t.id;
-          return '<button type="button" class="tier-variant-btn" role="radio" data-tier="'+escTierAttr(v.id)+'" aria-checked="'+(on?'true':'false')+'"'
-            +' onclick="selectQuizStartTier(\''+escTierAttr(v.id)+'\')">'+escTierAttr(v.variantLabel||v.shortLabel||v.label||v.id)
-            +(v.variantSub?'<span class="tier-variant-sub">'+escTierAttr(v.variantSub)+'</span>':'')+'</button>';
-        }).join('')+'</div>'
-      : '';
     var practiceCard=preparing
       ? '<div class="mode-card-v2 mode-card-v2--preparing">'+modeIconHtml('practice', true)+'<div class="mode-body-v2"><div class="mode-purpose-v2">準備中（近日公開予定）</div><div class="mode-title-v2">実践演習<span class="mode-preparing-badge">準備中</span></div></div><div class="mode-arrow-v2">›</div></div>'
       : '<div class="mode-card-v2" role="button" tabindex="0" onclick="openOrigTier(\''+id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openOrigTier(\''+id+'\')}">'
@@ -3571,38 +3536,17 @@ function renderQuizStartTierTabs(wrap, tiersRaw, numBase){
         +'<div class="mode-title-v2">〇×一問一答（'+label+'）</div></div>'
         +'<div class="mode-arrow-v2">›</div></div>';
     var notice=t.notice?'<p class="tier-panel-lead">'+escTierAttr(t.notice)+'</p>':'';
-    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" data-tier="'+id+'" aria-labelledby="tier-tab-'+escTierAttr(grp)+'"'+(sel?'':' hidden')+'>'
-      +variantSwitch+notice+practiceCard+(preparing?'':kakomonCardsHtml(t.id))+ichiCard+'</div>';
+    return '<div class="tier-panel" role="tabpanel" id="tier-panel-'+id+'" data-tier="'+id+'" aria-labelledby="tier-tab-'+id+'"'+(sel?'':' hidden')+'>'
+      +notice+practiceCard+(preparing?'':kakomonCardsHtml(t.id))+ichiCard+'</div>';
   }).join('');
   wrap.innerHTML='<div class="tier-tabs" role="tablist" aria-label="試験の区分">'+tabs+'</div>'+panels;
 }
-/** タブを押したとき：そのタブで前回選んでいた受け方（無ければ親の区分）を開く */
-function selectQuizStartTab(groupId){
-  var tiers=sortTiersForTabs(getPracticeTiers());
-  var saved='';
-  try{ saved=localStorage.getItem(QUIZ_START_VARIANT_KEY+groupId)||''; }catch(e){}
-  var ok=tierVariantsOf(groupId, tiers).some(function(v){ return v.id===saved && !v.preparing; });
-  selectQuizStartTier(ok?saved:groupId);
-}
 function selectQuizStartTier(tierId){
-  var tiers=sortTiersForTabs(getPracticeTiers());
-  var t=tiers.find(function(x){ return x.id===tierId; });
-  var grp=tierTabGroupId(t, tiers);
-  try{
-    localStorage.setItem(QUIZ_START_TIER_KEY, tierId);
-    if(grp) localStorage.setItem(QUIZ_START_VARIANT_KEY+grp, tierId);
-  }catch(e){}
+  try{ localStorage.setItem(QUIZ_START_TIER_KEY, tierId); }catch(e){}
   document.querySelectorAll('#orig-mode-cards .tier-tab').forEach(function(b){
-    var g=b.getAttribute('data-group')||b.id.replace(/^tier-tab-/,'');
-    var on=g===grp;
-    var shown=on?tierId:g;
+    var on=b.id==='tier-tab-'+tierId;
     b.setAttribute('aria-selected', on?'true':'false');
     b.tabIndex=on?0:-1;
-    b.setAttribute('data-tier', shown); // 色・有料模試の案内は、選んでいる受け方に合わせる
-    b.setAttribute('aria-controls', 'tier-panel-'+shown);
-    var sub=b.querySelector('.tier-tab-sub');
-    var st=tiers.find(function(x){ return x.id===shown; });
-    if(sub&&st) sub.textContent=st.preparing?'準備中':formatQuizCountJa(countPracticeForTier(shown))+'問';
   });
   document.querySelectorAll('#orig-mode-cards .tier-panel').forEach(function(p){
     p.hidden=p.id!=='tier-panel-'+tierId;
@@ -3618,7 +3562,7 @@ function onTierTabKey(ev){
   ev.preventDefault();
   var next=tabs[(i+(ev.key==='ArrowRight'?1:tabs.length-1))%tabs.length];
   next.focus();
-  selectQuizStartTab(next.getAttribute('data-group')||next.id.replace(/^tier-tab-/,''));
+  selectQuizStartTier(next.id.replace(/^tier-tab-/,''));
 }
 function updateIchiTierLabels(){
   var tier=ichiState.tierId?getPracticeTierById(ichiState.tierId):null;
