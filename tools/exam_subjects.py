@@ -37,6 +37,9 @@
     範囲に入るか未確認の科目（notInSyllabus）を残さず、すべての章に minQuestions 問以上の問題が
     なければならない。タグを付けた問題の科目は、どれかの章に当たらなければならない。
 
+特別会員一種の安全装置は tools/tokubetsu1_scope.py（範囲の定義は data/tokubetsu1_scope.json）。
+validate から一緒に呼ばれる。
+
 注意:
   - tools/import_orig_questions_to_practice_csv.py は決まった列だけを書き出すため、
     実行すると exam_subject 列が消える。消えた場合は validate がエラーで止める。
@@ -107,8 +110,9 @@ SUBJECTS_TIER2: tuple[str, ...] = (
 # 一種は二種の科目＋デリバティブ取引
 SUBJECTS_TIER1: tuple[str, ...] = SUBJECTS_TIER2 + ("デリバティブ取引",)
 
-# 科目が必須の区分（タグ）。一種は将来（特別会員一種に対応する場合）に追加する
-REQUIRED_TAGS: tuple[str, ...] = ("二種",)
+# 科目が必須の区分（タグ）。一種の問題は科目が空のものが多いため対象外（特別会員一種に出す一種の問題は必須）
+TIER1S_TAG = "特別会員一種"
+REQUIRED_TAGS: tuple[str, ...] = ("二種", TIER1S_TAG)
 
 
 def _tags(row: dict[str, str]) -> set[str]:
@@ -119,6 +123,9 @@ def allowed_subjects(row: dict[str, str], scope: dict | None = None) -> tuple[st
     tags = _tags(row)
     if "一種" in tags:
         return SUBJECTS_TIER1
+    if TIER1S_TAG in tags:
+        # 特別会員一種＝特別会員二種の科目（CP等短期有価証券業務などを含む）＋デリバティブ取引
+        return SUBJECTS_TIER1 + tuple((scope or {}).get("additionalSubjects") or ())
     if scope and str(scope.get("tierTag") or "") in tags:
         return SUBJECTS_TIER2 + tuple(scope.get("additionalSubjects") or ())
     return SUBJECTS_TIER2
@@ -380,6 +387,7 @@ def validate(
     path: Path = PRACTICE_CSV,
     scope_path: Path = SCOPE_JSON,
     config_path: Path = SITE_CONFIG_JSON,
+    scope1_path: Path | None = None,
 ) -> list[str]:
     fieldnames, rows = read_practice(path)
     scope = load_scope(scope_path)
@@ -402,9 +410,25 @@ def validate(
             continue
         if subj not in allowed_subjects(row, scope):
             errors.append(f"{rel} 問{qno}（{i}行目）: {COLUMN}「{subj}」は公式の出題科目名ではありません")
-    errors.extend(validate_scope(rows, scope, _practice_tiers_from_config(config_path), rel))
-    if scope and path == PRACTICE_CSV:
-        errors.extend(_validate_fix_tags(rows, str(scope.get("tierTag") or ""), rel))
+    tiers = _practice_tiers_from_config(config_path)
+    errors.extend(validate_scope(rows, scope, tiers, rel))
+    # 特別会員一種（範囲の定義は data/tokubetsu1_scope.json。検証は tools/tokubetsu1_scope.py）
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from tools.tokubetsu1_scope import load_scope1, validate_tier1s
+
+    # 別の問題データ（テスト用の一部など）を検証するときは、scope1_path を渡したときだけ確認する
+    if scope1_path is None and path == PRACTICE_CSV:
+        scope1 = load_scope1()
+    else:
+        scope1 = load_scope1(scope1_path) if scope1_path else None
+    if scope1 is not None or path == PRACTICE_CSV:
+        errors.extend(validate_tier1s(rows, scope1, scope, tiers, rel))
+    if path == PRACTICE_CSV:
+        if scope:
+            errors.extend(_validate_fix_tags(rows, str(scope.get("tierTag") or ""), rel))
+        if scope1:
+            errors.extend(_validate_fix_tags(rows, str(scope1.get("tierTag") or ""), rel))
     if config_path == SITE_CONFIG_JSON:
         errors.extend(_validate_tier_grouping(_practice_tiers_from_config(config_path)))
     return errors
