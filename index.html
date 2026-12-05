@@ -8266,7 +8266,7 @@ function getPaidMockExamConfig(tierId){
   const base=(window.SITE_CONFIG&&window.SITE_CONFIG.paidMockExam)||{};
   if(!base.url) return {url:''};
   // 区分（一種・二種など）ごとに別商品がある場合は、その区分の設定で上書きする。
-  // 区分ごとの設定があるのに、その区分の設定が無い場合（例：特別会員二種）は、別区分の商品を案内しないよう出さない
+  // 区分ごとの設定があるのに、その区分の設定が無い場合は、別区分の商品を案内しないよう出さない
   if(tierId&&base.tiers&&!base.tiers[tierId]) return {url:''};
   const t=(tierId&&base.tiers&&base.tiers[tierId])||{};
   const cfg=Object.assign({}, base, t);
@@ -8293,7 +8293,7 @@ function injectPaidMockExamCard(modeList, tierId){
   const wrapper=document.createElement('div');
   wrapper.id='paid-mock-inject';
   if(!m.url){
-    // 模試の無い区分（例：特別会員二種）でも空の枠は残す。
+    // 模試の無い区分でも空の枠は残す。
     // 枠ごと消すと、タブを二種・一種に戻したときに差し替え先が無く、模試のカードが出なくなる
     if(!((window.SITE_CONFIG&&window.SITE_CONFIG.paidMockExam)||{}).url) return;
     wrapper.hidden=true;

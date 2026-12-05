@@ -335,6 +335,24 @@ window.SITE_CONFIG = {
         "modeTitle": "一種 直前対策模試（PDF・3回分）",
         "scoreMeta": "100問×3回",
         "scoreLead": "本番と同じ100問・160分の模擬試験"
+      },
+      "tier2s": {
+        "url": "https://note.com/shikaku_master/n/ncd991e122b0b",
+        "modeTitle": "特別会員二種 直前対策模試（PDF・3回分）",
+        "modePurpose": "本番に近い形式で合格点に届くか確かめたい",
+        "priceLabel": "¥780",
+        "scoreMeta": "26問×3回",
+        "scoreLead": "本番に近い26問・70分の模擬試験",
+        "footnote": "※ note で販売する有料コンテンツ（¥780）です。サイト内の無料演習とは別商品です。"
+      },
+      "tier1s": {
+        "url": "https://note.com/shikaku_master/n/n0d0590295432",
+        "modeTitle": "特別会員一種 直前対策模試（PDF・3回分）",
+        "modePurpose": "本番に近い形式で合格点に届くか確かめたい",
+        "priceLabel": "¥780",
+        "scoreMeta": "45問×3回",
+        "scoreLead": "本番に近い45問・100分の模擬試験",
+        "footnote": "※ note で販売する有料コンテンツ（¥780）です。サイト内の無料演習とは別商品です。"
       }
     }
   }
