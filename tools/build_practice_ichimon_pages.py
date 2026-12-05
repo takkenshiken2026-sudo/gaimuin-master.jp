@@ -847,11 +847,42 @@ def build_practice_hub_index(
     desc = practice_hub_meta_description(total_count=total_count)
     canonical_rel = "q/practice/index.html"
 
+    # parent を持つ区分（例：特別会員二種 → 二種）は独立したカードにせず、親のカードの中に出す
+    tier_ids = {str(t.get("id") or "").strip() for t in tiers}
+    child_tiers: dict[str, list[dict]] = {}
+    for tier in tiers:
+        parent = str(tier.get("parent") or "").strip()
+        if parent and parent in tier_ids:
+            child_tiers.setdefault(parent, []).append(tier)
+
+    def _variant_html(kid: dict) -> str:
+        kid_id = str(kid.get("id") or "").strip()
+        kid_label = tier_display_label(kid)
+        v_label = str(kid.get("variantLabel") or "").strip()
+        v_short = str(kid.get("variantShort") or "").strip()
+        who = f"{v_label}（{v_short}）" if v_label and v_short else (v_label or v_short)
+        kid_href = "/" + tier_index_rel_path(kid_id).lstrip("/")
+        return (
+            '<div class="q-practice-tier-card-variant" style="margin:16px 0 0;padding:14px 0 0;'
+            'border-top:1px solid var(--border)">'
+            f'<p class="q-practice-tier-card-lead" style="margin:0 0 4px;font-weight:700;color:var(--text)">'
+            f"{html.escape(who or kid_label)}の方</p>"
+            f'<p class="q-practice-tier-card-lead">{html.escape(kid_label)}の問題 {tier_counts.get(kid_id, 0)}問。'
+            "会社経由で受ける試験で、二種と出題範囲が一部違います。</p>"
+            f'<p class="q-practice-tier-card-action">'
+            f'<a class="site-btn" href="{html.escape(kid_href)}">{html.escape(kid_label)}の一覧を見る</a>'
+            f"</p></div>"
+        )
+
     cards: list[str] = []
     for tier in tiers:
         tid = str(tier.get("id") or "").strip()
         if not tid:
             continue
+        parent = str(tier.get("parent") or "").strip()
+        if parent and parent in tier_ids:
+            continue
+        variants_html = "".join(_variant_html(k) for k in child_tiers.get(tid, []))
         label = tier_display_label(tier)
         subtitle = str(tier.get("subtitle") or "").strip()
         count = tier_counts.get(tid, 0)
@@ -868,7 +899,7 @@ def build_practice_hub_index(
             f'<p class="q-practice-tier-card-count">{count}問</p>'
             f'<p class="q-practice-tier-card-action">'
             f'<a class="site-btn site-btn--primary" href="{html.escape(href)}">一覧を見る</a>'
-            f"</p></section>"
+            f"</p>{variants_html}</section>"
         )
 
     header = site_page_header(rel_path, current="practice")
