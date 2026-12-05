@@ -79,6 +79,11 @@ def exam_name() -> str:
     return str(CONFIG.get("examName") or "◯◯試験")
 
 
+def exam_name_seo() -> str:
+    """トップページの title・説明文などに使う試験名（examNameSeo。無ければ examName）。"""
+    return str(CONFIG.get("examNameSeo") or exam_name())
+
+
 def extended_correct_answers() -> bool:
     """past/practice の correct が multi・combination 等を許容するサイト。"""
     return bool(CONFIG.get("extendedCorrectAnswers"))
@@ -630,6 +635,7 @@ def write_site_config_js() -> None:
         "brandName": brand_name(),
         "brandMark": brand_mark(),
         "examName": exam_name(),
+        "examNameSeo": exam_name_seo(),
         "siteOrigin": clean_origin(),
         "contactUrl": contact_url(),
         "ga4MeasurementId": ga4_measurement_id(),

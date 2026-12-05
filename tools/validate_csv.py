@@ -365,11 +365,13 @@ class Validator:
             "section_1_body",
         }
         _, rows = self.read_csv(path, required)
-        if len(rows) > GUIDE_ARTICLE_MAX:
+        # アフィリエイト記事は50本の枠の外（docs/guide-article-catalog.md）
+        guide_count = sum(1 for r in rows if not is_affiliate_article(r))
+        if guide_count > GUIDE_ARTICLE_MAX:
             self.warn(
                 path,
                 None,
-                f"試験ガイドはテンプレート標準で{GUIDE_ARTICLE_MAX}本以内です（現在 {len(rows)} 本）。"
+                f"試験ガイドはテンプレート標準で{GUIDE_ARTICLE_MAX}本以内です（アフィリエイトを除いて現在 {guide_count} 本）。"
                 " 資格に不要な slug を削るか draft 化してください。"
                 " 候補一覧は docs/guide-article-catalog.md を参照。",
             )

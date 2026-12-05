@@ -13,7 +13,9 @@ from tools.site_config import (
     base_path,
     brand_name,
     clean_origin,
+    CONFIG,
     exam_name,
+    exam_name_seo,
     fields,
     google_site_verification,
     ichimon_enabled,
@@ -28,11 +30,11 @@ INDEX_SEO_MARKER_END = "<!--/INDEX_SEO_HEAD-->"
 
 def index_home_title() -> str:
     modes = study_modes_label()
-    return f"{brand_name()}｜{exam_name()} {modes}・用語解説で合格を目指す無料学習サイト"
+    return f"{brand_name()}｜{exam_name_seo()} {modes}・用語解説で合格を目指す無料学習サイト"
 
 
 def index_og_title() -> str:
-    return f"{brand_name()}｜{exam_name()} 無料学習プラットフォーム"
+    return f"{brand_name()}｜{exam_name_seo()} 無料学習プラットフォーム"
 
 
 def index_site_label() -> str:
@@ -67,7 +69,15 @@ def index_study_features_phrase() -> str:
     return "・".join(parts)
 
 
+def _seo_copy_value(key: str) -> str:
+    raw = CONFIG.get("seoCopy")
+    return str(raw.get(key) or "").strip() if isinstance(raw, dict) else ""
+
+
 def index_description() -> str:
+    custom = _seo_copy_value("homeDescription")
+    if custom:
+        return custom
     features = index_study_features_phrase()
     return (
         f"{exam_name()}の合格を目指す無料学習プラットフォーム。"
@@ -77,6 +87,9 @@ def index_description() -> str:
 
 
 def index_description_long() -> str:
+    custom = _seo_copy_value("homeDescription")
+    if custom:
+        return custom
     field_names = "・".join(str(f.get("name") or f.get("id") or "") for f in fields()[:4])
     subjects = field_names or "主要分野"
     features = index_study_features_phrase()
@@ -98,16 +111,18 @@ def index_keywords() -> str:
         name = str(f.get("name") or "").strip()
         if name:
             parts.append(name)
+    extra = [x.strip() for x in _seo_copy_value("homeKeywords").split(",") if x.strip()]
+    parts.extend(x for x in extra if x not in parts)
     return ",".join(parts)
 
 
 def index_json_ld_graph() -> list[dict]:
     home_url = index_canonical_url()
     home_id = home_url.rstrip("/")
-    alt = f"{exam_name()}対策サイト"
+    alt = f"{exam_name_seo()}対策サイト"
     modes = study_modes_label()
     platform_desc = (
-        f"{exam_name()}の{modes}・用語解説を"
+        f"{exam_name_seo()}の{modes}・用語解説を"
         "網羅した無料学習プラットフォーム"
     )
     return [
@@ -130,7 +145,7 @@ def index_json_ld_graph() -> list[dict]:
             "operatingSystem": "Web",
             "inLanguage": "ja",
             "educationalLevel": "Professional",
-            "teaches": exam_name(),
+            "teaches": exam_name_seo(),
             "offers": [
                 {"@type": "Offer", "name": "無料プラン", "price": "0", "priceCurrency": "JPY"},
                 {
@@ -406,7 +421,11 @@ _SPA_PAGE_SEO_JS = """\
 // ページごとのSEOメタ情報（SITE_CONFIG から組み立て）
 function _cfgBrand(){ return (window.SITE_CONFIG && SITE_CONFIG.brandName) || 'Sampleマスター'; }
 function _cfgExam(){ return (window.SITE_CONFIG && SITE_CONFIG.examName) || '◯◯試験（プレースホルダー）'; }
-function _cfgQuizStartTitle(){ return '「' + _cfgExam() + '」の問題を解く'; }
+function _cfgExamSeo(){ return (window.SITE_CONFIG && SITE_CONFIG.examNameSeo) || _cfgExam(); }
+function _cfgQuizStartTitle(){ return '「' + _cfgExamSeo() + '」の問題を解く'; }
+// トップは <head> の SEO 用タイトル・説明文（site-config.json から生成）をそのまま使う
+const _HOME_SEO_TITLE = (typeof document !== 'undefined' && document.title) || '';
+const _HOME_SEO_DESC = (typeof document !== 'undefined' && (document.querySelector('meta[name="description"]') || {}).content) || '';
 function _cfgSiteLabel(){ return _cfgBrand() + '（' + _cfgExam() + '）'; }
 function _pageTitleFor(id){ return id === 'quiz-start' ? _cfgQuizStartTitle() : (PAGE_TITLES[id] || ''); }
 function _cfgSiteSlug(){
@@ -424,7 +443,9 @@ function _pageSeo(pageTitle, descTemplate, path, hash) {
   };
 }
 const PAGE_SEO = {
-  'quiz-start': _pageSeo(_cfgQuizStartTitle(), '{exam}の学習モードを選択。実践演習・過去問・一問一答から選んで学習スタート。', '/', ''),
+  'quiz-start': (_HOME_SEO_TITLE && _HOME_SEO_DESC)
+    ? { title: _HOME_SEO_TITLE, desc: _HOME_SEO_DESC, path: '/', hash: '' }
+    : _pageSeo(_cfgQuizStartTitle(), '{exam}の学習モードを選択。実践演習・過去問・一問一答から選んで学習スタート。', '/', ''),
   'past-config': _pageSeo('過去問演習', '{exam}の過去問を年度別・分野別に絞り込んで学習。', '/#past', '#past'),
   'orig': _pageSeo('実践演習', '{exam}対策の実践演習問題。分野別データで弱点克服。', '/#orig', '#orig'),
   'dash': _pageSeo('記録・学習分析', '学習日記カレンダー・獲得バッジ・レベルや分野別正答率で、学習の振り返りと弱点把握ができます。', '/#dash', '#dash'),

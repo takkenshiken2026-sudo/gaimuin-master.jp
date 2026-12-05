@@ -7,7 +7,7 @@ import html
 import re
 
 from tools.build_past_question_pages import meta_description
-from tools.site_config import CONFIG, brand_name, exam_name, practice_tiers
+from tools.site_config import CONFIG, brand_name, exam_name, exam_name_seo, practice_tiers
 
 _COMBINED_EXAM_SUFFIX_RE = re.compile(r"^(.+?)（.+）$")
 
@@ -37,6 +37,9 @@ def study_modes_note_html() -> str:
 
 
 def _practice_tier_lead(tier: dict) -> str:
+    custom = str(tier.get("seoLead") or "").strip()
+    if custom:
+        return custom
     subtitle = str(tier.get("subtitle") or "").strip()
     label = str(tier.get("label") or tier.get("shortLabel") or tier.get("tag") or "").strip()
     c = seo_copy()
@@ -90,6 +93,10 @@ def index_meta_description(mode: str, *, count: int, tier: dict | None = None) -
     ex = exam_name()
     c = seo_copy()
     if mode == "practice" and tier:
+        custom = str(tier.get("seoDescription") or "").strip()
+        if custom:
+            # 区分ごとの説明文（site-config.json の practiceTiers[].seoDescription。{count} は問題数）
+            return meta_description(custom.replace("{count}", str(count)), 155)
         label = str(
             tier.get("label") or tier.get("shortLabel") or tier.get("tag") or ""
         ).strip()
@@ -181,11 +188,17 @@ def index_search_index_suffix() -> str:
 def index_h1(mode: str, *, tier: dict | None = None) -> str:
     """一覧ページの H1（試験名＋モード名を先頭に）。"""
     if mode == "practice" and tier:
+        custom = str(tier.get("seoH1") or "").strip()
+        if custom:
+            return custom
         tier_label = str(
             tier.get("label") or tier.get("shortLabel") or tier.get("tag") or ""
         ).strip()
         if tier_label:
             return f"{tier_label} {MODE_LABEL[mode]}"
+    if mode == "practice" and practice_tiers():
+        # 区分ごとの一覧をまとめたページ（特別会員を含む試験名）
+        return f"{exam_name_seo()} {MODE_LABEL[mode]}"
     return f"{exam_name()} {MODE_LABEL[mode]}"
 
 
@@ -200,11 +213,16 @@ def index_page_title(mode: str, *, tier: dict | None = None) -> str:
     else:
         sub = f"{c['mockExam']}前の確認"
     if mode == "practice" and tier:
+        custom = str(tier.get("seoTitle") or "").strip()
+        if custom:
+            return f"{custom}｜{brand_name()}"
         tier_label = str(
             tier.get("label") or tier.get("shortLabel") or tier.get("tag") or ""
         ).strip()
         if tier_label:
             return f"{tier_label} {label}一覧｜{sub}｜{brand_name()}"
+    if mode == "practice" and practice_tiers():
+        return f"{exam_name_seo()} {label}一覧｜{sub}｜{brand_name()}"
     return f"{exam_name()} {label}一覧｜{sub}｜{brand_name()}"
 
 
@@ -215,6 +233,13 @@ def practice_hub_lead() -> str:
         for t in tiers
     ]
     labels = [x for x in labels if x]
+    if len(labels) >= 3:
+        joined = "・".join(labels)
+        return (
+            f"{exam_name()}の実践演習を、{joined}の試験ごとに分けて掲載しています。"
+            "銀行・保険会社などの社員が受ける特別会員の試験は、範囲が一般の試験と違うため専用の一覧にしています。"
+            "それぞれの一覧から分野別に問題を探し、解説ページやアプリで演習できます。"
+        )
     if len(labels) >= 2:
         joined = "と".join(labels[:2])
         return (
@@ -224,11 +249,19 @@ def practice_hub_lead() -> str:
     return index_lead("practice")
 
 
+def _tier_labels_phrase() -> str:
+    labels = [
+        str(t.get("shortLabel") or t.get("tag") or "").strip() for t in practice_tiers()
+    ]
+    labels = [x for x in labels if x]
+    return "・".join(labels) if labels else "一種・二種など"
+
+
 def practice_hub_meta_description(*, total_count: int) -> str:
     c = seo_copy()
     base = (
-        f"{exam_name()}の実践演習{total_count}問。"
-        f"一種・二種など試験種別ごとの一覧から、{c['mockExam']}前の演習ができます。"
+        f"{exam_name_seo()}の実践演習{total_count}問。"
+        f"{_tier_labels_phrase()}の試験ごとの一覧から、{c['mockExam']}前の演習ができます。"
     )
     return meta_description(base, 155)
 
@@ -332,3 +365,25 @@ def question_meta_headline(
     if mode == "practice":
         return f"{ex}の{label} 第{qno}問"
     return f"{ex}の{label} {question_id}"
+
+
+def practice_tier_guide_html(tier: dict | None, href) -> str:
+    """区分の一覧ページに置く「試験の説明記事・アプリで解く」の案内（practiceTiers[].guideSlug がある区分だけ）。
+
+    href: サイトのルートからのパスを、そのページからの相対パスに直す関数。
+    """
+    if not tier:
+        return ""
+    slug = str(tier.get("guideSlug") or "").strip()
+    if not slug:
+        return ""
+    label = str(tier.get("label") or tier.get("shortLabel") or "").strip()
+    tid = str(tier.get("id") or "").strip()
+    guide = html.escape(href(f"articles/{slug}/index.html"))
+    app = html.escape(href("index.html") + f"#orig-{tid}")
+    return (
+        '<p class="q-tier-guide">'
+        f'<a href="{guide}">{html.escape(label)}試験の範囲と勉強法を読む</a>'
+        f'<a href="{app}">アプリで{html.escape(label)}の問題を解く</a>'
+        "</p>"
+    )
