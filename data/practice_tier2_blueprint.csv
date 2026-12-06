@@ -97,7 +97,7 @@
 96,marubatsu,勧誘・販売規則,私的勧誘,standard,10,done,
 97,marubatsu,金融商品取引法,5％ルール,standard,10,done,
 98,marubatsu,金融商品取引法,公開買付け制度,standard,10,done,
-99,marubatsu,金融商品取引法,説の流布,standard,10,done,
+99,marubatsu,金融商品取引法,風説の流布,standard,10,done,
 100,marubatsu,その他法令・業務,疑わしい取引の届出,standard,10,done,
 101,marubatsu,金融商品・サービス,中間配当,standard,11,done,phase2
 102,marubatsu,金融商品・サービス,株式併合,standard,11,done,
@@ -306,7 +306,7 @@
 305,marubatsu,勧誘・販売規則,勧誘規則,standard,31,done,
 306,marubatsu,勧誘・販売規則,高齢者への勧誘,standard,31,done,
 307,marubatsu,金融商品取引法,内部管理責任者,standard,31,done,
-308,marubatsu,金融商品取引法,説の流布,standard,31,done,
+308,marubatsu,金融商品取引法,風説の流布,standard,31,done,
 309,marubatsu,金融商品取引法,偽計行為,standard,31,done,
 310,marubatsu,その他法令・業務,バックオフィス,standard,31,done,
 311,marubatsu,金融商品・サービス,種類株式,standard,32,done,phase2
@@ -566,7 +566,7 @@
 565,single,金融商品取引法,訂正届出書,standard,57,done,phase3
 566,single,金融商品取引法,訴訟持株,standard,57,done,phase3
 567,single,金融商品取引法,認可金融商品取引業協会,standard,57,done,phase3
-568,single,金融商品取引法,説の流布,standard,57,done,phase3
+568,single,金融商品取引法,風説の流布,standard,57,done,phase3
 569,single,金融商品取引法,財務諸表,standard,57,done,phase3
 570,single,金融商品取引法,適格機関投資家,standard,57,done,phase3
 571,single,金融商品取引法,重要事実,standard,58,done,phase3

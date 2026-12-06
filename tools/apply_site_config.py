@@ -27,6 +27,7 @@ from tools.site_config import (
     copyright_text,
     exam_grade,
     exam_name,
+    exam_name_seo,
     external_links,
     ga4_measurement_id,
     ichimon_enabled,
@@ -544,7 +545,8 @@ _TOPNAV_LOGO_MARK_RE = re.compile(
 def _ensure_topnav_logo_stack(text: str) -> str:
     """ヘッダー横に site-config のサイト名・試験名を必ず入れる。"""
     name = html.escape(brand_name())
-    exam = html.escape(exam_name())
+    # ヘッダーは全区分（特別会員を含む）の入口なので、特別会員まで含む試験名を表示する
+    exam = html.escape(exam_name_seo())
     stack = (
         f'<span class="topnav-logo-stack">\n'
         f'          <span class="topnav-logo-text">{name}</span>\n'
