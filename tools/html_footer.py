@@ -21,6 +21,7 @@ from tools.site_config import (
     contact_url,
     copyright_text,
     exam_name,
+    exam_name_seo,
     footer_disclaimer,
     ga4_measurement_id,
     ichimon_enabled,
@@ -357,7 +358,8 @@ def _brand_logo_mark_html() -> str:
 def _topnav_logo(rel_path: Path) -> str:
     root = html.escape(footer_href(rel_path, "index.html"))
     name = html.escape(brand_name())
-    exam = html.escape(exam_name())
+    # ヘッダーは全区分（特別会員を含む）の入口なので、特別会員まで含む試験名を表示する
+    exam = html.escape(exam_name_seo())
     mark = _brand_logo_mark_html()
     return f"""<a class="topnav-logo" href="{root}" aria-label="{name}、{exam}対策のトップへ">
           {mark}
@@ -435,7 +437,7 @@ def site_shell_footer(
     """index.html の site-footer と同型（画面下固定。site-pages.css で position:fixed）。"""
     _ = fixed
     root = html.escape(footer_href(rel_path, "index.html"))
-    title = html.escape(f"{brand_name()}（{exam_name()}対策）トップへ")
+    title = html.escape(f"{brand_name()}（{exam_name_seo()}対策）トップへ")
     mark = _brand_logo_mark_html()
     links: list[str] = []
     for label, dest, key in SITE_FOOTER_NAV:
