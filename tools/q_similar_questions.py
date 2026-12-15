@@ -18,7 +18,7 @@ MODE_LABEL: dict[str, str] = {
 
 _PREVIEW_LIMIT = 56
 _SIMILAR_LIMIT = 4
-_MIN_SCORE = 18
+_MIN_SCORE = 30
 
 
 def norm(value: object) -> str:
@@ -107,6 +107,7 @@ def load_question_catalog(root: Path) -> list[dict]:
                     "key": _practice_key(qno),
                     "rel_path": f"q/practice/p{qno:03d}/index.html",
                     "category": norm(row.get("category")),
+                    "subject": norm(row.get("exam_subject")),
                     "tags": parse_tags(norm(row.get("tags"))),
                     "text": stem,
                     "title": f"第{qno}問",
@@ -195,20 +196,45 @@ def _ref_page_exists(root: Path | None, ref: dict) -> bool:
     return bool(rel) and (root / rel).is_file()
 
 
-def similarity_score(current: dict, other: dict) -> int:
+# 一種・二種・〇×・五肢など、多くの問題に付いている区分のタグ（論点を表さない）
+_GENERIC_TAG_SHARE = 0.10
+_generic_cache: dict[int, frozenset[str]] = {}
+
+
+def generic_tags(catalog: list[dict]) -> frozenset[str]:
+    key = id(catalog)
+    if key not in _generic_cache:
+        counts: dict[str, int] = {}
+        for ref in catalog:
+            for t in set(ref.get("tags") or []):
+                counts[t] = counts.get(t, 0) + 1
+        limit = max(1, int(len(catalog) * _GENERIC_TAG_SHARE))
+        _generic_cache[key] = frozenset(t for t, n in counts.items() if n > limit)
+    return _generic_cache[key]
+
+
+def similarity_score(current: dict, other: dict, generic: frozenset[str] = frozenset()) -> int:
+    """論点（タグ）と公式の出題科目を重視する。
+
+    以前は「サイト独自の4分野が同じ（+50）」と「一種・二種・五肢などの区分タグ（各+15）」で
+    点が決まり、債券の利回りの問題に取引時確認の問題が並ぶなど、論点の違う問題が選ばれていた。
+    """
     if other["key"] == current["key"] and other["mode"] == current["mode"]:
         return -1
     score = 0
+    cur_tags, oth_tags = set(current["tags"]), set(other["tags"])
+    topic_overlap = (cur_tags & oth_tags) - generic
+    score += 40 * len(topic_overlap)
+    if norm(current.get("subject")) and current.get("subject") == other.get("subject"):
+        score += 20
     if norm(other["category"]) and other["category"] == current["category"]:
-        score += 50
-    tag_overlap = set(other["tags"]) & set(current["tags"])
-    score += 15 * len(tag_overlap)
-    if other["mode"] != current["mode"] and other["category"] == current["category"]:
-        score += 12
+        score += 10
+    if (cur_tags & oth_tags & generic) - {"standard", "〇×", "五肢"}:
+        score += 5  # 同じ試験区分（一種・二種など）を少し優先
     ta = _text_tokens(current["text"])
     tb = _text_tokens(other["text"])
     if ta and tb:
-        score += min(len(ta & tb) * 8, 36)
+        score += min(len(ta & tb) * 6, 30)
     return score
 
 
@@ -219,11 +245,16 @@ def pick_similar_questions(
     limit: int = _SIMILAR_LIMIT,
     publish_root: Path | None = None,
 ) -> list[dict]:
+    generic = generic_tags(catalog)
+    if not norm(current.get("subject")):
+        same = next((r for r in catalog if r["key"] == current["key"] and r["mode"] == current["mode"]), None)
+        if same and same.get("subject"):
+            current = {**current, "subject": same["subject"]}
     scored: list[tuple[int, dict]] = []
     for ref in catalog:
         if not _ref_page_exists(publish_root, ref):
             continue
-        s = similarity_score(current, ref)
+        s = similarity_score(current, ref, generic)
         if s >= _MIN_SCORE:
             scored.append((s, ref))
     scored.sort(key=lambda x: (-x[0], x[1]["mode"], x[1]["title"]))
@@ -231,7 +262,19 @@ def pick_similar_questions(
     if len(picked) >= 2:
         return picked
 
-    # フォールバック: 同分野のみ（スコア閾値なし）
+    # フォールバック1: 公式の出題科目が同じ問題（スコア閾値なし）
+    if norm(current.get("subject")):
+        same_subject = [
+            r for r in catalog
+            if r.get("subject") == current["subject"]
+            and not (r["key"] == current["key"] and r["mode"] == current["mode"])
+            and _ref_page_exists(publish_root, r)
+        ]
+        if len(same_subject) >= 2:
+            same_subject.sort(key=lambda r: (-similarity_score(current, r, generic), r["title"]))
+            return (picked + [r for r in same_subject if r not in picked])[:limit]
+
+    # フォールバック2: 同分野のみ（スコア閾値なし）
     if norm(current["category"]):
         fallback: list[dict] = []
         for ref in catalog:

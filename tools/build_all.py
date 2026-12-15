@@ -76,6 +76,9 @@ def main() -> int:
     # サイト固有（SEO 2026-12）: 内部リンクを正規 URL の形（トップは /、記事は /articles/{slug}/）にそろえる
     if (ROOT / "tools" / "normalize_internal_links.py").is_file():
         run([py, "tools/normalize_internal_links.py"])
+    # サイト固有（SEO 2026-12）: Google Fonts の CSS を描画を止めない読み込みに切り替える
+    if (ROOT / "tools" / "optimize_page_assets.py").is_file():
+        run([py, "tools/optimize_page_assets.py", "fonts"])
     run([py, "tools/build_sitemap.py"])
     run([py, "tools/validate_sitemap.py"])
     run([py, "tools/validate_generated_seo.py"])

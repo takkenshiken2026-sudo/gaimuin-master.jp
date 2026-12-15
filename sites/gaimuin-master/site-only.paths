@@ -39,3 +39,6 @@ tools/csv_to_exam_site_past_js.py
 tools/prepare_public_site.sh
 tools/build_article_pages.py
 data/article_published_dates.json
+tools/optimize_page_assets.py
+tools/build_all.py
+tools/q_similar_questions.py
