@@ -189,7 +189,7 @@ def page_meta_description(page: dict) -> str:
     )
 
 
-Q_INDEX_CSS_VER = "20261215-guide-compact"
+Q_INDEX_CSS_VER = "20261215-hub-mock"
 
 GLOSSARY_CSV = ROOT / "data" / "glossary_terms.csv"
 
