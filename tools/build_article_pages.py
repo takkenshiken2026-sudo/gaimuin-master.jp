@@ -52,6 +52,26 @@ GEN_MARKER = ".generated-by-exam-site"
 GUIDE_PAGES_CSS_VER = "20260527-guide"
 
 
+
+_PUBLISHED_DATES: dict[str, str] | None = None
+
+
+def _article_published_date(slug: str) -> str:
+    """記事の初回公開日。未登録の記事は今日の日付を記録する（次回以降のビルドで固定）。"""
+    global _PUBLISHED_DATES
+    import datetime as _dt
+    import json as _json
+
+    path = ROOT / "data" / "article_published_dates.json"
+    if _PUBLISHED_DATES is None:
+        _PUBLISHED_DATES = _json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    if not slug:
+        return ""
+    if slug not in _PUBLISHED_DATES:
+        _PUBLISHED_DATES[slug] = _dt.date.today().isoformat()
+        path.write_text(_json.dumps(dict(sorted(_PUBLISHED_DATES.items())), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return _PUBLISHED_DATES[slug]
+
 def norm(value: str | None) -> str:
     return (value or "").strip()
 
@@ -706,9 +726,11 @@ def quality_panel_html(article: dict[str, str]) -> str:
 
 def article_info_table(article: dict[str, str]) -> str:
     display_tags = public_display_tags(split_semicolon(apply_vars(article.get("tags", ""))))
+    published = _article_published_date(norm(article.get("slug")))
     rows = [
         ("ジャンル", apply_vars(article.get("genre", ""))),
         ("タグ", " / ".join(display_tags)),
+        ("公開日", "{}年{}月{}日".format(*[int(x) for x in published.split("-")]) if published else ""),
     ]
     rows = [(k, v) for k, v in rows if v]
     if not rows:
@@ -963,6 +985,10 @@ def build_article_html(
         "publisher": {"@id": site_root_url + "#organization"},
         **json_ld_date_modified(updated),
     }
+    # SEO（2026-12）: 公開日（datePublished）。data/article_published_dates.json（初回公開のコミット日）から
+    published = _article_published_date(norm(article.get("slug")))
+    if published:
+        article_schema["datePublished"] = published
     if author:
         author_type = "Organization" if ("編集部" in author or "チーム" in author) else "Person"
         article_schema["author"] = {"@type": author_type, "name": author, "url": public_url("about.html")}

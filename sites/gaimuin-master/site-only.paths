@@ -37,3 +37,5 @@ tools/seo_body_markup.py
 # SEO改善（2026-12: 表示速度）: 実践演習の解説 HTML を exam-site-data-practice-exp.js に分離（index.html が表示後に遅延読み込み）
 tools/csv_to_exam_site_past_js.py
 tools/prepare_public_site.sh
+tools/build_article_pages.py
+data/article_published_dates.json
