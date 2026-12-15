@@ -489,6 +489,10 @@ def build_question_page(s: dict, q: dict, prev_q: dict | None, next_q: dict | No
     is_m = q["type"] == "marubatsu"
     fmt = f"〇×方式（{exam['pt_m']}点）" if is_m else f"五肢選択方式（{exam['pt_c']}点）"
     title = f"{set_title(s)} 問{no}（{'〇×' if is_m else '五肢選択'}・{q['category']}）｜{brand_name()}"
+    # SEO（2026-12）: 要点（summary）を先頭に入れ、論点で検索した人に内容が伝わるタイトルにする
+    point = str(q.get("summary") or "").strip().rstrip("。")
+    if point and len(point) <= 36:
+        title = f"{point}｜{set_title(s)} 問{no}（{'〇×' if is_m else '五肢選択'}）｜{brand_name()}"
     h1 = f"{set_title(s)} 問{no}"
     stem_plain = preview(q["stem"], 70)
     desc = (

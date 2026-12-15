@@ -28,3 +28,6 @@ tools/content_lastmod.py
 data/sitemap_lastmod.json
 tools/build_sitemap.py
 # tools/build_all.py に「normalize_internal_links.py があれば実行」を build_sitemap.py の直前に追加している
+# SEO改善（2026-12）: 実践演習の各問ページのタイトル・見出しに論点名と要点を入れる
+tools/q_page_seo.py
+tools/build_practice_ichimon_pages.py
