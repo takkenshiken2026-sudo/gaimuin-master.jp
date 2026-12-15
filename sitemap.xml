@@ -146,16 +146,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://gaimuin-master.jp/articles/first-time-exam-guide/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://gaimuin-master.jp/articles/glossary-how-to/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://gaimuin-master.jp/articles/glossary-study-method/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -186,11 +176,6 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://gaimuin-master.jp/articles/pass-rate-how-to-read/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://gaimuin-master.jp/articles/pass-rate/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -207,11 +192,6 @@
   </url>
   <url>
     <loc>https://gaimuin-master.jp/articles/past-questions-by-year/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://gaimuin-master.jp/articles/past-questions-wrong-reasons/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
   </url>
@@ -287,12 +267,12 @@
   </url>
   <url>
     <loc>https://gaimuin-master.jp/q/kakomon/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://gaimuin-master.jp/q/kakomon/tier1/r01/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -797,7 +777,7 @@
   </url>
   <url>
     <loc>https://gaimuin-master.jp/q/kakomon/tier2/r01/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>

@@ -114,7 +114,7 @@ KAKOMON_ID_BASE = 700_000
 GUIDE_LINKS = [
     ("articles/past-question-strategy/index.html", "過去問・模試の使い方【通し演習】"),
     ("articles/past-questions-by-year/index.html", "年度別過去問の進め方【公式非公開・版数】"),
-    ("articles/past-questions-wrong-reasons/index.html", "過去問の誤答分析と復習のしかた"),
+    ("articles/mistake-notebook/index.html", "間違いノートの作り方と誤答の分析"),
 ]
 
 DISCLAIMER = (
