@@ -49,7 +49,7 @@ from tools.seo_editorial_chrome import (  # noqa: E402
 ARTICLES_CSV = ROOT / "data" / "guide_articles.csv"
 ARTICLES_DIR = ROOT / "articles"
 GEN_MARKER = ".generated-by-exam-site"
-GUIDE_PAGES_CSS_VER = "20261215-footer-mobile"
+GUIDE_PAGES_CSS_VER = "20261215-guide-compact"
 
 
 
