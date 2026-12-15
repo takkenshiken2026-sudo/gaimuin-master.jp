@@ -22,3 +22,9 @@ tools/apply_site_config.py
 tools/index_seo_head.py
 tools/build_index_faq_ldjson.py
 tools/index_spa_patch.py
+# SEO改善（2026-12）: 内部リンクを正規 URL の形にそろえる・サイトマップの lastmod を本文の変更日に
+tools/normalize_internal_links.py
+tools/content_lastmod.py
+data/sitemap_lastmod.json
+tools/build_sitemap.py
+# tools/build_all.py に「normalize_internal_links.py があれば実行」を build_sitemap.py の直前に追加している
