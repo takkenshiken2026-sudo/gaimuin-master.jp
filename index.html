@@ -1172,6 +1172,10 @@ body.is-solving .site-footer{display:none!important}
   position:fixed;bottom:0;left:0;right:0;width:100%;max-width:100%;
   border-top:1px solid var(--border);background:var(--bg2);z-index:25;
 }
+/* スマホ：画面下に固定せず、ページ末尾までスクロールしたら表示 */
+@media(max-width:700px){
+  .site-footer{position:static;padding-bottom:env(safe-area-inset-bottom,0px)}
+}
 .site-footer-scroll{
   width:100%;max-width:min(1080px,100%);
   margin:0 auto;

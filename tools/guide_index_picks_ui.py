@@ -211,3 +211,67 @@ def build_guide_index_picks_html(rel_path: Path) -> str:
         f'<div class="hub-promo__grid article-index-picks-grid">{"".join(cards)}</div>'
         "</section>"
     )
+
+
+def build_paid_mock_promo_html(rel_path: Path) -> str:
+    """試験ガイド一覧の模試（paidMockExam・区分別 note 商品）カード。未設定なら空文字。"""
+    from tools.site_config import paid_mock_exam, practice_tiers
+
+    pm = paid_mock_exam()
+    if not pm:
+        return ""
+    tiers_cfg = pm.get("tiers") or {}
+    tier_meta = {str(t.get("id")): t for t in practice_tiers() if isinstance(t, dict)}
+    order = [tid for tid in tier_meta if tid in tiers_cfg] + [
+        tid for tid in tiers_cfg if tid not in tier_meta
+    ]
+    entries: list[dict[str, str]] = []
+    if order:
+        for tid in order:
+            entries.append({**{k: v for k, v in pm.items() if k != "tiers"}, **tiers_cfg[tid], "tier": tid})
+    else:
+        entries.append({k: v for k, v in pm.items() if k != "tiers"})
+
+    cards: list[str] = []
+    for item in entries:
+        url = (item.get("url") or "").strip()
+        title = (item.get("modeTitle") or "直前対策模試").strip()
+        if not url:
+            continue
+        lead = (item.get("scoreLead") or "").strip()
+        meta = (item.get("scoreMeta") or "").strip()
+        price = (item.get("priceLabel") or "").strip()
+        desc = lead or meta
+        tier = html.escape(item.get("tier") or "", quote=True)
+        price_html = (
+            f'<span class="hub-promo-card__kind article-index-pick-kind">{html.escape(price)}</span>'
+            if price
+            else ""
+        )
+        cards.append(
+            f'<article class="hub-promo-card article-index-pick" data-pick-kind="mock" data-mock-tier="{tier}">'
+            f'<a class="hub-promo-card__link article-index-pick-link" href="{html.escape(url, quote=True)}"'
+            ' target="_blank" rel="noopener noreferrer">'
+            '<div class="hub-promo-card__body">'
+            f"<h3>{html.escape(title)}</h3>"
+            + (f'<p class="hub-promo-card__desc article-index-pick-desc">{html.escape(desc)}</p>' if desc else "")
+            + '<div class="hub-promo-card__foot article-index-pick-foot">'
+            '<span class="hub-promo-card__cta article-index-pick-cta">内容を見る</span>'
+            f"{price_html}"
+            "</div></div></a></article>"
+        )
+    if not cards:
+        return ""
+    footnote = "※ note で販売する有料コンテンツです。サイト内の無料演習とは別商品です。"
+    return (
+        '<section class="hub-promo hub-promo--grid-2 hub-promo--mock article-index-picks" '
+        'aria-labelledby="article-index-picks-heading">'
+        '<div class="hub-promo__head article-index-picks-head">'
+        '<h2 id="article-index-picks-heading">本番形式の模試で実力を確認</h2>'
+        '<p class="hub-promo__lead">区分ごとに本番と同じ形式の直前対策模試（PDF・各3回分）を用意しています。'
+        "受ける区分を選んでください。</p>"
+        "</div>"
+        f'<div class="hub-promo__grid article-index-picks-grid">{"".join(cards)}</div>'
+        f'<p class="hub-promo__note">{html.escape(footnote)}</p>'
+        "</section>"
+    )
