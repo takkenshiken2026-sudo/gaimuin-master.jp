@@ -95,4 +95,9 @@ if grep -rq 'seo-editorial.css' "$OUT/terms" "$OUT/articles" 2>/dev/null && [[ !
   echo "prepare_public_site.sh: 用語・ガイドが seo-editorial.css を参照していますが public_site にありません。" >&2
   exit 1
 fi
+# サイト固有（SEO 2026-12）: トップの JavaScript を defer＋別ファイル化して描画を止めない
+if [[ -f "$ROOT/tools/optimize_page_assets.py" ]]; then
+  python3 "$ROOT/tools/optimize_page_assets.py" spa public_site
+  n="$(find "$OUT" -type f | wc -l | tr -d ' ')"
+fi
 echo "prepare_public_site.sh: $OUT に $n ファイルを配置しました。"

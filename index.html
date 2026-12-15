@@ -87,8 +87,8 @@
 <meta name="format-detection" content="telephone=no">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional"></noscript>
 <style>
 :root {
   --bg:    #ffffff;
@@ -6076,9 +6076,7 @@ function handleDailyFirstVisit(){
   // quiz-startが既に表示中なら即反映、そうでなければgotoPage('quiz-start')時に拾う
   const quizStartActive=document.getElementById('page-quiz-start')?.classList.contains('active');
   if(quizStartActive) renderDailyStatus();
-  // 初めて訪れた人（検索から来た人・検索エンジンを含む）には全画面のポップアップを出さない。
-  // 1問以上解いたことがある人にだけ自動表示する（レターは記録・分析からいつでも読める）。
-  if(Object.keys(u.answers||{}).length>0) forceShowDailyFirstVisitLetter(u, letterId);
+  // 応援レターの自動ポップアップは廃止（学習の妨げになり、全画面表示は検索評価にも不利なため）。
 }
 
 function getBadgeShareColors(badge){
@@ -7417,15 +7415,6 @@ loadDB();
       </button>
     </div>
     <button class="mission-popup-close" onclick="dismissMissionPopup()">閉じる</button>
-  </div>
-</div>
-<!-- SUPPORT LETTER POPUP -->
-<div class="mission-popup-overlay" id="support-letter-overlay" onclick="closeSupportLetter(event)">
-  <div class="mission-popup">
-    <div class="mission-popup-title" id="support-letter-title">応援レター</div>
-    <div class="mission-popup-sub" id="support-letter-sub">応援レターが届きました</div>
-    <div class="support-letter-body" id="support-letter-body"></div>
-    <button class="mission-popup-close" onclick="document.getElementById('support-letter-overlay').classList.remove('open')">閉じる</button>
   </div>
 </div>
 <!-- LEVEL UP SHARE POPUP -->
