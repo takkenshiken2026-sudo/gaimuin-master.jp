@@ -30,6 +30,7 @@ for f in \
   favicon.ico \
   exam-site-data-past.js \
   exam-site-data-practice.js \
+  exam-site-data-practice-exp.js \
   exam-site-data-ichimondou.js
 do
   if [[ ! -e "$f" ]]; then

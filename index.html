@@ -2026,6 +2026,45 @@ function applyCsvImportedQuestions() {
 <script src="exam-site-data-ichimondou.js"></script>
 <script src="q/kakomon/kakomon-data.js"></script>
 <script>
+/* 実践演習・過去問形式の解説 HTML は別ファイル（exam-site-data-practice-exp.js / q/kakomon/kakomon-exp.js）。
+   表示の妨げにならないよう、ページ表示後の空き時間に読み込む。読み込み前に解説を開いた場合は短い解説を出し、読み込み後に差し替える。 */
+(function(){
+  var FILES=[
+    {global:'PRACTICE_EXP_HTML', src:'exam-site-data-practice-exp.js', ver:function(){return typeof PRACTICE_EXP_VERSION!=='undefined'?PRACTICE_EXP_VERSION:'';}},
+    {global:'KAKOMON_EXP_HTML', src:'q/kakomon/kakomon-exp.js', ver:function(){return typeof KAKOMON_EXP_VERSION!=='undefined'?KAKOMON_EXP_VERSION:'';}}
+  ];
+  var started=false, pending=0, waiters=[];
+  function allLoaded(){ return FILES.every(function(f){return !!window[f.global];}); }
+  function done(){ if(--pending>0) return; var w=waiters; waiters=[]; w.forEach(function(fn){ try{fn();}catch(e){} }); }
+  function load(){
+    if(started||allLoaded()) return;
+    started=true;
+    FILES.forEach(function(f){
+      if(window[f.global]) return;
+      pending++;
+      var s=document.createElement('script');
+      var v=f.ver();
+      s.src=f.src+(v?('?v='+v):'');
+      s.async=true;
+      s.onload=done;
+      s.onerror=function(){ started=false; done(); };
+      document.head.appendChild(s);
+    });
+  }
+  window.ensurePracticeExpLoaded=load;
+  window.practiceExpHtml=function(q){
+    if(!q) return '';
+    if(q.expHtml) return q.expHtml;
+    for(var i=0;i<FILES.length;i++){ var m=window[FILES[i].global]; if(m && m[q.id]) return m[q.id]; }
+    if(!allLoaded()) load();
+    return '';
+  };
+  window.whenPracticeExpLoaded=function(fn){ if(allLoaded()){fn();return;} waiters.push(fn); load(); };
+  function idle(){ (window.requestIdleCallback||function(f){setTimeout(f,1500);})(load,{timeout:4000}); }
+  if(document.readyState==='complete') idle(); else window.addEventListener('load',idle);
+})();
+</script>
+<script>
 
 // ===== GAMIFICATION ENGINE =====
 
@@ -4090,10 +4129,15 @@ function answerIchi(userAnswer) {
   badge.className = 'ichi-result-badge ' + (correct ? 'ok' : 'ng');
   badge.textContent = correct ? '✓ 正解' : '✗ 不正解';
   badge.textContent += '　（' + (q.correctAnswer ? '正解は○' : '正解は×') + '）';
-  if (q.expHtml) {
-    exp.innerHTML = '<div class="exp-v2">' + q.expHtml + '</div>';
+  const qExpHtml = practiceExpHtml(q);
+  if (qExpHtml) {
+    exp.innerHTML = '<div class="exp-v2">' + qExpHtml + '</div>';
   } else {
     exp.textContent = adaptExplanationForIchimondou(q.exp || '');
+    if (q.id) whenPracticeExpLoaded(function () {
+      const h = practiceExpHtml(q);
+      if (h && exp.isConnected) exp.innerHTML = '<div class="exp-v2">' + h + '</div>';
+    });
   }
   const resultBox = document.getElementById('ichi-result');
   resultBox.className = 'ichi-result show ' + (correct ? 'ok' : 'ng');
@@ -5267,7 +5311,8 @@ ${qMetaTierHtml(q)}
   const diagramHTML=q.diagram?buildDiagram(q.diagram):'';
   const kaisetsuHTML=(quizState.mode==='past'||!q.kaisetsu)?'':buildKaisetsu(q.kaisetsu,q);
   const isOrig=!!q.unit;
-  const expHTML=q.expHtml?`<div class="exp-v2">${q.expHtml}</div>`:(isOrig?buildRichExp(q.exp,q.opts,q.ans):`<div class="exp-text">${q.exp}</div>`);
+  const qExpHtml=practiceExpHtml(q);
+  const expHTML=qExpHtml?`<div class="exp-v2">${qExpHtml}</div>`:(isOrig?buildRichExp(q.exp,q.opts,q.ans):`<div class="exp-text">${q.exp}</div>`);
   const yearHistHTML=(quizState.mode!=='past'&&!isAnyOrigQuestion(q)&&q.year)?buildYearHistoryHTML(q):'';
   const feedbackLabel=correct
     ? `<div class="answer-feedback correct">正解</div>`
@@ -5371,7 +5416,8 @@ function pickOpt(i){
   const diagramHTML = q.diagram ? buildDiagram(q.diagram) : '';
   const kaisetsuHTML = (quizState.mode === 'past' || !q.kaisetsu) ? '' : buildKaisetsu(q.kaisetsu, q);
   const isOrig = !!q.unit;
-  const expHTML = q.expHtml ? `<div class="exp-v2">${q.expHtml}</div>` : (isOrig ? buildRichExp(q.exp, q.opts, q.ans) : `<div class="exp-text">${q.exp}</div>`);
+  const qExpHtml = practiceExpHtml(q);
+  const expHTML = qExpHtml ? `<div class="exp-v2">${qExpHtml}</div>` : (isOrig ? buildRichExp(q.exp, q.opts, q.ans) : `<div class="exp-text">${q.exp}</div>`);
   const yearHistHTML = (quizState.mode !== 'past' && !isAnyOrigQuestion(q) && q.year) ? buildYearHistoryHTML(q) : '';
   // Answer feedback text
   const feedbackLabel = correct
