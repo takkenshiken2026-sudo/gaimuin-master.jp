@@ -266,7 +266,7 @@ def split_semicolon(s: str) -> list[str]:
     return [x.strip() for x in re.split(r"[;；]", s or "") if x.strip()]
 
 
-TERMS_INDEX_CSS_VER = "20261215-footer-mobile"
+TERMS_INDEX_CSS_VER = "20261215-guide-compact"
 
 
 def glossary_preparing_badge_html() -> str:

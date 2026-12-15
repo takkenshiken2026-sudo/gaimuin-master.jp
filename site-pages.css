@@ -6839,3 +6839,130 @@ html.question-modes--no-past .past-chrome {
   font-size: var(--fs-sub);
   font-weight: 700;
 }
+
+/* === 試験ガイド一覧：直前対策模試カード（区分名・形式・価格のみ。スマホも 2×2） === */
+.hub-promo--mock .hub-promo__grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.hub-promo-mock__link {
+  gap: 4px;
+  padding: 14px 14px 12px;
+}
+.hub-promo-mock__title {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--text);
+}
+.hub-promo-mock__spec {
+  font-size: var(--fs-caption);
+  color: var(--text2);
+  font-weight: 600;
+}
+.hub-promo-mock__foot {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.hub-promo-mock__price {
+  font-size: var(--fs-sub);
+  font-weight: 800;
+  color: var(--text);
+}
+.hub-promo-mock__cta {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  color: var(--accent-emphasis);
+  white-space: nowrap;
+}
+.hub-promo-mock__cta::after {
+  content: " →";
+}
+
+/* === 試験ガイド一覧：スマホでは記事カードを詰める === */
+@media (max-width: 760px) {
+  .hub-promo--mock .hub-promo__grid,
+  .hub-promo--mock .article-index-picks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .hub-promo--mock .article-index-picks-head {
+    margin-bottom: 10px;
+  }
+  .hub-promo--mock .article-index-picks-head h2 {
+    font-size: var(--fs-body);
+  }
+  .hub-promo--mock .hub-promo__lead {
+    font-size: var(--fs-caption);
+    line-height: 1.6;
+  }
+  .hub-promo-mock__link {
+    padding: 10px 11px 9px;
+    gap: 2px;
+  }
+  .hub-promo-mock__link:hover {
+    transform: none;
+  }
+  .hub-promo-mock__title {
+    font-size: var(--fs-sub);
+  }
+  .hub-promo-mock__spec {
+    font-size: var(--fs-tiny);
+  }
+  .hub-promo-mock__foot {
+    padding-top: 6px;
+  }
+  .hub-promo--mock .hub-promo__note {
+    margin-top: 8px;
+    font-size: var(--fs-tiny);
+  }
+
+  /* カードを並べず、区切り線だけの一覧にする */
+  .articles-index-page .article-index-grid {
+    gap: 0;
+    background: var(--bg);
+    border: 1px solid var(--border2);
+    border-radius: var(--r2);
+    overflow: hidden;
+  }
+  .articles-index-page .article-index-card + .article-index-card .article-index-card-link {
+    border-top: 1px solid var(--border);
+  }
+  .articles-index-page .article-index-card-link {
+    gap: 3px;
+    padding: 11px 13px 10px;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .articles-index-page .article-index-card-link:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  .articles-index-page .article-index-card-genre {
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+  .articles-index-page .article-index-card h2 {
+    font-size: var(--fs-sub);
+    line-height: 1.5;
+  }
+  .articles-index-page .article-index-card p {
+    font-size: var(--fs-caption);
+    line-height: 1.6;
+    color: var(--text2);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+  .articles-index-page .article-index-card-tags {
+    display: none;
+  }
+}
