@@ -183,6 +183,15 @@ def normalize_guide_index_pick_layout(layout: str) -> str:
 
 
 def build_guide_index_picks_html(rel_path: Path) -> str:
+    """一覧（試験ガイド・用語・演習）のおすすめ枠。模試（paidMockExam）があれば模試カードを優先。"""
+    mock_html = build_paid_mock_promo_html(rel_path)
+    if mock_html:
+        return mock_html
+    return build_affiliate_picks_html(rel_path)
+
+
+def build_affiliate_picks_html(rel_path: Path) -> str:
+    """guideIndexPicks（アフィリエイト記事への教材カード）。模試未設定のサイト向け。"""
     picks = guide_index_picks()
     if not picks:
         return ""
