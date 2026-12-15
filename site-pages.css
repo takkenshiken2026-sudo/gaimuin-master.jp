@@ -276,6 +276,17 @@ a.site-page-brand:hover,
   width: 100%;
   max-width: 100%;
 }
+/* スマホ：画面下に固定せず、ページ末尾までスクロールしたら表示 */
+@media (max-width: 760px) {
+  .site-page-wrap {
+    padding-bottom: 0;
+  }
+  .site-footer {
+    position: static;
+    margin-top: auto;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
 .site-footer-scroll {
   width: 100%;
   max-width: min(var(--site-nav-w), 100%);
@@ -3670,6 +3681,12 @@ html:not(.js) .terms-idx-seo-fallback .terms-idx-seo-list a {
 }
 .article-index-pick-link:hover .article-index-pick-cta::after {
   transform: translateX(3px);
+}
+.hub-promo__note {
+  margin: 10px 0 0;
+  font-size: var(--fs-caption);
+  color: var(--text3);
+  line-height: 1.55;
 }
 /* hub-promo: 一覧・記事内など設置先に応じたレイアウト型（.article-index-pick-* は後方互換） */
 .hub-promo__head,

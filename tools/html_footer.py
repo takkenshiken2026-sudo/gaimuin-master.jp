@@ -434,7 +434,7 @@ def site_shell_footer(
     current: str | None = None,
     practice_tier_nav: str = "",
 ) -> str:
-    """index.html の site-footer と同型（画面下固定。site-pages.css で position:fixed）。"""
+    """index.html の site-footer と同型（PC は画面下固定、スマホはページ末尾に配置。site-pages.css 参照）。"""
     _ = fixed
     root = html.escape(footer_href(rel_path, "index.html"))
     title = html.escape(f"{brand_name()}（{exam_name_seo()}対策）トップへ")

@@ -25,7 +25,7 @@ from tools.html_footer import (  # noqa: E402
     site_page_wrap_close,
     site_page_wrap_open,
 )
-from tools.guide_index_picks_ui import build_guide_index_picks_html  # noqa: E402
+from tools.guide_index_picks_ui import build_guide_index_picks_html, build_paid_mock_promo_html  # noqa: E402
 from tools.seo_utils import content_date_from_row, json_ld_date_modified, meta_updated_html  # noqa: E402
 from tools.site_config import (  # noqa: E402
     CONFIG,
@@ -49,7 +49,7 @@ from tools.seo_editorial_chrome import (  # noqa: E402
 ARTICLES_CSV = ROOT / "data" / "guide_articles.csv"
 ARTICLES_DIR = ROOT / "articles"
 GEN_MARKER = ".generated-by-exam-site"
-GUIDE_PAGES_CSS_VER = "20260527-guide"
+GUIDE_PAGES_CSS_VER = "20261215-footer-mobile"
 
 
 
@@ -1254,7 +1254,7 @@ def build_index_html(articles: list[dict[str, str]]) -> str:
 {ld_json}
 </script>
 {seo_editorial_head_fonts()}
-<link rel="stylesheet" href="../site-pages.css">
+<link rel="stylesheet" href="../site-pages.css?v={GUIDE_PAGES_CSS_VER}">
 <link rel="stylesheet" href="../site-theme.css">
 </head>
 <body class="{shell_body_class('articles-index-page')}">
@@ -1264,7 +1264,7 @@ def build_index_html(articles: list[dict[str, str]]) -> str:
   {breadcrumb_html(rel_path, [("トップ", "index.html"), ("試験ガイド", None)])}
   <h1>{html.escape(index_heading)}</h1>
   <p class="site-page-lead">{html.escape(exam_name())}の制度理解から学習計画・演習・直前対策まで、受験フェーズ別の<strong>進め方</strong>をまとめています。用語の意味・比較・数値は<a href="../terms/index.html">用語解説（知識ハブ）</a>、問題演習は<a href="../q/index.html">過去問一覧</a>からどうぞ。</p>
-  {build_guide_index_picks_html(rel_path)}
+  {build_paid_mock_promo_html(rel_path) or build_guide_index_picks_html(rel_path)}
   <section class="article-index-panel" aria-labelledby="article-index-heading">
     <div class="article-index-head">
       <div>
