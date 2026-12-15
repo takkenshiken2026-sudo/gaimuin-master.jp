@@ -36,6 +36,7 @@ from tools.q_content_quality import (  # noqa: E402
     set_ichimon_primary_ids,
 )
 from tools.q_similar_questions import build_similar_questions_html, load_question_catalog  # noqa: E402
+from tools.internal_links import link_terms_in_html  # noqa: E402
 from tools.build_past_question_pages import (  # noqa: E402
     HEAD_FONTS,
     Q_INDEX_CSS_VER,
@@ -267,6 +268,24 @@ def ichimon_page_dict(row: dict, line_no: int) -> dict:
     }
 
 
+# 解説の本文から用語ページへ張るリンクの上限（1問あたり）
+EXP_TERM_LINKS_MAX = 5
+
+
+def link_explanation_terms(exp_html: str, rel_path: Path, glossary_lookup: dict[str, str]) -> str:
+    """解説の本文に出てくる公開済みの用語の初出を、用語ページへのリンクにする。
+
+    これまで用語ページへのリンクはタグと用語名が一致した場合だけで、約4割の問題ページには
+    用語ページへのリンクがなかった。見出し・既存リンクの中は対象外（link_terms_in_html の仕様）。
+    """
+    term_hrefs = {
+        term: rel_href(rel_path, normalize_glossary_href(href))
+        for term, href in glossary_lookup.items()
+        if len(term) >= 2
+    }
+    return link_terms_in_html(exp_html, term_hrefs, set(), max_new=EXP_TERM_LINKS_MAX)
+
+
 def build_practice_related_html(
     page: dict,
     rel_path: Path,
@@ -459,6 +478,7 @@ def build_practice_question_html(
         },
         row,
     )
+    exp_html = link_explanation_terms(exp_html, rel_path, glossary_lookup)
     similar_html = build_similar_questions_html(
         page,
         rel_path,
@@ -672,6 +692,7 @@ def build_ichimon_question_html(
     )
     site_footer = site_page_footer(rel_path, current="ichimon")
     exp_html = build_ichimon_explanation_html(page, row)
+    exp_html = link_explanation_terms(exp_html, rel_path, glossary_lookup)
     robots_meta = ichimon_robots_meta(page["id"])
 
     return f"""<!DOCTYPE html>
