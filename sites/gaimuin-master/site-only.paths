@@ -31,3 +31,6 @@ tools/build_sitemap.py
 # SEO改善（2026-12）: 実践演習の各問ページのタイトル・見出しに論点名と要点を入れる
 tools/q_page_seo.py
 tools/build_practice_ichimon_pages.py
+# SEO改善（2026-12）: 記事本文の用語自動リンクを描画後の HTML に適用（表・箇条書き・太字も対象）、英字の用語は単語境界を要求（CBT の CB 誤リンク修正）
+tools/internal_links.py
+tools/seo_body_markup.py

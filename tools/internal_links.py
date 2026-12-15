@@ -212,7 +212,7 @@ def link_terms_in_plaintext(
             break
         if term in linked or len(term) < MIN_AUTO_LINK_TERM_LEN:
             continue
-        pos = text.find(term)
+        pos = find_term_occurrence(text, term)
         if pos < 0:
             continue
         end = pos + len(term)
@@ -291,3 +291,88 @@ def merge_related_boxes(*boxes: str) -> str:
         '<div class="related-box"><div class="related-box-title">関連記事・知識ハブ</div>'
         f'<div class="related-links">{"".join(links)}</div></div>'
     )
+
+
+_ASCII_WORD = re.compile(r"[A-Za-z0-9]")
+
+
+def find_term_occurrence(text: str, term: str, start: int = 0) -> int:
+    """text 中の term の位置（-1 なし）。英数字で始まる/終わる用語は英単語の境界を要求する
+    （「CB」が「CBT」の一部に当たるのを防ぐ）。"""
+    pos = text.find(term, start)
+    head_ascii = bool(_ASCII_WORD.match(term[:1]))
+    tail_ascii = bool(_ASCII_WORD.match(term[-1:]))
+    while pos >= 0:
+        before = text[pos - 1] if pos > 0 else ""
+        after = text[pos + len(term)] if pos + len(term) < len(text) else ""
+        ok = not (head_ascii and before and _ASCII_WORD.match(before)) and not (
+            tail_ascii and after and _ASCII_WORD.match(after)
+        )
+        if ok:
+            return pos
+        pos = text.find(term, pos + 1)
+    return -1
+
+
+_SKIP_LINK_TAGS = ("a", "h1", "h2", "h3", "h4", "h5", "h6", "script", "style", "code", "button", "summary")
+_HTML_TOKEN = re.compile(r"(<[^>]+>)")
+
+
+def link_terms_in_html(
+    fragment: str,
+    term_hrefs: dict[str, str],
+    linked: set[str],
+    *,
+    max_new: int = MAX_AUTO_LINKS_PER_SECTION,
+) -> str:
+    """描画済み HTML の本文テキスト（リンク・見出しの中を除く）で、用語の初出を内部リンクにする。
+
+    太字・表・箇条書き・Markdown リンクを含む段落でもリンクできるよう、HTML を描画した後に適用する。
+    1記事あたり MAX_AUTO_LINKS_PER_ARTICLE 語まで、各用語は記事内の最初の1回だけ。
+    """
+    if not fragment or not term_hrefs or max_new <= 0 or len(linked) >= MAX_AUTO_LINKS_PER_ARTICLE:
+        return fragment
+    terms = [t for t in sorted(term_hrefs, key=len, reverse=True) if len(t) >= MIN_AUTO_LINK_TERM_LEN]
+    tokens = _HTML_TOKEN.split(fragment)
+    skip_depth = 0
+    added = 0
+    out: list[str] = []
+    for tok in tokens:
+        if tok.startswith("<"):
+            m = re.match(r"<\s*(/)?\s*([a-zA-Z0-9]+)", tok)
+            if m and m.group(2).lower() in _SKIP_LINK_TAGS and not tok.endswith("/>"):
+                skip_depth += -1 if m.group(1) else 1
+                skip_depth = max(skip_depth, 0)
+            out.append(tok)
+            continue
+        if skip_depth or not tok.strip() or added >= max_new or len(linked) >= MAX_AUTO_LINKS_PER_ARTICLE:
+            out.append(tok)
+            continue
+        text = html.unescape(tok)
+        matches: list[tuple[int, int, str]] = []
+        for term in terms:
+            if added + len(matches) >= max_new or len(linked) + len(matches) >= MAX_AUTO_LINKS_PER_ARTICLE:
+                break
+            if term in linked or any(term == t for _, _, t in matches):
+                continue
+            pos = find_term_occurrence(text, term)
+            while pos >= 0 and any(not (pos + len(term) <= a or pos >= b) for a, b, _ in matches):
+                pos = find_term_occurrence(text, term, pos + 1)
+            if pos < 0:
+                continue
+            matches.append((pos, pos + len(term), term))
+        if not matches:
+            out.append(tok)
+            continue
+        matches.sort()
+        parts: list[str] = []
+        cur = 0
+        for a, b, term in matches:
+            parts.append(html.escape(text[cur:a], quote=False))
+            parts.append(f'<a href="{html.escape(term_hrefs[term])}">{html.escape(text[a:b], quote=False)}</a>')
+            cur = b
+            linked.add(term)
+            added += 1
+        parts.append(html.escape(text[cur:], quote=False))
+        out.append("".join(parts))
+    return "".join(out)
