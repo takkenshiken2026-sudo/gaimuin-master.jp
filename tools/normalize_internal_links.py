@@ -24,6 +24,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 SKIP_DIRS = {".git", "public_site", "docs", "sites", "tools", "reports", "node_modules", "data"}
 HREF_RE = re.compile(r'(\bhref=")([^"]*)(")')
+# 転送用ページ（meta refresh / location.replace）の転送先も同じ形にそろえる
+REFRESH_RE = re.compile(r'(http-equiv="refresh" content="\d+;\s*url=)([^"]*)(")')
+REPLACE_JS_RE = re.compile(r"(location\.replace\(')([^']*)('\))")
 ARTICLE_DETAIL = re.compile(r"^articles/([^/]+)/index\.html$")
 
 
@@ -73,7 +76,9 @@ def normalize_text(text: str, page_rel: str) -> str:
     def repl(m: re.Match[str]) -> str:
         return m.group(1) + normalize_href(m.group(2), page_rel) + m.group(3)
 
-    return HREF_RE.sub(repl, text)
+    for rx in (HREF_RE, REFRESH_RE, REPLACE_JS_RE):
+        text = rx.sub(repl, text)
+    return text
 
 
 def main() -> int:
