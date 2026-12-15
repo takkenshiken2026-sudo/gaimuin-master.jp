@@ -73,6 +73,9 @@ def main() -> int:
     maybe_run_exam_schedule_page(py)
     run([py, "tools/build_glossary_pages.py"])
     run([py, "tools/build_hub_retire_redirects.py"])
+    # サイト固有（SEO 2026-12）: 内部リンクを正規 URL の形（トップは /、記事は /articles/{slug}/）にそろえる
+    if (ROOT / "tools" / "normalize_internal_links.py").is_file():
+        run([py, "tools/normalize_internal_links.py"])
     run([py, "tools/build_sitemap.py"])
     run([py, "tools/validate_sitemap.py"])
     run([py, "tools/validate_generated_seo.py"])

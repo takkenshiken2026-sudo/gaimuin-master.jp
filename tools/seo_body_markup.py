@@ -339,6 +339,10 @@ def seo_section_body_html(
     if auto_lists:
         body = inject_enumeration_lists(body)
     blocks = [b.strip() for b in re.split(r"\n{2,}", body) if b.strip()] or [body]
-    return "".join(
-        _render_block(block, term_hrefs=term_hrefs, linked_terms=linked_terms) for block in blocks
-    )
+    rendered = "".join(_render_block(block) for block in blocks)
+    if term_hrefs and linked_terms is not None:
+        # 描画後の HTML に対して用語の初出をリンクする（太字・表・箇条書きの中も対象。見出し・既存リンクは除く）
+        from tools.internal_links import link_terms_in_html
+
+        rendered = link_terms_in_html(rendered, term_hrefs, linked_terms)
+    return rendered

@@ -70,48 +70,13 @@
       "inLanguage": "ja",
       "educationalLevel": "Professional",
       "teaches": "証券外務員（一種・二種・特別会員）",
+      "isAccessibleForFree": true,
       "offers": [
         {
           "@type": "Offer",
           "name": "無料プラン",
           "price": "0",
           "priceCurrency": "JPY"
-        },
-        {
-          "@type": "Offer",
-          "name": "プレミアムプラン",
-          "price": "980",
-          "priceCurrency": "JPY",
-          "billingDuration": "P1M"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "トップ",
-          "item": "https://gaimuin-master.jp/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "過去問",
-          "item": "https://gaimuin-master.jp/#past"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "実践演習",
-          "item": "https://gaimuin-master.jp/#orig"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "用語解説",
-          "item": "https://gaimuin-master.jp/terms/"
         }
       ]
     }
@@ -245,7 +210,7 @@ body{font-family:var(--font);font-size:var(--fs-body);background:#f0f0f1;color:v
 .auth-wrap{width:100%;max-width:380px;padding:0 20px}
 .auth-logo{text-align:center;margin-bottom:32px}
 .auth-logo-mark{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:12px;background:var(--ink);font-size:16px;font-weight:700;color:var(--bg2);margin-bottom:14px;font-family:var(--font);letter-spacing:.02em}
-.auth-logo h1{font-size:24px;font-weight:700;letter-spacing:-0.02em;font-family:var(--font)}
+.auth-logo .auth-logo-title{font-size:24px;font-weight:700;letter-spacing:-0.02em;font-family:var(--font)}
 .auth-logo p{font-size:14px;color:var(--text2);margin-top:5px;letter-spacing:.02em}
 .auth-logo-fullname{font-size:13px!important;color:var(--text2)!important;margin-top:4px!important;font-weight:600!important;letter-spacing:.02em!important}
 .auth-card{background:var(--bg2);border:1px solid var(--border2);border-radius:var(--r2);padding:28px;box-shadow:var(--sh2)}
@@ -1428,31 +1393,6 @@ a.site-footer-tier-link:hover{color:var(--text);background:var(--accent-hover-su
 html.question-modes--no-ichimon .ichimon-chrome{display:none!important}
 html.question-modes--no-past .past-chrome{display:none!important}
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "name": "証券外務員（一種・二種） よく出る問題と解説",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "設備・その他分野の学習に関する次の記述のうち、正しいものはどれか。",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "数値・期限・例外規定は暗記だけでは混同しやすいため、一覧表や比較表で整理する学習法が有効です。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "学習計画に関する次の記述のうち、最も適切でないものはどれか。",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "「最も適切でないもの」を選ぶ問題です。学習法として明らかに誤った選択肢を見極めます。"
-      }
-    }
-  ]
-}
-</script>
 </head>
 <body>
 
@@ -1466,7 +1406,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
     <button onclick="closeLoginModal()" style="position:absolute;top:-12px;right:20px;background:none;border:none;font-size:22px;cursor:pointer;color:var(--text2)">✕</button>
     <div class="auth-logo">
       <div class="auth-logo-mark" title="証外マスター">証外</div>
-      <h1>証外マスター</h1>
+      <p class="auth-logo-title">証外マスター</p>
       <p class="auth-logo-fullname">証券外務員（一種・二種）対策サイト</p>
       <p>合格を科学する学習プラットフォーム</p>
     </div>
@@ -1500,8 +1440,6 @@ html.question-modes--no-past .past-chrome{display:none!important}
 
 <!-- APP -->
 <div id="app">
-  <!-- 常設h1：クローラーが常に読める唯一のh1。JS側で現在ページ名に動的更新 -->
-  <h1 id="doc-main-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">証外マスター｜証券外務員（一種・二種） 過去問・一問一答・用語解説で合格を目指す無料学習サイト</h1>
   <!-- TOP NAV -->
   <nav class="topnav">
     <div class="topnav-inner">
@@ -1637,7 +1575,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
           <li class="breadcrumb-item breadcrumb-current" aria-current="page">「証券外務員（一種・二種・特別会員）」の問題を解く</li>
         </ol>
       </nav>
-      <h2 class="page-title">「証券外務員（一種・二種・特別会員）」の問題を解く</h2>
+      <h1 class="page-title">証券外務員（一種・二種・特別会員）の問題を無料で解く</h1>
       <div class="page-sub">学習目的に合わせてモードを選んでください</div>
 
       <div class="mode-list-v2">
@@ -1986,7 +1924,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
     <!--INDEX_NOSCRIPT-->
     <noscript>
       <div style="max-width:860px;margin:40px auto;padding:0 20px;font-family:sans-serif;line-height:1.8">
-        <h1>証外マスター｜証券外務員（一種・二種） 無料学習プラットフォーム</h1>
+        <h2>証外マスター｜証券外務員（一種・二種） 無料学習プラットフォーム</h2>
         <p>証券外務員（一種・二種）の合格を目指す無料の学習プラットフォームです。本サービスをご利用いただくにはJavaScriptを有効にしてください。</p>
         <h2>主な機能</h2>
         <ul>
@@ -2012,7 +1950,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
   <footer class="site-footer" role="contentinfo">
       <div class="site-footer-scroll">
         <div class="site-footer-inner">
-          <a class="site-footer-brand" href="index.html" title="証外マスター（証券外務員（一種・二種・特別会員）対策）トップへ">
+          <a class="site-footer-brand" href="./" title="証外マスター（証券外務員（一種・二種・特別会員）対策）トップへ">
             <div class="topnav-logo-mark" aria-hidden="true"><span class="logo-mark-line">証外</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
           </a>
           <span class="site-footer-sep" aria-hidden="true"></span>
@@ -2020,7 +1958,7 @@ html.question-modes--no-past .past-chrome{display:none!important}
 
           <span class="site-footer-sep" aria-hidden="true"></span>
           <nav class="site-footer-legal" aria-label="サイト情報・ポリシー">
-            <a href="index.html">トップ</a>
+            <a href="./">トップ</a>
             <a href="about.html">このサイトについて</a>
             <a href="terms/index.html">用語解説</a>
             <a href="articles/index.html">試験ガイド</a>
@@ -2087,6 +2025,45 @@ function applyCsvImportedQuestions() {
 <script src="exam-site-data-past.js"></script>
 <script src="exam-site-data-ichimondou.js"></script>
 <script src="q/kakomon/kakomon-data.js"></script>
+<script>
+/* 実践演習・過去問形式の解説 HTML は別ファイル（exam-site-data-practice-exp.js / q/kakomon/kakomon-exp.js）。
+   表示の妨げにならないよう、ページ表示後の空き時間に読み込む。読み込み前に解説を開いた場合は短い解説を出し、読み込み後に差し替える。 */
+(function(){
+  var FILES=[
+    {global:'PRACTICE_EXP_HTML', src:'exam-site-data-practice-exp.js', ver:function(){return typeof PRACTICE_EXP_VERSION!=='undefined'?PRACTICE_EXP_VERSION:'';}},
+    {global:'KAKOMON_EXP_HTML', src:'q/kakomon/kakomon-exp.js', ver:function(){return typeof KAKOMON_EXP_VERSION!=='undefined'?KAKOMON_EXP_VERSION:'';}}
+  ];
+  var started=false, pending=0, waiters=[];
+  function allLoaded(){ return FILES.every(function(f){return !!window[f.global];}); }
+  function done(){ if(--pending>0) return; var w=waiters; waiters=[]; w.forEach(function(fn){ try{fn();}catch(e){} }); }
+  function load(){
+    if(started||allLoaded()) return;
+    started=true;
+    FILES.forEach(function(f){
+      if(window[f.global]) return;
+      pending++;
+      var s=document.createElement('script');
+      var v=f.ver();
+      s.src=f.src+(v?('?v='+v):'');
+      s.async=true;
+      s.onload=done;
+      s.onerror=function(){ started=false; done(); };
+      document.head.appendChild(s);
+    });
+  }
+  window.ensurePracticeExpLoaded=load;
+  window.practiceExpHtml=function(q){
+    if(!q) return '';
+    if(q.expHtml) return q.expHtml;
+    for(var i=0;i<FILES.length;i++){ var m=window[FILES[i].global]; if(m && m[q.id]) return m[q.id]; }
+    if(!allLoaded()) load();
+    return '';
+  };
+  window.whenPracticeExpLoaded=function(fn){ if(allLoaded()){fn();return;} waiters.push(fn); load(); };
+  function idle(){ (window.requestIdleCallback||function(f){setTimeout(f,1500);})(load,{timeout:4000}); }
+  if(document.readyState==='complete') idle(); else window.addEventListener('load',idle);
+})();
+</script>
 <script>
 
 // ===== GAMIFICATION ENGINE =====
@@ -4152,10 +4129,15 @@ function answerIchi(userAnswer) {
   badge.className = 'ichi-result-badge ' + (correct ? 'ok' : 'ng');
   badge.textContent = correct ? '✓ 正解' : '✗ 不正解';
   badge.textContent += '　（' + (q.correctAnswer ? '正解は○' : '正解は×') + '）';
-  if (q.expHtml) {
-    exp.innerHTML = '<div class="exp-v2">' + q.expHtml + '</div>';
+  const qExpHtml = practiceExpHtml(q);
+  if (qExpHtml) {
+    exp.innerHTML = '<div class="exp-v2">' + qExpHtml + '</div>';
   } else {
     exp.textContent = adaptExplanationForIchimondou(q.exp || '');
+    if (q.id) whenPracticeExpLoaded(function () {
+      const h = practiceExpHtml(q);
+      if (h && exp.isConnected) exp.innerHTML = '<div class="exp-v2">' + h + '</div>';
+    });
   }
   const resultBox = document.getElementById('ichi-result');
   resultBox.className = 'ichi-result show ' + (correct ? 'ok' : 'ng');
@@ -5329,7 +5311,8 @@ ${qMetaTierHtml(q)}
   const diagramHTML=q.diagram?buildDiagram(q.diagram):'';
   const kaisetsuHTML=(quizState.mode==='past'||!q.kaisetsu)?'':buildKaisetsu(q.kaisetsu,q);
   const isOrig=!!q.unit;
-  const expHTML=q.expHtml?`<div class="exp-v2">${q.expHtml}</div>`:(isOrig?buildRichExp(q.exp,q.opts,q.ans):`<div class="exp-text">${q.exp}</div>`);
+  const qExpHtml=practiceExpHtml(q);
+  const expHTML=qExpHtml?`<div class="exp-v2">${qExpHtml}</div>`:(isOrig?buildRichExp(q.exp,q.opts,q.ans):`<div class="exp-text">${q.exp}</div>`);
   const yearHistHTML=(quizState.mode!=='past'&&!isAnyOrigQuestion(q)&&q.year)?buildYearHistoryHTML(q):'';
   const feedbackLabel=correct
     ? `<div class="answer-feedback correct">正解</div>`
@@ -5433,7 +5416,8 @@ function pickOpt(i){
   const diagramHTML = q.diagram ? buildDiagram(q.diagram) : '';
   const kaisetsuHTML = (quizState.mode === 'past' || !q.kaisetsu) ? '' : buildKaisetsu(q.kaisetsu, q);
   const isOrig = !!q.unit;
-  const expHTML = q.expHtml ? `<div class="exp-v2">${q.expHtml}</div>` : (isOrig ? buildRichExp(q.exp, q.opts, q.ans) : `<div class="exp-text">${q.exp}</div>`);
+  const qExpHtml = practiceExpHtml(q);
+  const expHTML = qExpHtml ? `<div class="exp-v2">${qExpHtml}</div>` : (isOrig ? buildRichExp(q.exp, q.opts, q.ans) : `<div class="exp-text">${q.exp}</div>`);
   const yearHistHTML = (quizState.mode !== 'past' && !isAnyOrigQuestion(q) && q.year) ? buildYearHistoryHTML(q) : '';
   // Answer feedback text
   const feedbackLabel = correct
@@ -6092,7 +6076,9 @@ function handleDailyFirstVisit(){
   // quiz-startが既に表示中なら即反映、そうでなければgotoPage('quiz-start')時に拾う
   const quizStartActive=document.getElementById('page-quiz-start')?.classList.contains('active');
   if(quizStartActive) renderDailyStatus();
-  forceShowDailyFirstVisitLetter(u, letterId);
+  // 初めて訪れた人（検索から来た人・検索エンジンを含む）には全画面のポップアップを出さない。
+  // 1問以上解いたことがある人にだけ自動表示する（レターは記録・分析からいつでも読める）。
+  if(Object.keys(u.answers||{}).length>0) forceShowDailyFirstVisitLetter(u, letterId);
 }
 
 function getBadgeShareColors(badge){

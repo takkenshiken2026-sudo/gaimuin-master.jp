@@ -20,6 +20,16 @@ from tools.seo_utils import (  # noqa: E402
 )
 from tools.site_config import clean_origin  # noqa: E402
 from tools.sitemap_utils import SitemapEntry, iso_date, iso_from_mtime, write_sitemap  # noqa: E402
+from tools import content_lastmod as _clm  # noqa: E402
+
+SEED_FROM_GIT = False
+_SEEN_RELS: set[str] = set()
+
+
+def page_lastmod(rel: str) -> str | None:
+    """本文が実際に変わった日（data/sitemap_lastmod.json で管理）。ファイル更新時刻は使わない。"""
+    _SEEN_RELS.add(rel)
+    return _clm.content_lastmod(rel, seed_from_git=SEED_FROM_GIT) or iso_from_mtime(ROOT / rel)
 
 GUIDE_CSV = ROOT / "data" / "guide_articles.csv"
 GLOSSARY_CSV = ROOT / "data" / "glossary_terms.csv"
@@ -150,7 +160,7 @@ def add_file(
     path = ROOT / rel
     if not path.is_file():
         return
-    mod = csv_dates.get(rel) or lastmod or iso_from_mtime(path)
+    mod = csv_dates.get(rel) or lastmod or page_lastmod(rel)
     loc_rel = sitemap_loc_rel(rel)
     entries.append(SitemapEntry(loc=f"{base}/{loc_rel}", lastmod=mod))
 
@@ -160,7 +170,7 @@ def add_home(entries: list[SitemapEntry], base: str) -> None:
     path = ROOT / "index.html"
     if not path.is_file() or not should_include_rel("index.html"):
         return
-    entries.append(SitemapEntry(loc=f"{base}/", lastmod=iso_from_mtime(path)))
+    entries.append(SitemapEntry(loc=f"{base}/", lastmod=page_lastmod("index.html")))
 
 
 def collect_entries(base: str) -> list[SitemapEntry]:
@@ -213,9 +223,13 @@ def main() -> int:
 
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-url", default=clean_origin())
+    ap.add_argument("--seed-from-git", action="store_true", help="記録のないページの初期日付を最終コミット日にする")
     args = ap.parse_args()
+    global SEED_FROM_GIT
+    SEED_FROM_GIT = args.seed_from_git
     base = args.base_url.rstrip("/")
     entries = collect_entries(base)
+    _clm.save(keep=_SEEN_RELS)
     out = ROOT / "sitemap.xml"
     write_sitemap(entries, out)
     with_lastmod = sum(1 for e in entries if e.lastmod)

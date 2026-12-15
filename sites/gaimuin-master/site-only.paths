@@ -16,3 +16,26 @@ data/tokubetsu_scope.json
 # 特別会員二種向けの新しい問題・解説の下書き（非公開。ビルドには読み込まれない）と、その検証ツール
 data/tokubetsu_draft/questions.json
 tools/tokubetsu_draft.py
+# SEO改善（2026-12）: トップの構造化データ（雛形の FAQ・存在しない月額プラン・# 付きパンくずを削除）、
+# 見える h1 を1つに（隠し h1・ログイン画面の h1 を廃止）。テンプレ側にも同じ修正を入れるまでは上書きしないこと
+tools/apply_site_config.py
+tools/index_seo_head.py
+tools/build_index_faq_ldjson.py
+tools/index_spa_patch.py
+# SEO改善（2026-12）: 内部リンクを正規 URL の形にそろえる・サイトマップの lastmod を本文の変更日に
+tools/normalize_internal_links.py
+tools/content_lastmod.py
+data/sitemap_lastmod.json
+tools/build_sitemap.py
+# tools/build_all.py に「normalize_internal_links.py があれば実行」を build_sitemap.py の直前に追加している
+# SEO改善（2026-12）: 実践演習の各問ページのタイトル・見出しに論点名と要点を入れる
+tools/q_page_seo.py
+tools/build_practice_ichimon_pages.py
+# SEO改善（2026-12）: 記事本文の用語自動リンクを描画後の HTML に適用（表・箇条書き・太字も対象）、英字の用語は単語境界を要求（CBT の CB 誤リンク修正）
+tools/internal_links.py
+tools/seo_body_markup.py
+# SEO改善（2026-12: 表示速度）: 実践演習の解説 HTML を exam-site-data-practice-exp.js に分離（index.html が表示後に遅延読み込み）
+tools/csv_to_exam_site_past_js.py
+tools/prepare_public_site.sh
+tools/build_article_pages.py
+data/article_published_dates.json

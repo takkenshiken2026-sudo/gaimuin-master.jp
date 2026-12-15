@@ -410,23 +410,27 @@ def build_practice_question_html(
     question_catalog: list[dict],
 ) -> str:
     from tools.q_page_seo import (
-        question_h1,
+        practice_question_h1,
+        practice_question_title,
         question_meta_headline,
-        question_page_title,
     )
 
     practice_tags = page.get("tags") or []
-    heading = question_h1(
-        "practice",
+    # SEO（2026-12）: 番号だけでなく論点名・要点をタイトルと見出しに入れる
+    heading = practice_question_h1(
         qno=page["qno"],
         category=page["category"],
         tags=practice_tags,
+        stem=page.get("stem_plain") or "",
+        qtype=page.get("type") or "",
     )
-    title = question_page_title(
-        "practice",
+    title = practice_question_title(
         qno=page["qno"],
         category=page["category"],
         tags=practice_tags,
+        stem=page.get("stem_plain") or "",
+        summary=norm(row.get("explanation_summary")),
+        qtype=page.get("type") or "",
     )
     stem = page.get("stem_plain") or ""
     desc = question_meta_description(

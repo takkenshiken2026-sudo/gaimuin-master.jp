@@ -387,3 +387,90 @@ def practice_tier_guide_html(tier: dict | None, href) -> str:
         f'<a href="{app}">アプリで{html.escape(label)}の問題を解く</a>'
         "</p>"
     )
+
+
+# ---------------------------------------------------------------------------
+# 実践演習の各問ページ: タイトルに「論点名」と「要点（explanation_summary）」を入れる（サイト固有・SEO 2026-12）
+# 「第50問（金融商品取引法）」のような番号だけのタイトルは、論点で検索する受験者の検索語に一致しないため。
+# ---------------------------------------------------------------------------
+
+_PRACTICE_META_TAGS = frozenset(
+    {
+        "standard", "basic", "Phase1", "〇×", "五肢", "計算",
+        "一種", "二種", "特別会員一種", "特別会員二種",
+        "第一種外務員", "第二種外務員", "特別会員一種外務員", "特別会員二種外務員",
+        "基本", "定義", "制度", "取引", "売買", "業者", "発行", "契約", "投資", "損失", "損益",
+        "期間", "金利", "注文", "販売", "銀行", "受験", "業態", "業種", "監督", "登録", "代理", "媒介",
+    }
+)
+_PRACTICE_TAG_ALIAS = {
+    "デリバ": "デリバティブ",
+    "マネロン": "マネー・ローンダリング",
+    "コンプラ": "コンプライアンス",
+    "金サ法": "金融サービス提供法",
+    "金販法": "金融サービス提供法",
+    "犯収法": "犯罪収益移転防止法",
+    "インサイダー": "インサイダー取引",
+    "TOB": "公開買付け",
+    "5%ルール": "5％ルール",
+}
+_STEM_TOPIC_RE = re.compile(r"^(.{2,20}?)(?:に関する|についての|について)")
+
+
+def practice_topic(*, tags: list[str] | None, stem: str = "", qtype: str = "") -> str:
+    """実践演習1問の論点名（タイトル用）。五肢は問題文の「〇〇に関する」を優先、なければタグ。"""
+    s = (stem or "").strip()
+    if qtype != "marubatsu":
+        m = _STEM_TOPIC_RE.match(s)
+        cand = m.group(1) if m else ""
+        balanced = cand.count("「") == cand.count("」") and cand.count("（") == cand.count("）")
+        if cand and balanced and "、" not in cand and "。" not in cand:
+            return cand
+    for t in tags or []:
+        t = str(t).strip()
+        if not t or t in _PRACTICE_META_TAGS:
+            continue
+        return _PRACTICE_TAG_ALIAS.get(t, t)
+    return ""
+
+
+def _practice_short_exam(tags: list[str] | None, qno: int) -> str:
+    """「証券外務員（二種）」→「外務員二種」、「証券外務員（特別会員一種）」→「特別会員一種外務員」。"""
+    ex = practice_exam_name(tags=tags, qno=qno)
+    m = re.search(r"（(.+?)）", ex)
+    if not m:
+        return ex
+    tier = m.group(1)
+    if tier.startswith("特別会員"):
+        return f"{tier}外務員"
+    return f"外務員{tier}"
+
+
+def _practice_format_label(qtype: str) -> str:
+    return "〇×問題" if qtype == "marubatsu" else "五肢選択問題"
+
+
+def practice_question_title(
+    *,
+    qno: int,
+    category: str,
+    tags: list[str] | None,
+    stem: str,
+    summary: str,
+    qtype: str,
+) -> str:
+    """例: 預金は有価証券ではない｜有価証券の〇×問題（外務員二種 第1問）｜証外マスター"""
+    topic = practice_topic(tags=tags, stem=stem, qtype=qtype) or category
+    point = (summary or "").strip().rstrip("。")
+    short = _practice_short_exam(tags, qno)
+    fmt = _practice_format_label(qtype)
+    if point and len(point) <= 36:
+        return f"{point}｜{topic}の{fmt}（{short} 第{qno}問）｜{brand_name()}"
+    return f"{topic}の{fmt}｜{short} 実践演習 第{qno}問（{category}）｜{brand_name()}"
+
+
+def practice_question_h1(*, qno: int, category: str, tags: list[str] | None, stem: str, qtype: str) -> str:
+    """例: 有価証券の〇×問題｜証券外務員（二種） 実践演習 第1問（解答を明かさない見出し）"""
+    topic = practice_topic(tags=tags, stem=stem, qtype=qtype) or category
+    ex = practice_exam_name(tags=tags, qno=qno)
+    return f"{topic}の{_practice_format_label(qtype)}｜{ex} 実践演習 第{qno}問"

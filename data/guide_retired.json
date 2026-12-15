@@ -1,4 +1,9 @@
 {
-  "updated": "2026-06-19",
-  "redirects": {}
+  "updated": "2026-12-15",
+  "redirects": {
+    "pass-rate-how-to-read": "pass-rate",
+    "first-time-exam-guide": "self-study-start",
+    "glossary-how-to": "glossary-study-method",
+    "past-questions-wrong-reasons": "mistake-notebook"
+  }
 }
