@@ -106,7 +106,7 @@ def index_noscript_inner() -> str:
     )
     return f"""    <noscript>
       <div style="max-width:860px;margin:40px auto;padding:0 20px;font-family:sans-serif;line-height:1.8">
-        <h1>{bn}｜{en} 無料学習プラットフォーム</h1>
+        <h2>{bn}｜{en} 無料学習プラットフォーム</h2>
         <p>{en}の合格を目指す無料の学習プラットフォームです。本サービスをご利用いただくにはJavaScriptを有効にしてください。</p>
         <h2>主な機能</h2>
         <ul>

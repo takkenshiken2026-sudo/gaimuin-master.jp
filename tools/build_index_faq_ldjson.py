@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from tools.site_config import brand_name, exam_name  # noqa: E402
+from tools.site_config import brand_name, exam_name, past_enabled  # noqa: E402
 
 CSV_PATH = ROOT / "data" / "past_questions.csv"
 FAQ_SCRIPT_RE = re.compile(
@@ -149,6 +149,10 @@ def inject_index_faq_ldjson(text: str) -> str:
     """FAQPage JSON-LD を site CSV から差し替え（Sample試験テンプレ除去）。"""
     if not FAQ_SCRIPT_RE.search(text):
         return text
+    if not past_enabled():
+        # 過去問を非表示にしているサイトでは、past_questions.csv は公開データではない
+        # （雛形の見本行が残っていることがある）。トップに載せない。
+        return FAQ_SCRIPT_RE.sub("", text, count=1)
     rows = load_rows()
     picked = pick_questions(rows)
     if not picked:

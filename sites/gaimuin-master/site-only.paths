@@ -16,3 +16,9 @@ data/tokubetsu_scope.json
 # 特別会員二種向けの新しい問題・解説の下書き（非公開。ビルドには読み込まれない）と、その検証ツール
 data/tokubetsu_draft/questions.json
 tools/tokubetsu_draft.py
+# SEO改善（2026-12）: トップの構造化データ（雛形の FAQ・存在しない月額プラン・# 付きパンくずを削除）、
+# 見える h1 を1つに（隠し h1・ログイン画面の h1 を廃止）。テンプレ側にも同じ修正を入れるまでは上書きしないこと
+tools/apply_site_config.py
+tools/index_seo_head.py
+tools/build_index_faq_ldjson.py
+tools/index_spa_patch.py

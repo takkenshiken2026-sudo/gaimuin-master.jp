@@ -106,7 +106,7 @@ _MANKAN_OFFICIAL_LINK_RE = re.compile(
 )
 _AUTH_LOGO_BLOCK_RE = re.compile(
     r'<div class="auth-logo-mark" title="[^"]*">[^<]+</div>\s*'
-    r"<h1>[^<]+</h1>\s*"
+    r"(?:<h1>[^<]+</h1>|<p class=\"auth-logo-title\">[^<]+</p>)\s*"
     r'<p class="auth-logo-fullname">[^<]+</p>',
     re.I,
 )
@@ -140,8 +140,12 @@ def apply_ga4_measurement_ids(text: str) -> str:
 
 
 def fix_quiz_start_page_titles(text: str) -> str:
-    """トップ（quiz-start）の見出し・パンくずを「試験名」の問題を解くに統一。"""
+    """トップ（quiz-start）の見出し・パンくずを「試験名」の問題を解くに統一。
+
+    トップの見出しはページ唯一の h1（見えない h1 は置かない）。
+    """
     title = html.escape(f"「{exam_name()}」の問題を解く")
+    h1_text = html.escape(f"{exam_name_seo()}の問題を無料で解く")
     for old in (
         '<li class="breadcrumb-item breadcrumb-current" aria-current="page">問題を解く</li>',
         '<li class="breadcrumb-item breadcrumb-current" aria-current="page">「◯◯試験（プレースホルダー）」の問題を解く</li>',
@@ -150,11 +154,16 @@ def fix_quiz_start_page_titles(text: str) -> str:
             old,
             f'<li class="breadcrumb-item breadcrumb-current" aria-current="page">{title}</li>',
         )
-    for old in (
-        '<h2 class="page-title">問題を解く</h2>',
-        '<h2 class="page-title">「◯◯試験（プレースホルダー）」の問題を解く</h2>',
-    ):
-        text = text.replace(old, f'<h2 class="page-title">{title}</h2>')
+    text = re.sub(
+        r'(<div class="page active" id="page-quiz-start">[\s\S]*?)<h[12] class="page-title">[^<]*</h[12]>',
+        lambda m: f'{m.group(1)}<h1 class="page-title">{h1_text}</h1>',
+        text,
+        count=1,
+    )
+    # 旧版の「見えない h1」（クローラー向けに隠した見出し）は隠しテキスト扱いの恐れがあるため除去
+    text = re.sub(r'\s*<!-- 常設h1：[^\n]*-->\n\s*<h1 id="doc-main-h1"[^>]*>[^<]*</h1>', "", text, count=1)
+    text = re.sub(r'\s*<h1 id="doc-main-h1"[^>]*>[^<]*</h1>', "", text, count=1)
+    text = text.replace(".auth-logo h1{", ".auth-logo .auth-logo-title{")
     return text
 
 
@@ -573,7 +582,7 @@ def update_index_auth_modal(text: str) -> str:
     en = html.escape(exam_name())
     replacement = (
         f'<div class="auth-logo-mark" title="{bn}">{mark}</div>\n'
-        f"      <h1>{bn}</h1>\n"
+        f'      <p class="auth-logo-title">{bn}</p>\n'
         f'      <p class="auth-logo-fullname">{en}対策サイト</p>'
     )
     return _AUTH_LOGO_BLOCK_RE.sub(replacement, text, count=1)
