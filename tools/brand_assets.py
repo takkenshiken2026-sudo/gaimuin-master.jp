@@ -13,6 +13,7 @@ from tools.site_config import (
     brand_name,
     clean_origin,
     exam_name,
+    exam_name_seo,
     public_url,
     resolve_site_root,
     theme,
@@ -203,7 +204,8 @@ def render_og_image():
     w, h = OG_WIDTH, OG_HEIGHT
     top, bottom = brand_logo_lines()
     name = brand_name()
-    exam = exam_name()
+    # 共有画像は対象区分をすべて出す（例：証券外務員（一種・二種・特別会員））
+    exam = exam_name_seo() or exam_name()
     tagline = "過去問・演習・用語解説"
     bg = theme_page_bg()
     ink = theme_ink()
@@ -367,8 +369,13 @@ def favicons_head_markup(rel_path: Path, *, site_root: Path | None = None) -> st
 def social_image_meta_tags(*, site_root: Path | None = None) -> str:
     if not assets_ready(site_root):
         return ""
-    og_img = html.escape(public_url(f"{BRAND_DIR}/og-image.png"))
-    alt = html.escape(f"{brand_name()}｜{exam_name()}")
+    # SNS（X など）は画像 URL 単位でキャッシュするため、画像の中身から版番号を付ける
+    import hashlib
+
+    og_path = brand_assets_root(site_root) / "og-image.png"
+    ver = hashlib.sha256(og_path.read_bytes()).hexdigest()[:10]
+    og_img = html.escape(public_url(f"{BRAND_DIR}/og-image.png") + f"?v={ver}")
+    alt = html.escape(f"{brand_name()}｜{exam_name_seo() or exam_name()}")
     return f"""<meta property="og:image" content="{og_img}">
 <meta property="og:image:secure_url" content="{og_img}">
 <meta property="og:image:width" content="1200">
