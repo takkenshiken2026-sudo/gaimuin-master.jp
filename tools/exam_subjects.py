@@ -435,10 +435,10 @@ def validate(
 
 
 def _validate_tier_grouping(tiers: list[dict]) -> list[str]:
-    """parent を持つ区分（特別会員二種 → 二種）が、フッターの区分リンクで親とまとまっているか。
+    """フッターの区分リンク（二種・一種・特別会員二種・特別会員一種）が 1 つの枠にまとまっているか。
 
     フッターは tools/html_footer.py（テンプレ同期で上書きされるファイル）が作る。
-    同期で古い版に戻ると、特別会員二種が独立したリンクに戻ってしまうので、ビルドで止める。
+    同期で古い版に戻ると、区分リンクが複数の枠に分かれてしまうので、ビルドで止める。
     """
     ids = {str(t.get("id") or "") for t in tiers}
     if not any(str(t.get("parent") or "") in ids for t in tiers if t.get("parent")):
@@ -448,9 +448,9 @@ def _validate_tier_grouping(tiers: list[dict]) -> list[str]:
     from tools.html_footer import q_practice_tier_footer_nav_html
 
     nav = q_practice_tier_footer_nav_html(Path("index.html"), current_tier_id=None)
-    if "site-footer-tier-group" not in nav:
+    if nav.count("site-footer-tier-group") != 1:
         return [
-            "tools/html_footer.py: フッターの区分リンクで、特別会員二種が二種とまとまっていません"
+            "tools/html_footer.py: フッターの区分リンクが1つの枠にまとまっていません"
             "（テンプレ同期で html_footer.py が古い版に戻った可能性があります。"
             "q_practice_tier_footer_nav_html の parent 対応を入れ直してください）"
         ]
