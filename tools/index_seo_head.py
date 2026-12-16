@@ -197,7 +197,7 @@ def index_seo_head_inner() -> str:
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{html.escape(og_title)}">
 <meta name="twitter:description" content="{html.escape(desc_short)}">
-<meta name="twitter:image:alt" content="{html.escape(og_title)}">
+<!-- twitter:image / twitter:image:alt は brand_assets（共有画像と同じ場所）で 1 つだけ出す -->
 
 <!-- Schema.org 構造化データ -->
 <script type="application/ld+json">
