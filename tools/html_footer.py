@@ -653,56 +653,30 @@ def q_practice_tier_footer_nav_html(
 ) -> str:
     """practiceTiers があるサイトの試験種別切替（site-footer 内に表示）。
 
-    parent を持つ区分（例：特別会員二種 → 二種）は独立させず、親の区分と1つの枠にまとめる
-    （例：[二種｜特別会員] [一種]）。子の表示名は variantShort（無ければ shortLabel）。
+    全区分を 1 つの枠にまとめる（例：[二種｜一種｜特別会員二種｜特別会員一種]）。
+    1 つの枠に並べるので、parent を持つ区分も「特別会員」だけでなく shortLabel（区分名まで）で出す。
     """
     tiers = practice_tiers()
     if len(tiers) < 2:
         return ""
-    ids = {str(t.get("id") or "").strip() for t in tiers}
-    children: dict[str, list[dict]] = {}
-    for tier in tiers:
-        parent = str(tier.get("parent") or "").strip()
-        if parent and parent in ids:
-            children.setdefault(parent, []).append(tier)
-    lis: list[str] = []
+    inner: list[str] = []
     for tier in tiers:
         tid = str(tier.get("id") or "").strip()
         if not tid:
             continue
-        parent = str(tier.get("parent") or "").strip()
-        if parent and parent in ids:
-            continue  # 親の枠の中に出す
         label = str(tier.get("shortLabel") or tier.get("tag") or tier.get("label") or tid).strip()
-        kids = children.get(tid) or []
-        if not kids:
-            lis.append(f"<li>{_tier_footer_item(rel_path, tid, label, current_tier_id)}</li>")
-            continue
-        inner = [_tier_footer_item(rel_path, tid, label, current_tier_id, "border:0;border-radius:0")]
-        for kid in kids:
-            kid_id = str(kid.get("id") or "").strip()
-            kid_label = str(
-                kid.get("variantShort") or kid.get("shortLabel") or kid.get("tag") or kid_id
-            ).strip()
-            inner.append(
-                _tier_footer_item(
-                    rel_path,
-                    kid_id,
-                    kid_label,
-                    current_tier_id,
-                    "border:0;border-left:1px solid var(--border2);border-radius:0",
-                )
-            )
-        lis.append(
-            '<li class="site-footer-tier-group" style="display:inline-flex;align-items:stretch;'
-            'border:1px solid var(--border2);border-radius:999px;overflow:hidden;background:#fff">'
-            f'{"".join(inner)}</li>'
-        )
-    if not lis:
+        style = "border:0;border-radius:0"
+        if inner:
+            style += ";border-left:1px solid var(--border2)"
+        inner.append(_tier_footer_item(rel_path, tid, label, current_tier_id, style))
+    if not inner:
         return ""
     return (
         '<nav class="site-footer-tier-nav" aria-label="試験種別">'
-        f'<ul class="site-footer-tier-list">{"".join(lis)}</ul></nav>'
+        '<ul class="site-footer-tier-list">'
+        '<li class="site-footer-tier-group" style="display:inline-flex;align-items:stretch;'
+        'border:1px solid var(--border2);border-radius:999px;overflow:hidden;background:#fff">'
+        f'{"".join(inner)}</li></ul></nav>'
     )
 
 
