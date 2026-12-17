@@ -52,7 +52,7 @@
 | `priceLabel` | ○ | 例: `¥590`（タグ・メタに表示） |
 | `scoreMeta` | 推奨 | 結果 CTA のサブ行（例: `PDF・3回` / `35問×2`） |
 | `scoreLead` | 推奨 | 結果 CTA リード文の `<strong>` 内（例: `本番同形式の35問`） |
-| `footnote` | ○ | 05番下・CTA 下の注記（価格・別商品である旨） |
+| `footnote` | 任意 | 05番下・CTA 下の注記（価格・別商品である旨）。空欄・未設定なら表示しない（gaimuin-master は 2026-12 に削除） |
 
 `site-config.js` は `python3 tools/site_config.py`（または `build_all` 内）で JSON から再生成する。
 
