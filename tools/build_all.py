@@ -68,6 +68,8 @@ def main() -> int:
     # サイト固有: 過去問形式（data/kakomon/ がある場合のみ。q/kakomon/ を生成）
     if (ROOT / "tools" / "kakomon.py").is_file() and (ROOT / "data" / "kakomon").is_dir():
         run([py, "tools/kakomon.py"])
+    # 試験ガイド記事のサムネイル（無い記事だけ作る。日本語フォントが無ければ省いて共通画像を使う）
+    run([py, "tools/article_thumbnails.py"])
     run([py, "tools/build_article_pages.py"])
     run([py, "tools/build_guide_retire_redirects.py"])
     maybe_run_exam_schedule_page(py)

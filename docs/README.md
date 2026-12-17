@@ -40,7 +40,7 @@
 8d. [.cursor/rules/seo-editorial-rollout.mdc](../.cursor/rules/seo-editorial-rollout.mdc) … 上記の Cursor 向け要約
 9. [.cursor/rules/affiliate-article.mdc](../.cursor/rules/affiliate-article.mdc) … アフィリエイト記事・ブリーフ編集時
 9b. [.cursor/rules/affiliate-banner.mdc](../.cursor/rules/affiliate-banner.mdc) … アフィリエイト用バナー（一覧カード・記事内サムネ・画像）
-9c. [article-thumbnails.md](./article-thumbnails.md) … 試験ガイド記事のサムネイル（共有画像・一覧カード画像）の生成と差し替え
+9c. [article-thumbnails.md](./article-thumbnails.md) … 試験ガイド記事のサムネイル（共有画像・一覧カード画像）。新しい記事はビルド時に自動生成
 10. [.cursor/rules/exam-site-shell-template.mdc](../.cursor/rules/exam-site-shell-template.mdc) … テンプレ全体の必須事項（常時適用）
 
 ## ルールの優先順位（矛盾したとき）

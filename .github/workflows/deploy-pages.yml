@@ -30,6 +30,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      # 試験ガイド記事のサムネイルを作るための日本語フォント（tools/article_thumbnails.py）
+      - name: Install Japanese fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk
+
       - name: Build, validate, and bundle public_site
         run: python3 tools/build_all.py
 
