@@ -366,31 +366,50 @@ def favicons_head_markup(rel_path: Path, *, site_root: Path | None = None) -> st
 <meta name="theme-color" content="{theme_color}">"""
 
 
-def social_image_meta_tags(*, site_root: Path | None = None) -> str:
-    if not assets_ready(site_root):
-        return ""
-    # SNS（X など）は画像 URL 単位でキャッシュするため、画像の中身から版番号を付ける
+def versioned_public_url(site_rel: str, *, site_root: Path | None = None) -> str:
+    """SNS（X など）は画像 URL 単位でキャッシュするため、画像の中身から版番号を付けた公開 URL。"""
     import hashlib
 
-    og_path = brand_assets_root(site_root) / "og-image.png"
-    ver = hashlib.sha256(og_path.read_bytes()).hexdigest()[:10]
-    og_img = html.escape(public_url(f"{BRAND_DIR}/og-image.png") + f"?v={ver}")
-    alt = html.escape(f"{brand_name()}｜{exam_name_seo() or exam_name()}")
+    root = (site_root or resolve_site_root()).resolve()
+    ver = hashlib.sha256((root / site_rel).read_bytes()).hexdigest()[:10]
+    return public_url(site_rel) + f"?v={ver}"
+
+
+def social_image_meta_tags(*, site_root: Path | None = None, page_image: dict[str, str] | None = None) -> str:
+    """og:image / twitter:image。page_image（url, alt, type, width, height）があればそれを使う。"""
+    if not assets_ready(site_root):
+        return ""
+    if page_image:
+        og_img = html.escape(page_image["url"])
+        alt = html.escape(page_image.get("alt") or f"{brand_name()}｜{exam_name_seo() or exam_name()}")
+        img_type = html.escape(page_image.get("type") or "image/jpeg")
+        width = html.escape(str(page_image.get("width") or OG_WIDTH))
+        height = html.escape(str(page_image.get("height") or OG_HEIGHT))
+    else:
+        og_img = html.escape(versioned_public_url(f"{BRAND_DIR}/og-image.png", site_root=site_root))
+        alt = html.escape(f"{brand_name()}｜{exam_name_seo() or exam_name()}")
+        img_type, width, height = "image/png", str(OG_WIDTH), str(OG_HEIGHT)
     return f"""<meta property="og:image" content="{og_img}">
 <meta property="og:image:secure_url" content="{og_img}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="{width}">
+<meta property="og:image:height" content="{height}">
+<meta property="og:image:type" content="{img_type}">
 <meta name="twitter:image" content="{og_img}">
 <meta name="twitter:image:alt" content="{alt}">"""
 
 
-def brand_head_markup(rel_path: Path, *, site_root: Path | None = None, include_social_image: bool = True) -> str:
+def brand_head_markup(
+    rel_path: Path,
+    *,
+    site_root: Path | None = None,
+    include_social_image: bool = True,
+    page_image: dict[str, str] | None = None,
+) -> str:
     block = favicons_head_markup(rel_path, site_root=site_root)
     if not block:
         return ""
     if include_social_image:
-        social = social_image_meta_tags(site_root=site_root)
+        social = social_image_meta_tags(site_root=site_root, page_image=page_image)
         if social:
             block += "\n" + social
     return block
@@ -414,8 +433,32 @@ _ORPHAN_SOCIAL_AFTER_INDEX_SEO = re.compile(
 )
 
 
+def _existing_page_image(html_text: str) -> dict[str, str] | None:
+    """記事ごとのサムネイル（images/thumbnails/）が入っていれば、共通画像で上書きしないよう読み取る。"""
+    m = re.search(r'<meta property="og:image" content="([^"]*/images/thumbnails/[^"]*)">', html_text)
+    if not m:
+        return None
+
+    def meta(pattern: str) -> str:
+        found = re.search(pattern, html_text)
+        return html.unescape(found.group(1)) if found else ""
+
+    return {
+        "url": html.unescape(m.group(1)),
+        "alt": meta(r'<meta name="twitter:image:alt" content="([^"]*)">'),
+        "type": meta(r'<meta property="og:image:type" content="([^"]*)">'),
+        "width": meta(r'<meta property="og:image:width" content="([^"]*)">'),
+        "height": meta(r'<meta property="og:image:height" content="([^"]*)">'),
+    }
+
+
 def inject_brand_head(html_text: str, rel_path: Path, *, site_root: Path | None = None) -> str:
-    block = brand_head_markup(rel_path, site_root=site_root, include_social_image=True)
+    block = brand_head_markup(
+        rel_path,
+        site_root=site_root,
+        include_social_image=True,
+        page_image=_existing_page_image(html_text),
+    )
     if not block:
         return html_text
     if MARKER in html_text:
