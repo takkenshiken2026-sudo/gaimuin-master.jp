@@ -322,7 +322,6 @@ window.SITE_CONFIG = {
     "priceLabel": "¥980",
     "scoreMeta": "PDF・3回",
     "scoreLead": "本番形式の模擬試験",
-    "footnote": "※ note で販売する有料コンテンツ（¥980）です。サイト内の無料演習とは別商品です。",
     "tiers": {
       "tier2": {
         "url": "https://note.com/shikaku_master/n/n233b2b2e8fc5",
@@ -342,8 +341,7 @@ window.SITE_CONFIG = {
         "modePurpose": "本番に近い形式で合格点に届くか確かめたい",
         "priceLabel": "¥780",
         "scoreMeta": "26問×3回",
-        "scoreLead": "本番に近い26問・70分の模擬試験",
-        "footnote": "※ note で販売する有料コンテンツ（¥780）です。サイト内の無料演習とは別商品です。"
+        "scoreLead": "本番に近い26問・70分の模擬試験"
       },
       "tier1s": {
         "url": "https://note.com/shikaku_master/n/n0d0590295432",
@@ -351,8 +349,7 @@ window.SITE_CONFIG = {
         "modePurpose": "本番に近い形式で合格点に届くか確かめたい",
         "priceLabel": "¥780",
         "scoreMeta": "45問×3回",
-        "scoreLead": "本番に近い45問・100分の模擬試験",
-        "footnote": "※ note で販売する有料コンテンツ（¥780）です。サイト内の無料演習とは別商品です。"
+        "scoreLead": "本番に近い45問・100分の模擬試験"
       }
     }
   }
