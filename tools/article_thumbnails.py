@@ -43,9 +43,9 @@ POOL_CSV = ROOT / "data" / "article_thumbnail_photo_pool.csv"
 MAP_FIELDS = ["slug", "photo", "kicker", "main", "sub"]
 
 OG_W, OG_H = 1200, 630
-PHOTO_X = 600  # ここから右が写真（左は文字を置く紺の帯）
-TEXT_X = 64
-TEXT_W = PHOTO_X - TEXT_X - 20  # 文字は写真にかけない
+PHOTO_X = 300  # 写真はここから右端まで（人物が暗い部分に入らないよう少し右に寄せる）
+TEXT_X = 70
+TEXT_W = 540  # 文字は暗い部分（左およそ半分）に収める
 CARD_W, CARD_H = 640, 336
 DEFAULT_KICKER = "証券外務員試験"
 
@@ -298,38 +298,63 @@ def _cover(photo, w: int, h: int, focus_x: float = 0.5, focus_y: float = 0.5):
     return img.crop((left, top, left + w, top + h))
 
 
+def _smooth(t: float) -> float:
+    t = min(1.0, max(0.0, t))
+    return t * t * (3 - 2 * t)
+
+
 def render(row: dict[str, str], *, genre: str):
+    """写真を全面に敷き、左側を暗くして白文字を置く（デザイン B）。"""
     from PIL import Image, ImageDraw
 
     from tools.brand_assets import _draw_logo_mark, theme_ink
+
     from tools.site_config import brand_logo_lines, brand_name
 
     navy = _hex(theme_ink())
+    shade = (10, 24, 52)  # 写真に重ねる暗い紺
     w, h = OG_W, OG_H
-    photo_x = PHOTO_X
-    fade_w = 130  # 写真の左端を紺になじませる幅
+    white = (255, 255, 255)
+    soft = (225, 232, 244)
+    accent = (255, 214, 102)  # 小見出し（試験名）の黄色
 
-    img = Image.new("RGB", (w, h), navy)
+    from PIL import ImageFilter
 
-    # 右側: 写真
     photo = Image.open(PHOTO_DIR / row["photo"]).convert("RGB")
     fx = float(row.get("focus_x") or 0.5)
     fy = float(row.get("focus_y") or 0.5)
-    img.paste(_cover(photo, w - photo_x, h, fx, fy), (photo_x, 0))
+    # 下地: 同じ写真を全面にぼかして敷く（左の空き部分と写真の境目を目立たせないため）
+    img = _cover(photo, w, h, fx, fy).filter(ImageFilter.GaussianBlur(24))
+    # 写真本体は右に寄せて置き、左端はぼかしの下地になじませる
+    sharp = _cover(photo, w - PHOTO_X, h, fx, fy)
+    feather = 160
+    mask = Image.new("L", sharp.size, 255)
+    mdraw = ImageDraw.Draw(mask)
+    for x in range(feather):
+        mdraw.line([(x, 0), (x, h)], fill=round(255 * _smooth(x / feather)))
+    img.paste(sharp, (PHOTO_X, 0), mask)
 
-    # 境目: 紺 → 透明 のグラデーション
-    grad = Image.new("RGBA", (fade_w, h))
-    gdraw = ImageDraw.Draw(grad)
-    for i in range(fade_w):
-        a = round(255 * (1 - i / (fade_w - 1)) ** 1.6)
-        gdraw.line([(i, 0), (i, h)], fill=(*navy, a))
-    img.paste(grad, (photo_x, 0), grad)
+    # 左から暗いグラデーション: 文字の範囲はしっかり暗く、右へ向かって写真を見せる
+    overlay = Image.new("RGBA", (w, h))
+    odraw = ImageDraw.Draw(overlay)
+    full_until, clear_from = 0.46 * w, 0.74 * w
+    for x in range(w):
+        t = (x - full_until) / (clear_from - full_until)
+        a = round(238 - (238 - 28) * _smooth(t))
+        odraw.line([(x, 0), (x, h)], fill=(*shade, a))
+    img = Image.alpha_composite(img.convert("RGBA"), overlay)
 
-    draw = ImageDraw.Draw(img)
-    x0 = TEXT_X
-    text_w = TEXT_W
-    white = (255, 255, 255)
-    soft = (205, 217, 238)
+    # 文字は影つきで描く（明るい写真の上でも読めるように）
+    text_layer = Image.new("RGBA", (w, h))
+    shadow_layer = Image.new("RGBA", (w, h))
+    draw = ImageDraw.Draw(text_layer)
+    sdraw = ImageDraw.Draw(shadow_layer)
+
+    def text(xy, value, *, fill, font, anchor=None):
+        sdraw.text((xy[0] + 2, xy[1] + 3), value, fill=(0, 0, 0, 150), font=font, anchor=anchor)
+        draw.text(xy, value, fill=fill, font=font, anchor=anchor)
+
+    x0, text_w = TEXT_X, TEXT_W
 
     # 上: 分類ラベル（白枠）
     chip_font = _font(24, bold=True)
@@ -337,11 +362,11 @@ def render(row: dict[str, str], *, genre: str):
     chip_w = round(draw.textlength(genre, font=chip_font)) + chip_pad_x * 2
     chip_y = 56
     draw.rounded_rectangle([x0, chip_y, x0 + chip_w, chip_y + chip_h], radius=8, outline=white, width=2)
-    draw.text((x0 + chip_pad_x, chip_y + chip_h / 2), genre, fill=white, font=chip_font, anchor="lm")
+    text((x0 + chip_pad_x, chip_y + chip_h / 2), genre, fill=white, font=chip_font, anchor="lm")
 
     # 中央: 試験名 → 見出し → 補足
     kicker = (row.get("kicker") or "").strip() or DEFAULT_KICKER
-    kicker_font = _font(30, bold=True)
+    kicker_font = _font(32, bold=True)
     # 改行位置「|」の指定が無い見出しは、語の途中で折り返さないよう文字を小さくしてでも1行に収める
     main_text = row["main"]
     main_font, main_size, main_lines = _fit_lines(
@@ -350,33 +375,33 @@ def render(row: dict[str, str], *, genre: str):
     sub_font, sub_size, sub_lines = _fit_lines(
         draw, row.get("sub") or "", text_w, range(30, 21, -1), 2, bold=False, prefer_fewer=True
     )
-
-    main_lh = round(main_size * 1.28)
+    main_lh = round(main_size * 1.25)
     sub_lh = round(sub_size * 1.5)
-    gap_kicker, gap_bar, gap_sub = 18, 30, 22
-    bar_h = 6
-    block_h = 30 + gap_kicker + main_lh * len(main_lines) + gap_bar - 12 + bar_h + gap_sub + sub_lh * len(sub_lines)
-    area_top, area_bottom = chip_y + chip_h + 24, h - 120
+    gap_kicker, gap_sub = 16, 24
+    block_h = 34 + gap_kicker + main_lh * len(main_lines) + gap_sub + sub_lh * len(sub_lines)
+    area_top, area_bottom = chip_y + chip_h + 20, h - 124
     y = area_top + max(0, (area_bottom - area_top - block_h) // 2)
 
-    draw.text((x0, y), kicker, fill=soft, font=kicker_font)
-    y += 30 + gap_kicker
+    text((x0, y), kicker, fill=accent, font=kicker_font)
+    y += 34 + gap_kicker
     for line in main_lines:
-        draw.text((x0, y), line, fill=white, font=main_font)
+        text((x0, y), line, fill=white, font=main_font)
         y += main_lh
-    y += gap_bar - 12
-    draw.rectangle([x0, y, x0 + 72, y + bar_h], fill=white)
-    y += bar_h + gap_sub
+    y += gap_sub
     for line in sub_lines:
-        draw.text((x0, y), line, fill=soft, font=sub_font)
+        text((x0, y), line, fill=soft, font=sub_font)
         y += sub_lh
 
+    img = Image.alpha_composite(img, shadow_layer.filter(ImageFilter.GaussianBlur(3)))
+    img = Image.alpha_composite(img, text_layer).convert("RGB")
+
     # 下: サイト名
+    draw = ImageDraw.Draw(img)
     top, bottom = brand_logo_lines()
-    mark = 56
-    my = h - 56 - mark
+    mark = 52
+    my = h - 54 - mark
     _draw_logo_mark(draw, x=x0, y=my, width=mark, height=mark, top=top, bottom=bottom, bg="#ffffff", fg=theme_ink(), radius=8)
-    draw.text((x0 + mark + 16, my + mark / 2), brand_name(), fill=white, font=_font(28, bold=True), anchor="lm")
+    draw.text((x0 + mark + 14, my + mark / 2), brand_name(), fill=white, font=_font(27, bold=True), anchor="lm")
     return img
 
 
