@@ -64,7 +64,7 @@ def seo_editorial_article_class(*, extra: str = "") -> str:
     return base
 
 
-def seo_brand_asset_tags(rel_path: Path) -> str:
+def seo_brand_asset_tags(rel_path: Path, *, page_image: dict[str, str] | None = None) -> str:
     from tools.brand_assets import brand_head_markup
 
-    return brand_head_markup(rel_path)
+    return brand_head_markup(rel_path, page_image=page_image)

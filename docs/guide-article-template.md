@@ -139,4 +139,5 @@ python3 tools/build_all.py
 | `data/guide_articles.csv` | 本番データ |
 | `data/templates/guide_article_row.template.csv` | コピー用1行 |
 | `tools/scaffold_guide_article.py` | 雛形生成 |
+| `tools/article_thumbnails.py` | 記事サムネイル生成（[article-thumbnails.md](./article-thumbnails.md)） |
 | `tools/build_article_pages.py` | HTML 生成 |

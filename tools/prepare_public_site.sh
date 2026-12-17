@@ -75,6 +75,11 @@ if [[ -d "$ROOT/images/affiliate" ]]; then
   mkdir -p "$OUT/images"
   cp -R "$ROOT/images/affiliate" "$OUT/images/"
 fi
+# 試験ガイド記事のサムネイル（tools/article_thumbnails.py で生成）。元写真 images/images-web/ は公開しない。
+if [[ -d "$ROOT/images/thumbnails" ]]; then
+  mkdir -p "$OUT/images"
+  cp -R "$ROOT/images/thumbnails" "$OUT/images/"
+fi
 if [[ -f "$ROOT/favicon.ico" ]]; then
   cp "$ROOT/favicon.ico" "$OUT/favicon.ico"
 fi

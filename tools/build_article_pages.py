@@ -26,6 +26,7 @@ from tools.html_footer import (  # noqa: E402
     site_page_wrap_open,
 )
 from tools.guide_index_picks_ui import build_guide_index_picks_html  # noqa: E402
+from tools.article_thumbnails import CARD_H, CARD_W, OG_H, OG_W, card_rel, has_thumbnail, og_rel  # noqa: E402
 from tools.seo_utils import content_date_from_row, json_ld_date_modified, meta_updated_html  # noqa: E402
 from tools.site_config import (  # noqa: E402
     CONFIG,
@@ -49,7 +50,7 @@ from tools.seo_editorial_chrome import (  # noqa: E402
 ARTICLES_CSV = ROOT / "data" / "guide_articles.csv"
 ARTICLES_DIR = ROOT / "articles"
 GEN_MARKER = ".generated-by-exam-site"
-GUIDE_PAGES_CSS_VER = "20261215-hub-mock"
+GUIDE_PAGES_CSS_VER = "20261217-thumbs"
 
 
 
@@ -960,6 +961,18 @@ def build_article_html(
     site_root_url = public_url("")
     index_url = public_url("articles/index.html")
     og_image_url = public_url("assets/brand/og-image.png")
+    page_image: dict[str, str] | None = None
+    if has_thumbnail(slug):
+        from tools.brand_assets import versioned_public_url
+
+        og_image_url = public_url(og_rel(slug))
+        page_image = {
+            "url": versioned_public_url(og_rel(slug), site_root=ROOT),
+            "alt": title,
+            "type": "image/jpeg",
+            "width": str(OG_W),
+            "height": str(OG_H),
+        }
     publisher = {
         "@type": "Organization",
         "@id": site_root_url + "#organization",
@@ -978,7 +991,11 @@ def build_article_html(
         "description": desc,
         "mainEntityOfPage": {"@id": canonical + "#webpage"},
         "inLanguage": "ja-JP",
-        "image": og_image_url,
+        "image": (
+            {"@type": "ImageObject", "url": og_image_url, "width": OG_W, "height": OG_H}
+            if page_image
+            else og_image_url
+        ),
         "about": about_terms,
         "articleSection": genre,
         "isPartOf": {"@id": index_url + "#collection"},
@@ -1049,7 +1066,7 @@ def build_article_html(
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-{seo_brand_asset_tags(rel_path)}
+{seo_brand_asset_tags(rel_path, page_image=page_image)}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(title)}｜{html.escape(brand_name())}</title>
 <meta name="description" content="{html.escape(desc)}">
@@ -1140,12 +1157,21 @@ def build_index_html(articles: list[dict[str, str]]) -> str:
         display_tags = public_display_tags(all_tags)
         tags = " / ".join(display_tags)
         search_text = " ".join([title_text, desc_text, genre, tags, apply_vars(article.get("lead", ""))])
+        slug = norm(article.get("slug"))
+        # 見出しと同じ内容なので代替テキストは空（読み上げの重複を避ける）
+        thumb_html = (
+            f'<img class="article-index-card-thumb" src="../{html.escape(card_rel(slug))}" alt="" '
+            f'width="{CARD_W}" height="{CARD_H}" loading="lazy" decoding="async">'
+            if slug and has_thumbnail(slug)
+            else ""
+        )
         article_cards.append(
             '<article class="article-index-card" '
             f'data-genre="{html.escape(genre, quote=True)}" '
             f'data-genre-style="{html.escape(style, quote=True)}" '
             f'data-search="{html.escape(search_text, quote=True)}">'
-            f'<a class="article-index-card-link" href="{html.escape(article["slug"])}/">'
+            f'<a class="article-index-card-link{" has-thumb" if thumb_html else ""}" href="{html.escape(article["slug"])}/">'
+            f"{thumb_html}"
             f'<span class="article-index-card-genre">{html.escape(genre)}</span>'
             f"<h2>{html.escape(title_text)}</h2>"
             f"<p>{html.escape(desc_text)}</p>"
