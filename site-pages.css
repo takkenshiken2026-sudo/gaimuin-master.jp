@@ -265,6 +265,16 @@ a.site-page-brand:hover,
   font-weight: 600;
   text-decoration: none;
 }
+/* タブレット幅：項目が増えても横にはみ出さないよう、項目の左右の余白を詰める */
+@media (max-width: 960px) {
+  .topnav-link {
+    gap: 4px;
+    padding: 6px 8px;
+  }
+  .topnav-link svg {
+    display: none;
+  }
+}
 .site-footer {
   position: fixed;
   bottom: 0;

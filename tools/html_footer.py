@@ -120,8 +120,14 @@ LEARNING_NAV_ICON_CALENDAR = (
     '<path d="M2.5 6.5h11M5.5 1.5v3M10.5 1.5v3"/></svg>'
 )
 
+LEARNING_NAV_ICON_GUIDE = (
+    '<svg viewBox="0 0 16 16"><path d="M8 4.5C6.8 3.4 4.9 3 2.5 3v9.5c2.4 0 4.3.4 5.5 1.5 1.2-1.1 3.1-1.5 5.5-1.5V3C11.1 3 9.2 3.4 8 4.5z"/>'
+    '<path d="M8 4.5V14"/></svg>'
+)
+
 LEARNING_NAV_ICON_BY_NAME: dict[str, str] = {
     "calendar": LEARNING_NAV_ICON_CALENDAR,
+    "guide": LEARNING_NAV_ICON_GUIDE,
 }
 
 
