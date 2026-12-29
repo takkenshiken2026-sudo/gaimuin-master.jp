@@ -442,7 +442,7 @@ def replace_static_chrome(text: str, path: Path) -> str:
         return text
     rel_path = path.relative_to(ROOT)
     text = re.sub(
-        r'\s*<header class="(?:site-page-header(?: site-page-header--wide)?|topnav site-shell-header(?: site-shell-header--wide)?)">.*?</header>',
+        r'\s*<header class="(?:site-page-header(?: site-page-header--wide)?|topnav site-shell-header(?: site-shell-header--drawer)?(?: site-shell-header--wide)?)">.*?</header>',
         "\n" + site_page_header(rel_path, current=current),
         text,
         count=1,
