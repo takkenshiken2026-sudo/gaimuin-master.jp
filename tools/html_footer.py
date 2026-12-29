@@ -120,8 +120,14 @@ LEARNING_NAV_ICON_CALENDAR = (
     '<path d="M2.5 6.5h11M5.5 1.5v3M10.5 1.5v3"/></svg>'
 )
 
+LEARNING_NAV_ICON_GUIDE = (
+    '<svg viewBox="0 0 16 16"><path d="M8 4.5C6.8 3.4 4.9 3 2.5 3v9.5c2.4 0 4.3.4 5.5 1.5 1.2-1.1 3.1-1.5 5.5-1.5V3C11.1 3 9.2 3.4 8 4.5z"/>'
+    '<path d="M8 4.5V14"/></svg>'
+)
+
 LEARNING_NAV_ICON_BY_NAME: dict[str, str] = {
     "calendar": LEARNING_NAV_ICON_CALENDAR,
+    "guide": LEARNING_NAV_ICON_GUIDE,
 }
 
 
@@ -396,6 +402,33 @@ def _learning_nav_links(rel_path: Path, *, current: str | None = None) -> str:
     return "\n          ".join(links)
 
 
+def _learning_nav_drawer(rel_path: Path, *, current: str | None = None) -> str:
+    """静的ページ用: スマホ幅で ≡ から開くメニュー（index.html の mobile-drawer と同型）。"""
+    active_id = learning_nav_active_id(current)
+    close_js = "document.getElementById('site-mobile-drawer').classList.remove('open')"
+    top_href = html.escape(footer_href(rel_path, "index.html"))
+    items = [
+        f'<a class="mobile-nav-item" href="{top_href}">'
+        '<svg viewBox="0 0 16 16"><path d="M2 13V6l6-4 6 4v7H10V9H6v4z"/></svg>TOP</a>',
+        '<div class="mobile-drawer-sep" aria-hidden="true"></div>',
+    ]
+    for nav_id, label, dest, icon in merged_learning_nav_items():
+        href = html.escape(_learning_nav_href(rel_path, dest))
+        active = nav_id == active_id
+        cls = "mobile-nav-item active" if active else "mobile-nav-item"
+        cur = ' aria-current="page"' if active else ""
+        display_label = learning_nav_label(nav_id, label)
+        items.append(f'<a class="{cls}" href="{href}"{cur}>{icon}{html.escape(display_label)}</a>')
+    body = "\n          ".join(items)
+    return f"""<div class="mobile-drawer" id="site-mobile-drawer">
+        <div class="mobile-drawer-overlay" onclick="{close_js}"></div>
+        <nav class="mobile-drawer-panel" aria-label="メニュー">
+          <button type="button" class="mobile-drawer-close" aria-label="メニューを閉じる" onclick="{close_js}"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+          {body}
+        </nav>
+      </div>"""
+
+
 def site_page_header(
     rel_path: Path,
     *,
@@ -406,14 +439,17 @@ def site_page_header(
     """index.html の topnav と同型・同じ学習ナビ（静的ページから SPA へ戻る）。"""
     _ = breadcrumb_items
     nav_html = _learning_nav_links(rel_path, current=current)
+    drawer_html = _learning_nav_drawer(rel_path, current=current)
     wide_cls = " site-shell-header--wide" if wide else ""
-    return f"""<header class="topnav site-shell-header{wide_cls}">
+    return f"""<header class="topnav site-shell-header site-shell-header--drawer{wide_cls}">
       <div class="topnav-inner">
         {_topnav_logo(rel_path)}
         <nav class="topnav-links" aria-label="メインナビゲーション">
           {nav_html}
         </nav>
+        <button type="button" class="topnav-hamburger" aria-label="メニューを開く" aria-controls="site-mobile-drawer" onclick="document.getElementById('site-mobile-drawer').classList.add('open')"><svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
       </div>
+      {drawer_html}
     </header>"""
 
 

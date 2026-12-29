@@ -81,7 +81,7 @@
 </head>
 <body class="q-static-page site-shell-column-page">
 <div class="site-page-wrap">
-<header class="topnav site-shell-header">
+<header class="topnav site-shell-header site-shell-header--drawer">
       <div class="topnav-inner">
         <a class="topnav-logo" href="../../../../../" aria-label="証外マスター、証券外務員（一種・二種・特別会員）対策のトップへ">
           <div class="topnav-logo-mark" aria-hidden="true"><span class="logo-mark-line">証外</span><span class="logo-mark-line logo-mark-line--sub">マスター</span></div>
@@ -96,6 +96,22 @@
           <a class="topnav-link" id="tnav-dash" href="/#dash"><svg viewBox="0 0 16 16"><path d="M2 13L5 8l3 2 3-5 3 2"/></svg>記録・分析</a>
           <a class="topnav-link" id="tnav-review" href="/#review"><svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h8M2 12h10"/></svg>復習</a>
           <a class="topnav-link" id="tnav-glossary" href="../../../../../terms/index.html"><svg viewBox="0 0 16 16"><rect x="2.5" y="2" width="11" height="12" rx="1.5"/><path d="M5 6h6M5 9h4"/></svg>用語解説</a>
+          <a class="topnav-link" id="tnav-guide" href="../../../../../articles/index.html"><svg viewBox="0 0 16 16"><path d="M8 4.5C6.8 3.4 4.9 3 2.5 3v9.5c2.4 0 4.3.4 5.5 1.5 1.2-1.1 3.1-1.5 5.5-1.5V3C11.1 3 9.2 3.4 8 4.5z"/><path d="M8 4.5V14"/></svg>試験ガイド</a>
+        </nav>
+        <button type="button" class="topnav-hamburger" aria-label="メニューを開く" aria-controls="site-mobile-drawer" onclick="document.getElementById('site-mobile-drawer').classList.add('open')"><svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
+      </div>
+      <div class="mobile-drawer" id="site-mobile-drawer">
+        <div class="mobile-drawer-overlay" onclick="document.getElementById('site-mobile-drawer').classList.remove('open')"></div>
+        <nav class="mobile-drawer-panel" aria-label="メニュー">
+          <button type="button" class="mobile-drawer-close" aria-label="メニューを閉じる" onclick="document.getElementById('site-mobile-drawer').classList.remove('open')"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+          <a class="mobile-nav-item" href="../../../../../"><svg viewBox="0 0 16 16"><path d="M2 13V6l6-4 6 4v7H10V9H6v4z"/></svg>TOP</a>
+          <div class="mobile-drawer-sep" aria-hidden="true"></div>
+          <a class="mobile-nav-item" href="/#orig"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 1"/></svg>実践演習</a>
+          <a class="mobile-nav-item active" href="../../../../kakomon/index.html" aria-current="page"><svg viewBox="0 0 16 16"><rect x="2.5" y="3" width="11" height="11" rx="1.5"/><path d="M2.5 6.5h11M5.5 1.5v3M10.5 1.5v3"/></svg>過去問</a>
+          <a class="mobile-nav-item" href="/#dash"><svg viewBox="0 0 16 16"><path d="M2 13L5 8l3 2 3-5 3 2"/></svg>記録・分析</a>
+          <a class="mobile-nav-item" href="/#review"><svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h8M2 12h10"/></svg>復習</a>
+          <a class="mobile-nav-item" href="../../../../../terms/index.html"><svg viewBox="0 0 16 16"><rect x="2.5" y="2" width="11" height="12" rx="1.5"/><path d="M5 6h6M5 9h4"/></svg>用語解説</a>
+          <a class="mobile-nav-item" href="../../../../../articles/index.html"><svg viewBox="0 0 16 16"><path d="M8 4.5C6.8 3.4 4.9 3 2.5 3v9.5c2.4 0 4.3.4 5.5 1.5 1.2-1.1 3.1-1.5 5.5-1.5V3C11.1 3 9.2 3.4 8 4.5z"/><path d="M8 4.5V14"/></svg>試験ガイド</a>
         </nav>
       </div>
     </header>

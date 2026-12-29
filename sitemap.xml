@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gaimuin-master.jp/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -157,7 +157,7 @@
   </url>
   <url>
     <loc>https://gaimuin-master.jp/articles/index.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -263,6 +263,11 @@
   <url>
     <loc>https://gaimuin-master.jp/articles/weight-by-topic/</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://gaimuin-master.jp/articles/year-end-new-year-study/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
